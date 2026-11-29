@@ -234,14 +234,14 @@ const BAI2021 = {
   ],
   [
    "B",
-   "Also, fewer cars on the road means less traffic and cleaner air.",
+   "Also, fewer cars on the road mean less traffic and cleaner air.",
    "Ngoài ra, ít xe trên đường nghĩa là ít kẹt xe hơn và không khí sạch hơn.",
    ""
   ],
   [
    "B",
-   "That would also save me money.",
-   "Điều đó cũng giúp tôi tiết kiệm tiền.",
+   "Cycling would also save me money.",
+   "Đạp xe cũng giúp tôi tiết kiệm tiền.",
    ""
   ],
   [
@@ -378,7 +378,7 @@ const BAI2021 = {
    "ɑːn",
    "ðə",
    "roʊd",
-   "miːnz",
+   "miːn",
    "les",
    "ˈtræfɪk",
    "ənd",
@@ -386,7 +386,7 @@ const BAI2021 = {
    "er"
   ],
   [
-   "ðæt",
+   "ˈsaɪklɪŋ",
    "wʊd",
    "ˈɔːlsoʊ",
    "seɪv",
@@ -823,7 +823,7 @@ const BAI2021 = {
    "và không khí sạch hơn."
   ],
   [
-   "Điều đó",
+   "Đạp xe",
    "cũng giúp tôi",
    "tiết kiệm tiền."
   ],
@@ -1512,7 +1512,7 @@ const BAI2021 = {
    "line": 10,
    "hl": "save me money",
    "b1": {
-    "s": "That would also [[save me money]].",
+    "s": "Cycling would also [[save me money]].",
     "q": "save me money nghĩa là gì?",
     "o": [
      "giúp tôi tiết kiệm tiền",
@@ -1541,7 +1541,7 @@ const BAI2021 = {
       "save",
       "spend",
       "waste",
-      "lose"
+      "lost"
      ],
      "a": 0,
      "vi": "save you money."
@@ -1675,7 +1675,8 @@ const BAI2021 = {
     "q": "I ___ to catch the early bus. (phải)",
     "hint": "have to",
     "ans": [
-     "have"
+     "have",
+     "had"
     ],
     "vi": "I have to."
    }

@@ -104,4 +104,4 @@ export default { n: 2061, id: 'nv-mail-01', kind: 'Trả lời email · đặt �
    b1: { s: 'let me know [[if you need any more information]]', q: 'if you need … nói về khi nào?', o: ['trường hợp có thể xảy ra', 'việc đã xảy ra', 'điều không thể', 'thói quen hằng ngày'], a: 0, vi: 'if + hiện tại. · 🧱 Bài Nền liên quan: Câu điều kiện loại 1 · A2' },
    b2: { q: 'Câu mới: “If you have questions, call me.” — khi nào gọi?', o: ['Khi có câu hỏi', 'Ngay bây giờ', 'Hôm qua', 'Không bao giờ'], a: 0, vi: 'If you have questions = nếu có câu hỏi.' },
    b3: [{ q: 'If the order ___ late, please tell me.', o: ['arrives', 'will arrive', 'arrived', 'arriving'], a: 0, vi: 'Vế if dùng hiện tại đơn.' }, { q: 'If you need help, I ___ call you back.', o: ['will', 'would', 'did', 'am'], a: 0, vi: 'if + hiện tại, will + V.' }],
-   b4: { q: 'If you ___ any problems, e-mail me. (gặp)', hint: 'hiện tại', ans: ['have'], vi: 'If you have any problems…' } }] };
+   b4: { q: 'If you ___ any problems, e-mail me. (gặp)', hint: 'hiện tại', ans: ['have', 'face', 'encounter', 'experience'], vi: 'If you have any problems…' } }] };

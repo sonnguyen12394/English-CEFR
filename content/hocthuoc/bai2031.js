@@ -257,7 +257,7 @@ const BAI2031 = {
   ],
   [
    "B",
-   "Both sessions are included in the eighty dollar fee.",
+   "Both sessions are included in the eighty-dollar fee.",
    "Cả hai phiên đều đã nằm trong mức phí tám mươi đô la.",
    ""
   ]
@@ -357,7 +357,7 @@ const BAI2031 = {
   [
    "fɝːst",
    "ˈmɪz",
-   "ˈdiːə",
+   "ˈdiːəz",
    "wɪl",
    "tɔːk",
    "əˈbaʊt",
@@ -392,8 +392,7 @@ const BAI2031 = {
    "ɪnˈkluːdɪd",
    "ɪn",
    "ðə",
-   "ˈeɪti",
-   "ˈdɑːlər",
+   "ˈeɪtiˈdɑːlər",
    "fiː"
   ]
  ],
@@ -480,8 +479,7 @@ const BAI2031 = {
    1,
    3,
    6,
-   7,
-   8
+   7
   ]
  ],
  "LK": [
@@ -631,7 +629,7 @@ const BAI2031 = {
   ],
   [
    [
-    8,
+    7,
     "↘"
    ]
   ]
@@ -1006,7 +1004,7 @@ const BAI2031 = {
     "in",
     "at",
     "on",
-    "by"
+    "of"
    ],
    "a": 0,
    "vi": "in the morning."
@@ -1337,7 +1335,7 @@ const BAI2031 = {
    "line": 8,
    "hl": "included in",
    "b1": {
-    "s": "sessions are [[included in]] the eighty dollar fee",
+    "s": "sessions are [[included in]] the eighty-dollar fee",
     "q": "included in nghĩa là gì?",
     "o": [
      "được bao gồm trong",
