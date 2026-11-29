@@ -1335,7 +1335,8 @@ const BAI2042 = {
     "q": "It is a small office, ___ it is very comfortable. (nhưng)",
     "hint": "3 chữ cái",
     "ans": [
-     "but"
+     "but",
+     "yet"
     ],
     "vi": "small, but comfortable."
    }

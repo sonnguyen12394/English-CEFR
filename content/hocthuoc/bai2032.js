@@ -550,11 +550,6 @@ const BAI2032 = {
   [],
   [
    [
-    6,
-    "at‿one",
-    "at one: /t/ nối sang /w/"
-   ],
-   [
     10,
     "it‿is",
     "it is: /t/ nối sang /ɪ/"
@@ -1062,7 +1057,7 @@ const BAI2032 = {
    "vi": "must not + V."
   },
   {
-   "q": "The guide will answer any ___ at the end.",
+   "q": "The guide will answer all your ___ at the end.",
    "o": [
     "questions",
     "question",
@@ -1070,7 +1065,7 @@ const BAI2032 = {
     "questioned"
    ],
    "a": 0,
-   "vi": "any + danh từ số nhiều."
+   "vi": "all your + danh từ đếm được số nhiều."
   },
   {
    "q": "Tickets can be bought ___ advance.",
@@ -1154,7 +1149,8 @@ const BAI2032 = {
     "q": "I would like to ___ the evening tour. (tham gia)",
     "hint": "4 chữ cái",
     "ans": [
-     "join"
+     "join",
+     "take"
     ],
     "vi": "join the tour."
    }
@@ -1588,7 +1584,7 @@ const BAI2032 = {
     }
    ],
    "b4": {
-    "q": "What time ___ the museum open? (trợ động từ)",
+    "q": "What time ___ the museum usually open? (trợ động từ, hiện tại)",
     "hint": "4 chữ cái",
     "ans": [
      "does"
@@ -1715,7 +1711,9 @@ const BAI2032 = {
     "q": "We left early ___ it started to rain. (vì)",
     "hint": "7 chữ cái",
     "ans": [
-     "because"
+     "because",
+     "as",
+     "since"
     ],
     "vi": "because it started to rain."
    }

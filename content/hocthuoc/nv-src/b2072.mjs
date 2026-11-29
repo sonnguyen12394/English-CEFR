@@ -101,7 +101,7 @@ export default { n: 2072, id: 'nv-luan-02', kind: 'Bài luận · sống ở th�
    b4: { q: 'Tea is ___ cheaper than coffee here. (rẻ hơn rất nhiều)', hint: 'trạng từ', ans: ['much', 'far', 'a lot', 'even'], vi: 'much cheaper than.' } },
   { id: 'g3', g: 'g', t: 'do not have to + V (không cần phải)', line: 17, hl: 'does not have to live',
    b1: { s: 'a person [[does not have to live]] in a crowded city', q: 'does not have to + V nghĩa là gì?', o: ['không cần phải', 'không được phép', 'bắt buộc phải', 'không thể'], a: 0, vi: 'don\'t / doesn\'t have to = không cần. · 🧱 Bài Nền liên quan: Have to / don\'t have to · A1' },
-   b2: { q: 'Câu mới: “You do not have to wear a tie.” — quy định thế nào?', o: ['Không bắt buộc đeo cà vạt', 'Bắt buộc đeo cà vạt', 'Cấm đeo cà vạt', 'Phải mua cà vạt'], a: 0, vi: 'do not have to = không cần.' },
+   b2: { q: 'Câu mới: “You do not have to bring your own laptop.” — quy định thế nào?', o: ['Không bắt buộc mang máy tính', 'Bắt buộc mang máy tính', 'Cấm mang máy tính', 'Phải mua máy tính'], a: 0, vi: 'do not have to = không cần.' },
    b3: [{ q: 'She ___ have to work on Sundays.', o: ['does not', 'not', 'do not', 'is not'], a: 0, vi: 'She + does not have to.' }, { q: 'We do not have to ___ early tomorrow.', o: ['leave', 'leaves', 'leaving', 'left'], a: 0, vi: 'have to + V nguyên mẫu.' }],
    b4: { q: 'You ___ have to pay now. (không cần phải)', hint: '2 từ', ans: ['do not', "don't"], vi: 'You do not have to pay.' } },
   { id: 'g4', g: 'g', t: 'who: mệnh đề quan hệ chỉ người', line: 15, hl: 'people who are starting',

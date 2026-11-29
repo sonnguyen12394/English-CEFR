@@ -79,7 +79,7 @@ const BAI2042 = {
   ],
   [
    "N",
-   "Good communication builds trust, and trust leads to long relationships.",
+   "Good communication builds trust, and trust leads to lasting relationships.",
    "Giao tiếp tốt xây dựng lòng tin, và lòng tin dẫn đến các mối quan hệ lâu dài.",
    ""
   ],
@@ -168,7 +168,7 @@ const BAI2042 = {
    "trʌst",
    "liːdz",
    "tə",
-   "lɔːŋ",
+   "ˈlæstɪŋ",
    "riˈleɪʃənʃɪps"
   ],
   [
@@ -1155,7 +1155,7 @@ const BAI2042 = {
      "o": [
       "skilled",
       "skill",
-      "skillful",
+      "skillfully",
       "skills"
      ],
      "a": 0,
@@ -1210,7 +1210,7 @@ const BAI2042 = {
       "profits",
       "prophets",
       "profiles",
-      "products"
+      "profiting"
      ],
      "a": 0,
      "vi": "profits = lợi nhuận (doubled = tăng gấp đôi)."
@@ -1335,7 +1335,8 @@ const BAI2042 = {
     "q": "It is a small office, ___ it is very comfortable. (nhưng)",
     "hint": "3 chữ cái",
     "ans": [
-     "but"
+     "but",
+     "yet"
     ],
     "vi": "small, but comfortable."
    }

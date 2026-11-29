@@ -550,11 +550,6 @@ const BAI2032 = {
   [],
   [
    [
-    6,
-    "at‿one",
-    "at one: /t/ nối sang /w/"
-   ],
-   [
     10,
     "it‿is",
     "it is: /t/ nối sang /ɪ/"
@@ -1062,7 +1057,7 @@ const BAI2032 = {
    "vi": "must not + V."
   },
   {
-   "q": "The guide will answer any ___ at the end.",
+   "q": "The guide will answer all your ___ at the end.",
    "o": [
     "questions",
     "question",
@@ -1070,7 +1065,7 @@ const BAI2032 = {
     "questioned"
    ],
    "a": 0,
-   "vi": "any + danh từ số nhiều."
+   "vi": "all your + danh từ đếm được số nhiều."
   },
   {
    "q": "Tickets can be bought ___ advance.",
@@ -1154,7 +1149,8 @@ const BAI2032 = {
     "q": "I would like to ___ the evening tour. (tham gia)",
     "hint": "4 chữ cái",
     "ans": [
-     "join"
+     "join",
+     "take"
     ],
     "vi": "join the tour."
    }
@@ -1588,7 +1584,7 @@ const BAI2032 = {
     }
    ],
    "b4": {
-    "q": "What time ___ the museum open? (trợ động từ)",
+    "q": "What time ___ the museum usually open? (trợ động từ, hiện tại)",
     "hint": "4 chữ cái",
     "ans": [
      "does"
@@ -1715,7 +1711,9 @@ const BAI2032 = {
     "q": "We left early ___ it started to rain. (vì)",
     "hint": "7 chữ cái",
     "ans": [
-     "because"
+     "because",
+     "as",
+     "since"
     ],
     "vi": "because it started to rain."
    }
@@ -1786,4 +1784,4 @@ const BAI2032 = {
  ]
 };
 
-Object.assign(BAI2032.meta, {});
+Object.assign(BAI2032.meta, {"muc":"nv","chu":"nv-tt","p2":[{"q":"What time does the Modern Painting tour start?","o":["At eleven thirty.","It costs eight dollars.","Mr. Lee is the guide."],"a":0},{"q":"How much is the Ancient Art tour?","o":["It starts at ten.","Eight dollars.","Ms. Novak leads it."],"a":1},{"q":"Where do the tours begin?","o":["Mr. Lee leads the first one.","It is fifteen dollars.","At the main entrance."],"a":2},{"q":"Who is the guide for the Family Tour?","o":["Mr. Lee is the guide.","At one o'clock.","It is free."],"a":0},{"q":"Which tour is for children?","o":["The Ancient Art tour costs eight dollars.","The Family Tour, at one o'clock.","The tours begin at the entrance."],"a":1},{"q":"Is the Family Tour free?","o":["At ten o'clock.","Ms. Novak leads it.","Yes, it is free."],"a":2}]});

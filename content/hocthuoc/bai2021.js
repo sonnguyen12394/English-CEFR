@@ -1613,7 +1613,9 @@ const BAI2021 = {
     "q": "I walk to work ___ I like exercise. (vì)",
     "hint": "7 chữ cái",
     "ans": [
-     "because"
+     "because",
+     "as",
+     "since"
     ],
     "vi": "because I like…"
    }

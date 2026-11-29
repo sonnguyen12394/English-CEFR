@@ -7,6 +7,62 @@
  "dang": "💬 Hỏi – đáp",
  "kind": "Trả lời câu hỏi · khảo sát làm việc ở nhà",
  "title": "",
+ "p2": [
+  {
+   "q": "How many days a week do you work from home?",
+   "o": [
+    "Two days, usually on Mondays and Thursdays.",
+    "It is near the train station.",
+    "I started last year."
+   ],
+   "a": 0
+  },
+  {
+   "q": "What is the biggest advantage of working from home?",
+   "o": [
+    "It was a very good film.",
+    "Not having to commute.",
+    "About two hundred dollars."
+   ],
+   "a": 1
+  },
+  {
+   "q": "Do you think companies should let everyone work from home every day?",
+   "o": [
+    "About ten dollars each.",
+    "On the second floor.",
+    "Not really. People need some face-to-face time."
+   ],
+   "a": 2
+  },
+  {
+   "q": "Where do you do most of your work at home?",
+   "o": [
+    "In a small room next to the kitchen.",
+    "Because it is cheaper.",
+    "Twice a week."
+   ],
+   "a": 0
+  },
+  {
+   "q": "When do you start work on your home days?",
+   "o": [
+    "In a small room.",
+    "Usually around eight thirty.",
+    "It is quite heavy."
+   ],
+   "a": 1
+  },
+  {
+   "q": "Do you ever feel lonely when you work at home?",
+   "o": [
+    "It is made of wood.",
+    "Next Friday, I think.",
+    "Sometimes, so I call my team at lunch."
+   ],
+   "a": 2
+  }
+ ],
  "g": null,
  "L": [
   [

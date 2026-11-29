@@ -7,6 +7,62 @@
  "dang": "💬 Hỏi – đáp",
  "kind": "Trả lời câu hỏi · khảo sát đi lại",
  "title": "",
+ "p2": [
+  {
+   "q": "How do you usually get to work or school?",
+   "o": [
+    "I usually take the train.",
+    "I was born in 1990.",
+    "It cost twenty dollars."
+   ],
+   "a": 0
+  },
+  {
+   "q": "What is the most difficult part of your trip?",
+   "o": [
+    "It is on the second floor.",
+    "Finding a seat during rush hour.",
+    "I bought two tickets."
+   ],
+   "a": 1
+  },
+  {
+   "q": "Do you think more cities should build bike lanes, and why?",
+   "o": [
+    "I bought it last week.",
+    "At seven thirty.",
+    "Yes, because they make riding safer."
+   ],
+   "a": 2
+  },
+  {
+   "q": "How long does your trip take?",
+   "o": [
+    "About forty minutes by bus.",
+    "It is on Main Street.",
+    "Every Friday, I think."
+   ],
+   "a": 0
+  },
+  {
+   "q": "When do you usually leave home?",
+   "o": [
+    "By bus, usually.",
+    "Around seven thirty.",
+    "It is quite expensive."
+   ],
+   "a": 1
+  },
+  {
+   "q": "Would you ever ride a bike to work?",
+   "o": [
+    "I work at a bank.",
+    "The door is open.",
+    "Maybe in summer, if there were a safe lane."
+   ],
+   "a": 2
+  }
+ ],
  "g": null,
  "L": [
   [

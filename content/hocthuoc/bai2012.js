@@ -143,7 +143,7 @@ const BAI2012 = {
        ],
        "alt": "A shop assistant stands behind a counter with apples and bread on it; a shopping cart and a box are on the right."
       },
-      "vi": "Tả bức ảnh trong 30 giây. Nhắc: nơi chốn, người ở giữa, việc đang làm, chi tiết phụ, cảm nhận.",
+      "vi": "Tả bức ảnh trong 30 giây. Nhắc: nơi chốn, người bên trái, việc đang làm, chi tiết phụ, cảm nhận.",
       "kw": [
        [
         "shop",
@@ -166,7 +166,7 @@ const BAI2012 = {
         "box"
        ]
       ],
-      "mau": "This picture shows a small shop. In the middle, an assistant is standing behind a counter. On the counter, there are some apples and a loaf of bread. On the right, there is a shopping cart and a box. The assistant seems to be waiting for customers. I think it is a friendly little shop."
+      "mau": "This picture shows a small shop. On the left, an assistant is standing behind a counter. On the counter, there are some apples and a loaf of bread. On the right, there is a shopping cart and a box. The assistant seems to be waiting for customers. I think it is a friendly little shop."
      }
     ]
    }

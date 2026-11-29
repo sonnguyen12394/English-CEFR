@@ -194,7 +194,13 @@ const BAI2051 = {
         ],
         [
          "☕",
-         160,
+         130,
+         118,
+         34
+        ],
+        [
+         "☕",
+         190,
          118,
          34
         ]
@@ -1098,7 +1104,7 @@ const BAI2051 = {
    },
    "b3": [
     {
-     "q": "The bank is ___ to the post office.",
+     "q": "A small café is ___ to the bookstore.",
      "o": [
       "next",
       "nearly",
@@ -1256,7 +1262,7 @@ const BAI2051 = {
    },
    "b3": [
     {
-     "q": "I eat lunch with my ___ every day.",
+     "q": "She asked her ___ for help with the report.",
      "o": [
       "colleagues",
       "colleges",
@@ -1335,7 +1341,12 @@ const BAI2051 = {
     "q": "The girl ___ a picture now. (đang vẽ)",
     "hint": "be + V-ing",
     "ans": [
-     "is drawing"
+     "is drawing",
+     "'s drawing",
+     "’s drawing",
+     "is painting",
+     "'s painting",
+     "’s painting"
     ],
     "vi": "is drawing."
    }

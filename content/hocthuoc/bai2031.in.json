@@ -7,6 +7,62 @@
  "dang": "💬 Hỏi – đáp",
  "kind": "Trả lời theo thông tin · lịch hội thảo",
  "title": "",
+ "p2": [
+  {
+   "q": "What time does registration begin?",
+   "o": [
+    "Registration begins at nine o'clock.",
+    "The seminar is on Friday.",
+    "It costs eighty dollars."
+   ],
+   "a": 0
+  },
+  {
+   "q": "Who is speaking about managing remote teams?",
+   "o": [
+    "It will be held in Room B.",
+    "Ms. Carla Diaz is the speaker.",
+    "Registration is at nine."
+   ],
+   "a": 1
+  },
+  {
+   "q": "Where is lunch served?",
+   "o": [
+    "It starts at one thirty.",
+    "Dr. Brooks is the speaker.",
+    "In Room B, from eleven thirty."
+   ],
+   "a": 2
+  },
+  {
+   "q": "How much is the seminar?",
+   "o": [
+    "Eighty dollars, and lunch is included.",
+    "At the front desk.",
+    "Next Friday, March eighth."
+   ],
+   "a": 0
+  },
+  {
+   "q": "Is lunch included in the fee?",
+   "o": [
+    "It is in Room B.",
+    "Yes, it is included.",
+    "A panel of three."
+   ],
+   "a": 1
+  },
+  {
+   "q": "When does the panel discussion start?",
+   "o": [
+    "It is about remote work.",
+    "Ms. Diaz is the speaker.",
+    "At three o'clock."
+   ],
+   "a": 2
+  }
+ ],
  "g": null,
  "L": [
   [

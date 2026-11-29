@@ -830,7 +830,8 @@ const BAI2062 = {
     "q": "Our ___ manager will leave next month. (hiện tại)",
     "hint": "7 chữ cái",
     "ans": [
-     "current"
+     "current",
+     "present"
     ],
     "vi": "current manager."
    }
@@ -1038,7 +1039,7 @@ const BAI2062 = {
    ],
    "b4": {
     "q": "___, Tom Lee (lời kết email, trân trọng)",
-    "hint": "1 từ",
+    "hint": "1–2 từ",
     "ans": [
      "Sincerely",
      "Regards",
@@ -1106,7 +1107,8 @@ const BAI2062 = {
     "hint": "V nguyên mẫu",
     "ans": [
      "arrive",
-     "be"
+     "be",
+     "get"
     ],
     "vi": "Will … arrive."
    }

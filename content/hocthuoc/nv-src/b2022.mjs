@@ -112,7 +112,7 @@ export default { n: 2022, id: 'nv-hoi-02', kind: 'Trả lời câu hỏi · kh�
    b1: { s: 'it is [[harder]] to share ideas', q: 'harder là dạng gì?', o: ['so sánh hơn', 'so sánh nhất', 'so sánh bằng', 'trạng từ chỉ tần suất'], a: 0, vi: 'hard → harder. · 🧱 Bài Nền liên quan: So sánh hơn của tính từ · A1' },
    b2: { q: 'Câu mới: “Working alone is easier than working in a team.” — theo câu, điều nào dễ hơn?', o: ['Làm việc một mình', 'Làm việc nhóm', 'Cả hai như nhau', 'Không điều nào'], a: 0, vi: 'easier than = dễ hơn.' },
    b3: [{ q: 'Remote work is ___ than I expected.', o: ['easier', 'easiest', 'more easy', 'easy'], a: 0, vi: 'easy → easier.' }, { q: 'Training online is ___ than in person.', o: ['cheaper', 'cheapest', 'more cheap', 'cheap'], a: 0, vi: 'cheap → cheaper.' }],
-   b4: { q: 'Home is ___ than the office. (yên tĩnh hơn)', hint: 'quiet + er', ans: ['quieter'], vi: 'quieter than.' } },
+   b4: { q: 'Home is ___ than the office. (yên tĩnh hơn)', hint: 'quiet + er', ans: ['quieter', 'more quiet'], vi: 'quieter than.' } },
   { id: 'g5', g: 'g', t: 'let + người + V (cho phép)', line: 6, hl: 'let everyone work',
    b1: { s: 'should [[let everyone work]] from home', q: 'let + người + V nghĩa là gì?', o: ['cho phép ai làm gì', 'bắt ai phải làm gì', 'khuyên ai làm gì', 'cấm ai làm gì'], a: 0, vi: 'let + O + V nguyên mẫu. · 🧱 Bài Nền liên quan: make, let, allow, be allowed to · B1' },
    b2: { q: 'Câu mới: “My boss lets us leave early on Fridays.” — sếp làm gì?', o: ['Cho phép về sớm', 'Bắt về sớm', 'Cấm về sớm', 'Yêu cầu ở lại'], a: 0, vi: 'lets us leave = cho chúng tôi về.' },

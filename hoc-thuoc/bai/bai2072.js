@@ -2314,12 +2314,12 @@ const BAI2072 = {
     "vi": "don't / doesn't have to = không cần. · 🧱 Bài Nền liên quan: Have to / don't have to · A1"
    },
    "b2": {
-    "q": "Câu mới: “You do not have to wear a tie.” — quy định thế nào?",
+    "q": "Câu mới: “You do not have to bring your own laptop.” — quy định thế nào?",
     "o": [
-     "Không bắt buộc đeo cà vạt",
-     "Bắt buộc đeo cà vạt",
-     "Cấm đeo cà vạt",
-     "Phải mua cà vạt"
+     "Không bắt buộc mang máy tính",
+     "Bắt buộc mang máy tính",
+     "Cấm mang máy tính",
+     "Phải mua máy tính"
     ],
     "a": 0,
     "vi": "do not have to = không cần."

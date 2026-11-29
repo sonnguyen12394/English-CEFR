@@ -61,8 +61,8 @@ const BAI2052 = {
        "e": [
         [
          "🪑",
-         70,
-         150,
+         45,
+         130,
          46
         ],
         [
@@ -79,8 +79,8 @@ const BAI2052 = {
         ],
         [
          "🪑",
-         250,
-         150,
+         275,
+         130,
          46
         ]
        ],
@@ -332,7 +332,7 @@ const BAI2052 = {
        "before",
        "dinner"
       ],
-      "mau": "The woman is preparing the table before dinner."
+      "mau": "The woman is setting the table before dinner."
      },
      {
       "pic": {
@@ -1294,7 +1294,9 @@ const BAI2052 = {
     "hint": "be + V-ing",
     "ans": [
      "is writing",
-     "is typing"
+     "is typing",
+     "'s writing",
+     "'s typing"
     ],
     "vi": "is writing."
    }

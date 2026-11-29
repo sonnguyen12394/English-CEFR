@@ -3118,7 +3118,7 @@ R.push({ lv: 'cefr', id: 'C70', ok: !C70.bad.length, msg: C70.bad.length ? C70.b
     const idx = fs.readFileSync(H + 'bai/index.js', 'utf8'), ns = JSON.parse(idx.slice(idx.indexOf('['), idx.lastIndexOf(']') + 1)).map(x => x.n);
     for (const n of ns) if (!fs.existsSync(H + `bai/bai${n}.js`)) r.push('thiếu bài ' + n);
     if (ns.length < 60) r.push('ít bài: ' + ns.length);
-    const CHU = ['vp', 'ns', 'kd', 'tc', 'mb', 'sx', 'dl', 'an', 'nha', 'sk', 'kt', 'pt'], bad = JSON.parse(idx.slice(idx.indexOf('['), idx.lastIndexOf(']') + 1)).filter(x => !(x.muc === 'toeic' && CHU.includes(x.chu)) && !(x.muc === 'gt' && /^gt-(bt|bb|st|cx|kc|hn|hd|kh)$/.test(x.chu))).map(x => x.n);
+    const CHU = ['vp', 'ns', 'kd', 'tc', 'mb', 'sx', 'dl', 'an', 'nha', 'sk', 'kt', 'pt'], bad = JSON.parse(idx.slice(idx.indexOf('['), idx.lastIndexOf(']') + 1)).filter(x => !(x.muc === 'toeic' && CHU.includes(x.chu)) && !(x.muc === 'gt' && /^gt-(bt|bb|st|cx|kc|hn|hd|kh)$/.test(x.chu)) && !(x.muc === 'nv' && /^nv-(doc|anh|hoi|tt|yk|cau|mail|luan)$/.test(x.chu))).map(x => x.n);
     if (bad.length) r.push('bài thiếu mục tiêu / mã chủ đề: ' + bad.slice(0, 6).join(', '));
     if (ns.some(n => /Đề (9|1[0-6])\\b/.test(fs.readFileSync(H + `bai/bai${n}.js`, 'utf8').slice(0, 400)))) r.push('có bài từ đề riêng'); }
   if (!fs.readFileSync(root + 'toeic.js', 'utf8').includes('htRow()')) r.push('màn TOEIC chưa có dòng');

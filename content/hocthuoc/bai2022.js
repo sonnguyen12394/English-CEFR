@@ -1808,7 +1808,8 @@ const BAI2022 = {
     "q": "Home is ___ than the office. (yên tĩnh hơn)",
     "hint": "quiet + er",
     "ans": [
-     "quieter"
+     "quieter",
+     "more quiet"
     ],
     "vi": "quieter than."
    }

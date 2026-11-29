@@ -1373,7 +1373,10 @@ const BAI2061 = {
     "q": "If you ___ any problems, e-mail me. (gặp)",
     "hint": "hiện tại",
     "ans": [
-     "have"
+     "have",
+     "face",
+     "encounter",
+     "experience"
     ],
     "vi": "If you have any problems…"
    }

@@ -20,7 +20,9 @@ for n in list(range(1, 400)) + list(range(1001, 1200)) + list(range(2001, 2200))
     r = subprocess.run(['node', T + '/check.mjs', f], capture_output=True, text=True)
     if r.returncode: print('BỎ bài', n, r.stdout.strip().splitlines()[:3]); continue
     meta = json.loads(subprocess.run(['node', '-e', f"const fs=require('fs'),vm=require('vm');const c={{WHO:{{}}}};vm.createContext(c);vm.runInContext(fs.readFileSync('{f}','utf8')+';this.B=BAI{n}',c);console.log(JSON.stringify(c.B.meta))"], capture_output=True, text=True).stdout)
-    extra = subprocess.run(['node', T + '/meta.mjs', B, str(n)], capture_output=True, text=True, cwd=ROOT).stdout.strip() or '{}'
+    rm = subprocess.run(['node', T + '/meta.mjs', B, str(n)], capture_output=True, text=True, cwd=ROOT)
+    if rm.returncode: sys.exit(f'meta.mjs lỗi ở bài {n}: ' + rm.stderr.strip()[-300:])
+    extra = rm.stdout.strip() or '{}'
     open(f'{OUT}/bai/bai{n}.js', 'w').write(open(f).read() + f'\nObject.assign(BAI{n}.meta, {extra});\n'); ex = json.loads(extra); idx.append({ 'n': n, 'de': meta['de'], 'dang': meta['dang'], 't': meta['t'], 'muc': ex.get('muc', 'toeic'), 'chu': ex.get('chu', '') })
 open(OUT + '/bai/index.js', 'w').write('// Danh sách bài học thuộc (dựng bởi build.py)\nconst BAI_IDX = ' + json.dumps(idx, ensure_ascii=False) + ';\n')
 R('<div class="app" id="app"></div>', '<div class="app" id="app"></div>\n<script src="bai/index.js"></script>\n<script src="bai/nham.js"></script>\n<script src="bai/capw.js"></script>')

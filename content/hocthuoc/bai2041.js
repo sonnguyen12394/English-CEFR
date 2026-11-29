@@ -1348,15 +1348,15 @@ const BAI2041 = {
     "vi": "let + O + V nguyên mẫu. · 🧱 Bài Nền liên quan: make, let, allow, be allowed to · B1"
    },
    "b2": {
-    "q": "Câu mới: “The manager lets us leave early on Fridays.” — thứ Sáu thế nào?",
+    "q": "Câu mới: “The manager lets us work from home on rainy days.” — ngày mưa thế nào?",
     "o": [
-     "Được về sớm",
-     "Phải ở lại muộn",
+     "Được làm ở nhà",
+     "Phải đến văn phòng",
      "Nghỉ cả ngày",
      "Họp cả ngày"
     ],
     "a": 0,
-    "vi": "lets us leave = cho phép chúng tôi về."
+    "vi": "lets us work = cho phép chúng tôi làm."
    },
    "b3": [
     {
@@ -1451,7 +1451,9 @@ const BAI2041 = {
     "q": "I like this job ___ the team is friendly. (vì)",
     "hint": "7 chữ cái",
     "ans": [
-     "because"
+     "because",
+     "as",
+     "since"
     ],
     "vi": "because + mệnh đề."
    }

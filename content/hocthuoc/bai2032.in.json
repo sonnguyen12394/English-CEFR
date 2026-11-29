@@ -7,6 +7,62 @@
  "dang": "💬 Hỏi – đáp",
  "kind": "Trả lời theo thông tin · lịch tour bảo tàng",
  "title": "",
+ "p2": [
+  {
+   "q": "What time does the Modern Painting tour start?",
+   "o": [
+    "At eleven thirty.",
+    "It costs eight dollars.",
+    "Mr. Lee is the guide."
+   ],
+   "a": 0
+  },
+  {
+   "q": "How much is the Ancient Art tour?",
+   "o": [
+    "It starts at ten.",
+    "Eight dollars.",
+    "Ms. Novak leads it."
+   ],
+   "a": 1
+  },
+  {
+   "q": "Where do the tours begin?",
+   "o": [
+    "Mr. Lee leads the first one.",
+    "It is fifteen dollars.",
+    "At the main entrance."
+   ],
+   "a": 2
+  },
+  {
+   "q": "Who is the guide for the Family Tour?",
+   "o": [
+    "Mr. Lee is the guide.",
+    "At one o'clock.",
+    "It is free."
+   ],
+   "a": 0
+  },
+  {
+   "q": "Which tour is for children?",
+   "o": [
+    "The Ancient Art tour costs eight dollars.",
+    "The Family Tour, at one o'clock.",
+    "The tours begin at the entrance."
+   ],
+   "a": 1
+  },
+  {
+   "q": "Is the Family Tour free?",
+   "o": [
+    "At ten o'clock.",
+    "Ms. Novak leads it.",
+    "Yes, it is free."
+   ],
+   "a": 2
+  }
+ ],
  "g": null,
  "L": [
   [

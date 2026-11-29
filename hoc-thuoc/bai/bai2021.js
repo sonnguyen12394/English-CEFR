@@ -234,14 +234,14 @@ const BAI2021 = {
   ],
   [
    "B",
-   "Also, fewer cars on the road means less traffic and cleaner air.",
+   "Also, fewer cars on the road mean less traffic and cleaner air.",
    "Ngoài ra, ít xe trên đường nghĩa là ít kẹt xe hơn và không khí sạch hơn.",
    ""
   ],
   [
    "B",
-   "That would also save me money.",
-   "Điều đó cũng giúp tôi tiết kiệm tiền.",
+   "Cycling would also save me money.",
+   "Đạp xe cũng giúp tôi tiết kiệm tiền.",
    ""
   ],
   [
@@ -378,7 +378,7 @@ const BAI2021 = {
    "ɑːn",
    "ðə",
    "roʊd",
-   "miːnz",
+   "miːn",
    "les",
    "ˈtræfɪk",
    "ənd",
@@ -386,7 +386,7 @@ const BAI2021 = {
    "er"
   ],
   [
-   "ðæt",
+   "ˈsaɪklɪŋ",
    "wʊd",
    "ˈɔːlsoʊ",
    "seɪv",
@@ -823,7 +823,7 @@ const BAI2021 = {
    "và không khí sạch hơn."
   ],
   [
-   "Điều đó",
+   "Đạp xe",
    "cũng giúp tôi",
    "tiết kiệm tiền."
   ],
@@ -1512,7 +1512,7 @@ const BAI2021 = {
    "line": 10,
    "hl": "save me money",
    "b1": {
-    "s": "That would also [[save me money]].",
+    "s": "Cycling would also [[save me money]].",
     "q": "save me money nghĩa là gì?",
     "o": [
      "giúp tôi tiết kiệm tiền",
@@ -1541,7 +1541,7 @@ const BAI2021 = {
       "save",
       "spend",
       "waste",
-      "lose"
+      "lost"
      ],
      "a": 0,
      "vi": "save you money."
@@ -1613,7 +1613,9 @@ const BAI2021 = {
     "q": "I walk to work ___ I like exercise. (vì)",
     "hint": "7 chữ cái",
     "ans": [
-     "because"
+     "because",
+     "as",
+     "since"
     ],
     "vi": "because I like…"
    }
@@ -1675,7 +1677,8 @@ const BAI2021 = {
     "q": "I ___ to catch the early bus. (phải)",
     "hint": "have to",
     "ans": [
-     "have"
+     "have",
+     "had"
     ],
     "vi": "I have to."
    }
@@ -1871,4 +1874,4 @@ const BAI2021 = {
  ]
 };
 
-Object.assign(BAI2021.meta, {});
+Object.assign(BAI2021.meta, {"muc":"nv","chu":"nv-hoi","p2":[{"q":"How do you usually get to work or school?","o":["I usually take the train.","I was born in 1990.","It cost twenty dollars."],"a":0},{"q":"What is the most difficult part of your trip?","o":["It is on the second floor.","Finding a seat during rush hour.","I bought two tickets."],"a":1},{"q":"Do you think more cities should build bike lanes, and why?","o":["I bought it last week.","At seven thirty.","Yes, because they make riding safer."],"a":2},{"q":"How long does your trip take?","o":["About forty minutes by bus.","It is on Main Street.","Every Friday, I think."],"a":0},{"q":"When do you usually leave home?","o":["By bus, usually.","Around seven thirty.","It is quite expensive."],"a":1},{"q":"Would you ever ride a bike to work?","o":["I work at a bank.","The door is open.","Maybe in summer, if there were a safe lane."],"a":2}]});
