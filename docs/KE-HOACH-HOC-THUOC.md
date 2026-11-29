@@ -11,7 +11,7 @@ Viết ngày 22/11/2026, cập nhật 23/11/2026 (thêm 2 mục tiêu, mục 2).
 |---|---|---|
 | Đề 1 | 45 bài: Part 3 13 · Part 4 10 · Part 6 4 · Part 7 14 · Part 2 3 bộ | Đủ (bài 25–66 + bài 6, 9) |
 | Đề 2 | 40: Part 3 13 · Part 4 10 · Part 6 4 · Part 7 10 · Part 2 3 bộ | Bài 67–105 (v210). Bài 99–103 viết lại tay, soát Opus đạt, lên web ở v223: **Đề 2 đủ 45 / 45** |
-| Đề 3 | 5: Part 3 #1, #4 · Part 4 #1, #7 · Part 7 #3 | Bài 1 (Part 3 #1) nằm trong `base.html` |
+| Đề 3 | 45: đủ | Bài 106–145 (v225, `dot4.json`) + 5 bài cũ; bài 1 (Part 3 #1) nằm trong `base.html`. Soát Opus 7 bài: ĐẠT |
 | Đề 4 | 3: Part 4 #3 · Part 6 #3 · Part 7 #1 | |
 | Đề 5 | 4: Part 3 #4 · Part 4 #2, #4 · Part 6 #4 | Bài 2 (Part 4 #4) nằm trong `base.html` |
 | Đề 6 | 0 | |
@@ -20,7 +20,7 @@ Viết ngày 22/11/2026, cập nhật 23/11/2026 (thêm 2 mục tiêu, mục 2).
 
 - 💬 Giao tiếp: v214 thêm 🙋 Bản thân & gia đình 1011–1020 + 🎮 Sở thích & cuối tuần 1021–1030 (người sáng lập cho soạn tiếp trước G3); v215 thêm ❤️ Cảm xúc 1031–1040 + 📖 Kể chuyện 1041–1050; còn gt-hn, gt-hd, gt-kh. Chủ đề 🤝 Bạn bè đủ 10 bài 1001–1010 (v211 mẫu 1001–1003; v212 thêm 1004–1010: hội thoại 3, hỏi – đáp 1 bộ, bài nói 2, đọc hiểu 1). Bước kế: người sáng lập thử trên iPhone (G3) + 1–2 người học thật dùng 2 tuần (G4 ②) rồi mới soạn 7 chủ đề còn lại. Lối vào: trong trang 📖 Học thuộc, ô Đổi bài → 🎯 TOEIC · 💬 Giao tiếp → chủ đề → dạng.
 - Một đề đủ = 45 bài: Part 3 13 · Part 4 10 · Part 6 4 · Part 7 15 · Part 2 3 bộ (10 + 10 + 5 câu).
-- **Còn khoảng 252 bài** (Đề 3: 40 · Đề 4: 42 · Đề 5: 41 · Đề 6: 43 · Đề 7: 42 · Đề 8: 44; đã trừ bộ Part 7 dài hơn 200 từ). Số bài mới bắt đầu từ **106** (danh sách đợt Đề 2: `tools/hocthuoc/dot3.json`; đợt kế tiếp ghi `dot4.json`).
+- **Còn khoảng 252 bài** (Đề 3: xong · Đề 4: 42 · Đề 5: 41 · Đề 6: 43 · Đề 7: 42 · Đề 8: 44; đã trừ bộ Part 7 dài hơn 200 từ). Số bài mới bắt đầu từ **146** (Đề 2: `dot3.json`, Đề 3: `dot4.json`; đợt kế tiếp ghi `dot5.json`). Sau bước 2: dòng L bị cắt sau "Dr." / "Mr." (bộ tách câu của tệp giọng) thì gộp bằng `node tools/hocthuoc/gop-cau.mjs N "i,j"` (ghép tệp giọng bằng ffmpeg) rồi chép L vào `baiN.in.json`.
 - Đề 9–16 (ETS, bảng `de_rieng`): KHÔNG làm. Người sáng lập đã từ chối cho Claude đọc bảng này (21/11). Chỉ làm khi người sáng lập cho phép rõ ràng; nội dung không vào repo.
 
 ## 2. Hai mục tiêu · chủ đề · dạng bài (người sáng lập 23/11/2026)
