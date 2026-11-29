@@ -61,3 +61,8 @@
 - Điểm thật batch I: 4/6 (67%). Cộng dồn thật: 16/28 (57%). Bộ đếm: 20/30.
 - Lỗi mới vào cổng: (1) mệnh đề quan hệ who/that + ĐỘNG TỪ CHIA theo danh từ trước (experts → cover), không dùng to V / V-ing; (2) trước danh từ cần tính từ, gồm V-ed/V3 dạng tính từ (qualified candidates, completed forms).
 - Chữa 2 lỗi mới (28/11): who + V chia (CEFR B1) có lời giải ✓ + làm lại ✓ (repairs); tính từ/V3 trước N (A2–B1) có lời giải ✓ + làm lại ✓ (damaged). Hẹn 🎯 không hỗ trợ ngày 30/11 và 1/12.
+
+## 29/11 — Batch II (câu 21–30/30, đang làm)
+- Có hỗ trợ (Đề 10: 119 before, 121 unforeseen, 122 transfers, 112 significantly): 4/4. Bộ đếm 24/30.
+- Còn: 🎯 120 will identify, 123 near, 124 briefer + 🔁 by/until (lỗi cứng, hạn ôn 29/11) + 2 câu 🔁 (who + V chia, tính từ/V3 trước N).
+- Bảng 🎯 25–28 bị từ chối 1 lần (câu 28 có lỗi dịch của Claude: "thứ Năm... thứ Tư"); đã sửa, chờ người học.
