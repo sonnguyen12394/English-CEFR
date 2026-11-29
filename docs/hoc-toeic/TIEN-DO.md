@@ -74,3 +74,5 @@
 - Điểm thật cộng dồn: 15/28 + 5/8 = **20/36 (56%)**.
 - Cổng (đang mở): 4 lỗi chữa theo cặp: who + V chia (B1) · động từ chính + tương lai với "by + mốc tương lai" (B1) · 's + N (A2–B1) · tính từ/V3 trước N (B1). Lỗi lặp 2 lần: cả 4. Đóng (đúng ≥ 3 lần liền không lời giải): commercial, precisely, take place.
 - Cổng: cặp 1 who + V chia (approves ✓, live ✓) và cặp 2 will + V (will select ✓, will complete ✓) đóng. Còn cặp 3 's + N, cặp 4 tính từ/V3 + N (bảng bị từ chối 1 lần, chờ người học).
+- Cổng ĐÓNG (29/11): cặp 3 's + N (announcement ✓, recommendation ✓), cặp 4 tính từ/V3 + N (furnished ✓, signed ✓). Hồ sơ app (`ho_so`) cập nhật lần 3.
+- Lịch ôn: 4 lỗi qua cổng hỏi lại 🎯 vào 1/12 và 4/12. Bộ đếm 30 câu mới: 0/30. Trọng tâm: dạng từ + dạng động từ.

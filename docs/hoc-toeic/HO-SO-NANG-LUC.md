@@ -42,3 +42,9 @@ precisely (xác định chính xác) · with certainty · status update · the s
 - Cụm sai lặp lại: take place (F3 rồi Ôn1), commercial (F8 rồi Ôn2).
 - Ước bậc: ~450–550, độ chắc thấp (mới đo Part 5).
 - Việc làm: ôn chủ động cụm sai ở đợt sau; chưa mở Part 6.
+
+## Lần 3 (29/11, mốc 30 câu đầu)
+- Điểm thật 20/36 (56%); ôn đề thật 5/8 (63%); có hỗ trợ ~93% → khoảng cách ~37 điểm.
+- Đã chắc: commercial, precisely, take place, with certainty, by/until (đang theo dõi).
+- Yếu (sai 2 lần, đã qua cổng): who + V chia theo danh từ trước · mốc tương lai → will + V · danh từ sau 's · tính từ/V3 trước danh từ.
+- Hướng: 30 câu tới dồn vào dạng từ / dạng động từ; chưa mở Part 6.
