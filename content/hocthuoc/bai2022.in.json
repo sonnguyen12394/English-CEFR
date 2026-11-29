@@ -1,0 +1,142 @@
+{
+ "n": 2022,
+ "nguon": "🎤 TOEIC Nói – Viết · bài tự soạn",
+ "id": "nv-hoi-02",
+ "muc": "nv",
+ "chu": "nv-hoi",
+ "dang": "💬 Hỏi – đáp",
+ "kind": "Trả lời câu hỏi · khảo sát làm việc ở nhà",
+ "title": "",
+ "p2": [
+  {
+   "q": "How many days a week do you work from home?",
+   "o": [
+    "Two days, usually on Mondays and Thursdays.",
+    "It is near the train station.",
+    "I started last year."
+   ],
+   "a": 0
+  },
+  {
+   "q": "What is the biggest advantage of working from home?",
+   "o": [
+    "It was a very good film.",
+    "Not having to commute.",
+    "About two hundred dollars."
+   ],
+   "a": 1
+  },
+  {
+   "q": "Do you think companies should let everyone work from home every day?",
+   "o": [
+    "About ten dollars each.",
+    "On the second floor.",
+    "Not really. People need some face-to-face time."
+   ],
+   "a": 2
+  },
+  {
+   "q": "Where do you do most of your work at home?",
+   "o": [
+    "In a small room next to the kitchen.",
+    "Because it is cheaper.",
+    "Twice a week."
+   ],
+   "a": 0
+  },
+  {
+   "q": "When do you start work on your home days?",
+   "o": [
+    "In a small room.",
+    "Usually around eight thirty.",
+    "It is quite heavy."
+   ],
+   "a": 1
+  },
+  {
+   "q": "Do you ever feel lonely when you work at home?",
+   "o": [
+    "It is made of wood.",
+    "Next Friday, I think.",
+    "Sometimes, so I call my team at lunch."
+   ],
+   "a": 2
+  }
+ ],
+ "g": null,
+ "L": [
+  [
+   "A",
+   "How many days a week do you work from home?",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "I work from home two days a week, usually on Tuesdays and Thursdays.",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "On the other days, I go to the office to meet my team.",
+   "",
+   ""
+  ],
+  [
+   "A",
+   "What is the biggest advantage of working from home?",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "The biggest advantage is saving time.",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "I do not have to travel, so I can sleep a little longer and start work with more energy.",
+   "",
+   ""
+  ],
+  [
+   "A",
+   "Do you think companies should let everyone work from home every day, and why?",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "No, I do not think every day is a good idea.",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "First, people can feel lonely without face-to-face contact.",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "Also, it is harder to share ideas quickly when everyone is at home.",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "I believe the best plan is a mix of office days and home days.",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "That way, everyone gets the benefits of both.",
+   "",
+   ""
+  ]
+ ],
+ "exq": []
+}

@@ -1,0 +1,56 @@
+{
+ "n": 2062,
+ "nguon": "🎤 TOEIC Nói – Viết · bài tự soạn",
+ "id": "nv-mail-02",
+ "muc": "nv",
+ "chu": "nv-mail",
+ "dang": "✉️ Văn bản",
+ "kind": "Trả lời email · buổi tập huấn phần mềm",
+ "title": "To: Tom Reed · From: Linh Pham · Subject: Re: New software training",
+ "g": null,
+ "L": [
+  [
+   "W",
+   "Dear Mr. Reed,",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Thank you for your message about the new software training.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "I would prefer to attend the session on Wednesday afternoon.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Our current system is slow, and it often freezes when I print customer invoices.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "I also have one question: will the training include a guide that we can keep?",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Please let me know if you need anything else from me.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Sincerely, Linh Pham",
+   "",
+   ""
+  ]
+ ],
+ "exq": []
+}

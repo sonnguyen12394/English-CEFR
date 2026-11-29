@@ -1,0 +1,130 @@
+{
+ "n": 2032,
+ "nguon": "🎤 TOEIC Nói – Viết · bài tự soạn",
+ "id": "nv-tt-02",
+ "muc": "nv",
+ "chu": "nv-tt",
+ "dang": "💬 Hỏi – đáp",
+ "kind": "Trả lời theo thông tin · lịch tour bảo tàng",
+ "title": "",
+ "p2": [
+  {
+   "q": "What time does the Modern Painting tour start?",
+   "o": [
+    "At eleven thirty.",
+    "It costs eight dollars.",
+    "Mr. Lee is the guide."
+   ],
+   "a": 0
+  },
+  {
+   "q": "How much is the Ancient Art tour?",
+   "o": [
+    "It starts at ten.",
+    "Eight dollars.",
+    "Ms. Novak leads it."
+   ],
+   "a": 1
+  },
+  {
+   "q": "Where do the tours begin?",
+   "o": [
+    "Mr. Lee leads the first one.",
+    "It is fifteen dollars.",
+    "At the main entrance."
+   ],
+   "a": 2
+  },
+  {
+   "q": "Who is the guide for the Family Tour?",
+   "o": [
+    "Mr. Lee is the guide.",
+    "At one o'clock.",
+    "It is free."
+   ],
+   "a": 0
+  },
+  {
+   "q": "Which tour is for children?",
+   "o": [
+    "The Ancient Art tour costs eight dollars.",
+    "The Family Tour, at one o'clock.",
+    "The tours begin at the entrance."
+   ],
+   "a": 1
+  },
+  {
+   "q": "Is the Family Tour free?",
+   "o": [
+    "At ten o'clock.",
+    "Ms. Novak leads it.",
+    "Yes, it is free."
+   ],
+   "a": 2
+  }
+ ],
+ "g": null,
+ "L": [
+  [
+   "A",
+   "Hello, I would like to join a tour on Saturday.",
+   "",
+   ""
+  ],
+  [
+   "A",
+   "What time does the Modern Painting tour start?",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "The Modern Painting tour starts at eleven thirty, and the guide is Ms. Novak.",
+   "",
+   ""
+  ],
+  [
+   "A",
+   "How much is the Behind the Scenes tour, and where does it begin?",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "The Behind the Scenes tour costs fifteen dollars, and all tours begin at the main entrance.",
+   "",
+   ""
+  ],
+  [
+   "A",
+   "I am visiting with my two children, aged eight and ten.",
+   "",
+   ""
+  ],
+  [
+   "A",
+   "Which tour would you recommend?",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "I would recommend the Family Tour at one o'clock, because it is made for children aged six to twelve.",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "It is free, and Mr. Lee is the guide.",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "If you want a different experience, the Behind the Scenes tour starts at two thirty, but it costs fifteen dollars.",
+   "",
+   ""
+  ]
+ ],
+ "exq": []
+}

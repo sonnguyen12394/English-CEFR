@@ -1,0 +1,124 @@
+{
+ "n": 2031,
+ "nguon": "🎤 TOEIC Nói – Viết · bài tự soạn",
+ "id": "nv-tt-01",
+ "muc": "nv",
+ "chu": "nv-tt",
+ "dang": "💬 Hỏi – đáp",
+ "kind": "Trả lời theo thông tin · lịch hội thảo",
+ "title": "",
+ "p2": [
+  {
+   "q": "What time does registration begin?",
+   "o": [
+    "Registration begins at nine o'clock.",
+    "The seminar is on Friday.",
+    "It costs eighty dollars."
+   ],
+   "a": 0
+  },
+  {
+   "q": "Who is speaking about managing remote teams?",
+   "o": [
+    "It will be held in Room B.",
+    "Ms. Carla Diaz is the speaker.",
+    "Registration is at nine."
+   ],
+   "a": 1
+  },
+  {
+   "q": "Where is lunch served?",
+   "o": [
+    "It starts at one thirty.",
+    "Dr. Brooks is the speaker.",
+    "In Room B, from eleven thirty."
+   ],
+   "a": 2
+  },
+  {
+   "q": "How much is the seminar?",
+   "o": [
+    "Eighty dollars, and lunch is included.",
+    "At the front desk.",
+    "Next Friday, March eighth."
+   ],
+   "a": 0
+  },
+  {
+   "q": "Is lunch included in the fee?",
+   "o": [
+    "It is in Room B.",
+    "Yes, it is included.",
+    "A panel of three."
+   ],
+   "a": 1
+  },
+  {
+   "q": "When does the panel discussion start?",
+   "o": [
+    "It is about remote work.",
+    "Ms. Diaz is the speaker.",
+    "At three o'clock."
+   ],
+   "a": 2
+  }
+ ],
+ "g": null,
+ "L": [
+  [
+   "A",
+   "Hello, I am thinking of attending your business seminar. What time does registration begin?",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "Registration begins at nine o'clock, and coffee will be served at the same time, so you can arrive a little early.",
+   "",
+   ""
+  ],
+  [
+   "A",
+   "Who is speaking about managing remote teams, and when does that session start?",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "Ms. Carla Diaz is speaking about managing remote teams, and her session starts at one thirty.",
+   "",
+   ""
+  ],
+  [
+   "A",
+   "Could you tell me what is happening after lunch?",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "There are two sessions after lunch.",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "First, Ms. Diaz will talk about managing remote teams from one thirty to three o'clock.",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "Then, from three to four o'clock, there will be a panel discussion.",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "Both sessions are included in the eighty-dollar fee.",
+   "",
+   ""
+  ]
+ ],
+ "exq": []
+}

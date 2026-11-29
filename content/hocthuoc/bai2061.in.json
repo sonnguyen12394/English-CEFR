@@ -1,0 +1,56 @@
+{
+ "n": 2061,
+ "nguon": "🎤 TOEIC Nói – Viết · bài tự soạn",
+ "id": "nv-mail-01",
+ "muc": "nv",
+ "chu": "nv-mail",
+ "dang": "✉️ Văn bản",
+ "kind": "Trả lời email · đặt đồ dùng văn phòng",
+ "title": "To: Laura Chen · From: Minh Tran · Subject: Re: Office supplies order",
+ "g": null,
+ "L": [
+  [
+   "W",
+   "Dear Ms. Chen,",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Thank you for asking about our supplies.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "First, my team needs two new printer cartridges by next Friday.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "We also need a box of large envelopes for the client reports.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "To reduce paper use, I suggest that we share documents online instead of printing them.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Please let me know if you need any more information.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Best regards, Minh Tran",
+   "",
+   ""
+  ]
+ ],
+ "exq": []
+}

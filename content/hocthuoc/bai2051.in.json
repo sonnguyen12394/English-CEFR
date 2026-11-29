@@ -1,0 +1,44 @@
+{
+ "n": 2051,
+ "nguon": "🎤 TOEIC Nói – Viết · bài tự soạn",
+ "id": "nv-cau-01",
+ "muc": "nv",
+ "chu": "nv-cau",
+ "dang": "✉️ Văn bản",
+ "kind": "Viết câu tả ảnh · 5 ảnh, mỗi câu 2 từ cho sẵn",
+ "title": "",
+ "g": null,
+ "L": [
+  [
+   "W",
+   "A man is riding a bicycle through the park.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Three customers are standing in line at the counter.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "A worker is standing next to a pile of boxes.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "The woman is holding an umbrella because it is raining.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Two colleagues are talking while they drink coffee.",
+   "",
+   ""
+  ]
+ ],
+ "exq": []
+}
