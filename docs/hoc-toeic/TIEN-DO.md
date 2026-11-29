@@ -76,3 +76,8 @@
 - Cổng: cặp 1 who + V chia (approves ✓, live ✓) và cặp 2 will + V (will select ✓, will complete ✓) đóng. Còn cặp 3 's + N, cặp 4 tính từ/V3 + N (bảng bị từ chối 1 lần, chờ người học).
 - Cổng ĐÓNG (29/11): cặp 3 's + N (announcement ✓, recommendation ✓), cặp 4 tính từ/V3 + N (furnished ✓, signed ✓). Hồ sơ app (`ho_so`) cập nhật lần 3.
 - Lịch ôn: 4 lỗi qua cổng hỏi lại 🎯 vào 1/12 và 4/12. Bộ đếm 30 câu mới: 0/30. Trọng tâm: dạng từ + dạng động từ.
+
+## 29/11 — Batch III (câu 1–10/30, Đề 11 Part 5 101–116 + 🔁)
+- Có hỗ trợ 2/4 (review ✓, productive ✓, **near ✗ (nearly)**, **represent ✗ (is representing)**). 🎯 1/3 (various ✓, **supply ✗ (supplier)**, **acceptance ✗ (acceptable)**). 🔁 3/3 (dramatically, will submit, incomplete).
+- Điểm thật: 1/3. Cộng dồn thật: 21/39 (54%). Bộ đếm 10/30. Khoảng cách hỗ trợ/ thật vẫn lớn.
+- 4 lỗi mới vào cổng: (1) trạng từ đứng trước động từ chính (nearly caused, B1); (2) hiện tại tiếp diễn chỉ kế hoạch có mốc tương lai (is representing, B1); (3) the ___ of → danh từ CHỈ NGƯỜI/chủ thể khi nghĩa là người làm (supplier, B1); (4) rate/regard ... as + tính từ (acceptable, B1).
