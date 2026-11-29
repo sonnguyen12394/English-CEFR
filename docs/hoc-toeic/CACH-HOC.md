@@ -84,3 +84,4 @@ Mục đích: tìm cách học hợp nhất với người học để tới 990
 - 28/11 · bảng 4 câu (batch II, câu 21–24) bị từ chối 2 lần liền (kể cả sau "Tiếp") · chưa rõ lý do (có thể do bảng 4 câu dài) · lần sau thử 2 câu / lần gọi và hỏi lý do nếu vẫn từ chối.
 - 29/11 · nhãn CEFR kèm 'before + V-ing' ở câu 21 · lộ đáp án (người học gửi ảnh) · nhãn chỉ ghi cấp; mọi câu phải kiểm 'có lộ đáp án qua nhãn / 🧩 / loại từ không' trước khi gửi. Ảnh cũng cho thấy trên iPhone mỗi câu một màn, chữ to nên câu dài tốn chỗ: giữ 🧩 ngắn.
 - 29/11 · nhãn một cấp chung bị chê 'chung chung' · người học muốn ghi riêng cấp ngữ pháp và cấp từ vựng (không nêu tên điểm) · áp dụng.
+- 29/11 · dòng 🧩 chỉ liệt kê cụm + nghĩa · người học muốn thêm thông tin cụm là loại gì (collocation…) · áp dụng: mỗi cụm ghi `cụm (loại: collocation V + N / N + N / cấu trúc / cụm giới từ…) = nghĩa; đi kèm: 2 ví dụ ngắn`, vẫn không chứa đáp án và giữ ngắn (trên iPhone mỗi câu một màn, dài thì phải cuộn).
