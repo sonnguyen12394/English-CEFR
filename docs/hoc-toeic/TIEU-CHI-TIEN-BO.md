@@ -18,3 +18,4 @@
 | Ngày | T1 | T2 | T3 | T4 | T5 | T6 | T7 | T8 | T9 |
 |---|---|---|---|---|---|---|---|---|---|
 | 29/11 (24/30 câu) | 57% (16/28) ✗ | ~35 điểm (có hỗ trợ ~92%) ✗ | chưa đo (hạn 30/11, 1/12) | 2 (commercial, precisely; gần đây đúng) | chưa tới mốc | chưa tách | chưa đếm | 4/7 ✓ | chưa đo |
+| 29/11 mốc 30 câu đầu | 56% (20/36) ✗ | ~37 điểm (có hỗ trợ ~93%) ✗ | 4/5 lỗi cũ đúng sau 1–3 ngày (chưa đủ 3 ngày, độ chắc thấp) | 4 luật lặp 2 lần; đóng 3 luật | đang mở | chưa tách | chưa đếm | 4/7 ✓ | chưa đo |

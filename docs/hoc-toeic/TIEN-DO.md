@@ -68,3 +68,8 @@
 - Bảng 🎯 25–28 bị từ chối 1 lần (câu 28 có lỗi dịch của Claude: "thứ Năm... thứ Tư"); đã sửa, chờ người học.
 - Batch II xong: có hỗ trợ 4/4; 🎯 2/3 (sai **120: chọn identify, đáp án will identify** — chủ ngữ cần động từ chia + "by the end of the month" chỉ tương lai); 🔁 2/3 (by ✓, who+work ✓, **specialized ✗ chọn specially** — trạng từ không đứng trước danh từ; lỗi lặp của "tính từ/V3 trước N" sau qualified ở batch I → lỗi cứng).
 - SỬA CÁCH TÍNH: điểm thật chỉ gồm 🎯 + ôn đề thật (câu 🔁 có dịch + loại từ không tính). Batch I tính nhầm 4/6 → đúng là 1/3. Điểm thật cộng dồn: 12/22 + 1/3 + 2/3 = **15/28 (54%)**. Bộ đếm: 30/30 → vào ôn đề thật.
+
+## 29/11 — Mốc 30 câu đầu: ôn đề thật 5/8 (63%)
+- Đúng: certified, until, take place, precisely, commercial. Sai: **who + V chia số ít (chọn review, đáp án reviews)**, **mốc tương lai → will + V (chọn announce, đáp án will announce)**, **'s + N (chọn accept, đáp án acceptance)**.
+- Điểm thật cộng dồn: 15/28 + 5/8 = **20/36 (56%)**.
+- Cổng (đang mở): 4 lỗi chữa theo cặp: who + V chia (B1) · động từ chính + tương lai với "by + mốc tương lai" (B1) · 's + N (A2–B1) · tính từ/V3 trước N (B1). Lỗi lặp 2 lần: cả 4. Đóng (đúng ≥ 3 lần liền không lời giải): commercial, precisely, take place.
