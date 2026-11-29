@@ -8,6 +8,15 @@ const words = t => t.split(/\s+/), err = m => E.push(m);
 if (!B.meta || !B.meta.t || !B.meta.de || !B.meta.dang || !B.meta.sub) err('meta thiếu t / de / dang / sub');
 if (+n >= 13) { const who = (B.meta || {}).who || {}; for (const sp of new Set(B.L.map(l => l[0]))) if (!Array.isArray(who[sp]) || who[sp].length !== 2) err(`meta.who thiếu người nói ${sp}: [vai, nhãn ngắn]`); }
 if (inp.muc === 'gt' && !(/^gt-(bt|bb|st|cx|kc|hn|hd|kh)$/.test(inp.chu) && new RegExp('^' + inp.chu + '-\\d\\d$').test(inp.id || ''))) err(`Giao tiếp: chu ${inp.chu} / id ${inp.id} phải khớp (vd. gt-st + gt-st-09)`);
+// v226 (đặc tả 023): bài 🎤 TOEIC Nói – Viết
+if (inp.muc === 'nv') { const nv = (B.meta || {}).nv, C = ['nv-doc', 'nv-anh', 'nv-hoi', 'nv-tt', 'nv-yk', 'nv-cau', 'nv-mail', 'nv-luan'];
+  if (!C.includes(inp.chu) || !nv || nv.chu !== inp.chu) err(`Nói – Viết: chu ${inp.chu} phải thuộc ${C.join(' ')} và bằng meta.nv.chu`);
+  else { if (!nv.de) err('meta.nv.de (đề của bài mẫu) thiếu');
+    const it = (nv.tl || {}).items || [], need = { 'nv-hoi': 3, 'nv-tt': 3, 'nv-cau': 5 }[inp.chu] || 1; if (it.length !== need) err(`meta.nv.tl.items cần ${need} câu`);
+    it.forEach((x, j) => { if (!x.mau) err(`tl.items[${j}] thiếu mau (bài mẫu để so)`); if (inp.chu === 'nv-doc' && !x.txt) err(`tl.items[${j}] đọc to cần txt`);
+      if (['nv-anh', 'nv-cau'].includes(inp.chu) && !(x.pic && x.pic.alt)) err(`tl.items[${j}] cần pic có alt`); if (inp.chu === 'nv-cau' && !(Array.isArray(x.words) && x.words.length === 2)) err(`tl.items[${j}] cần words 2 từ`);
+      if (['nv-hoi', 'nv-tt', 'nv-yk', 'nv-luan'].includes(inp.chu) && !x.q) err(`tl.items[${j}] cần q`); if (inp.chu === 'nv-mail' && !(x.mail && x.mail.txt)) err(`tl.items[${j}] cần mail`); });
+    if (inp.chu === 'nv-tt' && !(it[0] && it[0].info)) err('tl.items[0] cần info (bảng thông tin)'); } }
 if (B.L.length !== inp.L.length) err(`L có ${B.L.length} câu, đầu vào ${inp.L.length}`);
 B.L.forEach((l, i) => { const g = inp.L[i]; if (!g) return; if (l[0] !== g[0] || l[1] !== g[1] || l[3] !== g[3]) err(`L[${i}] phải giữ nguyên người nói, câu tiếng Anh, mã giọng của đầu vào`); if (!l[2]) err(`L[${i}] thiếu dịch`); });
 const per = ['IPA', 'STR', 'LK', 'INT', 'PAU', 'EL', 'VNK', 'VNY'];

@@ -3139,6 +3139,20 @@ R.push({ lv: 'cefr', id: 'C70', ok: !C70.bad.length, msg: C70.bad.length ? C70.b
     if (reW('in').test('Linh turns twenty')) r.push('chỗ trống "in" khớp trong "Linh"'); if (!reW('in').test('Count me in!')) r.push('không khớp "in" nguyên từ'); }
   R.push({ lv: 'cefr', id: 'C104', ok: !r.length, msg: r.length ? r.slice(0, 8).join(' | ') : 'Học thuộc 2 mục tiêu: chọn mục tiêu → chủ đề → dạng, bài Giao tiếp có chủ đề, cụm thân mật, chỗ trống khớp nguyên từ' }); }
 
+// v226 C106 🎤 Học thuộc TOEIC Nói – Viết (đặc tả 023): mục tiêu thứ ba, 8 dạng câu theo đề thật, bài 2001+ có đề + đề tự làm đúng giờ; bài cũ giữ nguyên
+{ const r = [];
+  const fs = await import('node:fs'), vm = await import('node:vm'), root = new URL('../../', import.meta.url).pathname, H = root + 'hoc-thuoc/', h = fs.readFileSync(H + 'index.html', 'utf8');
+  for (const k of ["['nv', '🎤', 'TOEIC Nói – Viết']", 'nv-doc', 'nv-luan', 'NV_GIO', 'nvRun', 'nvDeHtml', 'nvPrompt', "'tulam'"]) if (!h.includes(k)) r.push('trang con thiếu ' + k);
+  const G = h.match(/const NV_GIO = (\{[^;]+\});/); if (!G) r.push('thiếu NV_GIO'); else { const g = vm.runInNewContext('(' + G[1] + ')');
+    const want = { 'nv-doc': [[45, 45]], 'nv-anh': [[45, 30]], 'nv-hoi': [[3, 15], [3, 15], [3, 30]], 'nv-tt': [[45, 15], [3, 15], [3, 30]], 'nv-yk': [[45, 60]], 'nv-cau': 480, 'nv-mail': 600, 'nv-luan': 1800 };
+    if (JSON.stringify(g) !== JSON.stringify(want)) r.push('giờ đề NV_GIO lệch đề thật: ' + JSON.stringify(g)); }
+  const c = {}; vm.createContext(c); vm.runInContext(fs.readFileSync(H + 'bai/index.js', 'utf8').replace(/^const /m, 'this.'), c); const I = c.BAI_IDX;
+  const nv = I.filter(x => x.muc === 'nv'), old = I.filter(x => x.muc !== 'nv');
+  if (nv.length < 2) r.push('chưa có bài Nói – Viết'); if (nv.some(x => x.n < 2001 || !/^nv-/.test(x.chu))) r.push('bài Nói – Viết phải số 2001+ và chu nv-*');
+  if (old.length < 223) r.push(`bài cũ còn ${old.length + 2} (cần ≥ 225 kể cả bài 1–2)`);
+  for (const x of nv) { const t = fs.readFileSync(H + `bai/bai${x.n}.js`, 'utf8'), cc = { WHO: {} }; vm.createContext(cc); vm.runInContext(t + `;this.B=BAI${x.n}`, cc); const m = cc.B.meta.nv;
+    if (!m || !m.de || !m.tl || !m.tl.items.length || m.tl.items.some(y => !y.mau)) r.push(`bài ${x.n}: thiếu đề / đề tự làm / bài mẫu`); }
+  R.push({ lv: 'cefr', id: 'C106', ok: !r.length, msg: r.length ? r.slice(0, 8).join(' | ') : `Học thuộc Nói – Viết: ${nv.length} bài, 8 dạng giờ đúng đề thật, ${old.length + 2} bài cũ giữ nguyên` }); }
 // v218 C105 📖 ⚡ Đua giờ theo cấp: bảng cấp từng từ (bai/capw.js) phủ ≥ 90% từ của bài, số 0–6, từ quen đúng cấp; trang có ô chọn cấp, từ vàng tự bỏ qua; app đưa cấp đang học
 { const r = [];
   const fs = await import('node:fs'), vm = await import('node:vm'), root = new URL('../../', import.meta.url).pathname, H = root + 'hoc-thuoc/', h = fs.readFileSync(H + 'index.html', 'utf8');

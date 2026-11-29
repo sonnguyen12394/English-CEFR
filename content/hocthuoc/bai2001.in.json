@@ -1,0 +1,44 @@
+{
+ "n": 2001,
+ "nguon": "🎤 TOEIC Nói – Viết · bài tự soạn",
+ "id": "nv-doc-01",
+ "muc": "nv",
+ "chu": "nv-doc",
+ "dang": "📢 Bài nói",
+ "kind": "Đọc to · thông báo siêu thị",
+ "title": "",
+ "g": null,
+ "L": [
+  [
+   "N",
+   "Good afternoon, shoppers, and thank you for visiting Greenfield Market.",
+   "",
+   ""
+  ],
+  [
+   "N",
+   "Today only, all fresh fruit and vegetables are twenty percent off.",
+   "",
+   ""
+  ],
+  [
+   "N",
+   "Please visit our bakery on the second floor for free samples of our new bread.",
+   "",
+   ""
+  ],
+  [
+   "N",
+   "If you need help finding an item, just ask any staff member in a green apron.",
+   "",
+   ""
+  ],
+  [
+   "N",
+   "We are open until nine o'clock tonight.",
+   "",
+   ""
+  ]
+ ],
+ "exq": []
+}

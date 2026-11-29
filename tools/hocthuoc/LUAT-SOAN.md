@@ -73,3 +73,25 @@ Khác bài TOEIC ở chỗ bài gốc do Claude TỰ SOẠN, không lấy từ �
 - **Giọng**: chưa có Kokoro thì để mã giọng rỗng '' (trang đọc bằng giọng máy); khi dựng Kokoro thì thêm nguồn `content/hocthuoc` vào `tools/build-audio.py`.
 - **Tên bài Nền** trong MU g: chép đúng `title` trong `np.json` (máy đo được; v210 sai 20 / 195 chỗ).
 - Không sinh VNY / IPA / STR / LK bằng script (v210: một nhóm bài bị trả lại vì việc này).
+
+## Bài 🎤 TOEIC Nói – Viết (đặc tả 023, v226; mẫu đã làm: bai2001 Đọc to · bai2061 Trả lời email)
+
+Bài theo DẠNG câu của đề TOEIC Speaking & Writing (bản ETS 2018). Đề + bài mẫu do Claude TỰ SOẠN, KHÔNG chép đề ETS. Mọi luật ở trên vẫn áp dụng (check.mjs như nhau, thêm phần kiểm `meta.nv`).
+
+- **Soạn ở nguồn** `content/hocthuoc/nv-src/bNNNN.mjs` (khuôn: b2001.mjs, b2061.mjs), rồi `node tools/hocthuoc/nv-mk.mjs content/hocthuoc/nv-src/bNNNN.mjs` → ghi `baiN.js` + `baiN.in.json`; rồi `node tools/hocthuoc/check.mjs content/hocthuoc/baiN.js`. Không sửa tay baiN.js.
+- **Số bài và dạng** (`chu`; dạng `dang` để chọn cách hiện):
+  | Số | chu | Dạng đề thật | dang | L (bài mẫu để học thuộc) | đề `de` của bài mẫu | `tl.items` (đề tự làm) |
+  |---|---|---|---|---|---|---|
+  | 2001–2009 | nv-doc | Nói Q1–2 Đọc to | 📢 Bài nói | chính đoạn đọc (60–80 từ, thông báo / quảng cáo / bản tin / giới thiệu; có 1 câu liệt kê 3 thứ, có tên riêng, số) | `{ vi }` hướng dẫn | 1 câu `{ txt: đoạn khác cùng kiểu, vi, mau: = txt }` |
+  | 2011–2019 | nv-anh | Nói Q3–4 Tả ảnh | 📢 Bài nói | bài tả 30 giây (~60–75 từ: nơi chốn → người / vật chính → việc đang làm → chi tiết phụ → cảm nhận) | `{ pic, vi }` | 1 câu `{ pic, vi, kw, mau }` |
+  | 2021–2029 | nv-hoi | Nói Q5–7 Trả lời câu hỏi | 💬 Hỏi – đáp | 3 cặp A hỏi / B đáp mẫu (đáp 15 / 15 / 30 giây ≈ 25 / 25 / 55 từ); nguồn BẮT BUỘC có `p2: [{ q, o: [3 lời đáp], a }]` (⚡ Phản xạ, như bài 💬 Giao tiếp) | `{ ctx: tình huống khảo sát, items: [{ q }×3] }` | 3 câu `{ q, kw, mau }`, `tl.ctx` |
+  | 2031–2039 | nv-tt | Nói Q8–10 Trả lời theo thông tin | 💬 Hỏi – đáp | 3 cặp: người gọi hỏi / bạn trả lời theo bảng (Q10 tóm tắt ≥ 2 mục) | `{ info: { t, r: [[cột1, cột2]…] }, items: [{ q }×3] }` | 3 câu; câu 1 có `info`; nguồn có `p2` như nv-hoi |
+  | 2041–2049 | nv-yk | Nói Q11 Nêu ý kiến | 📢 Bài nói | bài nói 60 giây (~110–130 từ: ý kiến → lý do 1 + ví dụ → lý do 2 → kết) | `{ q, vi }` | 1 câu `{ q, vi, kw, mau }` |
+  | 2051–2059 | nv-cau | Viết Q1–5 Câu tả ảnh | ✉️ Văn bản | 5 câu, mỗi câu dùng đủ 2 từ cho sẵn | `{ items: [{ pic, words: [a, b] }×5] }` | 5 câu `{ pic, words, mau }` |
+  | 2061–2069 | nv-mail | Viết Q6–7 Trả lời email | ✉️ Văn bản | email trả lời 6–8 câu (chào · cảm ơn · làm đủ 2–3 việc đề yêu cầu · kết) | `{ mail: { h: [From, To, Subject], txt }, vi }` | 1 câu `{ mail, vi, kw, mau }` |
+  | 2071–2079 | nv-luan | Viết Q8 Bài luận | ✉️ Văn bản | bài luận ~300 từ, 4–5 đoạn (mở + ý kiến · lý do 1 + ví dụ · lý do 2 + ví dụ · kết) | `{ q, vi }` | 1 câu `{ q, vi, kw, mau }` |
+- **Ảnh** `pic` = khuôn tranh Part 1 của app: `{ bg: 'in' | 'out' | 'sea', r: [[x, y, w, h, màu]…], e: [[emoji, x, y, cỡ]…], alt: 'mô tả ngắn tiếng Anh' }` (khung 320 × 200). Bài mẫu chỉ tả điều THẤY trong ảnh.
+- **kw** = 3–5 nhóm từ khoá ý chính, mỗi nhóm vài từ thay nhau (máy đếm "Ý chính a/b"); viết thường, không ký hiệu.
+- **Viết**: L là bài mẫu chia câu, speaker `W`, `who: { W: ['E-mail' | 'Bài viết', '✉️'] }`, `title` dòng đầu thư (chỉ email). EXQ nên có 4 câu "Chỗ trống k: <câu của L có ___>" (cho 🧩 Điền lại ô trống) + ≥ 2 câu hiểu bài.
+- **Giờ** cố định trong trang (`NV_GIO`), không ghi vào bài: Đọc to 45 / 45 · Tả ảnh 45 / 30 · Hỏi đáp 3 / 15–15–30 · Theo bảng 45 đọc + 3 / 15–15–30 · Ý kiến 45 / 60 · Câu tả ảnh 8 phút · Email 10 phút · Luận 30 phút.
+- **Cấp**: B1–B2, lối nói / viết công sở như đề thật. Người, công ty, nơi chốn hư cấu.
