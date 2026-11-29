@@ -14,7 +14,7 @@ Người học muốn **nói ít**: Claude tự tính chiến lược theo mục
 - Hỏi bằng AskUserQuestion (bấm chọn, không gõ). Tối đa 4 câu / lần gọi, header = mã câu. Không phiên âm IPA (đã thử, người học bỏ). Không tô màu được.
 - **Câu thường** hiển thị theo thứ tự: ① câu tiếng Anh → ② `🇻🇳` dịch (chỗ trống giữ `-------`) → ③ `💡` gợi ý (chỉ khi luật đó đang bật, mục 5) → ④ `🧩` cụm cố định / collocation kèm loại cụm, KHÔNG chứa đáp án.
   Phương án: label = từ tiếng Anh; description = `(ký hiệu) loại từ · nghĩa`, ký hiệu (N) (V) (Adj) (Adv) (Prep) (Conj) (Pron), (V3) (V-ing) (to V)…
-- **Nhãn cấp CEFR (người học 28/11)**: MỌI câu thường ghi ở dòng đầu CHỈ `📊 CEFR: <cấp>` (vd. `📊 CEFR: B1`). TUYỆT ĐỐI không ghi tên điểm ngữ pháp / từ vựng cạnh nhãn (lộ đáp án, người học bắt lỗi 29/11); nội dung ngữ pháp / từ vựng ghi ở phần chữa. Dòng 🧩 cũng không được nói dạng từ cần điền (vd. 'N số nhiều', 'bổ nghĩa động từ'), ước lượng của Claude (chưa giáo viên kiểm). Câu 🎯 đo không ghi nhãn trong câu hỏi (để không gợi ý), nhãn ghi ở phần chữa.
+- **Nhãn cấp CEFR (người học 28/11)**: MỌI câu thường ghi ở dòng đầu `📊 Ngữ pháp: <cấp> · Từ vựng: <cấp>` (vd. `📊 Ngữ pháp: B1 · Từ vựng: B2`; 2 cấp riêng, người học chốt 29/11, không ghi chung một cấp). TUYỆT ĐỐI không ghi tên điểm ngữ pháp / từ vựng cạnh nhãn (lộ đáp án, người học bắt lỗi 29/11); nội dung ngữ pháp / từ vựng ghi ở phần chữa. Dòng 🧩 cũng không được nói dạng từ cần điền (vd. 'N số nhiều', 'bổ nghĩa động từ'), ước lượng của Claude (chưa giáo viên kiểm). Câu 🎯 đo không ghi nhãn trong câu hỏi (để không gợi ý), nhãn ghi ở phần chữa.
 - **Câu 🎯 đo** (không hỗ trợ): chỉ câu tiếng Anh + 4 phương án, description `(A)` `(B)` `(C)` `(D)`. Không dịch, không gợi ý, không cụm, không loại từ.
 - Kiểm câu trước khi hỏi: đúng MỘT đáp án; nhiễu không được cũng đúng ngữ pháp (vd. V-ing sau 's, "until" khi động từ có thể kéo dài); ví dụ trong luật không giống câu hỏi. Câu lỗi đề của Claude → nhận lỗi, loại khỏi điểm, không bắt chữa.
 
@@ -83,3 +83,4 @@ Mục đích: tìm cách học hợp nhất với người học để tới 990
 - Đúng trong cùng ngày chưa chứng minh nhớ lâu: kiểm ở các ngày ôn 29/11, 30/11, 1/12.
 - 28/11 · bảng 4 câu (batch II, câu 21–24) bị từ chối 2 lần liền (kể cả sau "Tiếp") · chưa rõ lý do (có thể do bảng 4 câu dài) · lần sau thử 2 câu / lần gọi và hỏi lý do nếu vẫn từ chối.
 - 29/11 · nhãn CEFR kèm 'before + V-ing' ở câu 21 · lộ đáp án (người học gửi ảnh) · nhãn chỉ ghi cấp; mọi câu phải kiểm 'có lộ đáp án qua nhãn / 🧩 / loại từ không' trước khi gửi. Ảnh cũng cho thấy trên iPhone mỗi câu một màn, chữ to nên câu dài tốn chỗ: giữ 🧩 ngắn.
+- 29/11 · nhãn một cấp chung bị chê 'chung chung' · người học muốn ghi riêng cấp ngữ pháp và cấp từ vựng (không nêu tên điểm) · áp dụng.
