@@ -1,0 +1,86 @@
+{
+ "n": 2021,
+ "nguon": "🎤 TOEIC Nói – Viết · bài tự soạn",
+ "id": "nv-hoi-01",
+ "muc": "nv",
+ "chu": "nv-hoi",
+ "dang": "💬 Hỏi – đáp",
+ "kind": "Trả lời câu hỏi · khảo sát đi lại",
+ "title": "",
+ "g": null,
+ "L": [
+  [
+   "A",
+   "How do you usually get to work or school?",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "I usually take the bus because it is cheap and stops near my house.",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "Sometimes, when the weather is nice, I ride my bike instead.",
+   "",
+   ""
+  ],
+  [
+   "A",
+   "What is the most difficult part of your trip?",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "The most difficult part is the traffic in the morning.",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "The bus is often late, so I have to leave home earlier than I would like.",
+   "",
+   ""
+  ],
+  [
+   "A",
+   "Do you think more cities should build bike lanes, and why?",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "Yes, I think it is a very good idea.",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "First, bike lanes make riding safer, so more people will choose bikes.",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "Also, fewer cars on the road means less traffic and cleaner air.",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "That would also save me money.",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "If my city built more lanes, I would ride to work every day.",
+   "",
+   ""
+  ]
+ ],
+ "exq": []
+}
