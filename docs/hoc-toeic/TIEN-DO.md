@@ -66,3 +66,5 @@
 - Có hỗ trợ (Đề 10: 119 before, 121 unforeseen, 122 transfers, 112 significantly): 4/4. Bộ đếm 24/30.
 - Còn: 🎯 120 will identify, 123 near, 124 briefer + 🔁 by/until (lỗi cứng, hạn ôn 29/11) + 2 câu 🔁 (who + V chia, tính từ/V3 trước N).
 - Bảng 🎯 25–28 bị từ chối 1 lần (câu 28 có lỗi dịch của Claude: "thứ Năm... thứ Tư"); đã sửa, chờ người học.
+- Batch II xong: có hỗ trợ 4/4; 🎯 2/3 (sai **120: chọn identify, đáp án will identify** — chủ ngữ cần động từ chia + "by the end of the month" chỉ tương lai); 🔁 2/3 (by ✓, who+work ✓, **specialized ✗ chọn specially** — trạng từ không đứng trước danh từ; lỗi lặp của "tính từ/V3 trước N" sau qualified ở batch I → lỗi cứng).
+- SỬA CÁCH TÍNH: điểm thật chỉ gồm 🎯 + ôn đề thật (câu 🔁 có dịch + loại từ không tính). Batch I tính nhầm 4/6 → đúng là 1/3. Điểm thật cộng dồn: 12/22 + 1/3 + 2/3 = **15/28 (54%)**. Bộ đếm: 30/30 → vào ôn đề thật.
