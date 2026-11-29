@@ -586,7 +586,7 @@ const BAI127 = {
    "vi": "Việc lắp thảm sắp diễn ra (first week of June, trước hội nghị 8/6) → tương lai: will receive."
   },
   {
-   "q": "Chỗ trống 2: Câu nào điền vào chỗ trống 2 hợp nhất?",
+   "q": "Câu nào điền vào chỗ trống 2 hợp nhất?",
    "o": [
     "The work may not be finished in time for your conference.",
     "The hotel restaurant serves breakfast from 6:30 A.M.",
@@ -665,15 +665,15 @@ const BAI127 = {
    "vi": "know whether + mệnh đề = biết liệu."
   },
   {
-   "q": "The hotel offers a ___ view of the harbor.",
+   "q": "Guests can enjoy a ___ breakfast on the terrace.",
    "o": [
-    "beautiful",
-    "beautifully",
-    "beauty",
-    "beautify"
+    "complimentary",
+    "compliment",
+    "complimenting",
+    "complimented"
    ],
    "a": 0,
-   "vi": "Trước danh từ cần tính từ: beautiful."
+   "vi": "Trước danh từ cần tính từ: complimentary (miễn phí)."
   },
   {
    "q": "The price will not ___ even if the date changes.",
@@ -954,7 +954,8 @@ const BAI127 = {
     "q": "This hall is ___ bigger than the old one. (một chút)",
     "hint": "một chút · 8 chữ cái",
     "ans": [
-     "slightly"
+     "slightly",
+     "somewhat"
     ],
     "vi": "slightly = một chút."
    }
