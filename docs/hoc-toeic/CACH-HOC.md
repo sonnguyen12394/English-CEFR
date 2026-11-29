@@ -40,7 +40,7 @@ Mỗi lỗi, 2 lỗi / lần gọi:
 ## 6. Mốc 30 câu và cổng (Claude tự chạy)
 1. Đủ 30 câu → **ôn 8–10 câu kiểu đề thật** (như câu 🎯, câu MỚI cùng luật đã học, trộn luật vững + yếu). Làm xong mới chữa.
 2. **Cổng**: mọi lỗi của 30 câu + ôn → chữa theo cặp mục 4 tới khi làm lại đúng hết. Chưa đóng cổng thì chưa mở 30 câu mới.
-3. **Đánh giá** chỉ dựa trên ĐIỂM THẬT (🎯 + câu ôn đề thật; câu làm lại có dịch ghi riêng): điểm theo dạng / luật, mạnh, yếu, bậc ước (độ chắc), việc tiếp.
+3. **Đánh giá** theo bảng `TIEU-CHI-TIEN-BO.md` (T1–T9, thêm một dòng lịch sử), chỉ dựa trên ĐIỂM THẬT (🎯 + câu ôn đề thật; câu làm lại có dịch ghi riêng): điểm theo dạng / luật, mạnh, yếu, bậc ước (độ chắc), việc tiếp.
 4. Cập nhật `HO-SO-NANG-LUC.md` + bảng `ho_so` (Supabase, user `28291251-e684-41fb-b3d9-66b0e6c44930`; app hiện ở 👤 Tôi → 📋 Hồ sơ TOEIC sau khi PR #79 gộp). Đặt lại bộ đếm.
 
 ## 7. Claude tự quyết (không hỏi)
