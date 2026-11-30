@@ -22,6 +22,8 @@ Người học muốn **nói ít**: Claude tự tính chiến lược theo mục
 
 - **KPI mỗi 30 câu (người học chốt 30/11)**: theo chuỗi Mục tiêu → Giai đoạn → Tiêu chí → KPI ở `MUC-TIEU-KPI.md` (K1 🎯 ≥ 6/9 · K2 tổng ≥ 25/30 · K3 🔁 ≥ 80% · K4 0 luật sai lần 3 · K5 ≥ 4 ngày/tuần). MỌI câu có dòng `🏁 K1 🎯 x/9 · K2 tổng a/b (còn được sai c) · K3 🔁 m/n`. Hết mốc: đánh giá lại theo mục 4 của tệp đó.
 
+- **Hai chế độ (người học chốt 30/11)**: ① **THI** (câu 🎯, ôn đề thật mốc 30 câu, sau này đề trọn): đúng quy cách đề thật: câu tiếng Anh + 4 phương án (A)–(D), chọn một, không dịch / gợi ý / loại từ (chỉ giữ dòng 🏁 KPI, không phải gợi ý). ② **LUYỆN** (câu thường, 🔁, chữa lỗi, ôn): Claude tự do dùng thêm kiểu khác: chọn nhiều (loại mọi nhiễu, chọn mọi collocation / dấu hiệu), tách 2 bước (loại từ → từ), chữa ngắn ngay sau lượt, rút gọn cho iPhone, bỏ dần loại từ ở luật đã vững.
+
 ## 3. Nhịp một đợt 10 câu
 - 3 lần gọi (4 + 4 + 2). Giữa các lần gọi: một dòng ✅/❌ ngắn. Hết đợt: chữa đủ.
 - Trộn trong 10 câu: ~4 câu thường mới · **3 câu 🎯** · **3 câu 🔁 hỏi lại** lỗi cũ đến hạn (câu MỚI cùng luật; có dịch + loại từ, không luật).
@@ -95,3 +97,4 @@ Mục đích: tìm cách học hợp nhất với người học để tới 990
 - 30/11 · thống nhất nghĩa KPI: 2 KPI (tổng + 🎯), trượt thì chữa rồi học tiếp, dòng 🏁 ở mọi câu.
 - 30/11 · người học muốn KPI rút ra từ tiêu chí, tiêu chí rút ra từ mục tiêu / đường hướng · tạo `MUC-TIEU-KPI.md` (mục tiêu → giai đoạn → tiêu chí → KPI → đánh giá lại).
 - 30/11 · góp ý KPI: người học chọn (1) quyết định lớn xét gộp 2 mốc, (2) câu 🎯 chỉ từ đề ETS. Chưa chọn: đối chiếu đề trọn mỗi 3–4 mốc, hỏi mức tự tin, ước thời gian.
+- 30/11 · người học: thi thật dùng quy cách đề thi; chữa / ôn / luyện được dùng thêm kiểu khác · ghi 2 chế độ THI / LUYỆN.
