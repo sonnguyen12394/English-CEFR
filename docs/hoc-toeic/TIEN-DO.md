@@ -86,3 +86,6 @@
 ## 30/11 — KPI mốc 30 câu thứ hai: 25/30 tổng, 🎯 ≥ 6/9
 - Batch IV (11–13): available ✓, promoted ✓, **replacement ✗ (technician — danh từ chỉ người làm việc sửa)**. IV-4 người học chưa trả lời (gõ góp ý KPI) → hỏi lại.
 - Đang 9/13 đúng, đã sai 4 → còn được sai 1 để đạt 25/30. 🎯 1/3.
+- Batch IV xong: probably ✓, her ✓ (🎯), at ✓ (🎯), **who ✗ (🎯, chọn when)**; 🔁 their ✓, with certainty ✓, until ✓ (ôn hạn 30/11 đạt). Batch IV 8/10.
+- Mốc hiện tại: 15/20, sai 5 → còn được sai 0 (10 câu cuối phải đúng hết để đạt 25/30). 🎯 3/6. Điểm thật cộng dồn: 21/39 + 2/3 = 23/42 (55%). Bộ đếm 20/30.
+- Lỗi mới vào cổng: danh từ người vs vật theo nghĩa (technician — lỗi lặp với supplier), đại từ quan hệ chỉ người who (vs when).
