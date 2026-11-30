@@ -1,0 +1,62 @@
+{
+ "n": 2003,
+ "nguon": "🎤 TOEIC Nói – Viết · bài tự soạn",
+ "id": "nv-doc-03",
+ "muc": "nv",
+ "chu": "nv-doc",
+ "dang": "📢 Bài nói",
+ "kind": "Đọc to · thông báo sân bay",
+ "title": "",
+ "g": null,
+ "L": [
+  [
+   "N",
+   "Attention, passengers traveling to Denver.",
+   "",
+   ""
+  ],
+  [
+   "N",
+   "Your flight has been delayed by forty minutes because of heavy snow.",
+   "",
+   ""
+  ],
+  [
+   "N",
+   "The new departure time is nine fifteen.",
+   "",
+   ""
+  ],
+  [
+   "N",
+   "Boarding will begin thirty minutes before departure.",
+   "",
+   ""
+  ],
+  [
+   "N",
+   "Passengers who need food, water, or a wheelchair may ask at the information desk.",
+   "",
+   ""
+  ],
+  [
+   "N",
+   "Please stay near gate twelve and listen for further announcements.",
+   "",
+   ""
+  ],
+  [
+   "N",
+   "We apologize for the inconvenience.",
+   "",
+   ""
+  ],
+  [
+   "N",
+   "Thank you for flying with Skyline Air.",
+   "",
+   ""
+  ]
+ ],
+ "exq": []
+}

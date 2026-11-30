@@ -103,6 +103,7 @@ mark { background: var(--acc2); color: var(--acc); font-weight: 700; border-radi
 .dgwin .gw { cursor: pointer } .showipa .gw { display: inline-block; text-align: center; vertical-align: top; line-height: 1.25; margin-bottom: 6px }
 .showipa .gw::after { content: attr(data-ipa); display: block; font-size: 12px; font-weight: 400; color: var(--mute); white-space: nowrap }
 .dgtyping .dgin { display: flex; gap: 6px; align-items: center } .dgtyping .dgtools .sm, .dgtyping .dglb { display: none } .dgtyping .dgtools { margin: 0; flex-wrap: nowrap } .dgtyping .dgtools .lay { min-width: 44px; min-height: 44px; padding: 4px 8px; font-size: 18px } .dgtyping .dgwin { margin-top: 6px } .dgsz { display: flex; align-items: center; justify-content: center; gap: 8px; width: 100%; min-height: 44px; margin: -4px 0 6px; padding: 4px 8px; border: 0; background: none; color: var(--mute); font-size: 13px; touch-action: none; user-select: none; -webkit-user-select: none; cursor: ns-resize } .dgsz i { width: 44px; height: 5px; border-radius: 3px; background: var(--mute); opacity: .6 } .nvde > summary { min-height: 44px; display: flex; align-items: center; font-weight: 600; color: var(--acc); cursor: pointer } .nvpic { width: 100%; max-width: 420px; display: block; margin: 6px auto; border-radius: 12px }
+.nvmd > summary { min-height: 44px; display: flex; align-items: center; cursor: pointer } .nvpart { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px } .nvpart .sec { margin: 0 } .nvdc h3 { margin: 6px 0 } .nvqa { margin: 8px 0 2px }
 .nvit { border-top: 1px solid var(--line); padding-top: 8px; margin-top: 8px } .nvit:first-of-type { border-top: 0 } .nvw b { display: inline-block; padding: 2px 10px; border-radius: 999px; background: var(--card); border: 1.5px solid var(--acc); color: var(--acc) }
 .nvtxt, .nvmail, .nvans, .nvmau { padding: 10px 12px; border-radius: 12px; border: 1px solid var(--line); background: var(--card); line-height: 1.6; white-space: pre-wrap } .nvmail p { margin: 6px 0 } .nvmail .dochd { font-size: 14px; color: var(--mute); border-bottom: 1px solid var(--line); padding-bottom: 6px }
 .nvinfo table { width: 100%; border-collapse: collapse; margin-top: 6px; font-size: 15px } .nvinfo td { border-top: 1px solid var(--line); padding: 6px 4px; vertical-align: top } .nvinfo td:first-child { white-space: nowrap; font-weight: 600; padding-right: 10px }
@@ -1208,22 +1209,60 @@ let NV = null, NV_TM = 0;
 const nvSay = t => { try { const u = new SpeechSynthesisUtterance(t); u.lang = 'en-US'; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch (e) {} };
 function nvTick(end, el, lab, done) { clearInterval(NV_TM); const f = () => { if (!document.body.contains(el)) return clearInterval(NV_TM); const s = (end - Date.now()) / 1000;
   el.textContent = `${lab} ${nvClk(s)}`; el.classList.toggle('low', s <= 5); if (s <= 0) { clearInterval(NV_TM); done(); } }; f(); NV_TM = setInterval(f, 250); }
-function nvRun() { const m = nvM(); NV = { m, it: m.tl.items, ans: [] }; nvViet(m.chu) ? nvWrite() : nvSpeak(0); }
-function nvSpeak(i) { const { m, it } = NV, x = it[i], g = NV_GIO[m.chu], [p0, t0] = g[Math.min(i, g.length - 1)], prep = x.prep ?? p0, t = x.t ?? t0;
-  app.innerHTML = `${head(`Câu ${i + 1}/${it.length} · chuẩn bị ${prep} giây, nói ${t} giây như đề thật. Bấm vào ô, chạm 🎤 trên bàn phím để nói (máy ghi lại chữ), hoặc gõ.`)}
-    ${i === 0 && m.tl.ctx ? `<p class="sm">${esc(m.tl.ctx)}</p>` : ''}<div class="card">${nvDeHtml(x)}${x.q ? `<button class="lay" id="nvq">🔊 Nghe câu hỏi</button>` : ''}</div>
+// v227 (người sáng lập: "đưa cấu trúc 1 đề bao nhiêu dạng bao nhiêu câu thì làm ra bài mẫu luôn cho nguyên 1 đề"): đề trọn 19 câu như đề thật
+// Nói 11 câu (Q1–2 đọc to, Q3–4 tả ảnh, Q5–7 trả lời câu hỏi, Q8–10 theo thông tin, Q11 ý kiến) · Viết 8 câu (Q1–5 câu tả ảnh, Q6–7 email, Q8 luận)
+// mỗi đề là danh sách bài theo đúng thứ tự đề; số câu Q tính từ số câu của từng bài
+const NV_DE = [{ n: 1, b: [2001, 2002, 2011, 2012, 2021, 2031, 2041, 2051, 2061, 2062, 2071] }, { n: 2, b: [2003, 2004, 2013, 2014, 2022, 2032, 2042, 2052, 2063, 2064, 2072] }];
+const NV_NOI_CHU = ['nv-doc', 'nv-anh', 'nv-hoi', 'nv-tt', 'nv-yk'];
+const nvDeOf = n => NV_DE.find(d => d.b.includes(n)) || null;
+const nvDeOk = d => typeof BAI_ALL !== 'undefined' && d.b.every(n => BAI_ALL.some(x => x.n === n));
+const NV_CNT = { 'nv-doc': 1, 'nv-anh': 1, 'nv-hoi': 3, 'nv-tt': 3, 'nv-yk': 1, 'nv-cau': 5, 'nv-mail': 1, 'nv-luan': 1 };
+// ô Đổi bài khi mục tiêu là 🎤: chọn đề → các câu theo thứ tự đề (gọi từ baiBar của build.py)
+function nvBar(P, cur) { const on = (a, b) => `${a === b ? ' on' : ''}" aria-pressed="${a === b}`, cd = nvDeOf(cur.n), dn = /^de\d+$/.test(P.c || '') ? +P.c.slice(2) : (cd ? cd.n : 1), d = NV_DE.find(x => x.n === dn) || NV_DE[0], q = { noi: 0, viet: 0 };
+  const rows = p => d.b.map(nvIdx).filter(x => x && (NV_NOI_CHU.includes(x.chu) === (p === 'noi'))).map(x => { const a = q[p] + 1, z = q[p] += NV_CNT[x.chu] || 1;
+    return `<button class="lay${x.n === BAI_I + 1 ? ' on' : ''}" data-bai="${x.n - 1}" aria-pressed="${x.n === BAI_I + 1}"><b>Q${a}${z > a ? '–' + z : ''} · ${esc(CHU[x.chu][2])}</b><br><span class="sm">${esc(x.t.replace(/^[^:]+:\s*/, ''))}</span></button>`; }).join('');
+  return `<details class="card baipick"${PICK ? ' open' : ''}><summary><span><span class="tag">Bài ${BAI_I + 1}${cd ? ' · Đề ' + cd.n : ''} · ${CHU[cur.chu] ? esc(CHU[cur.chu][2]) : ''}</span><br><b>Đổi bài ›</b></span></summary>
+  <div class="mucbar" role="group" aria-label="Mục tiêu">${MUC.map(m => `<button class="lay${on(m[0], P.m)}" data-pm="${m[0]}">${m[1]} ${m[2]}<br><span class="sm">${BAI_ALL.filter(x => mucOf(x) === m[0]).length} bài</span></button>`).join('')}</div>
+  <p class="tag" style="margin:10px 0 4px">Đề trọn · 19 câu như đề thật</p><div class="chubar" role="group" aria-label="Đề">${NV_DE.map(x => `<button class="lay${on(x.n, d.n)}" data-pde="${x.n}"${nvDeOk(x) ? '' : ' disabled'}>📝 Đề ${x.n}<span class="sm"> · ${nvDeOk(x) ? '19 câu' : 'sắp có'}</span></button>`).join('')}</div>
+  ${nvDeOk(d) ? `<button class="pri" data-nvde="${d.n}" style="margin-top:10px">📝 Mở cả Đề ${d.n}<small>Đề + bài mẫu 19 câu · làm cả đề như thi</small></button>
+  <p class="tag" style="margin:10px 0 4px">🗣 Phần Nói · 11 câu</p><div class="baibar">${rows('noi')}</div><p class="tag" style="margin:10px 0 4px">✍️ Phần Viết · 8 câu</p><div class="baibar">${rows('viet')}</div>` : '<p class="sm mute">Đề này sắp có.</p>'}</details>`; }
+document.addEventListener('click', e => { const b = e.target.closest('[data-pde]'); if (b && !b.disabled) { PICK = { m: 'nv', c: 'de' + b.dataset.pde, k: 'all' }; hub(); } });
+const nvIdx = n => (typeof BAI_ALL === 'undefined' ? [] : BAI_ALL).find(x => x.n === n) || null;
+let nvDeGet = () => { try { return JSON.parse(localStorage.getItem('nvDe') || '{}'); } catch (e) { return {}; } };
+let nvDeSet = o => { try { localStorage.setItem('nvDe', JSON.stringify(o)); } catch (e) {} };
+// các câu của một bài: src 'de' = đề vừa học (bài mẫu là L), 'tl' = đề tương tự (bài mẫu là mau)
+function nvItems(B, src) { const m = B.meta.nv, chu = m.chu, L = B.L || [], tx = l => l[1];
+  if (src === 'tl') { const inf = (m.tl.items[0] || {}).info; return m.tl.items.map((x, k) => ({ chu, k, ctx: m.tl.ctx, x: Object.assign({}, x, inf && !x.info ? { info: inf } : {}) })); }
+  const d = m.de || {};
+  if (chu === 'nv-doc') { const t = L.map(tx).join(' '); return [{ chu, k: 0, x: { txt: d.txt || t, mau: t } }]; }
+  if (chu === 'nv-cau') return d.items.map((x, k) => ({ chu, k, x: Object.assign({}, x, { mau: L[k] ? L[k][1] : '' }) }));
+  if (chu === 'nv-hoi' || chu === 'nv-tt') { const gs = []; L.forEach(l => { if (l[0] === 'A') gs.push([]); else if (gs.length) gs[gs.length - 1].push(l[1]); });
+    return d.items.map((x, k) => ({ chu, k, ctx: d.ctx, x: Object.assign({}, x, d.info && !x.info ? { info: d.info } : {}, { mau: (gs[k] || []).join(' ') }) })); }
+  const { items, vi, ...one } = d; return [{ chu, k: 0, x: Object.assign(one, { mau: L.map(tx).join(chu === 'nv-mail' || chu === 'nv-luan' ? '\n' : ' ') }) }]; }
+function nvRun() { const B = BAIS[BAI_I], seq = nvItems(B, 'tl'); NV = { seq, ans: [], one: 1, src: 'tl' }; nvViet(seq[0].chu) ? nvWrite() : nvSpeak(0); }
+const nvQ = i => NV.de ? `Q${i + 1}` : `Câu ${i + 1}/${NV.seq.length}`;
+const nvTop = sub => NV.de ? `<div class="row" style="justify-content:space-between"><button class="link tap" id="nvback">‹ Đề ${NV.de}</button><span class="tag">🎤 Đề ${NV.de} · ${NV.part === 'viet' ? '✍️ Phần Viết' : '🗣 Phần Nói'}</span></div>${sub ? `<p class="mute sm">${sub}</p>` : ''}` : head(sub);
+const nvBackOn = () => { const b = $('#nvback'); if (b) b.onclick = () => { if (!NV.fin && !confirm('Rời bài thi? Câu đã làm không được lưu.')) return; clearInterval(NV_TM); try { speechSynthesis.cancel(); } catch (e) {} nvDeView(NV.de); }; };
+function nvSpeak(i) { const e = NV.seq[i], x = e.x, g = NV_GIO[e.chu], [p0, t0] = g[Math.min(e.k, g.length - 1)], prep = x.prep ?? p0, t = x.t ?? t0, prev = NV.seq[i - 1];
+  app.innerHTML = `${nvTop(`${nvQ(i)} · ${esc(CHU[e.chu][2])} · chuẩn bị ${prep} giây, nói ${t} giây như đề thật. Bấm vào ô, chạm 🎤 trên bàn phím để nói (máy ghi lại chữ), hoặc gõ.`)}
+    ${e.ctx && (!prev || prev.chu !== e.chu) ? `<p class="sm">${esc(e.ctx)}</p>` : ''}<div class="card">${NV.de ? `<span class="tag">${nvQ(i)}</span>` : ''}${nvDeHtml(x)}${x.q ? `<button class="lay" id="nvq">🔊 Nghe câu hỏi</button>` : ''}</div>
     <div class="nvclk" id="nvc"></div><textarea id="nva" rows="5" placeholder="Hết giờ chuẩn bị thì nói / gõ ở đây" disabled></textarea><button class="pri" id="nvgo">Bắt đầu nói ngay ›</button>`;
-  const c = $('#nvc'), a = $('#nva'), b = $('#nvgo'); if (x.q) { $('#nvq').onclick = () => nvSay(x.q); nvSay(x.q); }
-  const next = () => { clearInterval(NV_TM); NV.ans[i] = a.value.trim(); i + 1 < it.length ? nvSpeak(i + 1) : nvRes(); };
-  const say = () => { a.disabled = false; a.focus(); b.textContent = i + 1 < it.length ? 'Xong câu này ›' : 'Xong, xem kết quả ›'; b.onclick = next; nvTick(Date.now() + t * 1000, c, '🎤 Nói', next); };
+  nvBackOn(); const c = $('#nvc'), a = $('#nva'), b = $('#nvgo'); if (x.q) { $('#nvq').onclick = () => nvSay(x.q); nvSay(x.q); }
+  const next = () => { clearInterval(NV_TM); NV.ans[i] = a.value.trim(); i + 1 < NV.seq.length ? nvSpeak(i + 1) : nvEnd(); };
+  const say = () => { a.disabled = false; a.focus(); b.textContent = i + 1 < NV.seq.length ? 'Xong câu này ›' : (NV.then ? 'Xong phần Nói ›' : 'Xong, xem kết quả ›'); b.onclick = next; nvTick(Date.now() + t * 1000, c, '🎤 Nói', next); };
   b.onclick = say; nvTick(Date.now() + prep * 1000, c, '⏳ Chuẩn bị', say); }
-function nvWrite() { const { m, it } = NV, T = NV_GIO[m.chu];
-  app.innerHTML = `${head(`Viết trong ${T / 60} phút như đề thật. Hết giờ tự nộp.`)}${m.tl.ctx ? `<p class="sm">${esc(m.tl.ctx)}</p>` : ''}
-    ${it.map((x, i) => `<div class="card">${it.length > 1 ? `<span class="tag">Câu ${i + 1}</span>` : ''}${nvDeHtml(x)}<textarea class="nvta" data-i="${i}" rows="${m.chu === 'nv-cau' ? 2 : m.chu === 'nv-mail' ? 8 : 14}" placeholder="Gõ bài của bạn"></textarea><p class="sm mute" data-wc="${i}">0 từ</p></div>`).join('')}
+function nvWrite() { const S = NV.seq, T = NV.T || NV_GIO[S[0].chu], rows = c => c === 'nv-cau' ? 2 : c === 'nv-mail' ? 8 : 14;
+  app.innerHTML = `${nvTop(`Viết trong ${T / 60} phút như đề thật${NV.de ? ' (cả 8 câu dùng chung đồng hồ)' : ''}. Hết giờ tự nộp.`)}${!NV.de && S[0].ctx ? `<p class="sm">${esc(S[0].ctx)}</p>` : ''}
+    ${S.map((e, i) => `${NV.de && (!S[i - 1] || S[i - 1].chu !== e.chu) ? `<h2 style="margin-top:8px">${esc(CHU[e.chu][1].replace(/^Viết /, ''))}</h2>` : ''}<div class="card">${S.length > 1 ? `<span class="tag">${nvQ(i)}</span>` : ''}${nvDeHtml(e.x)}<textarea class="nvta" data-i="${i}" rows="${rows(e.chu)}" placeholder="Gõ bài của bạn"></textarea><p class="sm mute" data-wc="${i}">0 từ</p></div>`).join('')}
     <div class="nvclk nvstick" id="nvc"></div><button class="pri" id="nvgo">Nộp bài ›</button>`;
-  app.querySelectorAll('.nvta').forEach(a => a.oninput = () => { app.querySelector(`[data-wc="${a.dataset.i}"]`).textContent = nvWc(a.value) + ' từ'; });
-  const sub = () => { clearInterval(NV_TM); app.querySelectorAll('.nvta').forEach(a => NV.ans[+a.dataset.i] = a.value.trim()); nvRes(); };
+  nvBackOn(); app.querySelectorAll('.nvta').forEach(a => a.oninput = () => { app.querySelector(`[data-wc="${a.dataset.i}"]`).textContent = nvWc(a.value) + ' từ'; });
+  const sub = () => { clearInterval(NV_TM); app.querySelectorAll('.nvta').forEach(a => NV.ans[+a.dataset.i] = a.value.trim()); nvEnd(); };
   $('#nvgo').onclick = sub; nvTick(Date.now() + T * 1000, $('#nvc'), '✍️ Còn', sub); }
+// làm cả đề: xong phần Nói thì nghỉ rồi sang phần Viết; kết quả gộp cả hai
+function nvEnd() { if (!NV.then) return nvRes();
+  const done = { seq: NV.seq, ans: NV.ans, part: NV.part }; NV.prev = (NV.prev || []).concat([done]); const nx = NV.then; NV.then = null;
+  app.innerHTML = `${nvTop('')}<div class="card"><h2>✓ Xong phần Nói</h2><p class="sm">Đề thật nghỉ một chút rồi sang phần Viết: 8 câu trong 60 phút.</p></div><button class="pri" id="nvgo">▶ Bắt đầu phần Viết<small>8 câu · 60 phút</small></button>`;
+  nvBackOn(); $('#nvgo').onclick = () => nvDeGo(NV.de, nx, NV.src, NV.prev); }
 const nvWc = t => (String(t).match(/[A-Za-z0-9'’]+/g) || []).length;
 const nvHas = (t, w) => { const k = w.toLowerCase().replace(/[^a-z ]/g, ''), st = k.length > 4 ? k.slice(0, k.length - 2) : k; return new RegExp('\\b' + st.replace(/ /g, '\\s+'), 'i').test(t); };
 function nvMeasure(x, a, chu) { const wc = nvWc(a), wm = nvWc(x.mau || ''), out = [];
@@ -1234,20 +1273,68 @@ function nvMeasure(x, a, chu) { const wc = nvWc(a), wm = nvWc(x.mau || ''), out 
   if (x.kw && x.kw.length) { const h = x.kw.filter(g => g.some(w => nvHas(a, w))).length; out.push(`Ý chính: ${h}/${x.kw.length}`); sc = Math.round(sc * 0.4 + h / x.kw.length * 60); }
   const cn = NV_NOI.filter(w => new RegExp('\\b' + w + '\\b', 'i').test(a)); if (!x.words && wm > 25) out.push(cn.length ? `Từ nối: ${cn.slice(0, 5).join(', ')}` : 'Chưa có từ nối (because, for example, so…)');
   return { sc, out }; }
-function nvPrompt() { const { m, it, ans } = NV, viet = nvViet(m.chu), dd = x => [x.txt && 'Đoạn đọc: ' + x.txt, x.q && 'Câu hỏi: ' + x.q, x.words && 'Từ phải dùng: ' + x.words.join(', '), x.pic && x.pic.alt && 'Ảnh: ' + x.pic.alt, x.info && 'Thông tin: ' + x.info.t + ' | ' + x.info.r.map(r => r.join(' – ')).join(' | '), x.mail && 'Email: ' + (x.mail.h || []).join(' / ') + '\n' + x.mail.txt].filter(Boolean).join('\n');
-  return `Bạn là giám khảo TOEIC ${viet ? 'Writing' : 'Speaking'}. Hãy chấm bài của tôi, dạng "${CHU[m.chu][1]}", theo thang ${NV_THANG[m.chu]}.\n${viet ? '' : 'Bài nói được máy chép thành chữ nên có thể sai chính tả; đừng chấm phát âm qua chữ.\n'}Với mỗi câu: cho điểm, nêu 3 lỗi chính, cách sửa và một câu trả lời tốt hơn. Trả lời bằng tiếng Việt.\n${m.tl.ctx ? '\nTình huống: ' + m.tl.ctx + '\n' : ''}\n` + it.map((x, i) => `--- Câu ${i + 1} ---\n${dd(x)}\nBài làm của tôi: ${ans[i] || '(bỏ trống)'}`).join('\n\n'); }
-function nvRes() { const { m, it, ans } = NV, R = it.map((x, i) => nvMeasure(x, ans[i] || '', m.chu)), avg = Math.round(R.reduce((a, r) => a + r.sc, 0) / R.length);
-  st.done.tulam = 1; st.sc.tulam = [avg, 100]; try { if (typeof htSave === 'function') htSave(); } catch (e) {}
-  app.innerHTML = `${head('Máy đo sơ bộ (số từ, ý chính, từ bắt buộc, đọc đúng chữ), chưa phải điểm TOEIC 0–200. Muốn điểm theo thang thật: 📋 chép sang AI của bạn.')}
-    <div class="gauges"><div class="gauge"><span class="sm mute">Máy đo sơ bộ</span><b>${avg}%</b><span class="sm mute">${esc(CHU[m.chu][2])}</span></div></div>
-    ${it.map((x, i) => `<div class="card"><span class="tag">Câu ${i + 1}</span>${x.q ? `<p><b>${esc(x.q)}</b></p>` : ''}<p class="sm mute">Bài của bạn</p><div class="nvans">${esc(ans[i] || '(bỏ trống)')}</div>
-      <p class="sm">${R[i].out.map(esc).join(' · ')}</p>${x.mau ? `<p class="sm mute">Bài mẫu</p><div class="nvmau">${esc(x.mau)}</div><button class="lay" data-nvs="${i}">🔊 Nghe bài mẫu</button>` : ''}</div>`).join('')}
+function nvMeasureHoc(e, a) { if (!a) return { sc: 0, out: ['Chưa có câu trả lời'] }; const p = simPct(e.x.mau, a), out = [e.chu === 'nv-doc' ? `Đọc đúng ${p}% chữ của đoạn` : `Nói / viết lại đúng ${p}% chữ bài mẫu`]; let sc = p;
+  if (e.x.words) { const ok = e.x.words.filter(w => nvHas(a, w)); out.push(ok.length === e.x.words.length ? `✓ Có đủ 2 từ` : `✗ Thiếu: ${e.x.words.filter(w => !ok.includes(w)).join(', ')}`); if (ok.length < e.x.words.length) sc = Math.min(sc, 40); }
+  return { sc, out }; }
+function nvPrompt(parts) { const dd = x => [x.txt && 'Đoạn đọc: ' + x.txt, x.q && 'Câu hỏi: ' + x.q, x.words && 'Từ phải dùng: ' + x.words.join(', '), x.pic && x.pic.alt && 'Ảnh: ' + x.pic.alt, x.info && 'Thông tin: ' + x.info.t + ' | ' + x.info.r.map(r => r.join(' – ')).join(' | '), x.mail && 'Email: ' + (x.mail.h || []).join(' / ') + '\n' + x.mail.txt].filter(Boolean).join('\n');
+  return parts.map(P => { const viet = nvViet(P.seq[0].chu), lab = i => NV.de ? `Q${i + 1}` : `Câu ${i + 1}`;
+    return `Bạn là giám khảo TOEIC ${viet ? 'Writing' : 'Speaking'}. Hãy chấm bài của tôi theo thang của đề thật (ghi ở từng câu).\n${viet ? '' : 'Bài nói được máy chép thành chữ nên có thể sai chính tả; đừng chấm phát âm qua chữ.\n'}Với mỗi câu: cho điểm, nêu 3 lỗi chính, cách sửa và một câu trả lời tốt hơn. Cuối cùng ước điểm cả phần trên thang 0–200. Trả lời bằng tiếng Việt.\n\n`
+      + P.seq.map((e, i) => `--- ${lab(i)} · ${CHU[e.chu][1]} · thang ${NV_THANG[e.chu]} ---\n${e.ctx && (!P.seq[i - 1] || P.seq[i - 1].chu !== e.chu) ? 'Tình huống: ' + e.ctx + '\n' : ''}${dd(e.x)}\nBài làm của tôi: ${P.ans[i] || '(bỏ trống)'}`).join('\n\n'); }).join('\n\n=====\n\n'); }
+function nvRes() { NV.fin = 1; const parts = (NV.prev || []).concat([{ seq: NV.seq, ans: NV.ans, part: NV.part }]), mes = (e, a) => NV.src === 'de' ? nvMeasureHoc(e, a) : nvMeasure(e.x, a, e.chu);
+  parts.forEach(P => { P.R = P.seq.map((e, i) => mes(e, P.ans[i] || '')); P.avg = Math.round(P.R.reduce((a, r) => a + r.sc, 0) / P.R.length); });
+  if (NV.one) { st.done.tulam = 1; st.sc.tulam = [parts[0].avg, 100]; try { if (typeof htSave === 'function') htSave(); } catch (e) {} }
+  else { const o = nvDeGet(), r = o[NV.de] || {}; parts.forEach(P => { r[P.part + ':' + NV.src] = [P.avg, Date.now()]; }); o[NV.de] = r; nvDeSet(o); }
+  const all = []; parts.forEach(P => P.seq.forEach((e, i) => all.push([P, e, i])));
+  app.innerHTML = `${nvTop(`Máy đo sơ bộ (${NV.src === 'de' ? 'nói / viết lại đúng bao nhiêu chữ của bài mẫu' : 'số từ, ý chính, từ bắt buộc, đọc đúng chữ'}), chưa phải điểm TOEIC 0–200. Muốn điểm theo thang thật: 📋 chép sang AI của bạn.`)}
+    <div class="gauges">${parts.map(P => `<div class="gauge"><span class="sm mute">${NV.one ? 'Máy đo sơ bộ' : P.part === 'viet' ? '✍️ Phần Viết' : '🗣 Phần Nói'}</span><b>${P.avg}%</b><span class="sm mute">${NV.one ? esc(CHU[P.seq[0].chu][2]) : P.seq.length + ' câu'}</span></div>`).join('')}</div>
+    ${all.map(([P, e, i], j) => `${!NV.one && i === 0 ? `<h2 style="margin-top:8px">${P.part === 'viet' ? '✍️ Phần Viết' : '🗣 Phần Nói'}</h2>` : ''}<div class="card"><span class="tag">${NV.de ? 'Q' + (i + 1) + ' · ' + esc(CHU[e.chu][2]) : 'Câu ' + (i + 1)}</span>${e.x.q ? `<p><b>${esc(e.x.q)}</b></p>` : ''}${e.x.words ? `<p class="nvw">Phải dùng: ${e.x.words.map(w => `<b>${esc(w)}</b>`).join(' · ')}</p>` : ''}<p class="sm mute">Bài của bạn</p><div class="nvans">${esc(P.ans[i] || '(bỏ trống)')}</div>
+      <p class="sm">${P.R[i].out.map(esc).join(' · ')}</p>${e.x.mau ? `<p class="sm mute">Bài mẫu</p><div class="nvmau">${esc(e.x.mau)}</div><button class="lay" data-nvs="${j}">🔊 Nghe bài mẫu</button>` : ''}</div>`).join('')}
     <button class="pri" id="nvcp">📋 Chép để nhờ AI chấm<small>Dán vào Claude / ChatGPT của bạn</small></button><div id="nvcpx"></div>
-    <button class="sec" id="nvre">↻ Làm lại đề này</button>`;
-  app.querySelectorAll('[data-nvs]').forEach(b => b.onclick = () => nvSay(it[+b.dataset.nvs].mau));
-  $('#nvre').onclick = nvRun;
-  $('#nvcp').onclick = () => { const t = nvPrompt(), show = () => { $('#nvcpx').innerHTML = `<p class="sm">Máy chưa cho chép tự động: chạm giữ ô dưới, chọn tất cả rồi chép.</p><textarea rows="8" readonly>${esc(t)}</textarea>`; };
+    <button class="sec" id="nvre">↻ Làm lại</button>${NV.de ? `<button class="sec" id="nvbk">‹ Về trang Đề ${NV.de}</button>` : ''}`;
+  nvBackOn(); app.querySelectorAll('[data-nvs]').forEach(b => b.onclick = () => nvSay(all[+b.dataset.nvs][1].x.mau));
+  const N0 = NV; $('#nvre').onclick = () => N0.one ? nvRun() : nvDeGo(N0.de, N0.p0, N0.src); if ($('#nvbk')) $('#nvbk').onclick = () => nvDeView(N0.de);
+  $('#nvcp').onclick = () => { const t = nvPrompt(parts), show = () => { $('#nvcpx').innerHTML = `<p class="sm">Máy chưa cho chép tự động: chạm giữ ô dưới, chọn tất cả rồi chép.</p><textarea rows="8" readonly>${esc(t)}</textarea>`; };
     try { navigator.clipboard.writeText(t).then(() => { $('#nvcpx').innerHTML = '<p class="sm okt">✓ Đã chép. Mở Claude / ChatGPT, dán vào và gửi.</p>'; }, show); } catch (e) { show(); } }; }
+// tải mọi bài của đề rồi chạy tiếp
+function nvDeLoad(d, done) { const ns = d.b.slice(), go = () => { const n = ns.shift(); if (n == null) return done(); baiLoad(n, go); }; go(); }
+const nvB = n => BAIS[n - 1];
+// part: 'noi' | 'viet' | 'ca' (Nói rồi Viết); src: 'de' | 'tl'
+function nvDeGo(dn, part, src, prev) { const d = NV_DE.find(x => x.n === dn); nvDeLoad(d, () => {
+  const p = part === 'ca' ? 'noi' : part, bs = d.b.map(nvB).filter(B => (NV_NOI_CHU.includes(B.meta.nv.chu)) === (p === 'noi')), seq = [].concat(...bs.map(B => nvItems(B, src)));
+  NV = { de: dn, part: p, p0: prev ? 'ca' : part, src, seq, ans: [], then: part === 'ca' ? 'viet' : null, prev: prev || null, T: p === 'viet' ? 3600 : 0 };
+  scrollTo(0, 0); p === 'viet' ? nvWrite() : nvSpeak(0); }); }
+function nvGioOf(chu) { const g = NV_GIO[chu]; if (nvViet(chu)) return `${g / 60} phút${chu === 'nv-cau' ? ' cho 5 câu' : ''}`; return g.length > 1 ? `nói ${g.map(x => x[1]).join(' · ')} giây` : `chuẩn bị ${g[0][0]} giây · nói ${g[0][1]} giây`; }
+let NV_SRC = 'de';
+function nvDeView(dn) { const d = NV_DE.find(x => x.n === dn); clearInterval(NV_TM); try { speechSynthesis.cancel(); } catch (e) {} if (AUD) AUD.pause();
+  if (!d || !nvDeOk(d)) { alert('Đề này sắp có.'); return hub(); }
+  app.innerHTML = '<p class="sm mute">Đang tải đề…</p>'; nvDeLoad(d, () => { scrollTo(0, 0);
+    const R = nvDeGet()[dn] || {}, rs = k => R[k + ':' + NV_SRC] ? ` · lần trước ${R[k + ':' + NV_SRC][0]}%` : '';
+    let qn = { noi: 0, viet: 0 };
+    const card = B => { const m = B.meta.nv, p = NV_NOI_CHU.includes(m.chu) ? 'noi' : 'viet', it = nvItems(B, 'de'), a = qn[p] + 1, z = qn[p] += it.length;
+      const Ls = (B.L || []).map(l => l[0] === 'A' ? `<p class="nvqa"><b>${esc(l[1])}</b></p>` : `<p>${esc(l[1])}</p>`).join(''), wc = (B.L || []).filter(l => l[0] !== 'A').reduce((s, l) => s + nvWc(l[1]), 0);
+      const t0 = B.meta.t.replace(/^[^:]+:\s*/, ''), mt = esc((B.L || []).filter(l => l[0] !== 'A').map(l => l[1]).join(' ')), d = m.de || {};
+      const deH = `${d.vi ? `<p class="sm mute">${esc(d.vi)}</p>` : ''}${d.ctx ? `<p class="sm">${esc(d.ctx)}</p>` : ''}${d.info ? nvDeHtml({ info: d.info }) : ''}${it.map((e, i) => { const { mau, info, ctx, ...x } = e.x; return `<div class="nvit">${it.length > 1 ? `<span class="tag">Q${a + i}</span>` : ''}${nvDeHtml(x)}</div>`; }).join('')}`;
+      return `<div class="card nvdc"><span class="tag">Q${a}${z > a ? '–' + z : ''} · ${esc(CHU[m.chu][2])} · ${nvGioOf(m.chu)}</span><h3>${esc(t0.charAt(0).toUpperCase() + t0.slice(1))}</h3>${deH}
+        ${m.chu === 'nv-doc' ? `<button class="lay" data-nvt="${mt}">🔊 Nghe đọc mẫu</button>` : `<details class="nvmd"><summary>📄 Bài mẫu · ${wc} từ</summary><div class="nvmau">${Ls}</div><button class="lay" data-nvt="${mt}">🔊 Nghe bài mẫu</button></details>`}
+        <button class="sec" data-nvh="${B.__n}">📖 Học thuộc câu này ›</button></div>`; };
+    d.b.forEach(n => { nvB(n).__n = n; });
+    const noi = d.b.map(nvB).filter(B => NV_NOI_CHU.includes(B.meta.nv.chu)), viet = d.b.map(nvB).filter(B => !NV_NOI_CHU.includes(B.meta.nv.chu));
+    const on = s => `${NV_SRC === s ? ' on' : ''}" aria-pressed="${NV_SRC === s}`;
+    app.innerHTML = `<div class="row" style="justify-content:space-between"><button class="link tap" id="nvdb">‹ Học thuộc</button><span class="tag">🎤 TOEIC Nói – Viết</span></div>
+      <h1>🎤 Đề ${dn} · 19 câu như đề thật</h1><p class="sm">🗣 Nói 11 câu (~20 phút) · ✍️ Viết 8 câu (60 phút). Mỗi câu có đề và bài mẫu tốt. Học thuộc từng câu, rồi làm cả đề có đồng hồ như thi.</p>
+      <div class="card"><h3>▶ Làm cả đề như thi</h3><p class="sm mute">Đồng hồ chạy liền: hết giờ câu này tự sang câu kia, như đề thật.</p>
+        <div class="chips tap" role="group" aria-label="Đề để làm"><button class="lay${on('de')}" data-nvsrc="de">Đề vừa học</button><button class="lay${on('tl')}" data-nvsrc="tl">Đề tương tự</button></div>
+        <p class="sm mute">${NV_SRC === 'de' ? 'Đề đúng như trên: nói / viết lại bài mẫu đã học thuộc trong giờ thi.' : 'Đề khác cùng dạng, chưa thấy bài mẫu: tự làm, xong so bài mẫu.'}</p>
+        <button class="pri" data-nvgo="ca">▶ Làm cả đề<small>Nói 11 câu rồi Viết 8 câu · ~80 phút</small></button>
+        <div class="nvpart"><button class="sec" data-nvgo="noi">🗣 Chỉ phần Nói<br><span class="sm mute">~20 phút${rs('noi')}</span></button><button class="sec" data-nvgo="viet">✍️ Chỉ phần Viết<br><span class="sm mute">60 phút${rs('viet')}</span></button></div></div>
+      <h2 style="margin-top:10px">🗣 Phần Nói · 11 câu</h2>${noi.map(card).join('')}
+      <h2 style="margin-top:10px">✍️ Phần Viết · 8 câu</h2>${viet.map(card).join('')}`;
+    $('#nvdb').onclick = hub;
+    app.querySelectorAll('[data-nvsrc]').forEach(b => b.onclick = () => { NV_SRC = b.dataset.nvsrc; nvDeView(dn); });
+    app.querySelectorAll('[data-nvgo]').forEach(b => b.onclick = () => nvDeGo(dn, b.dataset.nvgo, NV_SRC));
+    app.querySelectorAll('[data-nvt]').forEach(b => b.onclick = () => nvSay(b.dataset.nvt));
+    app.querySelectorAll('[data-nvh]').forEach(b => b.onclick = e => { e.stopPropagation(); const n = +b.dataset.nvh; useBai(n - 1); hub(); }); }); }
+document.addEventListener('click', e => { const b = e.target.closest('[data-nvde]'); if (b) { e.preventDefault(); nvDeView(+b.dataset.nvde); } });
 // ----- cách hiện bài theo dạng (Nghe + đọc) -----
 const nsOpen = i => `data-p="${i}"`;
 function bodyHtml() { const k = KIND(), M = BAIS[BAI_I].meta || {};
@@ -1355,7 +1442,10 @@ function phanxa() { const P2 = (BAIS[BAI_I].meta || {}).p2 || []; let k = 0, fir
 // v36 (người sáng lập: "cùng dạng bài thì chọn liên tiếp bài tiếp theo để làm tiếp sau khi xong bài hiện tại"): ‹ Bài trước · Bài tiếp › trong cùng dạng (theo số bài)
 const sibXs = () => typeof BAI_ALL === 'undefined' ? [] : BAI_ALL.filter(x => kindOf(x.dang) === KIND() && mucOf(x) === curMuc()).sort((p, q) => p.n - q.n);
 const baiSib = d => { if (typeof BAI_ALL === 'undefined') return null; const k = KIND(), xs = BAI_ALL.filter(x => kindOf(x.dang) === k && mucOf(x) === curMuc()).sort((a, b) => a.n - b.n), i = xs.findIndex(x => x.n === BAI_I + 1); return i < 0 ? null : xs[i + d] || null; };
-const baiNav = () => { const a = baiSib(-1), b = baiSib(1), K = KINDS.find(x => x[0] === KIND()), xs = sibXs();
+const baiNav = () => { const nd = curMuc() === 'nv' ? nvDeOf(BAI_I + 1) : null;
+  if (nd) { const i = nd.b.indexOf(BAI_I + 1), a = nd.b[i - 1], b = nd.b[i + 1], ok = n => n && nvIdx(n);
+    return `<div class="bainav"><button class="sec" data-go-bai="${ok(a) ? a - 1 : ''}" ${ok(a) ? '' : 'disabled'}>‹ Câu trước</button><button class="link tap" data-nvde="${nd.n}">📝 Đề ${nd.n} · ${i + 1}/${nd.b.length}</button><button class="sec" data-go-bai="${ok(b) ? b - 1 : ''}" ${ok(b) ? '' : 'disabled'}>Câu tiếp ›</button></div>`; }
+  const a = baiSib(-1), b = baiSib(1), K = KINDS.find(x => x[0] === KIND()), xs = sibXs();
   return `<div class="bainav"><button class="sec" data-go-bai="${a ? a.n - 1 : ''}" ${a ? '' : 'disabled'}>‹ Bài trước</button><span class="sm mute">${K[1]} ${xs.findIndex(x => x.n === BAI_I + 1) + 1}/${xs.length}</span><button class="sec" data-go-bai="${b ? b.n - 1 : ''}" ${b ? '' : 'disabled'}>Bài tiếp ›</button></div>`; };
 document.addEventListener('click', e => { const b = e.target.closest('[data-go-bai]'); if (!b || b.dataset.goBai === '') return; const n = +b.dataset.goBai; baiLoad(n + 1, () => { useBai(n); hub(); }); });
 // v37 (người sáng lập: "làm chức năng chọn bài tiếp cùng dạng trong bài tập nhớ"): đang ở bài tập nhớ thì sang thẳng CÙNG bài tập của bài trước / bài tiếp cùng dạng

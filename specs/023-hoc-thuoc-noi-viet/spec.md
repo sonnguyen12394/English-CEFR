@@ -87,3 +87,13 @@ Sau khi học bài mẫu, người học bấm "🎤 Tự làm đề như thi": 
 - Dùng lại máy chép lời, đồng hồ, khung chữ kéo to, bảng cấp từ, tô màu từ trên cấp đã có ở trang Học thuộc và phần Nói / Viết IELTS.
 - Giọng đọc bài mẫu: giọng máy trình duyệt như bài Giao tiếp (máy soạn chưa có giọng tự nhiên).
 - Chưa có người học thật dùng; đây là bản thử khuôn.
+
+## Bổ sung v227 (30/11/2026): đề trọn 19 câu
+
+Người sáng lập sau v226: "cái này chưa đúng ý lắm. Ví dụ bạn đưa cho tôi cấu trúc 1 đề bao nhiêu dạng bao nhiêu câu thì tôi cần bạn làm ra bài mẫu luôn cho nguyên 1 đề". Chọn: trang đề trọn 19 câu, đợt đầu 2 đề, có làm cả đề liền mạch như thi.
+
+- **FR-V1**: mục 🎤 trong ô Đổi bài chọn theo ĐỀ (Đề 1, Đề 2), không theo dạng; mỗi đề liệt kê câu theo đúng thứ tự đề thật: 🗣 Nói Q1–2 đọc to · Q3–4 tả ảnh · Q5–7 trả lời câu hỏi · Q8–10 theo thông tin · Q11 ý kiến; ✍️ Viết Q1–5 câu tả ảnh · Q6–7 email · Q8 luận.
+- **FR-V2**: trang đề: mỗi câu có đề + bài mẫu (gập) + 🔊 + "📖 Học thuộc câu này" (mở bài để ⚡ đua giờ như cũ).
+- **FR-V3**: ▶ Làm cả đề như thi: Nói 11 câu tự chạy giờ chuẩn bị / nói từng câu, rồi Viết 8 câu chung 60 phút; hoặc chỉ phần Nói / chỉ phần Viết; chọn "Đề vừa học" (nói / viết lại bài mẫu, đo % chữ đúng) hoặc "Đề tương tự" (đề khác cùng dạng, đo số từ / ý / từ bắt buộc). Kết quả mỗi phần + 📋 chép lời nhắc chấm cả phần (thang từng câu, ước 0–200) sang AI của người học.
+- **FR-V4**: Đề 1 ghép từ 11 bài đã có; Đề 2 dùng 5 bài còn lại + 6 bài mới (2003, 2004 đọc to; 2013, 2014 tả ảnh; 2063, 2064 email). Mỗi bài chỉ thuộc 1 đề.
+- Không đổi luật đo; không gọi AI của app.
