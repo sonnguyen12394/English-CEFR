@@ -27,11 +27,15 @@ T5 (cổng), T6 (từ vựng), T7 (độ phủ dạng) đo ở đánh giá mốc
 
 Dòng 🏁 ở mọi câu: `🏁 K1 🎯 x/9 · K2 tổng a/b (còn được sai c) · K3 🔁 m/n`.
 
+## Luật đo (người học chốt 30/11)
+- **Câu 🎯 chỉ lấy từ đề ETS thật (Đề 9–16)**, không dùng câu Claude soạn, để thước đo cố định. Câu Claude soạn chỉ dùng cho câu thường / 🔁 / chữa lỗi.
+- **KPI từng mốc để tạo động lực; quyết định lớn xét gộp 2 mốc gần nhất** (18 câu 🎯, 60 câu tổng): đổi cách học, nâng KPI, sang giai đoạn sau. Mốc đơn lẻ chỉ báo, không đổi luật.
+
 ## 4. Hết mốc: đánh giá lại
 1. Chấm K1–K5: đạt / trượt.
 2. Cập nhật bảng lịch sử T1–T9 (`TIEU-CHI-TIEN-BO.md`).
 3. Quyết định theo luật:
-   - Đạt mọi KPI 2 mốc liền → nâng KPI (K1 7/9, K2 26/30).
+   - (Xét gộp 2 mốc) Đạt mọi KPI 2 mốc liền → nâng KPI (K1 7/9, K2 26/30).
    - Trượt K1 hoặc K2 2 mốc liền → đổi cách học (vd. tăng câu 🎯, giảm hỗ trợ ở luật đã vững, đổi nguồn câu).
    - Trượt K3 → tăng số câu 🔁 mỗi đợt.
    - Trượt K4 → luật đó vào nhóm "lỗi cứng", hỏi mọi đợt tới khi qua 3 lần ôn.

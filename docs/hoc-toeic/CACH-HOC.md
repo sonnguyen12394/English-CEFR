@@ -94,3 +94,4 @@ Mục đích: tìm cách học hợp nhất với người học để tới 990
 - 30/11 · người học muốn KPI rõ ở đầu mỗi 30 câu ("25/30 để ráng hoàn thành") · áp dụng dòng 🏁 đầu mỗi lượt.
 - 30/11 · thống nhất nghĩa KPI: 2 KPI (tổng + 🎯), trượt thì chữa rồi học tiếp, dòng 🏁 ở mọi câu.
 - 30/11 · người học muốn KPI rút ra từ tiêu chí, tiêu chí rút ra từ mục tiêu / đường hướng · tạo `MUC-TIEU-KPI.md` (mục tiêu → giai đoạn → tiêu chí → KPI → đánh giá lại).
+- 30/11 · góp ý KPI: người học chọn (1) quyết định lớn xét gộp 2 mốc, (2) câu 🎯 chỉ từ đề ETS. Chưa chọn: đối chiếu đề trọn mỗi 3–4 mốc, hỏi mức tự tin, ước thời gian.
