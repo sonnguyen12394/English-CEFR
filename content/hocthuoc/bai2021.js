@@ -59,7 +59,7 @@ const BAI2021 = {
         "alone"
        ]
       ],
-      "mau": "In my free time, I usually watch movies or read a book at home. On weekends, I sometimes go hiking with my friends."
+      "mau": "In my free time, I usually watch movies or read a book. It helps me relax after a busy week. On weekends, I sometimes go hiking with my friends."
      },
      {
       "q": "Where do you like to spend your free time, at home or outside?",
@@ -84,7 +84,7 @@ const BAI2021 = {
         "enjoy"
        ]
       ],
-      "mau": "I prefer to spend my free time outside. I enjoy walking in the park because it is quiet and fresh, and it helps me relax after work."
+      "mau": "I prefer to spend my free time outside. I enjoy walking in the park because it is quiet and fresh, and it helps me relax after work. I also like to meet my friends there on Sundays."
      },
      {
       "q": "Some people think free time should be spent learning new skills. Do you agree or disagree?",
@@ -115,7 +115,7 @@ const BAI2021 = {
         "also"
        ]
       ],
-      "mau": "I agree, to some extent. Learning a new skill, such as cooking or a language, can be useful and fun. It also gives us a sense of progress. However, I think people also need time to rest, so I try to do both: I study for an hour and then relax with friends."
+      "mau": "I agree, to some extent. Learning a new skill, such as cooking or a language, can be useful and fun. It also gives us a sense of progress. For example, last month I took a short cooking course, and now I make dinner for my family every Sunday. However, I think people also need time to rest, so I try to do both: I study for an hour and then relax with friends."
      }
     ]
    }
@@ -197,6 +197,12 @@ const BAI2021 = {
    ""
   ],
   [
+   "B",
+   "That also helps me stay active and save money.",
+   "Điều đó cũng giúp tôi năng động và tiết kiệm tiền.",
+   ""
+  ],
+  [
    "A",
    "What is the most difficult part of your trip?",
    "Phần khó nhất trong chuyến đi của bạn là gì?",
@@ -212,6 +218,12 @@ const BAI2021 = {
    "B",
    "The bus is often late, so I have to leave home earlier than I would like.",
    "Xe buýt thường trễ, nên tôi phải rời nhà sớm hơn mong muốn.",
+   ""
+  ],
+  [
+   "B",
+   "Because of that, my mornings can feel quite stressful.",
+   "Vì vậy, buổi sáng của tôi có thể khá căng thẳng.",
    ""
   ],
   [
@@ -242,6 +254,12 @@ const BAI2021 = {
    "B",
    "Cycling would also save me money.",
    "Đạp xe cũng giúp tôi tiết kiệm tiền.",
+   ""
+  ],
+  [
+   "B",
+   "For example, my cousin started cycling last year, and she now arrives at work faster and happier.",
+   "Ví dụ, em họ tôi bắt đầu đạp xe vào năm ngoái, và giờ cô ấy đến chỗ làm nhanh hơn và vui hơn.",
    ""
   ],
   [
@@ -293,6 +311,17 @@ const BAI2021 = {
    "ɪnˈsted"
   ],
   [
+   "ðæt",
+   "ˈɔːlsoʊ",
+   "helps",
+   "miː",
+   "steɪ",
+   "ˈæktɪv",
+   "ənd",
+   "seɪv",
+   "ˈmʌni"
+  ],
+  [
    "wʌt",
    "ɪz",
    "ðə",
@@ -332,6 +361,17 @@ const BAI2021 = {
    "aɪ",
    "wʊd",
    "laɪk"
+  ],
+  [
+   "bɪˈkɔːz",
+   "əv",
+   "ðæt",
+   "maɪ",
+   "ˈmɔːrnɪŋz",
+   "kæn",
+   "fiːl",
+   "kwaɪt",
+   "ˈstresfəl"
   ],
   [
    "duː",
@@ -394,6 +434,25 @@ const BAI2021 = {
    "ˈmʌni"
   ],
   [
+   "fər",
+   "ɪɡˈzæmpəl",
+   "maɪ",
+   "ˈkʌzən",
+   "ˈstɑːrtəd",
+   "ˈsaɪklɪŋ",
+   "læst",
+   "jɪr",
+   "ənd",
+   "ʃi",
+   "naʊ",
+   "əˈraɪvz",
+   "æt",
+   "wɜːrk",
+   "ˈfæstər",
+   "ənd",
+   "ˈhæpiər"
+  ],
+  [
    "ɪf",
    "maɪ",
    "ˈsɪti",
@@ -436,6 +495,12 @@ const BAI2021 = {
    10
   ],
   [
+   2,
+   5,
+   7,
+   8
+  ],
+  [
    0,
    3,
    4,
@@ -457,6 +522,12 @@ const BAI2021 = {
    10,
    11,
    15
+  ],
+  [
+   0,
+   4,
+   6,
+   8
   ],
   [
    2,
@@ -502,6 +573,16 @@ const BAI2021 = {
    5
   ],
   [
+   1,
+   3,
+   5,
+   7,
+   11,
+   13,
+   14,
+   16
+  ],
+  [
    2,
    3,
    5,
@@ -532,6 +613,7 @@ const BAI2021 = {
     "weather is: /r/ nối sang /ɪ/"
    ]
   ],
+  [],
   [
    [
     5,
@@ -558,6 +640,13 @@ const BAI2021 = {
     "is often: /z/ nối sang /ɔː/"
    ]
   ],
+  [
+   [
+    0,
+    "Because‿of",
+    "because of: /z/ nối sang /ə/"
+   ]
+  ],
   [],
   [
    [
@@ -580,6 +669,13 @@ const BAI2021 = {
    ]
   ],
   [],
+  [
+   [
+    11,
+    "arrives‿at",
+    "arrives at: /z/ nối sang /æ/"
+   ]
+  ],
   []
  ],
  "INT": [
@@ -617,6 +713,12 @@ const BAI2021 = {
   ],
   [
    [
+    8,
+    "↘"
+   ]
+  ],
+  [
+   [
     9,
     "↘"
    ]
@@ -628,6 +730,16 @@ const BAI2021 = {
    ],
    [
     15,
+    "↘"
+   ]
+  ],
+  [
+   [
+    2,
+    "↗"
+   ],
+   [
+    8,
     "↘"
    ]
   ],
@@ -683,6 +795,20 @@ const BAI2021 = {
   ],
   [
    [
+    1,
+    "↗"
+   ],
+   [
+    7,
+    "↗"
+   ],
+   [
+    16,
+    "↘"
+   ]
+  ],
+  [
+   [
     5,
     "↗"
    ],
@@ -703,8 +829,12 @@ const BAI2021 = {
   ],
   [],
   [],
+  [],
   [
    4
+  ],
+  [
+   2
   ],
   [
    8
@@ -721,6 +851,10 @@ const BAI2021 = {
   ],
   [],
   [
+   1,
+   7
+  ],
+  [
    5
   ]
  ],
@@ -734,6 +868,13 @@ const BAI2021 = {
    ]
   ],
   [],
+  [
+   [
+    6,
+    "ən(d)",
+    "and save: /d/ gần như mất trước /s/"
+   ]
+  ],
   [
    [
     3,
@@ -752,6 +893,7 @@ const BAI2021 = {
   [],
   [],
   [],
+  [],
   [
    [
     9,
@@ -760,6 +902,13 @@ const BAI2021 = {
    ]
   ],
   [],
+  [
+   [
+    6,
+    "læs(t)",
+    "last year: /t/ gần như mất trước /j/"
+   ]
+  ],
   []
  ],
  "VNK": [
@@ -782,6 +931,12 @@ const BAI2021 = {
    "thay vào đó."
   ],
   [
+   "Điều đó",
+   "cũng giúp tôi",
+   "năng động",
+   "và tiết kiệm tiền."
+  ],
+  [
    "Phần khó nhất",
    "trong chuyến đi",
    "của bạn là gì?"
@@ -796,6 +951,12 @@ const BAI2021 = {
    "nên tôi phải",
    "rời nhà",
    "sớm hơn mong muốn."
+  ],
+  [
+   "Vì vậy,",
+   "buổi sáng của tôi",
+   "có thể khá",
+   "căng thẳng."
   ],
   [
    "Bạn có nghĩ",
@@ -826,6 +987,15 @@ const BAI2021 = {
    "Đạp xe",
    "cũng giúp tôi",
    "tiết kiệm tiền."
+  ],
+  [
+   "Ví dụ,",
+   "em họ tôi",
+   "bắt đầu đạp xe",
+   "vào năm ngoái,",
+   "và giờ cô ấy",
+   "đến chỗ làm",
+   "nhanh hơn và vui hơn."
   ],
   [
    "Nếu thành phố của tôi",
@@ -893,6 +1063,23 @@ const BAI2021 = {
   ],
   [
    [
+    "điều đó"
+   ],
+   [
+    "giúp tôi",
+    "giúp"
+   ],
+   [
+    "năng động",
+    "khoẻ mạnh"
+   ],
+   [
+    "tiết kiệm tiền",
+    "tiết kiệm"
+   ]
+  ],
+  [
+   [
     "khó nhất"
    ],
    [
@@ -928,6 +1115,22 @@ const BAI2021 = {
    ],
    [
     "sớm hơn"
+   ]
+  ],
+  [
+   [
+    "vì vậy",
+    "vì thế"
+   ],
+   [
+    "buổi sáng"
+   ],
+   [
+    "khá"
+   ],
+   [
+    "căng thẳng",
+    "áp lực"
    ]
   ],
   [
@@ -1011,6 +1214,36 @@ const BAI2021 = {
    [
     "tiết kiệm tiền",
     "tiết kiệm"
+   ]
+  ],
+  [
+   [
+    "ví dụ"
+   ],
+   [
+    "em họ",
+    "anh họ",
+    "chị họ"
+   ],
+   [
+    "bắt đầu"
+   ],
+   [
+    "đạp xe"
+   ],
+   [
+    "năm ngoái"
+   ],
+   [
+    "đến chỗ làm",
+    "đi làm"
+   ],
+   [
+    "nhanh hơn"
+   ],
+   [
+    "vui hơn",
+    "hạnh phúc hơn"
    ]
   ],
   [
@@ -1353,7 +1586,7 @@ const BAI2021 = {
    "g": "v",
    "t": "traffic",
    "vi": "giao thông, xe cộ",
-   "line": 4,
+   "line": 5,
    "hl": "traffic",
    "b1": {
     "s": "is the [[traffic]] in the morning",
@@ -1405,7 +1638,7 @@ const BAI2021 = {
    "g": "v",
    "t": "leave home earlier",
    "vi": "ra khỏi nhà sớm hơn",
-   "line": 5,
+   "line": 6,
    "hl": "leave home earlier",
    "b1": {
     "s": "I have to [[leave home earlier]] than",
@@ -1457,7 +1690,7 @@ const BAI2021 = {
    "g": "v",
    "t": "cleaner air",
    "vi": "không khí sạch hơn",
-   "line": 9,
+   "line": 11,
    "hl": "cleaner air",
    "b1": {
     "s": "less traffic and [[cleaner air]]",
@@ -1509,7 +1742,7 @@ const BAI2021 = {
    "g": "v",
    "t": "save money",
    "vi": "tiết kiệm tiền",
-   "line": 10,
+   "line": 12,
    "hl": "save me money",
    "b1": {
     "s": "Cycling would also [[save me money]].",
@@ -1624,7 +1857,7 @@ const BAI2021 = {
    "id": "g2",
    "g": "g",
    "t": "have to + V (phải)",
-   "line": 5,
+   "line": 6,
    "hl": "I have to leave",
    "b1": {
     "s": "so [[I have to leave]] home earlier",
@@ -1750,7 +1983,7 @@ const BAI2021 = {
    "id": "g4",
    "g": "g",
    "t": "So sánh hơn (safer, earlier, cleaner)",
-   "line": 8,
+   "line": 10,
    "hl": "safer",
    "b1": {
     "s": "make riding [[safer]], so more people",
@@ -1812,7 +2045,7 @@ const BAI2021 = {
    "id": "g5",
    "g": "g",
    "t": "Câu điều kiện loại 2",
-   "line": 11,
+   "line": 14,
    "hl": "If my city built more lanes, I would ride",
    "b1": {
     "s": "[[If my city built more lanes, I would ride]] to work",

@@ -66,7 +66,7 @@ const BAI2062 = {
         "schedule"
        ]
       ],
-      "mau": "Dear Ms. Diaz,\nThank you for inviting me to speak at the conference. I will need thirty minutes for my presentation. I will use a projector and my own laptop.\nI have one question: will the schedule be sent to speakers next week?\nSincerely,\nLinh Pham"
+      "mau": "Dear Ms. Diaz,\nThank you for inviting me to speak at the conference in October. I am excited about the chance to share my work with such a large audience.\nFirst, I will need thirty minutes for my presentation, including five minutes for questions. This is enough time to explain my main ideas clearly.\nI will use a projector and my own laptop. I also need a microphone, because the room is large. I will arrive early to test everything before my session.\nI have one question: will the schedule be sent to speakers next week? I want to plan my travel in advance. Thank you again for your help.\nBest regards,\nLinh Pham"
      }
     ]
    }
@@ -93,14 +93,38 @@ const BAI2062 = {
   ],
   [
    "W",
+   "That day is usually quiet in our office, so the whole team can join.",
+   "Ngày đó thường yên tĩnh ở văn phòng chúng tôi, nên cả nhóm có thể tham gia.",
+   ""
+  ],
+  [
+   "W",
    "Our current system is slow, and it often freezes when I print customer invoices.",
    "Hệ thống hiện tại của chúng tôi chậm, và nó thường bị treo khi tôi in hoá đơn của khách hàng.",
    ""
   ],
   [
    "W",
+   "As a result, I lose about ten minutes each day, and customers have to wait.",
+   "Vì vậy, tôi mất khoảng mười phút mỗi ngày, và khách hàng phải chờ.",
+   ""
+  ],
+  [
+   "W",
    "I also have one question: will the training include a guide that we can keep?",
    "Tôi cũng có một câu hỏi: buổi tập huấn có bao gồm một tài liệu hướng dẫn mà chúng tôi có thể giữ lại không?",
+   ""
+  ],
+  [
+   "W",
+   "A written guide would help us practice later, especially for staff who cannot attend.",
+   "Một tài liệu hướng dẫn bằng văn bản sẽ giúp chúng tôi luyện tập sau này, nhất là với nhân viên không thể tham dự.",
+   ""
+  ],
+  [
+   "W",
+   "Overall, I am looking forward to learning how the new software will make our work easier.",
+   "Nhìn chung, tôi mong được tìm hiểu phần mềm mới sẽ giúp công việc của chúng tôi dễ dàng hơn như thế nào.",
    ""
   ],
   [
@@ -147,6 +171,22 @@ const BAI2062 = {
    "ˌæftərˈnuːn"
   ],
   [
+   "ðæt",
+   "deɪ",
+   "ɪz",
+   "ˈjuːʒuəli",
+   "ˈkwaɪət",
+   "ɪn",
+   "aʊər",
+   "ˈɔːfɪs",
+   "soʊ",
+   "ðə",
+   "hoʊl",
+   "tiːm",
+   "kæn",
+   "dʒɔɪn"
+  ],
+  [
    "aʊər",
    "ˈkɝːrənt",
    "ˈsɪstəm",
@@ -161,6 +201,23 @@ const BAI2062 = {
    "prɪnt",
    "ˈkʌstəmər",
    "ˈɪnvɔɪsɪz"
+  ],
+  [
+   "æz",
+   "ə",
+   "rɪˈzʌlt",
+   "aɪ",
+   "luːz",
+   "əˈbaʊt",
+   "ten",
+   "ˈmɪnɪts",
+   "iːtʃ",
+   "deɪ",
+   "ænd",
+   "ˈkʌstəmərz",
+   "hæv",
+   "tə",
+   "weɪt"
   ],
   [
    "aɪ",
@@ -178,6 +235,40 @@ const BAI2062 = {
    "wi",
    "kæn",
    "kiːp"
+  ],
+  [
+   "ə",
+   "ˈrɪtən",
+   "ɡaɪd",
+   "wʊd",
+   "help",
+   "ʌs",
+   "ˈpræktɪs",
+   "ˈleɪtər",
+   "ɪˈspeʃəli",
+   "fər",
+   "stæf",
+   "huː",
+   "ˈkænɑːt",
+   "əˈtend"
+  ],
+  [
+   "ˌoʊvərˈɔːl",
+   "aɪ",
+   "æm",
+   "ˈlʊkɪŋ",
+   "ˈfɔːrwərd",
+   "tə",
+   "ˈlɝːnɪŋ",
+   "haʊ",
+   "ðə",
+   "nuː",
+   "ˈsɔːftwer",
+   "wɪl",
+   "meɪk",
+   "aʊər",
+   "wɝːk",
+   "ˈiːziər"
   ],
   [
    "pliːz",
@@ -221,6 +312,15 @@ const BAI2062 = {
   ],
   [
    1,
+   3,
+   4,
+   7,
+   10,
+   11,
+   13
+  ],
+  [
+   1,
    2,
    4,
    7,
@@ -230,6 +330,15 @@ const BAI2062 = {
    13
   ],
   [
+   2,
+   4,
+   6,
+   7,
+   9,
+   11,
+   14
+  ],
+  [
    1,
    3,
    4,
@@ -237,6 +346,26 @@ const BAI2062 = {
    8,
    10,
    14
+  ],
+  [
+   1,
+   2,
+   4,
+   6,
+   7,
+   8,
+   10,
+   13
+  ],
+  [
+   0,
+   3,
+   4,
+   6,
+   10,
+   12,
+   14,
+   15
   ],
   [
    0,
@@ -264,6 +393,13 @@ const BAI2062 = {
   [],
   [
    [
+    4,
+    "quiet‿in",
+    "quiet in: /t/ nối sang /ɪ/"
+   ]
+  ],
+  [
+   [
     5,
     "and‿it",
     "and it: /d/ nối sang /ɪ/"
@@ -271,9 +407,30 @@ const BAI2062 = {
   ],
   [
    [
+    0,
+    "As‿a",
+    "As a: /z/ nối sang /ə/"
+   ]
+  ],
+  [
+   [
     8,
     "include‿a",
     "include a: /d/ nối sang /ə/"
+   ]
+  ],
+  [
+   [
+    4,
+    "help‿us",
+    "help us: /p/ nối sang /ʌ/"
+   ]
+  ],
+  [
+   [
+    12,
+    "make‿our",
+    "make our: /k/ nối sang /aʊ/"
    ]
   ],
   [
@@ -306,7 +463,7 @@ const BAI2062 = {
   ],
   [
    [
-    4,
+    7,
     "↗"
    ],
    [
@@ -320,8 +477,52 @@ const BAI2062 = {
     "↗"
    ],
    [
+    13,
+    "↘"
+   ]
+  ],
+  [
+   [
+    2,
+    "↗"
+   ],
+   [
+    9,
+    "↗"
+   ],
+   [
+    14,
+    "↘"
+   ]
+  ],
+  [
+   [
+    4,
+    "↗"
+   ],
+   [
     14,
     "↗"
+   ]
+  ],
+  [
+   [
+    7,
+    "↗"
+   ],
+   [
+    13,
+    "↘"
+   ]
+  ],
+  [
+   [
+    0,
+    "↗"
+   ],
+   [
+    15,
+    "↘"
    ]
   ],
   [
@@ -346,10 +547,23 @@ const BAI2062 = {
   [],
   [],
   [
-   4
+   7
   ],
   [
    4
+  ],
+  [
+   2,
+   9
+  ],
+  [
+   4
+  ],
+  [
+   7
+  ],
+  [
+   0
   ],
   [
    3
@@ -369,6 +583,16 @@ const BAI2062 = {
    ]
   ],
   [],
+  [],
+  [],
+  [],
+  [
+   [
+    3,
+    "wʊ(d)",
+    "would help: /d/ gần như mất trước /h/"
+   ]
+  ],
   [],
   [
    [
@@ -395,16 +619,39 @@ const BAI2062 = {
    "vào chiều thứ Tư hơn."
   ],
   [
+   "Ngày đó thường yên tĩnh",
+   "ở văn phòng chúng tôi,",
+   "nên cả nhóm có thể",
+   "tham gia."
+  ],
+  [
    "Hệ thống hiện tại của chúng tôi chậm,",
    "và nó thường bị treo",
    "khi tôi in",
    "hoá đơn của khách hàng."
   ],
   [
+   "Vì vậy,",
+   "tôi mất khoảng mười phút mỗi ngày,",
+   "và khách hàng phải chờ."
+  ],
+  [
    "Tôi cũng có một câu hỏi:",
    "buổi tập huấn có bao gồm",
    "một tài liệu hướng dẫn",
    "mà chúng tôi có thể giữ lại không?"
+  ],
+  [
+   "Một tài liệu hướng dẫn bằng văn bản sẽ giúp chúng tôi",
+   "luyện tập sau này,",
+   "nhất là với nhân viên",
+   "không thể tham dự."
+  ],
+  [
+   "Nhìn chung,",
+   "tôi mong được tìm hiểu",
+   "phần mềm mới sẽ giúp công việc của chúng tôi",
+   "dễ dàng hơn như thế nào."
   ],
   [
    "Nếu ông cần",
@@ -459,6 +706,21 @@ const BAI2062 = {
   ],
   [
    [
+    "thường yên tĩnh",
+    "yên tĩnh"
+   ],
+   [
+    "văn phòng"
+   ],
+   [
+    "cả nhóm"
+   ],
+   [
+    "tham gia"
+   ]
+  ],
+  [
+   [
     "hệ thống hiện tại",
     "hệ thống"
    ],
@@ -475,6 +737,20 @@ const BAI2062 = {
   ],
   [
    [
+    "vì vậy",
+    "do đó"
+   ],
+   [
+    "mười phút",
+    "mất khoảng"
+   ],
+   [
+    "khách hàng phải chờ",
+    "khách hàng"
+   ]
+  ],
+  [
+   [
     "một câu hỏi",
     "câu hỏi"
    ],
@@ -487,6 +763,40 @@ const BAI2062 = {
    ],
    [
     "giữ lại"
+   ]
+  ],
+  [
+   [
+    "tài liệu hướng dẫn",
+    "hướng dẫn"
+   ],
+   [
+    "luyện tập"
+   ],
+   [
+    "nhân viên"
+   ],
+   [
+    "không thể tham dự",
+    "không thể"
+   ]
+  ],
+  [
+   [
+    "nhìn chung",
+    "tóm lại"
+   ],
+   [
+    "mong được học",
+    "mong"
+   ],
+   [
+    "phần mềm mới",
+    "phần mềm"
+   ],
+   [
+    "dễ dàng hơn",
+    "dễ hơn"
    ]
   ],
   [
@@ -788,7 +1098,7 @@ const BAI2062 = {
    "g": "v",
    "t": "current",
    "vi": "hiện tại",
-   "line": 3,
+   "line": 4,
    "hl": "Our current system",
    "b1": {
     "s": "Our [[current]] system is slow",
@@ -841,7 +1151,7 @@ const BAI2062 = {
    "g": "v",
    "t": "freeze",
    "vi": "bị đứng, bị treo (máy)",
-   "line": 3,
+   "line": 4,
    "hl": "freezes",
    "b1": {
     "s": "it often [[freezes]] when I print",
@@ -895,7 +1205,7 @@ const BAI2062 = {
    "g": "v",
    "t": "invoice",
    "vi": "hoá đơn",
-   "line": 3,
+   "line": 4,
    "hl": "customer invoices",
    "b1": {
     "s": "print customer [[invoices]]",
@@ -947,7 +1257,7 @@ const BAI2062 = {
    "g": "v",
    "t": "include",
    "vi": "bao gồm",
-   "line": 4,
+   "line": 6,
    "hl": "include a guide",
    "b1": {
     "s": "will the training [[include]] a guide",
@@ -999,7 +1309,7 @@ const BAI2062 = {
    "g": "v",
    "t": "Sincerely",
    "vi": "trân trọng (cuối email)",
-   "line": 6,
+   "line": 10,
    "hl": "Sincerely",
    "b1": {
     "s": "[[Sincerely]], Linh Pham",
@@ -1053,7 +1363,7 @@ const BAI2062 = {
    "id": "g1",
    "g": "g",
    "t": "will + chủ ngữ + V (câu hỏi về tương lai)",
-   "line": 4,
+   "line": 6,
    "hl": "will the training include",
    "b1": {
     "s": "one question: [[will the training include]] a guide",
@@ -1117,7 +1427,7 @@ const BAI2062 = {
    "id": "g2",
    "g": "g",
    "t": "trạng từ tần suất đứng trước động từ thường",
-   "line": 3,
+   "line": 4,
    "hl": "often freezes",
    "b1": {
     "s": "and it [[often freezes]] when",
@@ -1185,7 +1495,7 @@ const BAI2062 = {
    "id": "g3",
    "g": "g",
    "t": "if + hiện tại (nếu)",
-   "line": 5,
+   "line": 9,
    "hl": "if you need anything",
    "b1": {
     "s": "Please let me know [[if you need anything]] else",
@@ -1252,7 +1562,7 @@ const BAI2062 = {
    "id": "g4",
    "g": "g",
    "t": "that: mệnh đề quan hệ chỉ vật",
-   "line": 4,
+   "line": 6,
    "hl": "a guide that we can keep",
    "b1": {
     "s": "a guide [[that we can keep]]",

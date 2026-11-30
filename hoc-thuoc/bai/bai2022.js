@@ -56,7 +56,7 @@ const BAI2022 = {
         "books"
        ]
       ],
-      "mau": "I visit the library about twice a month. I usually go on Saturday mornings because it is quiet, and I can borrow books for the week."
+      "mau": "I visit the library about twice a month. I usually go on Saturday mornings because it is quiet, and I can borrow books for the week. It is also a great place to take a short break."
      },
      {
       "q": "What kind of books do you enjoy reading?",
@@ -80,7 +80,7 @@ const BAI2022 = {
         "ending"
        ]
       ],
-      "mau": "I enjoy reading mystery novels. They are exciting, and I like trying to guess the ending before I finish the book. Sometimes I also read travel magazines."
+      "mau": "I enjoy reading mystery novels. They are exciting, and I like trying to guess the ending before I finish the book. Sometimes I also read travel magazines, especially before a vacation."
      },
      {
       "q": "Do you think libraries are still important today? Why or why not?",
@@ -108,7 +108,7 @@ const BAI2022 = {
         "neighbors"
        ]
       ],
-      "mau": "Yes, I think libraries are still very important. First, they give everyone free access to books and computers. Also, they are quiet places where students can study. Finally, many libraries hold events, such as reading clubs, so people can meet their neighbors. That is why I support them."
+      "mau": "Yes, I think libraries are still very important. First, they give everyone free access to books and computers. Also, they are quiet places where many students can study. For example, my neighbor's son does his homework at the library every afternoon. Finally, many libraries hold free events, such as reading clubs, so people can meet their neighbors. That is why I strongly support them."
      }
     ]
    }
@@ -190,6 +190,12 @@ const BAI2022 = {
    ""
   ],
   [
+   "B",
+   "I really enjoy this balance between the two.",
+   "Tôi rất thích sự cân bằng giữa hai việc này.",
+   ""
+  ],
+  [
    "A",
    "What is the biggest advantage of working from home?",
    "Lợi thế lớn nhất của việc làm việc ở nhà là gì?",
@@ -205,6 +211,12 @@ const BAI2022 = {
    "B",
    "I do not have to travel, so I can sleep a little longer and start work with more energy.",
    "Tôi không phải đi lại, nên tôi có thể ngủ thêm một chút và bắt đầu làm việc với nhiều năng lượng hơn.",
+   ""
+  ],
+  [
+   "B",
+   "Also, my home is quiet, so I can focus well.",
+   "Ngoài ra, nhà tôi yên tĩnh, nên tôi có thể tập trung tốt.",
    ""
   ],
   [
@@ -229,6 +241,12 @@ const BAI2022 = {
    "B",
    "Also, it is harder to share ideas quickly when everyone is at home.",
    "Ngoài ra, khó chia sẻ ý tưởng nhanh chóng hơn khi mọi người đều ở nhà.",
+   ""
+  ],
+  [
+   "B",
+   "For example, my friend works alone at home and often misses talking with her team.",
+   "Ví dụ, bạn tôi làm việc một mình ở nhà và thường nhớ việc trò chuyện với đồng đội.",
    ""
   ],
   [
@@ -288,6 +306,16 @@ const BAI2022 = {
    "tiːm"
   ],
   [
+   "aɪ",
+   "ˈrɪli",
+   "ɪnˈdʒɔɪ",
+   "ðɪs",
+   "ˈbæləns",
+   "bɪˈtwiːn",
+   "ðə",
+   "tuː"
+  ],
+  [
    "wʌt",
    "ɪz",
    "ðə",
@@ -326,6 +354,18 @@ const BAI2022 = {
    "wɪð",
    "mɔːr",
    "ˈenərdʒi"
+  ],
+  [
+   "ˈɔːlsoʊ",
+   "maɪ",
+   "hoʊm",
+   "ɪz",
+   "ˈkwaɪət",
+   "soʊ",
+   "aɪ",
+   "kæn",
+   "ˈfoʊkəs",
+   "wel"
   ],
   [
    "duː",
@@ -382,6 +422,23 @@ const BAI2022 = {
    "hoʊm"
   ],
   [
+   "fər",
+   "ɪɡˈzæmpəl",
+   "maɪ",
+   "frend",
+   "wɜːrks",
+   "əˈloʊn",
+   "æt",
+   "hoʊm",
+   "ənd",
+   "ˈɔːfən",
+   "ˈmɪsəz",
+   "ˈtɔːkɪŋ",
+   "wɪð",
+   "hər",
+   "tiːm"
+  ],
+  [
    "aɪ",
    "bɪˈliːv",
    "ðə",
@@ -435,6 +492,12 @@ const BAI2022 = {
    12
   ],
   [
+   1,
+   2,
+   4,
+   7
+  ],
+  [
    0,
    3,
    4,
@@ -458,6 +521,13 @@ const BAI2022 = {
    15,
    17,
    18
+  ],
+  [
+   0,
+   2,
+   4,
+   8,
+   9
   ],
   [
    2,
@@ -497,6 +567,16 @@ const BAI2022 = {
    1,
    3,
    4,
+   5,
+   7,
+   10,
+   11,
+   14
+  ],
+  [
+   1,
+   3,
+   4,
    7,
    9,
    10,
@@ -527,6 +607,7 @@ const BAI2022 = {
    ]
   ],
   [],
+  [],
   [
    [
     4,
@@ -548,6 +629,13 @@ const BAI2022 = {
     "sleep a: /p/ nối sang /ə/"
    ]
   ],
+  [
+   [
+    2,
+    "home‿is",
+    "home is: /m/ nối sang /ɪ/"
+   ]
+  ],
   [],
   [
    [
@@ -567,6 +655,18 @@ const BAI2022 = {
     10,
     "is‿at",
     "is at: /z/ nối sang /æ/"
+   ]
+  ],
+  [
+   [
+    4,
+    "works‿alone",
+    "works alone: /s/ nối sang /ə/"
+   ],
+   [
+    8,
+    "and‿often",
+    "and often: /d/ nối sang /ɔː/"
    ]
   ],
   [
@@ -618,6 +718,12 @@ const BAI2022 = {
   ],
   [
    [
+    7,
+    "↘"
+   ]
+  ],
+  [
+   [
     8,
     "↘"
    ]
@@ -635,6 +741,20 @@ const BAI2022 = {
    ],
    [
     18,
+    "↘"
+   ]
+  ],
+  [
+   [
+    0,
+    "↗"
+   ],
+   [
+    4,
+    "↗"
+   ],
+   [
+    9,
     "↘"
    ]
   ],
@@ -680,6 +800,16 @@ const BAI2022 = {
   ],
   [
    [
+    1,
+    "↗"
+   ],
+   [
+    14,
+    "↘"
+   ]
+  ],
+  [
+   [
     10,
     "↗"
    ],
@@ -709,9 +839,14 @@ const BAI2022 = {
   ],
   [],
   [],
+  [],
   [
    5,
    12
+  ],
+  [
+   0,
+   4
   ],
   [
    11
@@ -724,6 +859,9 @@ const BAI2022 = {
   ],
   [
    0
+  ],
+  [
+   1
   ],
   [
    4
@@ -744,6 +882,7 @@ const BAI2022 = {
   [],
   [],
   [],
+  [],
   [
    [
     13,
@@ -751,6 +890,8 @@ const BAI2022 = {
     "and start: /d/ gần như mất trước /s/"
    ]
   ],
+  [],
+  [],
   [],
   [],
   [],
@@ -782,6 +923,11 @@ const BAI2022 = {
    "để gặp nhóm của mình."
   ],
   [
+   "Tôi rất thích",
+   "sự cân bằng",
+   "giữa hai việc này."
+  ],
+  [
    "Lợi thế lớn nhất",
    "của việc làm việc ở nhà",
    "là gì?"
@@ -795,6 +941,12 @@ const BAI2022 = {
    "nên tôi có thể ngủ thêm một chút",
    "và bắt đầu làm việc",
    "với nhiều năng lượng hơn."
+  ],
+  [
+   "Ngoài ra,",
+   "nhà tôi yên tĩnh,",
+   "nên tôi có thể",
+   "tập trung tốt."
   ],
   [
    "Bạn có nghĩ",
@@ -819,6 +971,14 @@ const BAI2022 = {
    "khó chia sẻ ý tưởng",
    "nhanh chóng hơn",
    "khi mọi người đều ở nhà."
+  ],
+  [
+   "Ví dụ,",
+   "bạn tôi",
+   "làm việc một mình ở nhà",
+   "và thường nhớ",
+   "việc trò chuyện",
+   "với đồng đội."
   ],
   [
    "Tôi tin rằng",
@@ -883,6 +1043,19 @@ const BAI2022 = {
   ],
   [
    [
+    "rất thích",
+    "thích"
+   ],
+   [
+    "cân bằng"
+   ],
+   [
+    "giữa hai",
+    "hai việc"
+   ]
+  ],
+  [
+   [
     "lợi thế",
     "ưu điểm",
     "lợi ích"
@@ -923,6 +1096,23 @@ const BAI2022 = {
    ],
    [
     "năng lượng"
+   ]
+  ],
+  [
+   [
+    "ngoài ra",
+    "thêm nữa"
+   ],
+   [
+    "nhà tôi",
+    "ở nhà"
+   ],
+   [
+    "yên tĩnh",
+    "yên lặng"
+   ],
+   [
+    "tập trung"
    ]
   ],
   [
@@ -998,6 +1188,33 @@ const BAI2022 = {
    ],
    [
     "mọi người"
+   ]
+  ],
+  [
+   [
+    "ví dụ"
+   ],
+   [
+    "bạn tôi",
+    "một người bạn"
+   ],
+   [
+    "một mình"
+   ],
+   [
+    "ở nhà"
+   ],
+   [
+    "thường nhớ",
+    "nhớ"
+   ],
+   [
+    "trò chuyện",
+    "nói chuyện"
+   ],
+   [
+    "đồng đội",
+    "đồng nghiệp"
    ]
   ],
   [
@@ -1254,7 +1471,7 @@ const BAI2022 = {
    "g": "v",
    "t": "advantage",
    "vi": "ưu điểm, lợi thế",
-   "line": 3,
+   "line": 5,
    "hl": "advantage",
    "b1": {
     "s": "The biggest [[advantage]] is saving time",
@@ -1306,7 +1523,7 @@ const BAI2022 = {
    "g": "v",
    "t": "save time",
    "vi": "tiết kiệm thời gian",
-   "line": 4,
+   "line": 5,
    "hl": "saving time",
    "b1": {
     "s": "advantage is [[saving time]]",
@@ -1358,7 +1575,7 @@ const BAI2022 = {
    "g": "v",
    "t": "lonely",
    "vi": "cô đơn",
-   "line": 8,
+   "line": 10,
    "hl": "lonely",
    "b1": {
     "s": "people can feel [[lonely]] without",
@@ -1412,7 +1629,7 @@ const BAI2022 = {
    "g": "v",
    "t": "face-to-face contact",
    "vi": "tiếp xúc trực tiếp",
-   "line": 8,
+   "line": 10,
    "hl": "face-to-face contact",
    "b1": {
     "s": "without [[face-to-face contact]]",
@@ -1464,7 +1681,7 @@ const BAI2022 = {
    "g": "v",
    "t": "share ideas",
    "vi": "chia sẻ ý tưởng",
-   "line": 9,
+   "line": 11,
    "hl": "share ideas",
    "b1": {
     "s": "harder to [[share ideas]] quickly",
@@ -1516,7 +1733,7 @@ const BAI2022 = {
    "g": "v",
    "t": "benefits",
    "vi": "lợi ích, phúc lợi",
-   "line": 11,
+   "line": 14,
    "hl": "benefits",
    "b1": {
     "s": "everyone gets the [[benefits]] of both",
@@ -1629,7 +1846,7 @@ const BAI2022 = {
    "id": "g2",
    "g": "g",
    "t": "don't have to + V (không cần)",
-   "line": 5,
+   "line": 6,
    "hl": "do not have to travel",
    "b1": {
     "s": "I [[do not have to travel]], so",
@@ -1693,7 +1910,7 @@ const BAI2022 = {
    "id": "g3",
    "g": "g",
    "t": "can + V (khả năng, được phép)",
-   "line": 5,
+   "line": 6,
    "hl": "I can sleep",
    "b1": {
     "s": "so [[I can sleep]] a little longer",
@@ -1755,7 +1972,7 @@ const BAI2022 = {
    "id": "g4",
    "g": "g",
    "t": "So sánh hơn (harder)",
-   "line": 9,
+   "line": 11,
    "hl": "harder",
    "b1": {
     "s": "it is [[harder]] to share ideas",
@@ -1818,7 +2035,7 @@ const BAI2022 = {
    "id": "g5",
    "g": "g",
    "t": "let + người + V (cho phép)",
-   "line": 6,
+   "line": 8,
    "hl": "let everyone work",
    "b1": {
     "s": "should [[let everyone work]] from home",

@@ -119,7 +119,7 @@ const BAI2032 = {
         "six"
        ]
       ],
-      "mau": "The healthy salads class costs thirty dollars. The school is on the second floor of Riverside Mall."
+      "mau": "The healthy salads class costs thirty dollars, and it is on Thursday at six o'clock in the evening. The school is on the second floor of Riverside Mall."
      },
      {
       "q": "I would like to cook with my daughter, who is nine. What classes would you suggest?",
@@ -143,7 +143,7 @@ const BAI2032 = {
         "chef"
        ]
       ],
-      "mau": "I would suggest the Family Pizza Class, because it is for children aged eight and older. It is on Saturday at ten o'clock in the morning and costs twenty-five dollars. Chef Rossi teaches it."
+      "mau": "I would suggest the Family Pizza Class, because it is for children aged eight and older. It is on Saturday at ten o'clock in the morning and costs twenty-five dollars. Chef Rossi teaches it. If you want a different class, Healthy Salads is on Thursday at six p.m. and costs thirty dollars. Either way, all classes are on the second floor of Riverside Mall."
      }
     ]
    }
@@ -225,6 +225,12 @@ const BAI2032 = {
    ""
   ],
   [
+   "B",
+   "It costs eight dollars, and it is one of four tours on Saturday.",
+   "Giá tám đô la, và đây là một trong bốn tour vào thứ Bảy.",
+   ""
+  ],
+  [
    "A",
    "How much is the Behind the Scenes tour, and where does it begin?",
    "Tour Hậu trường giá bao nhiêu, và bắt đầu ở đâu?",
@@ -234,6 +240,12 @@ const BAI2032 = {
    "B",
    "The Behind the Scenes tour costs fifteen dollars, and all tours begin at the main entrance.",
    "Tour Hậu trường giá mười lăm đô la, và mọi tour đều bắt đầu ở lối vào chính.",
+   ""
+  ],
+  [
+   "B",
+   "It starts at two thirty in the afternoon, and Ms. Novak is the guide.",
+   "Tour bắt đầu lúc hai giờ ba mươi chiều, và bà Novak là hướng dẫn viên.",
    ""
   ],
   [
@@ -264,6 +276,12 @@ const BAI2032 = {
    "B",
    "If you want a different experience, the Behind the Scenes tour starts at two thirty, but it costs fifteen dollars.",
    "Nếu bạn muốn một trải nghiệm khác, Tour Hậu trường bắt đầu lúc hai giờ ba mươi, nhưng giá mười lăm đô la.",
+   ""
+  ],
+  [
+   "B",
+   "Whichever tour you choose, please remember that all tours begin at the main entrance.",
+   "Dù chọn tour nào, xin nhớ rằng mọi tour đều bắt đầu ở lối vào chính.",
    ""
   ]
  ],
@@ -307,6 +325,21 @@ const BAI2032 = {
    "ˈnoʊvɑːk"
   ],
   [
+   "ɪt",
+   "kɔːsts",
+   "eɪt",
+   "ˈdɑːlərz",
+   "ənd",
+   "ɪt",
+   "ɪz",
+   "wʌn",
+   "əv",
+   "fɔːr",
+   "tʊrz",
+   "ɑːn",
+   "ˈsætərdeɪ"
+  ],
+  [
    "haʊ",
    "mʌtʃ",
    "ɪz",
@@ -338,6 +371,22 @@ const BAI2032 = {
    "ðə",
    "meɪn",
    "ˈentrəns"
+  ],
+  [
+   "ɪt",
+   "stɑːrts",
+   "æt",
+   "tuː",
+   "ˈθɝːti",
+   "ɪn",
+   "ðə",
+   "ˌæftərˈnuːn",
+   "ənd",
+   "mɪz",
+   "ˈnoʊvæk",
+   "ɪz",
+   "ðə",
+   "ɡaɪd"
   ],
   [
    "aɪ",
@@ -412,6 +461,22 @@ const BAI2032 = {
    "kɑːsts",
    "fɪfˈtiːn",
    "ˈdɑːlərz"
+  ],
+  [
+   "wɪˈtʃevər",
+   "tʊr",
+   "juː",
+   "tʃuːz",
+   "pliːz",
+   "rɪˈmembər",
+   "ðæt",
+   "ɔːl",
+   "tʊrz",
+   "bɪˈɡɪn",
+   "æt",
+   "ðə",
+   "meɪn",
+   "ˈentrəns"
   ]
  ],
  "STR": [
@@ -441,6 +506,14 @@ const BAI2032 = {
   ],
   [
    1,
+   3,
+   7,
+   9,
+   10,
+   12
+  ],
+  [
+   1,
    4,
    6,
    7,
@@ -458,6 +531,15 @@ const BAI2032 = {
    11,
    14,
    15
+  ],
+  [
+   1,
+   3,
+   4,
+   7,
+   9,
+   10,
+   13
   ],
   [
    2,
@@ -504,6 +586,14 @@ const BAI2032 = {
    17,
    18,
    19
+  ],
+  [
+   0,
+   3,
+   5,
+   8,
+   9,
+   13
   ]
  ],
  "LK": [
@@ -523,6 +613,23 @@ const BAI2032 = {
   ],
   [
    [
+    5,
+    "it‿is",
+    "it is: /t/ nối sang /ɪ/"
+   ],
+   [
+    7,
+    "one‿of",
+    "one of: /n/ nối sang /ə/"
+   ],
+   [
+    10,
+    "tours‿on",
+    "tours on: /z/ nối sang /ɑː/"
+   ]
+  ],
+  [
+   [
     7,
     "tour‿and",
     "tour and: /r/ nối sang /ə/"
@@ -538,6 +645,13 @@ const BAI2032 = {
     11,
     "begin‿at",
     "begin at: /n/ nối sang /ə/"
+   ]
+  ],
+  [
+   [
+    10,
+    "Novak‿is",
+    "Novak is: /k/ nối sang /ɪ/"
    ]
   ],
   [
@@ -568,6 +682,13 @@ const BAI2032 = {
     "starts‿at",
     "starts at: /s/ nối sang /ə/"
    ]
+  ],
+  [
+   [
+    6,
+    "that‿all",
+    "that all: /t/ nối sang /ɔː/"
+   ]
   ]
  ],
  "INT": [
@@ -595,6 +716,16 @@ const BAI2032 = {
   ],
   [
    [
+    3,
+    "↗"
+   ],
+   [
+    12,
+    "↘"
+   ]
+  ],
+  [
+   [
     7,
     "↗"
    ],
@@ -610,6 +741,16 @@ const BAI2032 = {
    ],
    [
     15,
+    "↘"
+   ]
+  ],
+  [
+   [
+    7,
+    "↗"
+   ],
+   [
+    13,
     "↘"
    ]
   ],
@@ -662,11 +803,27 @@ const BAI2032 = {
     19,
     "↘"
    ]
+  ],
+  [
+   [
+    3,
+    "↗"
+   ],
+   [
+    13,
+    "↘"
+   ]
   ]
  ],
  "PAU": [
   [],
   [],
+  [
+   7
+  ],
+  [
+   3
+  ],
   [
    7
   ],
@@ -689,6 +846,9 @@ const BAI2032 = {
   [
    5,
    14
+  ],
+  [
+   3
   ]
  ],
  "EL": [
@@ -701,6 +861,7 @@ const BAI2032 = {
     "and the: /d/ gần như mất trước /ð/"
    ]
   ],
+  [],
   [
    [
     8,
@@ -708,6 +869,7 @@ const BAI2032 = {
     "and where: /d/ gần như mất trước /w/"
    ]
   ],
+  [],
   [],
   [
    [
@@ -725,6 +887,7 @@ const BAI2032 = {
     "and Mr.: /d/ gần như mất trước /m/"
    ]
   ],
+  [],
   []
  ],
  "VNK": [
@@ -745,6 +908,12 @@ const BAI2032 = {
    "là bà Novak."
   ],
   [
+   "Giá tám đô la,",
+   "và đây là một trong",
+   "bốn tour",
+   "vào thứ Bảy."
+  ],
+  [
    "Tour Hậu trường",
    "giá bao nhiêu,",
    "và bắt đầu ở đâu?"
@@ -755,6 +924,12 @@ const BAI2032 = {
    "và mọi tour",
    "đều bắt đầu",
    "ở lối vào chính."
+  ],
+  [
+   "Tour bắt đầu",
+   "lúc hai giờ ba mươi chiều,",
+   "và bà Novak",
+   "là hướng dẫn viên."
   ],
   [
    "Tôi đi cùng",
@@ -785,6 +960,12 @@ const BAI2032 = {
    "Tour Hậu trường",
    "bắt đầu lúc hai giờ ba mươi,",
    "nhưng giá mười lăm đô la."
+  ],
+  [
+   "Dù chọn tour nào,",
+   "xin nhớ rằng",
+   "mọi tour đều bắt đầu",
+   "ở lối vào chính."
   ]
  ],
  "VNY": [
@@ -835,6 +1016,22 @@ const BAI2032 = {
   ],
   [
    [
+    "tám đô",
+    "8 đô la"
+   ],
+   [
+    "một trong"
+   ],
+   [
+    "bốn tour",
+    "bốn"
+   ],
+   [
+    "thứ bảy"
+   ]
+  ],
+  [
+   [
     "hậu trường"
    ],
    [
@@ -861,6 +1058,22 @@ const BAI2032 = {
    [
     "lối vào chính",
     "cổng chính"
+   ]
+  ],
+  [
+   [
+    "bắt đầu"
+   ],
+   [
+    "hai giờ ba mươi",
+    "2:30",
+    "hai rưỡi"
+   ],
+   [
+    "Novak"
+   ],
+   [
+    "hướng dẫn viên"
    ]
   ],
   [
@@ -941,6 +1154,27 @@ const BAI2032 = {
    [
     "mười lăm đô la",
     "15 đô"
+   ]
+  ],
+  [
+   [
+    "dù chọn",
+    "tour nào"
+   ],
+   [
+    "xin nhớ",
+    "nhớ"
+   ],
+   [
+    "mọi tour",
+    "tất cả các tour"
+   ],
+   [
+    "bắt đầu"
+   ],
+   [
+    "lối vào chính",
+    "cổng chính"
    ]
   ]
  ],
@@ -1212,7 +1446,7 @@ const BAI2032 = {
    "g": "v",
    "t": "main entrance",
    "vi": "lối vào chính",
-   "line": 4,
+   "line": 5,
    "hl": "main entrance",
    "b1": {
     "s": "begin at the [[main entrance]]",
@@ -1264,7 +1498,7 @@ const BAI2032 = {
    "g": "v",
    "t": "cost",
    "vi": "có giá",
-   "line": 4,
+   "line": 5,
    "hl": "costs fifteen dollars",
    "b1": {
     "s": "tour [[costs fifteen dollars]]",
@@ -1316,7 +1550,7 @@ const BAI2032 = {
    "g": "v",
    "t": "recommend",
    "vi": "giới thiệu, khuyên dùng",
-   "line": 7,
+   "line": 9,
    "hl": "recommend",
    "b1": {
     "s": "I would [[recommend]] the Family Tour",
@@ -1369,7 +1603,7 @@ const BAI2032 = {
    "g": "v",
    "t": "aged",
    "vi": "ở độ tuổi",
-   "line": 5,
+   "line": 7,
    "hl": "aged eight and ten",
    "b1": {
     "s": "my two children, [[aged eight and ten]]",
@@ -1421,7 +1655,7 @@ const BAI2032 = {
    "g": "v",
    "t": "experience",
    "vi": "trải nghiệm",
-   "line": 9,
+   "line": 11,
    "hl": "experience",
    "b1": {
     "s": "want a different [[experience]], the",
@@ -1596,7 +1830,7 @@ const BAI2032 = {
    "id": "g3",
    "g": "g",
    "t": "How much (hỏi giá)",
-   "line": 3,
+   "line": 4,
    "hl": "How much is",
    "b1": {
     "s": "[[How much is]] the Behind the Scenes tour",
@@ -1658,7 +1892,7 @@ const BAI2032 = {
    "id": "g4",
    "g": "g",
    "t": "because + mệnh đề (lý do)",
-   "line": 7,
+   "line": 9,
    "hl": "because it is made",
    "b1": {
     "s": "at one o'clock, [[because it is made]] for children",
@@ -1722,7 +1956,7 @@ const BAI2032 = {
    "id": "g5",
    "g": "g",
    "t": "If + hiện tại (khả năng có thật)",
-   "line": 9,
+   "line": 11,
    "hl": "If you want a different experience",
    "b1": {
     "s": "[[If you want a different experience]], the Behind",
