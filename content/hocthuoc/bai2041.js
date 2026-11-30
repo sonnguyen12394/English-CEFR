@@ -52,7 +52,7 @@ const BAI2041 = {
         "because"
        ]
       ],
-      "mau": "In my opinion, students should learn a second language at school. There are two main reasons for this. First, a second language helps students find better jobs in the future. For example, my cousin speaks English and Japanese, and she works for an international company. Second, learning a language helps students understand other cultures, so they can make friends with people from different countries. Of course, some students find grammar difficult, but good teachers can make lessons fun. For these reasons, I strongly support language classes in every school."
+      "mau": "In my opinion, students should learn a second language at school. There are two main reasons for this. First, a second language helps students find better jobs in the future. For example, my cousin speaks English and Japanese, and she works for an international company. Second, learning a language helps students understand other cultures, so they can make friends with people from different countries. For instance, students who study Spanish can talk with visitors and travel more easily. Of course, some students find grammar difficult, but good teachers can make lessons fun. Learning early also gives them more time to practice, and that makes them confident speakers. For these reasons, I strongly support language classes in every school in my country."
      }
     ]
    }
@@ -93,6 +93,12 @@ const BAI2041 = {
    "N",
    "In a quiet room, nobody interrupts them with unplanned questions.",
    "Trong một căn phòng yên tĩnh, không ai ngắt lời họ bằng những câu hỏi ngoài kế hoạch.",
+   ""
+  ],
+  [
+   "N",
+   "For instance, last year my team finished a big project early because we worked from home.",
+   "Chẳng hạn, năm ngoái nhóm tôi hoàn thành sớm một dự án lớn vì chúng tôi làm việc ở nhà.",
    ""
   ],
   [
@@ -206,6 +212,24 @@ const BAI2041 = {
    "ˈkwestʃənz"
   ],
   [
+   "fər",
+   "ˈɪnstəns",
+   "læst",
+   "jɪr",
+   "maɪ",
+   "tiːm",
+   "ˈfɪnɪʃt",
+   "ə",
+   "bɪɡ",
+   "ˈprɑːdʒekt",
+   "ˈɝːli",
+   "bɪˈkɔːz",
+   "wi",
+   "wɜːrkt",
+   "frəm",
+   "hoʊm"
+  ],
+  [
    "əv",
    "kɔːrs",
    "ˈmiːtɪŋ",
@@ -309,6 +333,16 @@ const BAI2041 = {
   ],
   [
    1,
+   3,
+   5,
+   6,
+   8,
+   9,
+   13,
+   15
+  ],
+  [
+   1,
    2,
    4,
    6,
@@ -375,6 +409,7 @@ const BAI2041 = {
     "In a: /n/ nối sang /ə/"
    ]
   ],
+  [],
   [
    [
     5,
@@ -471,6 +506,20 @@ const BAI2041 = {
     "↗"
    ],
    [
+    10,
+    "↗"
+   ],
+   [
+    15,
+    "↘"
+   ]
+  ],
+  [
+   [
+    1,
+    "↗"
+   ],
+   [
     9,
     "↗"
    ],
@@ -518,6 +567,10 @@ const BAI2041 = {
   ],
   [
    1,
+   10
+  ],
+  [
+   1,
    9
   ],
   [],
@@ -550,6 +603,13 @@ const BAI2041 = {
    ]
   ],
   [],
+  [
+   [
+    2,
+    "læs(t)",
+    "last year: /t/ gần như mất trước /j/"
+   ]
+  ],
   [],
   [],
   []
@@ -587,6 +647,13 @@ const BAI2041 = {
    "Trong một căn phòng yên tĩnh,",
    "không ai ngắt lời họ",
    "bằng những câu hỏi ngoài kế hoạch."
+  ],
+  [
+   "Chẳng hạn,",
+   "năm ngoái nhóm tôi",
+   "hoàn thành sớm",
+   "một dự án lớn",
+   "vì chúng tôi làm việc ở nhà."
   ],
   [
    "Tất nhiên,",
@@ -701,6 +768,31 @@ const BAI2041 = {
    ],
    [
     "câu hỏi"
+   ]
+  ],
+  [
+   [
+    "chẳng hạn",
+    "ví dụ"
+   ],
+   [
+    "năm ngoái"
+   ],
+   [
+    "nhóm tôi",
+    "đội tôi"
+   ],
+   [
+    "hoàn thành sớm",
+    "xong sớm"
+   ],
+   [
+    "dự án lớn",
+    "dự án"
+   ],
+   [
+    "làm việc ở nhà",
+    "ở nhà"
    ]
   ],
   [
@@ -960,7 +1052,7 @@ const BAI2041 = {
    "g": "v",
    "t": "flexible work schedule",
    "vi": "lịch làm việc linh hoạt",
-   "line": 8,
+   "line": 9,
    "hl": "flexible work schedules",
    "b1": {
     "s": "I strongly support [[flexible work schedules]]",
@@ -1168,7 +1260,7 @@ const BAI2041 = {
    "g": "v",
    "t": "in person",
    "vi": "trực tiếp (gặp mặt)",
-   "line": 6,
+   "line": 7,
    "hl": "meeting in person",
    "b1": {
     "s": "[[meeting in person]] is important",
@@ -1220,7 +1312,7 @@ const BAI2041 = {
    "g": "v",
    "t": "teamwork",
    "vi": "làm việc nhóm",
-   "line": 6,
+   "line": 7,
    "hl": "teamwork",
    "b1": {
     "s": "in the office are enough for [[teamwork]]",
@@ -1524,7 +1616,7 @@ const BAI2041 = {
    "id": "g5",
    "g": "g",
    "t": "enough + for + danh từ",
-   "line": 6,
+   "line": 7,
    "hl": "are enough for teamwork",
    "b1": {
     "s": "a few days in the office [[are enough for teamwork]]",

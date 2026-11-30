@@ -3162,7 +3162,15 @@ R.push({ lv: 'cefr', id: 'C70', ok: !C70.bad.length, msg: C70.bad.length ? C70.b
       if (cs.join() !== ORD.join()) r.push(`Đề ${d.n}: thứ tự dạng lệch đề thật`);
       const noi = cs.slice(0, 7).reduce((a, c) => a + CNT[c], 0), viet = cs.slice(7).reduce((a, c) => a + CNT[c], 0); if (noi !== 11 || viet !== 8) r.push(`Đề ${d.n}: Nói ${noi} câu, Viết ${viet} câu`);
       d.b.forEach(n => { if (used.has(n)) r.push(`bài ${n} ở 2 đề`); used.add(n); }); } }
-  R.push({ lv: 'cefr', id: 'C106', ok: !r.length, msg: r.length ? r.slice(0, 8).join(' | ') : `Học thuộc Nói – Viết: ${nv.length} bài, 8 dạng giờ đúng đề thật, đề trọn 11 Nói + 8 Viết, ${old.length + 2} bài cũ giữ nguyên` }); }
+  // v228: bài mẫu đạt độ dài mức điểm tối đa (bảng ở tools/hocthuoc/LUAT-SOAN.md, ý kiến của Claude) + hướng dẫn mỗi nhóm câu như tờ đề
+  for (const k of ['NV_DIR', 'Respond to a written request', 'TOEIC Speaking Test', 'TOEIC Writing Test']) if (!h.includes(k)) r.push('trang con thiếu ' + k);
+  const WR = { 'nv-doc': [[55, 85]], 'nv-anh': [[55, 80]], 'nv-hoi': [[28, 42], [28, 42], [62, 82]], 'nv-tt': [[18, 36], [18, 36], [58, 78]], 'nv-yk': [[118, 142]], 'nv-cau': [[7, 16]], 'nv-mail': [[108, 142]], 'nv-luan': [[295, 340]] }, wc = t => (String(t).match(/[A-Za-z0-9'’]+/g) || []).length;
+  for (const x of nv) { const t = fs.readFileSync(H + `bai/bai${x.n}.js`, 'utf8'), cc = { WHO: {} }; vm.createContext(cc); vm.runInContext(t + `;this.B=BAI${x.n}`, cc); const L = cc.B.L, ch = x.chu;
+    let ws; if (ch === 'nv-hoi' || ch === 'nv-tt') { ws = []; let pa = ''; L.forEach(l => { if (l[0] === 'A') { if (pa !== 'A') ws.push(0); } else if (ws.length) ws[ws.length - 1] += wc(l[1]); pa = l[0]; }); }
+    else if (ch === 'nv-cau') ws = L.map(l => wc(l[1])); else ws = [L.reduce((a2, l) => a2 + wc(l[1]), 0)];
+    ws.forEach((w, i) => { const [lo, hi] = WR[ch][Math.min(i, WR[ch].length - 1)]; if (w < lo || w > hi) r.push(`bài ${x.n} câu ${i + 1}: bài mẫu ${w} từ (cần ${lo}–${hi})`); });
+    for (const m of cc.B.MU || []) { const t = String((m.b1 || {}).s || '').replace(/\[\[|\]\]/g, ''); if (t && !String((L[m.line] || [])[1] || '').includes(t)) r.push(`bài ${x.n} ${m.id}: câu luyện không nằm ở dòng ${m.line}`); } }
+  R.push({ lv: 'cefr', id: 'C106', ok: !r.length, msg: r.length ? r.slice(0, 8).join(' | ') : `Học thuộc Nói – Viết: ${nv.length} bài, 8 dạng giờ đúng đề thật, đề trọn 11 Nói + 8 Viết, bài mẫu đủ độ dài mức tối đa, ${old.length + 2} bài cũ giữ nguyên` }); }
 // v218 C105 📖 ⚡ Đua giờ theo cấp: bảng cấp từng từ (bai/capw.js) phủ ≥ 90% từ của bài, số 0–6, từ quen đúng cấp; trang có ô chọn cấp, từ vàng tự bỏ qua; app đưa cấp đang học
 { const r = [];
   const fs = await import('node:fs'), vm = await import('node:vm'), root = new URL('../../', import.meta.url).pathname, H = root + 'hoc-thuoc/', h = fs.readFileSync(H + 'index.html', 'utf8');

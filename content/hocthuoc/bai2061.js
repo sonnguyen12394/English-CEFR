@@ -68,7 +68,7 @@ const BAI2061 = {
         "should"
        ]
       ],
-      "mau": "Dear Daniel,\nThank you for organizing the company picnic. My department would enjoy a volleyball game and a picnic lunch with live music.\nI have one question: can we bring our family members to the park?\nBest regards,\nMinh Tran"
+      "mau": "Dear Daniel,\nThank you for organizing the company picnic. Here are my department's ideas.\nFirst, my department would enjoy a volleyball game, because many of us like sports and it is fun for everyone. We would also like a picnic lunch with live music, so that people can relax and talk together.\nI have one question: can we bring our family members to the park? Many of my colleagues have young children, and they would love to join us.\nI would be happy to help organize the games on the day. Please let me know if you need any more information from our department. Thank you for your time.\nBest regards,\nMinh Tran"
      }
     ]
    }
@@ -95,14 +95,38 @@ const BAI2061 = {
   ],
   [
    "W",
+   "Our printer has almost run out of ink, so we cannot print the daily invoices.",
+   "Máy in của chúng tôi gần hết mực, nên chúng tôi không thể in hoá đơn hằng ngày.",
+   ""
+  ],
+  [
+   "W",
    "We also need a box of large envelopes for the client reports.",
    "Chúng tôi cũng cần một hộp phong bì lớn cho các báo cáo gửi khách hàng.",
    ""
   ],
   [
    "W",
+   "We need the envelopes by the end of next week, because we mail the reports every month.",
+   "Chúng tôi cần phong bì chậm nhất là cuối tuần sau, vì chúng tôi gửi báo cáo mỗi tháng.",
+   ""
+  ],
+  [
+   "W",
    "To reduce paper use, I suggest that we share documents online instead of printing them.",
    "Để giảm dùng giấy, tôi đề nghị chúng ta chia sẻ tài liệu trên mạng thay vì in ra.",
+   ""
+  ],
+  [
+   "W",
+   "For example, we can send reports as PDF files, which also saves time and money.",
+   "Ví dụ, chúng ta có thể gửi báo cáo dưới dạng tệp PDF, việc này cũng tiết kiệm thời gian và tiền bạc.",
+   ""
+  ],
+  [
+   "W",
+   "In addition, I would be glad to explain this idea at our next meeting.",
+   "Ngoài ra, tôi sẵn lòng giải thích ý tưởng này trong buổi họp tới của chúng ta.",
    ""
   ],
   [
@@ -147,6 +171,23 @@ const BAI2061 = {
    "ˈfraɪdeɪ"
   ],
   [
+   "aʊər",
+   "ˈprɪntər",
+   "hæz",
+   "ˈɔːlmoʊst",
+   "rʌn",
+   "aʊt",
+   "əv",
+   "ɪŋk",
+   "soʊ",
+   "wiː",
+   "ˈkænɑːt",
+   "prɪnt",
+   "ðə",
+   "ˈdeɪli",
+   "ˈɪnvɔɪsɪz"
+  ],
+  [
    "wiː",
    "ˈɔːlsoʊ",
    "niːd",
@@ -159,6 +200,25 @@ const BAI2061 = {
    "ðə",
    "ˈklaɪənt",
    "rɪˈpɔːrts"
+  ],
+  [
+   "wiː",
+   "niːd",
+   "ði",
+   "ˈenvəloʊps",
+   "baɪ",
+   "ði",
+   "end",
+   "əv",
+   "nekst",
+   "wiːk",
+   "bɪˈkɔːz",
+   "wi",
+   "meɪl",
+   "ðə",
+   "rɪˈpɔːrts",
+   "ˈevri",
+   "mʌnθ"
   ],
   [
    "tə",
@@ -176,6 +236,39 @@ const BAI2061 = {
    "əv",
    "ˈprɪntɪŋ",
    "ðəm"
+  ],
+  [
+   "fər",
+   "ɪɡˈzæmpəl",
+   "wiː",
+   "kæn",
+   "send",
+   "rɪˈpɔːrts",
+   "æz",
+   "ˌpiːdiːˈef",
+   "faɪlz",
+   "wɪtʃ",
+   "ˈɔːlsoʊ",
+   "seɪvz",
+   "taɪm",
+   "ænd",
+   "ˈmʌni"
+  ],
+  [
+   "ɪn",
+   "əˈdɪʃən",
+   "aɪ",
+   "wʊd",
+   "biː",
+   "ɡlæd",
+   "tə",
+   "ɪkˈspleɪn",
+   "ðɪs",
+   "aɪˈdiːə",
+   "æt",
+   "aʊər",
+   "nekst",
+   "ˈmiːtɪŋ"
   ],
   [
    "pliːz",
@@ -219,12 +312,32 @@ const BAI2061 = {
   ],
   [
    1,
+   3,
+   4,
+   7,
+   10,
+   11,
+   13,
+   14
+  ],
+  [
+   1,
    2,
    4,
    6,
    7,
    10,
    11
+  ],
+  [
+   1,
+   3,
+   6,
+   8,
+   9,
+   12,
+   14,
+   16
   ],
   [
    1,
@@ -235,6 +348,24 @@ const BAI2061 = {
    9,
    10,
    11,
+   13
+  ],
+  [
+   1,
+   4,
+   5,
+   7,
+   8,
+   11,
+   12,
+   14
+  ],
+  [
+   1,
+   5,
+   7,
+   9,
+   12,
    13
   ],
   [
@@ -269,6 +400,23 @@ const BAI2061 = {
   [],
   [
    [
+    4,
+    "run‿out",
+    "run out: /n/ nối sang /aʊ/"
+   ],
+   [
+    5,
+    "out‿of",
+    "out of: /t/ nối sang /ə/"
+   ],
+   [
+    6,
+    "of‿ink",
+    "of ink: /v/ nối sang /ɪ/"
+   ]
+  ],
+  [
+   [
     2,
     "need‿a",
     "need a: /d/ nối sang /ə/"
@@ -281,9 +429,40 @@ const BAI2061 = {
   ],
   [
    [
+    6,
+    "end‿of",
+    "end of: /d/ nối sang /ə/"
+   ]
+  ],
+  [
+   [
     11,
     "instead‿of",
     "instead of: /d/ nối sang /ə/"
+   ]
+  ],
+  [
+   [
+    0,
+    "For‿example",
+    "For example: /r/ nối sang /ɪ/"
+   ],
+   [
+    12,
+    "time‿and",
+    "time and: /m/ nối sang /æ/"
+   ]
+  ],
+  [
+   [
+    0,
+    "In‿addition",
+    "In addition: /n/ nối sang /ə/"
+   ],
+   [
+    10,
+    "at‿our",
+    "at our: /t/ nối sang /aʊ/"
    ]
   ],
   [
@@ -320,7 +499,27 @@ const BAI2061 = {
   ],
   [
    [
+    7,
+    "↗"
+   ],
+   [
+    14,
+    "↘"
+   ]
+  ],
+  [
+   [
     11,
+    "↘"
+   ]
+  ],
+  [
+   [
+    9,
+    "↗"
+   ],
+   [
+    16,
     "↘"
    ]
   ],
@@ -331,6 +530,30 @@ const BAI2061 = {
    ],
    [
     14,
+    "↘"
+   ]
+  ],
+  [
+   [
+    1,
+    "↗"
+   ],
+   [
+    8,
+    "↗"
+   ],
+   [
+    14,
+    "↘"
+   ]
+  ],
+  [
+   [
+    1,
+    "↗"
+   ],
+   [
+    13,
     "↘"
    ]
   ],
@@ -357,7 +580,20 @@ const BAI2061 = {
    7
   ],
   [
+   7
+  ],
+  [
+   9
+  ],
+  [
    3
+  ],
+  [
+   1,
+   8
+  ],
+  [
+   1
   ],
   [
    3
@@ -376,12 +612,39 @@ const BAI2061 = {
     "next Friday: /t/ gần như mất trước /f/"
    ]
   ],
+  [
+   [
+    3,
+    "ˈɔːlmoʊs(t)",
+    "almost run: /t/ gần như mất trước /r/"
+   ]
+  ],
   [],
+  [
+   [
+    8,
+    "neks(t)",
+    "next week: /t/ gần như mất trước /w/"
+   ]
+  ],
   [
    [
     5,
     "səˈdʒes(t)",
     "suggest that: /t/ gần như mất trước /ð/"
+   ]
+  ],
+  [],
+  [
+   [
+    3,
+    "wʊ(d)",
+    "would be: /d/ gần như mất trước /b/"
+   ],
+   [
+    12,
+    "neks(t)",
+    "next meeting: /t/ gần như mất trước /m/"
    ]
   ],
   [
@@ -410,15 +673,39 @@ const BAI2061 = {
    "trước thứ Sáu tuần sau."
   ],
   [
+   "Máy in của chúng tôi",
+   "gần hết mực,",
+   "nên chúng tôi không thể in",
+   "hoá đơn hằng ngày."
+  ],
+  [
    "Chúng tôi cũng cần",
    "một hộp phong bì lớn",
    "cho các báo cáo gửi khách hàng."
+  ],
+  [
+   "Chúng tôi cần phong bì",
+   "chậm nhất là cuối tuần sau,",
+   "vì chúng tôi gửi báo cáo",
+   "mỗi tháng."
   ],
   [
    "Để giảm dùng giấy,",
    "tôi đề nghị",
    "chúng ta chia sẻ tài liệu trên mạng",
    "thay vì in ra."
+  ],
+  [
+   "Ví dụ,",
+   "chúng ta có thể gửi báo cáo",
+   "dưới dạng tệp PDF,",
+   "việc này cũng tiết kiệm",
+   "thời gian và tiền bạc."
+  ],
+  [
+   "Ngoài ra,",
+   "tôi sẵn lòng giải thích ý tưởng này",
+   "trong buổi họp tới của chúng ta."
   ],
   [
    "Nếu bà cần thêm thông tin,",
@@ -472,6 +759,22 @@ const BAI2061 = {
   ],
   [
    [
+    "máy in"
+   ],
+   [
+    "gần hết mực",
+    "hết mực"
+   ],
+   [
+    "không thể in"
+   ],
+   [
+    "hoá đơn hằng ngày",
+    "hoá đơn"
+   ]
+  ],
+  [
+   [
     "cũng cần"
    ],
    [
@@ -481,6 +784,23 @@ const BAI2061 = {
    [
     "báo cáo",
     "báo cáo khách hàng"
+   ]
+  ],
+  [
+   [
+    "cần phong bì",
+    "phong bì"
+   ],
+   [
+    "cuối tuần sau",
+    "chậm nhất"
+   ],
+   [
+    "gửi báo cáo",
+    "báo cáo"
+   ],
+   [
+    "mỗi tháng"
    ]
   ],
   [
@@ -499,6 +819,41 @@ const BAI2061 = {
    [
     "thay vì in",
     "không in"
+   ]
+  ],
+  [
+   [
+    "ví dụ"
+   ],
+   [
+    "gửi báo cáo",
+    "báo cáo"
+   ],
+   [
+    "tệp PDF",
+    "PDF"
+   ],
+   [
+    "tiết kiệm"
+   ],
+   [
+    "thời gian và tiền bạc",
+    "thời gian",
+    "tiền"
+   ]
+  ],
+  [
+   [
+    "ngoài ra",
+    "thêm vào đó"
+   ],
+   [
+    "sẵn lòng",
+    "giải thích"
+   ],
+   [
+    "buổi họp tới",
+    "buổi họp"
    ]
   ],
   [
@@ -861,7 +1216,7 @@ const BAI2061 = {
    "g": "v",
    "t": "a box of envelopes",
    "vi": "một hộp phong bì",
-   "line": 3,
+   "line": 4,
    "hl": "a box of large envelopes",
    "b1": {
     "s": "We also need [[a box of large envelopes]]",
@@ -913,7 +1268,7 @@ const BAI2061 = {
    "g": "v",
    "t": "share documents online",
    "vi": "chia sẻ tài liệu trên mạng",
-   "line": 4,
+   "line": 6,
    "hl": "share documents online",
    "b1": {
     "s": "we [[share documents online]] instead of printing",
@@ -965,7 +1320,7 @@ const BAI2061 = {
    "g": "v",
    "t": "instead of",
    "vi": "thay vì",
-   "line": 4,
+   "line": 6,
    "hl": "instead of printing them",
    "b1": {
     "s": "online [[instead of printing them]]",
@@ -1017,7 +1372,7 @@ const BAI2061 = {
    "g": "v",
    "t": "Best regards",
    "vi": "trân trọng (cuối email)",
-   "line": 6,
+   "line": 10,
    "hl": "Best regards",
    "b1": {
     "s": "[[Best regards]], Minh Tran",
@@ -1068,7 +1423,7 @@ const BAI2061 = {
    "id": "g1",
    "g": "g",
    "t": "suggest that + S + V nguyên mẫu",
-   "line": 4,
+   "line": 6,
    "hl": "I suggest that we share",
    "b1": {
     "s": "[[I suggest that we share]] documents",
@@ -1258,7 +1613,7 @@ const BAI2061 = {
    "id": "g4",
    "g": "g",
    "t": "Please let me know (yêu cầu lịch sự)",
-   "line": 5,
+   "line": 9,
    "hl": "Please let me know",
    "b1": {
     "s": "[[Please let me know]] if you need",
@@ -1320,7 +1675,7 @@ const BAI2061 = {
    "id": "g5",
    "g": "g",
    "t": "if + hiện tại (trường hợp có thể)",
-   "line": 5,
+   "line": 9,
    "hl": "if you need any more information",
    "b1": {
     "s": "let me know [[if you need any more information]]",

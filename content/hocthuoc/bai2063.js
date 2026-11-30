@@ -71,7 +71,7 @@ const BAI2063 = {
         "question"
        ]
       ],
-      "mau": "Dear Mr. Brooks,\nThank you for informing us about the repairs. The repair my apartment needs most is the kitchen sink, which leaks every day. I would prefer Wednesday morning, because I work from home.\nI have one question: how long will the work take?\nSincerely,\nAn Nguyen"
+      "mau": "Dear Mr. Brooks,\nThank you for informing us about the repairs. I am glad that the building will be improved.\nThe repair my apartment needs most is the kitchen sink, which leaks every day. The water damages the cabinet below it, so I would like it fixed as soon as possible.\nI would prefer Wednesday morning, because I work from home and can let the team in. I will be at home the whole morning. The afternoon is not good for me because I have a meeting.\nI have one question: how long will the work take? I want to plan my day carefully. Thank you very much for your help.\nSincerely,\nAn Nguyen"
      }
     ]
    }
@@ -98,14 +98,32 @@ const BAI2063 = {
   ],
   [
    "W",
+   "For example, the chef made fresh fruit and eggs for me each morning.",
+   "Ví dụ, đầu bếp làm trái cây tươi và trứng cho tôi mỗi sáng.",
+   ""
+  ],
+  [
+   "W",
    "One thing you could improve is the Wi-Fi, which was very slow in my room in the evening.",
    "Một điều bà có thể cải thiện là Wi-Fi, rất chậm trong phòng tôi vào buổi tối.",
    ""
   ],
   [
    "W",
+   "I often work in the evening, so a faster connection would be very helpful.",
+   "Tôi thường làm việc vào buổi tối, nên kết nối nhanh hơn sẽ rất hữu ích.",
+   ""
+  ],
+  [
+   "W",
    "I also have one question: does the loyalty program give free nights after ten stays?",
    "Tôi cũng có một câu hỏi: chương trình khách hàng thân thiết có tặng đêm miễn phí sau mười lần lưu trú không?",
+   ""
+  ],
+  [
+   "W",
+   "In addition, I travel for work every month, so I would like to join the program.",
+   "Ngoài ra, tôi đi công tác mỗi tháng, nên tôi muốn tham gia chương trình này.",
    ""
   ],
   [
@@ -169,6 +187,21 @@ const BAI2063 = {
    "ˈfrendli"
   ],
   [
+   "fər",
+   "ɪɡˈzæmpəl",
+   "ðə",
+   "ʃef",
+   "meɪd",
+   "freʃ",
+   "fruːt",
+   "ænd",
+   "eɡz",
+   "fər",
+   "miː",
+   "iːtʃ",
+   "ˈmɔːrnɪŋ"
+  ],
+  [
    "wʌn",
    "θɪŋ",
    "juː",
@@ -190,6 +223,22 @@ const BAI2063 = {
   ],
   [
    "aɪ",
+   "ˈɔːfən",
+   "wɝːk",
+   "ɪn",
+   "ði",
+   "ˈiːvnɪŋ",
+   "soʊ",
+   "ə",
+   "ˈfæstər",
+   "kəˈnekʃən",
+   "wʊd",
+   "biː",
+   "ˈveri",
+   "ˈhelpfəl"
+  ],
+  [
+   "aɪ",
    "ˈɔːlsoʊ",
    "hæv",
    "wʌn",
@@ -204,6 +253,24 @@ const BAI2063 = {
    "ˈæftər",
    "ten",
    "steɪz"
+  ],
+  [
+   "ɪn",
+   "əˈdɪʃən",
+   "aɪ",
+   "ˈtrævəl",
+   "fər",
+   "wɝːk",
+   "ˈevri",
+   "mʌnθ",
+   "soʊ",
+   "aɪ",
+   "wʊd",
+   "laɪk",
+   "tə",
+   "dʒɔɪn",
+   "ðə",
+   "ˈproʊɡræm"
   ],
   [
    "θæŋk",
@@ -261,12 +328,31 @@ const BAI2063 = {
   ],
   [
    1,
+   3,
+   4,
+   5,
+   6,
+   8,
+   11,
+   12
+  ],
+  [
+   1,
    4,
    7,
    10,
    11,
    14,
    17
+  ],
+  [
+   1,
+   2,
+   5,
+   8,
+   9,
+   12,
+   13
   ],
   [
    1,
@@ -278,6 +364,15 @@ const BAI2063 = {
    11,
    13,
    14
+  ],
+  [
+   1,
+   3,
+   5,
+   7,
+   11,
+   13,
+   15
   ],
   [
    0,
@@ -316,12 +411,43 @@ const BAI2063 = {
   ],
   [
    [
+    0,
+    "For‿example",
+    "For example: /r/ nối sang /ɪ/"
+   ],
+   [
+    6,
+    "fruit‿and",
+    "fruit and: /t/ nối sang /æ/"
+   ],
+   [
+    7,
+    "and‿eggs",
+    "and eggs: /d/ nối sang /e/"
+   ]
+  ],
+  [
+   [
     4,
     "improve‿is",
     "improve is: /v/ nối sang /ɪ/"
    ]
   ],
+  [
+   [
+    2,
+    "work‿in",
+    "work in: /k/ nối sang /ɪ/"
+   ]
+  ],
   [],
+  [
+   [
+    0,
+    "In‿addition",
+    "In addition: /n/ nối sang /ə/"
+   ]
+  ],
   [
    [
     0,
@@ -363,6 +489,16 @@ const BAI2063 = {
   ],
   [
    [
+    1,
+    "↗"
+   ],
+   [
+    12,
+    "↘"
+   ]
+  ],
+  [
+   [
     7,
     "↗"
    ],
@@ -373,8 +509,32 @@ const BAI2063 = {
   ],
   [
    [
+    5,
+    "↗"
+   ],
+   [
+    13,
+    "↘"
+   ]
+  ],
+  [
+   [
     14,
     "↗"
+   ]
+  ],
+  [
+   [
+    1,
+    "↗"
+   ],
+   [
+    7,
+    "↗"
+   ],
+   [
+    15,
+    "↘"
    ]
   ],
   [
@@ -403,10 +563,20 @@ const BAI2063 = {
    7
   ],
   [
+   1
+  ],
+  [
    7
   ],
   [
+   5
+  ],
+  [
    4
+  ],
+  [
+   1,
+   7
   ],
   [],
   [],
@@ -426,6 +596,21 @@ const BAI2063 = {
   ],
   [],
   [],
+  [
+   [
+    10,
+    "wʊ(d)",
+    "would be: /d/ gần như mất trước /b/"
+   ]
+  ],
+  [],
+  [
+   [
+    10,
+    "wʊ(d)",
+    "would like: /d/ gần như mất trước /l/"
+   ]
+  ],
   [],
   [
    [
@@ -453,16 +638,33 @@ const BAI2063 = {
    "và nhân viên thân thiện."
   ],
   [
+   "Ví dụ,",
+   "đầu bếp làm trái cây tươi và trứng",
+   "cho tôi",
+   "mỗi sáng."
+  ],
+  [
    "Một điều bà có thể cải thiện",
    "là Wi-Fi,",
    "rất chậm trong phòng tôi",
    "vào buổi tối."
   ],
   [
+   "Tôi thường làm việc vào buổi tối,",
+   "nên kết nối nhanh hơn",
+   "sẽ rất hữu ích."
+  ],
+  [
    "Tôi cũng có một câu hỏi:",
    "chương trình khách hàng thân thiết",
    "có tặng đêm miễn phí",
    "sau mười lần lưu trú không?"
+  ],
+  [
+   "Ngoài ra,",
+   "tôi đi công tác mỗi tháng,",
+   "nên tôi muốn tham gia",
+   "chương trình này."
   ],
   [
    "Một lần nữa, cảm ơn bà",
@@ -527,6 +729,20 @@ const BAI2063 = {
   ],
   [
    [
+    "ví dụ"
+   ],
+   [
+    "đầu bếp"
+   ],
+   [
+    "cho tôi"
+   ],
+   [
+    "mỗi sáng"
+   ]
+  ],
+  [
+   [
     "cải thiện"
    ],
    [
@@ -544,6 +760,20 @@ const BAI2063 = {
   ],
   [
    [
+    "làm việc",
+    "buổi tối"
+   ],
+   [
+    "kết nối nhanh hơn",
+    "kết nối"
+   ],
+   [
+    "rất hữu ích",
+    "hữu ích"
+   ]
+  ],
+  [
+   [
     "câu hỏi"
    ],
    [
@@ -557,6 +787,21 @@ const BAI2063 = {
    [
     "mười lần",
     "10 lần"
+   ]
+  ],
+  [
+   [
+    "ngoài ra"
+   ],
+   [
+    "đi công tác",
+    "mỗi tháng"
+   ],
+   [
+    "tham gia"
+   ],
+   [
+    "chương trình"
    ]
   ],
   [
@@ -987,7 +1232,7 @@ const BAI2063 = {
    "g": "v",
    "t": "improve",
    "vi": "cải thiện",
-   "line": 3,
+   "line": 4,
    "hl": "could improve",
    "b1": {
     "s": "One thing you [[could improve]] is",
@@ -1041,7 +1286,7 @@ const BAI2063 = {
    "g": "v",
    "t": "slow",
    "vi": "chậm",
-   "line": 3,
+   "line": 4,
    "hl": "very slow",
    "b1": {
     "s": "which was [[very slow]] in my room",
@@ -1093,7 +1338,7 @@ const BAI2063 = {
    "g": "v",
    "t": "loyalty program",
    "vi": "chương trình khách hàng thân thiết",
-   "line": 4,
+   "line": 6,
    "hl": "loyalty program",
    "b1": {
     "s": "does the [[loyalty program]] give",
@@ -1268,7 +1513,7 @@ const BAI2063 = {
    "id": "g3",
    "g": "g",
    "t": "does + chủ ngữ + V (câu hỏi)",
-   "line": 4,
+   "line": 6,
    "hl": "does the loyalty program give",
    "b1": {
     "s": "one question: [[does the loyalty program give]] free",
@@ -1330,7 +1575,7 @@ const BAI2063 = {
    "id": "g4",
    "g": "g",
    "t": "which (bổ sung thông tin)",
-   "line": 3,
+   "line": 4,
    "hl": "which was very slow",
    "b1": {
     "s": "the Wi-Fi, [[which was very slow]] in my room",
@@ -1392,7 +1637,7 @@ const BAI2063 = {
    "id": "g5",
    "g": "g",
    "t": "my + danh từ (tính từ sở hữu)",
-   "line": 5,
+   "line": 8,
    "hl": "my comments",
    "b1": {
     "s": "attention to [[my comments]]",

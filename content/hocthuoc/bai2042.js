@@ -52,7 +52,7 @@ const BAI2042 = {
         "for instance"
        ]
       ],
-      "mau": "I agree that people should read the news online. I have two reasons to support this view. To begin with, online news is much faster. For instance, when a storm hit my city last month, I saw the latest updates on my phone within minutes. In addition, most websites are free, so readers save money every month. Some people say that printed newspapers are easier to read. That is true, but a phone can make the letters bigger. For these reasons, I think online news is the better choice."
+      "mau": "I agree that people should read the news online. I have two reasons to support this view. To begin with, online news is much faster. For instance, when a storm hit my city last month, I saw the latest updates on my phone within minutes. In addition, most websites are free, so readers save money every month. For example, my father used to spend twenty dollars a month on newspapers, but now he reads the same stories at no cost. Some people say that printed newspapers are easier to read. That is true, but you can make the text bigger on a phone. Also, I can read news from many countries in one place, which helps me understand the world. For these reasons, I think online news is the better choice."
      }
     ]
    }
@@ -93,6 +93,12 @@ const BAI2042 = {
    "N",
    "In addition, employees who study feel more confident, so they are happier at work.",
    "Ngoài ra, những nhân viên chịu học cảm thấy tự tin hơn, nên họ vui hơn khi làm việc.",
+   ""
+  ],
+  [
+   "N",
+   "For example, my cousin joined a class last year, and now she speaks up in every meeting.",
+   "Ví dụ, em họ tôi tham gia một lớp học năm ngoái, và bây giờ cô ấy phát biểu trong mọi cuộc họp.",
    ""
   ],
   [
@@ -209,6 +215,25 @@ const BAI2042 = {
    "wɝːk"
   ],
   [
+   "fər",
+   "ɪɡˈzæmpəl",
+   "maɪ",
+   "ˈkʌzən",
+   "dʒɔɪnd",
+   "ə",
+   "klæs",
+   "læst",
+   "jɪr",
+   "ænd",
+   "naʊ",
+   "ʃi",
+   "spiːks",
+   "ʌp",
+   "ɪn",
+   "ˈevri",
+   "ˈmiːtɪŋ"
+  ],
+  [
    "sʌm",
    "ˈpiːpəl",
    "seɪ",
@@ -313,6 +338,15 @@ const BAI2042 = {
   ],
   [
    1,
+   3,
+   4,
+   6,
+   8,
+   12,
+   16
+  ],
+  [
+   1,
    2,
    4,
    6
@@ -383,6 +417,28 @@ const BAI2042 = {
     0,
     "In‿addition",
     "In addition: /n/ nối sang /ə/"
+   ]
+  ],
+  [
+   [
+    0,
+    "For‿example",
+    "For example: /r/ nối sang /ɪ/"
+   ],
+   [
+    4,
+    "joined‿a",
+    "joined a: /d/ nối sang /ə/"
+   ],
+   [
+    12,
+    "speaks‿up",
+    "speaks up: /s/ nối sang /ʌ/"
+   ],
+   [
+    13,
+    "up‿in",
+    "up in: /p/ nối sang /ɪ/"
    ]
   ],
   [
@@ -477,6 +533,20 @@ const BAI2042 = {
   ],
   [
    [
+    1,
+    "↗"
+   ],
+   [
+    8,
+    "↗"
+   ],
+   [
+    16,
+    "↘"
+   ]
+  ],
+  [
+   [
     6,
     "↘"
    ]
@@ -525,6 +595,10 @@ const BAI2042 = {
    1,
    7
   ],
+  [
+   1,
+   8
+  ],
   [],
   [
    2
@@ -547,6 +621,13 @@ const BAI2042 = {
   [],
   [],
   [],
+  [
+   [
+    7,
+    "læs(t)",
+    "last year: /t/ gần như mất trước /j/"
+   ]
+  ],
   [],
   [],
   [],
@@ -584,6 +665,12 @@ const BAI2042 = {
    "những nhân viên chịu học",
    "cảm thấy tự tin hơn,",
    "nên họ vui hơn khi làm việc."
+  ],
+  [
+   "Ví dụ,",
+   "em họ tôi tham gia một lớp học năm ngoái,",
+   "và bây giờ cô ấy",
+   "phát biểu trong mọi cuộc họp."
   ],
   [
    "Một số người nói",
@@ -700,6 +787,22 @@ const BAI2042 = {
    [
     "vui hơn",
     "hạnh phúc hơn"
+   ]
+  ],
+  [
+   [
+    "ví dụ"
+   ],
+   [
+    "em họ",
+    "lớp học"
+   ],
+   [
+    "bây giờ"
+   ],
+   [
+    "phát biểu",
+    "cuộc họp"
    ]
   ],
   [
@@ -1124,7 +1227,7 @@ const BAI2042 = {
    "g": "v",
    "t": "skilled workers",
    "vi": "công nhân lành nghề",
-   "line": 7,
+   "line": 8,
    "hl": "skilled workers",
    "b1": {
     "s": "gains [[skilled workers]] who stay longer",
@@ -1178,7 +1281,7 @@ const BAI2042 = {
    "g": "v",
    "t": "higher profits",
    "vi": "lợi nhuận cao hơn",
-   "line": 8,
+   "line": 9,
    "hl": "higher profits",
    "b1": {
     "s": "more business and [[higher profits]]",
@@ -1231,7 +1334,7 @@ const BAI2042 = {
    "g": "v",
    "t": "worth it",
    "vi": "đáng giá",
-   "line": 9,
+   "line": 10,
    "hl": "worth it",
    "b1": {
     "s": "the investment is [[worth it]]",
@@ -1282,7 +1385,7 @@ const BAI2042 = {
    "id": "g1",
    "g": "g",
    "t": "but: nối hai ý đối lập",
-   "line": 7,
+   "line": 8,
    "hl": "That is true, but the company gains",
    "b1": {
     "s": "[[That is true, but]] the company gains",
@@ -1407,7 +1510,7 @@ const BAI2042 = {
    "id": "g3",
    "g": "g",
    "t": "who + động từ (mệnh đề quan hệ chỉ người)",
-   "line": 7,
+   "line": 8,
    "hl": "workers who stay longer",
    "b1": {
     "s": "skilled [[workers who stay longer]]",

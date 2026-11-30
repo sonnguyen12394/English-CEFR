@@ -72,7 +72,7 @@ const BAI2064 = {
         "question"
        ]
       ],
-      "mau": "Dear Ms. Kim,\nThank you for inviting me to volunteer at the Spring Fair. I would prefer to work at the registration table.\nI am available on the morning of April 20, from nine to noon.\nI have one question: will volunteers receive a free lunch?\nSincerely,\nTom Reyes"
+      "mau": "Dear Ms. Kim,\nThank you for inviting me to volunteer at the Spring Fair. I enjoy helping my community, so I am glad to take part.\nI would prefer to work at the registration table, because I am good at talking with people and I can use the computer quickly. If there is no space there, I am also happy to help with the games.\nI am available on the morning of April 20, from nine to noon. I can arrive early to help set up. I have experience working at public events, so I can help visitors in a friendly way.\nI have one question: will volunteers receive a free lunch?\nSincerely,\nTom Reyes"
      }
     ]
    }
@@ -105,6 +105,12 @@ const BAI2064 = {
   ],
   [
    "W",
+   "That way, we can keep our schedule without waiting for the full order.",
+   "Như vậy, chúng tôi vẫn giữ được lịch trình mà không phải chờ đủ cả đơn hàng.",
+   ""
+  ],
+  [
+   "W",
    "We need the twenty chairs by next Tuesday, because we are holding a training session that day.",
    "Chúng tôi cần hai mươi cái ghế trước thứ Ba tuần sau, vì chúng tôi tổ chức một buổi tập huấn vào ngày đó.",
    ""
@@ -117,8 +123,20 @@ const BAI2064 = {
   ],
   [
    "W",
+   "However, we do not need the tables urgently, so waiting for them is not a problem.",
+   "Tuy nhiên, chúng tôi không cần bàn khẩn cấp, nên việc chờ chúng không phải vấn đề.",
+   ""
+  ],
+  [
+   "W",
    "I also have one question: will the delivery fee be reduced because of the delay?",
    "Tôi cũng có một câu hỏi: phí giao hàng có được giảm vì sự chậm trễ không?",
+   ""
+  ],
+  [
+   "W",
+   "Our company often orders from you, so I hope you can offer a small discount.",
+   "Công ty chúng tôi thường đặt hàng bên ông, nên tôi hy vọng ông có thể giảm giá một chút.",
    ""
   ],
   [
@@ -177,6 +195,21 @@ const BAI2064 = {
    "naʊ"
   ],
   [
+   "ðæt",
+   "weɪ",
+   "wiː",
+   "kæn",
+   "kiːp",
+   "aʊər",
+   "ˈskedʒuːl",
+   "wɪˈðaʊt",
+   "ˈweɪtɪŋ",
+   "fər",
+   "ðə",
+   "fʊl",
+   "ˈɔːrdər"
+  ],
+  [
    "wiː",
    "niːd",
    "ðə",
@@ -205,6 +238,24 @@ const BAI2064 = {
    "mʌnθ"
   ],
   [
+   "haʊˈevər",
+   "wiː",
+   "duː",
+   "nɑːt",
+   "niːd",
+   "ðə",
+   "ˈteɪbəlz",
+   "ˈɝːdʒəntli",
+   "soʊ",
+   "ˈweɪtɪŋ",
+   "fər",
+   "ðem",
+   "ɪz",
+   "nɑːt",
+   "ə",
+   "ˈprɑːbləm"
+  ],
+  [
    "aɪ",
    "ˈɔːlsoʊ",
    "hæv",
@@ -220,6 +271,23 @@ const BAI2064 = {
    "əv",
    "ðə",
    "dɪˈleɪ"
+  ],
+  [
+   "aʊər",
+   "ˈkʌmpəni",
+   "ˈɔːfən",
+   "ˈɔːrdərz",
+   "frʌm",
+   "juː",
+   "soʊ",
+   "aɪ",
+   "hoʊp",
+   "juː",
+   "kæn",
+   "ˈɔːfər",
+   "ə",
+   "smɔːl",
+   "ˈdɪskaʊnt"
   ],
   [
    "pliːz",
@@ -267,6 +335,14 @@ const BAI2064 = {
   ],
   [
    1,
+   4,
+   6,
+   8,
+   11,
+   12
+  ],
+  [
+   1,
    3,
    4,
    7,
@@ -282,12 +358,29 @@ const BAI2064 = {
    6
   ],
   [
+   0,
+   4,
+   6,
+   7,
+   9,
+   15
+  ],
+  [
    1,
    3,
    4,
    7,
    8,
    10,
+   14
+  ],
+  [
+   1,
+   2,
+   3,
+   8,
+   11,
+   13,
    14
   ],
   [
@@ -321,13 +414,34 @@ const BAI2064 = {
     "part of: /t/ nối sang /ə/"
    ]
   ],
+  [
+   [
+    4,
+    "keep‿our",
+    "keep our: /p/ nối sang /aʊ/"
+   ]
+  ],
   [],
   [],
+  [
+   [
+    13,
+    "not‿a",
+    "not a: /t/ nối sang /ə/"
+   ]
+  ],
   [
    [
     11,
     "because‿of",
     "because of: /z/ nối sang /ə/"
+   ]
+  ],
+  [
+   [
+    11,
+    "offer‿a",
+    "offer a: /r/ nối sang /ə/"
    ]
   ],
   [],
@@ -360,6 +474,16 @@ const BAI2064 = {
   ],
   [
    [
+    1,
+    "↗"
+   ],
+   [
+    12,
+    "↘"
+   ]
+  ],
+  [
+   [
     7,
     "↗"
    ],
@@ -376,12 +500,36 @@ const BAI2064 = {
   ],
   [
    [
+    0,
+    "↗"
+   ],
+   [
+    7,
+    "↗"
+   ],
+   [
+    15,
+    "↘"
+   ]
+  ],
+  [
+   [
     4,
     "↘"
    ],
    [
     14,
     "↗"
+   ]
+  ],
+  [
+   [
+    5,
+    "↗"
+   ],
+   [
+    14,
+    "↘"
    ]
   ],
   [
@@ -407,11 +555,21 @@ const BAI2064 = {
   [],
   [],
   [
+   1
+  ],
+  [
    7
   ],
   [],
   [
+   0,
+   7
+  ],
+  [
    4
+  ],
+  [
+   5
   ],
   [],
   [
@@ -429,11 +587,20 @@ const BAI2064 = {
     "would like: /d/ gần như mất trước /l/"
    ]
   ],
+  [],
   [
    [
     6,
     "neks(t)",
     "next Tuesday: /t/ gần như mất trước /t/"
+   ]
+  ],
+  [],
+  [
+   [
+    3,
+    "nɑː(t)",
+    "not need: /t/ gần như mất trước /n/"
    ]
   ],
   [],
@@ -461,6 +628,12 @@ const BAI2064 = {
    "ngay bây giờ."
   ],
   [
+   "Như vậy,",
+   "chúng tôi vẫn giữ được lịch trình",
+   "mà không phải chờ",
+   "đủ cả đơn hàng."
+  ],
+  [
    "Chúng tôi cần hai mươi cái ghế",
    "trước thứ Ba tuần sau,",
    "vì chúng tôi tổ chức",
@@ -471,9 +644,20 @@ const BAI2064 = {
    "muộn hơn trong tháng này."
   ],
   [
+   "Tuy nhiên,",
+   "chúng tôi không cần bàn khẩn cấp,",
+   "nên việc chờ chúng",
+   "không phải vấn đề."
+  ],
+  [
    "Tôi cũng có một câu hỏi:",
    "phí giao hàng có được giảm",
    "vì sự chậm trễ không?"
+  ],
+  [
+   "Công ty chúng tôi thường đặt hàng bên ông,",
+   "nên tôi hy vọng ông có thể",
+   "giảm giá một chút."
   ],
   [
    "Xin ông xác nhận",
@@ -538,6 +722,24 @@ const BAI2064 = {
   ],
   [
    [
+    "như vậy",
+    "nhờ vậy"
+   ],
+   [
+    "lịch trình",
+    "giữ được"
+   ],
+   [
+    "không phải chờ",
+    "chờ"
+   ],
+   [
+    "đủ cả đơn hàng",
+    "cả đơn hàng"
+   ]
+  ],
+  [
+   [
     "hai mươi cái ghế",
     "hai mươi ghế",
     "ghế"
@@ -571,6 +773,23 @@ const BAI2064 = {
   ],
   [
    [
+    "tuy nhiên"
+   ],
+   [
+    "không cần bàn",
+    "khẩn cấp"
+   ],
+   [
+    "việc chờ",
+    "chờ"
+   ],
+   [
+    "không phải vấn đề",
+    "vấn đề"
+   ]
+  ],
+  [
+   [
     "một câu hỏi",
     "câu hỏi"
    ],
@@ -580,6 +799,19 @@ const BAI2064 = {
    [
     "được giảm",
     "giảm"
+   ]
+  ],
+  [
+   [
+    "thường đặt hàng",
+    "đặt hàng"
+   ],
+   [
+    "hy vọng"
+   ],
+   [
+    "giảm giá",
+    "giảm giá một chút"
    ]
   ],
   [
@@ -946,7 +1178,7 @@ const BAI2064 = {
    "g": "v",
    "t": "by (chậm nhất)",
    "vi": "chậm nhất là",
-   "line": 4,
+   "line": 5,
    "hl": "by next Tuesday",
    "b1": {
     "s": "the twenty chairs [[by next Tuesday]]",
@@ -998,7 +1230,7 @@ const BAI2064 = {
    "g": "v",
    "t": "training session",
    "vi": "buổi tập huấn",
-   "line": 4,
+   "line": 5,
    "hl": "a training session",
    "b1": {
     "s": "we are holding [[a training session]] that day",
@@ -1050,7 +1282,7 @@ const BAI2064 = {
    "g": "v",
    "t": "delivery fee",
    "vi": "phí giao hàng",
-   "line": 6,
+   "line": 8,
    "hl": "the delivery fee",
    "b1": {
     "s": "will [[the delivery fee]] be reduced",
@@ -1103,7 +1335,7 @@ const BAI2064 = {
    "g": "v",
    "t": "confirm",
    "vi": "xác nhận",
-   "line": 7,
+   "line": 10,
    "hl": "confirm the new delivery date",
    "b1": {
     "s": "Please [[confirm]] the new delivery date",
@@ -1218,7 +1450,7 @@ const BAI2064 = {
    "id": "g2",
    "g": "g",
    "t": "because + mệnh đề (vì)",
-   "line": 4,
+   "line": 5,
    "hl": "because we are holding",
    "b1": {
     "s": "by next Tuesday, [[because we are holding]] a training session",
@@ -1282,7 +1514,7 @@ const BAI2064 = {
    "id": "g3",
    "g": "g",
    "t": "can + V (có thể)",
-   "line": 5,
+   "line": 6,
    "hl": "can arrive",
    "b1": {
     "s": "The tables [[can arrive]] later this month",
@@ -1345,7 +1577,7 @@ const BAI2064 = {
    "id": "g4",
    "g": "g",
    "t": "Please + V (câu mệnh lệnh lịch sự)",
-   "line": 7,
+   "line": 10,
    "hl": "Please confirm",
    "b1": {
     "s": "[[Please confirm]] the new delivery date",
@@ -1412,7 +1644,7 @@ const BAI2064 = {
    "id": "g5",
    "g": "g",
    "t": "will + chủ ngữ + V (câu hỏi về tương lai)",
-   "line": 6,
+   "line": 8,
    "hl": "will the delivery fee be reduced",
    "b1": {
     "s": "one question: [[will the delivery fee be reduced]] because of the delay",

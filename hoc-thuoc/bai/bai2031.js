@@ -120,7 +120,7 @@ const BAI2031 = {
         "five thirty"
        ]
       ],
-      "mau": "The beginner swimming class costs fifteen dollars, and it is held in the pool on Thursday at five thirty."
+      "mau": "The beginner swimming class costs fifteen dollars, and it is held in the pool on Thursday at five thirty in the evening."
      },
      {
       "q": "I am free on Monday and Friday evenings. Can you tell me about the classes on those days?",
@@ -144,7 +144,7 @@ const BAI2031 = {
         "10"
        ]
       ],
-      "mau": "On Monday at six p.m., there is a yoga class in Studio A, and it costs ten dollars. On Friday, also at six, there is a dance fitness class in the same studio for ten dollars."
+      "mau": "On Monday at six p.m., there is a yoga class in Studio A, and it costs ten dollars. Then, on Friday, also at six, there is a dance fitness class in the same studio for ten dollars. Both classes are in the evening, so you can join them after work. In total, the two classes cost twenty dollars, and you are welcome to join both."
      }
     ]
    }
@@ -232,6 +232,12 @@ const BAI2031 = {
    ""
   ],
   [
+   "B",
+   "It lasts an hour and a half, until three o'clock.",
+   "Phiên này kéo dài một tiếng rưỡi, đến ba giờ.",
+   ""
+  ],
+  [
    "A",
    "Could you tell me what is happening after lunch?",
    "Bạn có thể cho tôi biết sau bữa trưa có những gì không?",
@@ -257,8 +263,20 @@ const BAI2031 = {
   ],
   [
    "B",
+   "The panel is called The Future of Work, and the whole seminar is on Friday, March eighth.",
+   "Buổi thảo luận nhóm có tên là Tương lai của công việc, và cả hội thảo diễn ra vào thứ Sáu, ngày 8 tháng 3.",
+   ""
+  ],
+  [
+   "B",
    "Both sessions are included in the eighty-dollar fee.",
    "Cả hai phiên đều đã nằm trong mức phí tám mươi đô la.",
+   ""
+  ],
+  [
+   "B",
+   "Lunch is included in that price, too.",
+   "Bữa trưa cũng đã nằm trong mức phí đó.",
    ""
   ]
  ],
@@ -336,6 +354,18 @@ const BAI2031 = {
    "ˈθɝːti"
   ],
   [
+   "ɪt",
+   "læsts",
+   "ən",
+   "ˈaʊər",
+   "ənd",
+   "ə",
+   "hæf",
+   "ənˈtɪl",
+   "θriː",
+   "əˈklɑːk"
+  ],
+  [
    "kʊd",
    "juː",
    "tel",
@@ -386,6 +416,25 @@ const BAI2031 = {
    "dɪˈskʌʃən"
   ],
   [
+   "ðə",
+   "ˈpænəl",
+   "ɪz",
+   "kɔːld",
+   "ðə",
+   "ˈfjuːtʃər",
+   "əv",
+   "wɜːrk",
+   "ənd",
+   "ðə",
+   "hoʊl",
+   "ˈsemɪnɑːr",
+   "ɪz",
+   "ɑːn",
+   "ˈfraɪdeɪ",
+   "mɑːrtʃ",
+   "eɪtθ"
+  ],
+  [
    "boʊθ",
    "ˈseʃənz",
    "ɑːr",
@@ -394,6 +443,15 @@ const BAI2031 = {
    "ðə",
    "ˈeɪtiˈdɑːlər",
    "fiː"
+  ],
+  [
+   "lʌntʃ",
+   "ɪz",
+   "ɪnˈkluːdəd",
+   "ɪn",
+   "ðæt",
+   "praɪs",
+   "tuː"
   ]
  ],
  "STR": [
@@ -443,6 +501,13 @@ const BAI2031 = {
    15
   ],
   [
+   1,
+   3,
+   6,
+   8,
+   9
+  ],
+  [
    2,
    6,
    7,
@@ -475,11 +540,27 @@ const BAI2031 = {
    11
   ],
   [
+   1,
+   3,
+   5,
+   7,
+   11,
+   14,
+   15,
+   16
+  ],
+  [
    0,
    1,
    3,
    6,
    7
+  ],
+  [
+   0,
+   2,
+   5,
+   6
   ]
  ],
  "LK": [
@@ -522,6 +603,18 @@ const BAI2031 = {
   ],
   [
    [
+    2,
+    "an‿hour",
+    "an hour: /n/ nối sang /aʊ/"
+   ],
+   [
+    4,
+    "and‿a",
+    "and a: /d/ nối sang /ə/"
+   ]
+  ],
+  [
+   [
     4,
     "what‿is",
     "what is: /t/ nối sang /ɪ/"
@@ -544,7 +637,36 @@ const BAI2031 = {
   [],
   [
    [
+    1,
+    "panel‿is",
+    "panel is: /l/ nối sang /ɪ/"
+   ],
+   [
+    11,
+    "seminar‿is",
+    "seminar is: /r/ nối sang /ɪ/"
+   ],
+   [
+    12,
+    "is‿on",
+    "is on: /z/ nối sang /ɑː/"
+   ]
+  ],
+  [
+   [
     3,
+    "included‿in",
+    "included in: /d/ nối sang /ɪ/"
+   ]
+  ],
+  [
+   [
+    1,
+    "is‿included",
+    "is included: /z/ nối sang /ɪ/"
+   ],
+   [
+    2,
     "included‿in",
     "included in: /d/ nối sang /ɪ/"
    ]
@@ -593,6 +715,16 @@ const BAI2031 = {
   ],
   [
    [
+    6,
+    "↗"
+   ],
+   [
+    9,
+    "↘"
+   ]
+  ],
+  [
+   [
     8,
     "↗"
    ]
@@ -630,6 +762,30 @@ const BAI2031 = {
   [
    [
     7,
+    "↗"
+   ],
+   [
+    14,
+    "↗"
+   ],
+   [
+    16,
+    "↘"
+   ]
+  ],
+  [
+   [
+    7,
+    "↘"
+   ]
+  ],
+  [
+   [
+    5,
+    "↗"
+   ],
+   [
+    6,
     "↘"
    ]
   ]
@@ -648,6 +804,9 @@ const BAI2031 = {
   [
    8
   ],
+  [
+   6
+  ],
   [],
   [],
   [
@@ -657,7 +816,14 @@ const BAI2031 = {
    0,
    5
   ],
-  []
+  [
+   7,
+   14
+  ],
+  [],
+  [
+   5
+  ]
  ],
  "EL": [
   [],
@@ -685,6 +851,15 @@ const BAI2031 = {
   [],
   [],
   [],
+  [],
+  [],
+  [
+   [
+    8,
+    "ən(d)",
+    "and the: /d/ gần như mất trước /ð/"
+   ]
+  ],
   [],
   []
  ],
@@ -715,6 +890,11 @@ const BAI2031 = {
    "bắt đầu lúc một giờ ba mươi."
   ],
   [
+   "Phiên này",
+   "kéo dài một tiếng rưỡi,",
+   "đến ba giờ."
+  ],
+  [
    "Bạn có thể cho tôi biết",
    "sau bữa trưa",
    "có những gì không?"
@@ -736,9 +916,22 @@ const BAI2031 = {
    "sẽ có buổi thảo luận nhóm."
   ],
   [
+   "Buổi thảo luận nhóm",
+   "có tên là",
+   "Tương lai của công việc,",
+   "và cả hội thảo",
+   "diễn ra vào thứ Sáu,",
+   "ngày 8 tháng 3."
+  ],
+  [
    "Cả hai phiên",
    "đều đã nằm trong",
    "mức phí tám mươi đô la."
+  ],
+  [
+   "Bữa trưa",
+   "cũng đã nằm",
+   "trong mức phí đó."
   ]
  ],
  "VNY": [
@@ -829,6 +1022,19 @@ const BAI2031 = {
   ],
   [
    [
+    "kéo dài"
+   ],
+   [
+    "một tiếng rưỡi",
+    "90 phút"
+   ],
+   [
+    "ba giờ",
+    "3 giờ"
+   ]
+  ],
+  [
+   [
     "cho tôi biết",
     "nói cho tôi"
    ],
@@ -892,6 +1098,30 @@ const BAI2031 = {
   ],
   [
    [
+    "thảo luận",
+    "chuyên đề"
+   ],
+   [
+    "tên là"
+   ],
+   [
+    "tương lai của công việc",
+    "tương lai"
+   ],
+   [
+    "cả hội thảo",
+    "hội thảo"
+   ],
+   [
+    "thứ sáu"
+   ],
+   [
+    "ngày 8",
+    "tháng 3"
+   ]
+  ],
+  [
+   [
     "cả hai phiên",
     "hai phiên"
    ],
@@ -906,6 +1136,18 @@ const BAI2031 = {
    [
     "tám mươi đô la",
     "80 đô"
+   ]
+  ],
+  [
+   [
+    "bữa trưa"
+   ],
+   [
+    "cũng"
+   ],
+   [
+    "mức phí",
+    "phí"
    ]
   ]
  ],
@@ -1280,7 +1522,7 @@ const BAI2031 = {
    "g": "v",
    "t": "panel discussion",
    "vi": "buổi thảo luận nhiều diễn giả",
-   "line": 7,
+   "line": 8,
    "hl": "panel discussion",
    "b1": {
     "s": "there will be a [[panel discussion]]",
@@ -1332,7 +1574,7 @@ const BAI2031 = {
    "g": "v",
    "t": "be included in",
    "vi": "được bao gồm trong",
-   "line": 8,
+   "line": 10,
    "hl": "included in",
    "b1": {
     "s": "sessions are [[included in]] the eighty-dollar fee",
@@ -1562,7 +1804,7 @@ const BAI2031 = {
    "id": "g3",
    "g": "g",
    "t": "Câu hỏi gián tiếp lịch sự",
-   "line": 4,
+   "line": 5,
    "hl": "Could you tell me what is happening",
    "b1": {
     "s": "[[Could you tell me what is happening]] after lunch?",
@@ -1624,7 +1866,7 @@ const BAI2031 = {
    "id": "g4",
    "g": "g",
    "t": "There are + danh từ số nhiều",
-   "line": 5,
+   "line": 6,
    "hl": "There are two sessions",
    "b1": {
     "s": "[[There are two sessions]] after lunch",
@@ -1686,7 +1928,7 @@ const BAI2031 = {
    "id": "g5",
    "g": "g",
    "t": "will be (sẽ có)",
-   "line": 7,
+   "line": 8,
    "hl": "there will be",
    "b1": {
     "s": "from three to four o'clock, [[there will be]] a panel discussion",

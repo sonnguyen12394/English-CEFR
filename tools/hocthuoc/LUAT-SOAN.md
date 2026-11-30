@@ -76,6 +76,23 @@ Khác bài TOEIC ở chỗ bài gốc do Claude TỰ SOẠN, không lấy từ �
 
 ## Bài 🎤 TOEIC Nói – Viết (đặc tả 023, v226; mẫu đã làm: bai2001 Đọc to · bai2061 Trả lời email)
 
+**Bài mẫu mức điểm tối đa (v228; thang công khai của ETS diễn giải bằng lời của Claude, số từ là ý kiến của Claude theo tốc độ nói ~130 từ / phút):**
+
+| Câu | Thang | Bài mẫu mức tối đa cần | Số từ |
+|---|---|---|---|
+| Nói Q1–2 đọc to | 0–3 | đoạn đọc tự nhiên, có liệt kê, câu hỏi, số | 55–80 |
+| Nói Q3–4 tả ảnh | 0–3 | mở bằng bối cảnh → người / vật chính (vị trí) → việc đang làm → chi tiết phụ → cảm nhận; đúng ảnh | 60–75 |
+| Nói Q5–6 (15 giây) | 0–3 | trả lời thẳng + 1 lý do / chi tiết, câu trọn | 30–40 |
+| Nói Q7 (30 giây) | 0–3 | ý kiến / câu trả lời + 2 lý do + 1 ví dụ, có từ nối | 65–80 |
+| Nói Q8–9 (15 giây) | 0–3 | thông tin ĐÚNG bảng, câu trọn, không thêm điều bảng không có | 20–35 |
+| Nói Q10 (30 giây) | 0–3 | tóm tắt ≥ 2 mục của bảng theo thứ tự, có từ nối (first, then, also) | 60–75 |
+| Nói Q11 (60 giây) | 0–5 | ý kiến rõ → 2 lý do → ví dụ cụ thể → kết luận; câu đa dạng | 120–140 |
+| Viết Q1–5 | 0–3 | MỘT câu đúng ngữ pháp, đủ 2 từ, hợp ảnh; nên có mệnh đề phụ | 8–15 |
+| Viết Q6–7 email | 0–4 | chào → làm ĐỦ mọi việc đề yêu cầu, mỗi việc ≥ 1–2 câu → kết; giọng đúng người nhận; từ nối | 110–140 |
+| Viết Q8 luận | 0–5 | mở bài nêu ý kiến → 2–3 đoạn thân (lý do + ví dụ) → kết luận; cấu trúc câu đa dạng | 300–330 |
+
+Bài mẫu là để HỌC THUỘC: câu rõ, tự nhiên, cấp B1–B2, không chen từ hiếm để "nghe cao"; điểm tối đa của TOEIC đến từ đủ ý + mạch lạc + đúng, không từ từ khó.
+
 **Đề trọn (v227):** bài thuộc một ĐỀ 19 câu (`NV_DE` ở tools/hocthuoc/base.html: 11 bài theo thứ tự đọc to, đọc to, tả ảnh, tả ảnh, trả lời câu hỏi, theo thông tin, ý kiến, câu tả ảnh (5 câu), email, email, luận). Đề mới = 11 bài mới, mỗi bài chỉ ở 1 đề; chủ đề không trùng bài cùng dạng ở đề khác (kể cả đề tương tự `tl`). Số bài: đề N dùng 20N1… hoặc tiếp số trống của dạng. Thêm đề thì thêm một dòng vào `NV_DE`; test C106 kiểm thứ tự dạng và 11 Nói + 8 Viết.
 
 Bài theo DẠNG câu của đề TOEIC Speaking & Writing (bản ETS 2018). Đề + bài mẫu do Claude TỰ SOẠN, KHÔNG chép đề ETS. Mọi luật ở trên vẫn áp dụng (check.mjs như nhau, thêm phần kiểm `meta.nv`).
