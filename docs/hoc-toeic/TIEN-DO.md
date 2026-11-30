@@ -82,3 +82,7 @@
 - Điểm thật: 1/3. Cộng dồn thật: 21/39 (54%). Bộ đếm 10/30. Khoảng cách hỗ trợ/ thật vẫn lớn.
 - 4 lỗi mới vào cổng: (1) trạng từ đứng trước động từ chính (nearly caused, B1); (2) hiện tại tiếp diễn chỉ kế hoạch có mốc tương lai (is representing, B1); (3) the ___ of → danh từ CHỈ NGƯỜI/chủ thể khi nghĩa là người làm (supplier, B1); (4) rate/regard ... as + tính từ (acceptable, B1).
 - Chữa ngay 4 lỗi batch III (29/11): trạng từ trước V (completely ✓, steadily ✓) · is + V-ing kế hoạch (is presenting ✓, is opening ✓) · danh từ NGƯỜI (designer ✓, director ✓) · rate as + Adj (excellent ✓, suitable ✓). 8/8 → cổng của batch III coi như đóng; hẹn 🎯 không hỗ trợ lại 1/12 và 4/12. Bộ đếm vẫn 10/30.
+
+## 30/11 — KPI mốc 30 câu thứ hai: 25/30 tổng, 🎯 ≥ 6/9
+- Batch IV (11–13): available ✓, promoted ✓, **replacement ✗ (technician — danh từ chỉ người làm việc sửa)**. IV-4 người học chưa trả lời (gõ góp ý KPI) → hỏi lại.
+- Đang 9/13 đúng, đã sai 4 → còn được sai 1 để đạt 25/30. 🎯 1/3.
