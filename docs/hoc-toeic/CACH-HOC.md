@@ -20,7 +20,7 @@ Người học muốn **nói ít**: Claude tự tính chiến lược theo mục
 
 - **Chỉ bấm, không gõ (người học 30/11: lái xe kiếm tiền, chỉ rảnh đọc + chọn)**: mặc định mọi câu bấm chọn được. Được dùng tự do các kiểu chỉ cần bấm: chọn nhiều (loại mọi nhiễu, chọn mọi collocation / dấu hiệu, Part 7 NOT/TRUE), tách 2 bước (loại từ → từ), mức tự tin cuối lượt (chắc / phân vân / đoán; đúng nhưng đoán chưa tính là nhớ). Muốn người học GÕ (tự gõ từ, gõ lý do): hỏi trước bằng một câu bấm "Bạn có rảnh tay gõ không?"; không → thay bằng dạng bấm tương đương.
 
-- **KPI mỗi 30 câu (người học 30/11)**: đầu mỗi 30 câu đặt KPI tổng đúng (hiện **25/30**) + KPI điểm thật (câu 🎯 ≥ 6/9). Dòng đầu câu hỏi đầu mỗi lượt ghi `🏁 KPI 25/30 · đang a/b · còn được sai c · 🎯 x/y`. Hết 30 câu báo đạt / chưa; đạt 2 mốc liền thì nâng KPI (26/30…), trượt 2 mốc liền thì xem lại độ khó.
+- **KPI mỗi 30 câu (người học chốt 30/11)**: HAI KPI, đạt cả hai mới tính đạt mốc: ① tổng đúng ≥ **25/30** (mọi câu: có dịch, 🔁, 🎯); ② câu 🎯 ≥ **6/9** (điểm thật). MỌI câu hỏi có dòng đầu `🏁 KPI 25/30 · đang a/b · còn được sai c · 🎯 x/y` (a/b = đúng / đã làm; c = số câu còn được sai mà vẫn đạt 25/30). Trượt mốc: chữa lỗi qua cổng rồi học tiếp, mốc sau giữ KPI cũ; trượt 2 mốc liền: Claude xem lại độ khó / cách học. Đạt 2 mốc liền: nâng KPI (26/30, 🎯 7/9…).
 
 ## 3. Nhịp một đợt 10 câu
 - 3 lần gọi (4 + 4 + 2). Giữa các lần gọi: một dòng ✅/❌ ngắn. Hết đợt: chữa đủ.
@@ -92,3 +92,4 @@ Mục đích: tìm cách học hợp nhất với người học để tới 990
 - 29/11 · câu có lời giải chỉ có 'Luật' · người học hiểu luật nhưng muốn biết KHI NÀO dùng và VÌ SAO · áp dụng: 📘 gồm 3 dòng ngắn: Luật · Khi nào dùng (dấu hiệu nhận ra) · Vì sao (lý do nghĩa / ngữ pháp), rồi ví dụ. Giữ ngắn vì iPhone mỗi câu một màn.
 - 30/11 · bàn cách dùng cửa sổ lựa chọn · người học thích, muốn Claude chủ động dùng nhiều kiểu; chỉ rảnh tay để bấm (lái xe), gõ được khi nghỉ · mặc định chỉ bấm, hỏi trước khi cần gõ.
 - 30/11 · người học muốn KPI rõ ở đầu mỗi 30 câu ("25/30 để ráng hoàn thành") · áp dụng dòng 🏁 đầu mỗi lượt.
+- 30/11 · thống nhất nghĩa KPI: 2 KPI (tổng + 🎯), trượt thì chữa rồi học tiếp, dòng 🏁 ở mọi câu.
