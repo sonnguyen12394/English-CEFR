@@ -1,0 +1,68 @@
+{
+ "n": 2064,
+ "nguon": "🎤 TOEIC Nói – Viết · bài tự soạn",
+ "id": "nv-mail-04",
+ "muc": "nv",
+ "chu": "nv-mail",
+ "dang": "✉️ Văn bản",
+ "kind": "Trả lời email · đơn hàng bị trễ",
+ "title": "To: Henry Ortiz · From: Anna Brooks · Subject: Re: Your delayed order",
+ "g": null,
+ "L": [
+  [
+   "W",
+   "Dear Mr. Ortiz,",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Thank you for letting me know about the delay.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "I understand that a problem at your warehouse caused the delay.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "I would like to receive part of the order now.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "We need the twenty chairs by next Tuesday, because we are holding a training session that day.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "The tables can arrive later this month.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "I also have one question: will the delivery fee be reduced because of the delay?",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Please confirm the new delivery date as soon as possible.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Sincerely, Anna Brooks",
+   "",
+   ""
+  ]
+ ],
+ "exq": []
+}

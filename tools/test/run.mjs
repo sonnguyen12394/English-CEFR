@@ -3152,7 +3152,17 @@ R.push({ lv: 'cefr', id: 'C70', ok: !C70.bad.length, msg: C70.bad.length ? C70.b
   if (old.length < 223) r.push(`bài cũ còn ${old.length + 2} (cần ≥ 225 kể cả bài 1–2)`);
   for (const x of nv) { const t = fs.readFileSync(H + `bai/bai${x.n}.js`, 'utf8'), cc = { WHO: {} }; vm.createContext(cc); vm.runInContext(t + `;this.B=BAI${x.n}`, cc); const m = cc.B.meta.nv;
     if (!m || !m.de || !m.tl || !m.tl.items.length || m.tl.items.some(y => !y.mau)) r.push(`bài ${x.n}: thiếu đề / đề tự làm / bài mẫu`); }
-  R.push({ lv: 'cefr', id: 'C106', ok: !r.length, msg: r.length ? r.slice(0, 8).join(' | ') : `Học thuộc Nói – Viết: ${nv.length} bài, 8 dạng giờ đúng đề thật, ${old.length + 2} bài cũ giữ nguyên` }); }
+  // v227: đề trọn NV_DE: mỗi đề đủ bài, đúng thứ tự dạng của đề thật, Nói 11 câu + Viết 8 câu
+  for (const k of ['nvDeView', 'nvDeGo', 'nvBar', 'data-nvde', 'Làm cả đề']) if (!h.includes(k)) r.push('trang con thiếu ' + k);
+  const D = h.match(/const NV_DE = (\[[^;]+\]);/); if (!D) r.push('thiếu NV_DE'); else { const ds = vm.runInNewContext('(' + D[1] + ')'), CNT = { 'nv-doc': 1, 'nv-anh': 1, 'nv-hoi': 3, 'nv-tt': 3, 'nv-yk': 1, 'nv-cau': 5, 'nv-mail': 1, 'nv-luan': 1 };
+    const ORD = ['nv-doc', 'nv-doc', 'nv-anh', 'nv-anh', 'nv-hoi', 'nv-tt', 'nv-yk', 'nv-cau', 'nv-mail', 'nv-mail', 'nv-luan'], used = new Set();
+    if (ds.length < 2) r.push('cần ≥ 2 đề trọn');
+    for (const d of ds) { const cs = d.b.map(n => (I.find(x => x.n === n) || {}).chu);
+      if (cs.some(c => !c)) { r.push(`Đề ${d.n}: thiếu bài ${d.b.filter((n, i) => !cs[i]).join(', ')}`); continue; }
+      if (cs.join() !== ORD.join()) r.push(`Đề ${d.n}: thứ tự dạng lệch đề thật`);
+      const noi = cs.slice(0, 7).reduce((a, c) => a + CNT[c], 0), viet = cs.slice(7).reduce((a, c) => a + CNT[c], 0); if (noi !== 11 || viet !== 8) r.push(`Đề ${d.n}: Nói ${noi} câu, Viết ${viet} câu`);
+      d.b.forEach(n => { if (used.has(n)) r.push(`bài ${n} ở 2 đề`); used.add(n); }); } }
+  R.push({ lv: 'cefr', id: 'C106', ok: !r.length, msg: r.length ? r.slice(0, 8).join(' | ') : `Học thuộc Nói – Viết: ${nv.length} bài, 8 dạng giờ đúng đề thật, đề trọn 11 Nói + 8 Viết, ${old.length + 2} bài cũ giữ nguyên` }); }
 // v218 C105 📖 ⚡ Đua giờ theo cấp: bảng cấp từng từ (bai/capw.js) phủ ≥ 90% từ của bài, số 0–6, từ quen đúng cấp; trang có ô chọn cấp, từ vàng tự bỏ qua; app đưa cấp đang học
 { const r = [];
   const fs = await import('node:fs'), vm = await import('node:vm'), root = new URL('../../', import.meta.url).pathname, H = root + 'hoc-thuoc/', h = fs.readFileSync(H + 'index.html', 'utf8');

@@ -76,6 +76,8 @@ Khác bài TOEIC ở chỗ bài gốc do Claude TỰ SOẠN, không lấy từ �
 
 ## Bài 🎤 TOEIC Nói – Viết (đặc tả 023, v226; mẫu đã làm: bai2001 Đọc to · bai2061 Trả lời email)
 
+**Đề trọn (v227):** bài thuộc một ĐỀ 19 câu (`NV_DE` ở tools/hocthuoc/base.html: 11 bài theo thứ tự đọc to, đọc to, tả ảnh, tả ảnh, trả lời câu hỏi, theo thông tin, ý kiến, câu tả ảnh (5 câu), email, email, luận). Đề mới = 11 bài mới, mỗi bài chỉ ở 1 đề; chủ đề không trùng bài cùng dạng ở đề khác (kể cả đề tương tự `tl`). Số bài: đề N dùng 20N1… hoặc tiếp số trống của dạng. Thêm đề thì thêm một dòng vào `NV_DE`; test C106 kiểm thứ tự dạng và 11 Nói + 8 Viết.
+
 Bài theo DẠNG câu của đề TOEIC Speaking & Writing (bản ETS 2018). Đề + bài mẫu do Claude TỰ SOẠN, KHÔNG chép đề ETS. Mọi luật ở trên vẫn áp dụng (check.mjs như nhau, thêm phần kiểm `meta.nv`).
 
 - **Soạn ở nguồn** `content/hocthuoc/nv-src/bNNNN.mjs` (khuôn: b2001.mjs, b2061.mjs), rồi `node tools/hocthuoc/nv-mk.mjs content/hocthuoc/nv-src/bNNNN.mjs` → ghi `baiN.js` + `baiN.in.json`; rồi `node tools/hocthuoc/check.mjs content/hocthuoc/baiN.js`. Không sửa tay baiN.js.
