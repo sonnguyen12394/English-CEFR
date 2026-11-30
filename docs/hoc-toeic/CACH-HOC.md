@@ -18,6 +18,8 @@ Người học muốn **nói ít**: Claude tự tính chiến lược theo mục
 - **Câu 🎯 đo** (không hỗ trợ): chỉ câu tiếng Anh + 4 phương án, description `(A)` `(B)` `(C)` `(D)`. Không dịch, không gợi ý, không cụm, không loại từ.
 - Kiểm câu trước khi hỏi: đúng MỘT đáp án; nhiễu không được cũng đúng ngữ pháp (vd. V-ing sau 's, "until" khi động từ có thể kéo dài); ví dụ trong luật không giống câu hỏi. Câu lỗi đề của Claude → nhận lỗi, loại khỏi điểm, không bắt chữa.
 
+- **Chỉ bấm, không gõ (người học 30/11: lái xe kiếm tiền, chỉ rảnh đọc + chọn)**: mặc định mọi câu bấm chọn được. Được dùng tự do các kiểu chỉ cần bấm: chọn nhiều (loại mọi nhiễu, chọn mọi collocation / dấu hiệu, Part 7 NOT/TRUE), tách 2 bước (loại từ → từ), mức tự tin cuối lượt (chắc / phân vân / đoán; đúng nhưng đoán chưa tính là nhớ). Muốn người học GÕ (tự gõ từ, gõ lý do): hỏi trước bằng một câu bấm "Bạn có rảnh tay gõ không?"; không → thay bằng dạng bấm tương đương.
+
 ## 3. Nhịp một đợt 10 câu
 - 3 lần gọi (4 + 4 + 2). Giữa các lần gọi: một dòng ✅/❌ ngắn. Hết đợt: chữa đủ.
 - Trộn trong 10 câu: ~4 câu thường mới · **3 câu 🎯** · **3 câu 🔁 hỏi lại** lỗi cũ đến hạn (câu MỚI cùng luật; có dịch + loại từ, không luật).
@@ -86,3 +88,4 @@ Mục đích: tìm cách học hợp nhất với người học để tới 990
 - 29/11 · nhãn một cấp chung bị chê 'chung chung' · người học muốn ghi riêng cấp ngữ pháp và cấp từ vựng (không nêu tên điểm) · áp dụng.
 - 29/11 · dòng 🧩 chỉ liệt kê cụm + nghĩa · người học muốn thêm thông tin cụm là loại gì (collocation…) · áp dụng: mỗi cụm ghi `cụm (loại: collocation V + N / N + N / cấu trúc / cụm giới từ…) = nghĩa; đi kèm: 2 ví dụ ngắn`, vẫn không chứa đáp án và giữ ngắn (trên iPhone mỗi câu một màn, dài thì phải cuộn).
 - 29/11 · câu có lời giải chỉ có 'Luật' · người học hiểu luật nhưng muốn biết KHI NÀO dùng và VÌ SAO · áp dụng: 📘 gồm 3 dòng ngắn: Luật · Khi nào dùng (dấu hiệu nhận ra) · Vì sao (lý do nghĩa / ngữ pháp), rồi ví dụ. Giữ ngắn vì iPhone mỗi câu một màn.
+- 30/11 · bàn cách dùng cửa sổ lựa chọn · người học thích, muốn Claude chủ động dùng nhiều kiểu; chỉ rảnh tay để bấm (lái xe), gõ được khi nghỉ · mặc định chỉ bấm, hỏi trước khi cần gõ.
