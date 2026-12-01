@@ -15,6 +15,7 @@ Chốt 1/12/2026, rút từ cách học TOEIC. Ví dụ áp dụng: `docs/hoc-to
 4. Cách chấm: đúng / sai, hay bảng chấm (vd. 4 tiêu chí × 0–3 điểm, "đạt" khi ≥ 2 mỗi tiêu chí).
 5. Bằng chứng: Claude thấy được bài làm (chữ, ảnh, ghi âm) hay người học tự báo theo bảng chấm (độ chắc thấp, ghi rõ).
 6. Thời gian mỗi ngày; có rảnh tay để gõ không.
+7. **Khối lượng:** đích cần khoảng bao nhiêu giờ (ước từ chuẩn bên ngoài, mục 5c) và mỗi tuần người học có bao nhiêu giờ ngồi yên. Không đủ → nói thẳng đích / hạn chưa khả thi, đề xuất bậc vừa sức.
 
 ## 1. Mục tiêu
 - **Là gì:** đích cuối đo được bằng con số (+ hạn) và điểm xuất phát.
@@ -24,7 +25,7 @@ Chốt 1/12/2026, rút từ cách học TOEIC. Ví dụ áp dụng: `docs/hoc-to
 ## 2. Lộ trình (các mốc)
 - Mỗi giai đoạn ghi **học gì** và **điều kiện qua mốc**.
 - Thứ tự thường gặp: GĐ1 nạp nền → GĐ2 mở rộng phần khó → GĐ3 kết hợp, làm bài trọn → GĐ4 tốc độ / điều kiện thật, đo bằng nguồn chuẩn định kỳ.
-- Điều kiện qua mốc lấy từ bộ tiêu chí (mục 3): KPI xét gộp 2 chặng liền **và** một lần THI trọn đề đạt ngưỡng của mốc.
+- Điều kiện qua mốc lấy từ bộ tiêu chí (mục 3): KPI xét gộp 2 chặng liền **và** một lần THI trọn đề đạt ngưỡng của mốc **và** đủ giờ tối thiểu của mốc (K6).
 
 ## 3. Bộ tiêu chí từng mốc
 - Bảng `Mã · Tiêu chí · Cách đo · Ngưỡng qua mốc · Bắt buộc?`, 5–10 tiêu chí, đủ 5 loại:
@@ -45,7 +46,9 @@ Mỗi mốc chia thành **chặng ngắn** (vd. 30 bài / 1 tuần):
 | K3 · bài ôn lỗi đạt (ôn ≥ 3 ngày, kiểu THI) | Nhớ lâu | ≥ 80% |
 | K4 · luật / lỗi sai tới lần 3 | Quá trình | 0 |
 | K5 · số ngày học | Quá trình | ≥ 4 / tuần |
+| K6 · khối lượng có hiệu quả (giờ / số bài có giờ + đề trọn) | Quá trình | theo kế hoạch tuần (mục 5c) |
 
+- **K6 là KPI chính:** tuần không đủ khối lượng thì không xét tiến bộ tuần đó. Số liệu K6 lấy từ app / sổ ghi, không để Claude tự đếm trong chat.
 - K1 chỉ là ước lượng giữa mốc; kết luận "đang ở mức nào" và qua mốc dùng điểm THI trọn đề (mục 5b).
 - K2 để tạo động lực, không một mình chứng minh tiến bộ: K2 đạt mà K1 thấp hơn K2 > 15 điểm % thì chặng sau **bớt hỗ trợ** ở LUYỆN.
 - **Hết chặng:** ① chấm KPI → ② **cổng**: chữa hết lỗi của chặng theo cặp (mục 6) rồi mới sang chặng mới → ③ cập nhật bảng tiêu chí, thêm một dòng lịch sử → ④ quyết định theo luật (xét gộp 2 chặng): đạt 2 chặng liền → nâng KPI; trượt 2 chặng liền → đổi cách học; tiêu chí đạt ngưỡng → sang mốc sau, đặt tiêu chí + KPI mới → ⑤ báo ngắn: đạt / trượt, chỗ yếu nhất, việc chặng sau, độ chắc.
@@ -75,6 +78,43 @@ Mỗi mốc chia thành **chặng ngắn** (vd. 30 bài / 1 tuần):
 - **Sau khi thi:** lỗi vào chữa theo cặp + lịch ôn như mọi lỗi; so điểm THI với K1 cùng mốc: lệch > 15 điểm % thì THI THỬ đang không đại diện cho đề (chỉnh cách rút bài).
 - **Đề đã làm** coi như đã lộ: lần THI sau dùng đề khác.
 - **Kỹ năng việc thật:** THI = làm trọn một việc thật hoàn chỉnh (vd. một bài nói / bài viết đủ phần), có người chấm hoặc bảng chấm đủ tiêu chí.
+
+## 5c. Khối lượng: luyện ở đâu, bao nhiêu
+**Hai luồng:**
+- **Luồng luyện (~80% thời gian):** ở nơi có nhiều bài (app, sách, đề), làm theo bộ có giờ, tự chấm. Đây là nơi tạo khối lượng.
+- **Luồng chữa (~20%):** trong chat. Chỉ nhận bài sai + bài đoán từ luồng luyện, chữa theo cặp, xếp lịch ôn. Chat không phải nơi luyện (≤ 4 bài / lượt không bao giờ đủ).
+
+**Bước 1 · Kho kiến thức cần cho đích:** bảng `Mảng · Cần có · Đang có · Thiếu` (vd. vốn từ / thuật ngữ, luật / quy tắc, dạng bài, kỹ năng nhận / tạo, tốc độ, sức bền). Ghi nguồn hoặc "ước lượng". Thiếu nguồn bài / đề thì ghi rõ cần mua / tìm thêm bao nhiêu.
+
+**Bước 2 · Giờ cần:** ước từ chuẩn bên ngoài (giờ học chuẩn của cấp độ / chứng chỉ; nhiều người đạt đích làm bao nhiêu bài / đề) → giờ / tuần = giờ cần ÷ số tuần tới hạn → so với giờ có. Độ chắc thấp cho tới khi có tốc độ thật (bước 5).
+
+**Bước 3 · Tốc độ nạp tối đa mỗi ngày** (giới hạn là trí nhớ, không phải giờ):
+- Mục mới (từ, thuật ngữ, sự kiện): ~30–40 / ngày; lượng ôn ≈ 10 lần số mục mới.
+- Luật / kỹ năng mới: 2–3 / ngày, mỗi cái qua đủ HỌC → LUYỆN → THI THỬ.
+- Sau ~3 giờ / ngày hiệu quả giảm: chia buổi, nghỉ; mới bắt đầu thì ~½ mức dự định rồi tăng dần (lịch quá nặng dễ đứt sau 2–3 tuần).
+
+**Bước 4 · Phân bổ một ngày** (tỉ lệ, chỉnh theo giờ có): ôn đến hạn ~15% · học mới ~15% · luyện có giờ ~35% · tiếp xúc rộng (đọc / nghe / xem / làm thật bên ngoài, chỉ ghi phút) ~15% · chữa lỗi ~20%.
+
+**Bước 5 · Lịch theo giai đoạn + chỉnh theo tốc độ thật:**
+
+| Giai đoạn | Trọng tâm | Bài trọn / đề trọn |
+|---|---|---|
+| Nền | Lấp kiến thức cốt lõi | ít (1 / 2 tuần) |
+| Tăng tốc | Mở rộng, luyện theo phần có giờ | 1–2 / tuần |
+| Về đích | Tốc độ, sức bền, chữa lỗi sót | nhiều (3–7 / tuần) |
+
+Sau mỗi mốc: tốc độ = điểm THI tăng ÷ giờ đã học → tính lại giờ cần và lịch. Sau ~2 mốc con số riêng đáng tin hơn chuẩn bên ngoài.
+
+**Giờ chỉ tính khi có hiệu quả:** có giờ + có chấm + có chữa; tỉ lệ đạt ở luồng luyện nên ~60–85% (trên 85% → tăng độ khó, không tăng giờ; dưới 60% → quay lại HỌC). Tiếp xúc thụ động ghi riêng, không tính vào K6.
+
+**Vòng một đề / bài trọn** (giai đoạn Tăng tốc, Về đích):
+1. Làm trọn, đúng giờ thật (luồng luyện).
+2. Chấm.
+3. Báo về chat bài sai + bài đoán (ảnh / danh sách, không phải gõ dài).
+4. Claude phân loại lỗi: thiếu kiến thức · thiếu từ / mục · sót khi đọc / nghe / quan sát · hết giờ · nhầm do giác quan / thao tác · đoán.
+5. Chữa: kiến thức / mục → cặp + lịch ôn; lỗi sót / nhầm → làm lại đoạn đó chậm rồi có giờ; hết giờ → tập tốc độ phần đó.
+6. Sổ lỗi: đếm từng loại mỗi đề; đề sau phải giảm. Chữa 100% bài sai trước khi làm đề sau.
+- Thước tiến bộ giữa mốc: **trung bình 3 đề gần nhất** (một đề lẻ dao động nhiều). Đề đã làm làm lại sau ≥ 3 tháng chỉ tính là luyện.
 
 ## 6. Nhịp đợt, tầng trình độ, chữa lỗi, nhớ lâu
 Tầng xét theo điểm THI THỬ 2 chặng gần nhất (có THI trọn đề mới hơn thì theo nó); phần mới luôn tầng A.
