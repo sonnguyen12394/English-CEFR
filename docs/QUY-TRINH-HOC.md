@@ -20,7 +20,7 @@ Chốt 1/12/2026, rút từ cách học TOEIC. Ví dụ áp dụng: `docs/hoc-to
 ## 1. Mục tiêu
 - **Là gì:** đích cuối đo được bằng con số (+ hạn) và điểm xuất phát.
 - **Vì sao:** không có con số thì không biết mình đang ở đâu, còn cách bao xa.
-- **Cách làm:** ghi đích cuối (điểm thi, mức thành thạo, sản phẩm làm được) → chia bậc thang trung gian → đo đầu vào bằng 10–20 bài THI; ghi độ chắc của con số.
+- **Cách làm:** ghi đích cuối (điểm thi, mức thành thạo, sản phẩm làm được) → chia bậc thang trung gian → đo đầu vào bằng một lần THI trọn đề nếu có đề, không có thì 10–20 bài THI THỬ; ghi độ chắc của con số.
 
 ## 2. Lộ trình (các mốc)
 - Mỗi giai đoạn ghi **học gì** và **điều kiện qua mốc**.
@@ -31,7 +31,7 @@ Chốt 1/12/2026, rút từ cách học TOEIC. Ví dụ áp dụng: `docs/hoc-to
 - Bảng `Mã · Tiêu chí · Cách đo · Ngưỡng qua mốc · Bắt buộc?`, 5–10 tiêu chí, đủ 5 loại:
   1. **Kết quả:** điểm THI trọn đề (cuối mốc); giữa mốc theo dõi điểm THI THỬ để thấy xu hướng.
   2. **Chống ảo:** điểm có hỗ trợ (LUYỆN) trừ điểm thật; càng nhỏ càng hiểu thật.
-  3. **Nhớ lâu:** lỗi cũ làm lại sau ≥ 3 ngày (kiểu THI) đạt ≥ 80%.
+  3. **Nhớ lâu:** lỗi cũ làm lại sau ≥ 3 ngày (kiểu THI THỬ) đạt ≥ 80%.
   4. **Quá trình:** học đều, lỗi lặp giảm dần.
   5. **Đối chiếu ngoài:** nguồn chuẩn bên ngoài; chỉ nó cho kết luận "đang ở mức nào".
 - Mốc sau ngưỡng cao hơn. Chưa đo được thì ghi "chưa đo được, còn thiếu …".
@@ -42,8 +42,8 @@ Mỗi mốc chia thành **chặng ngắn** (vd. 30 bài / 1 tuần):
 | KPI | Phục vụ | Đích mỗi chặng |
 |---|---|---|
 | K1 · bài THI THỬ đạt (chỉ nguồn chuẩn; bài "đoán" tính là chưa chắc) | Kết quả (ước lượng) | ≥ 2/3 |
-| K2 · tổng đạt (LUYỆN + THI + ôn) | Chống ảo | ≥ 80–85% |
-| K3 · bài ôn lỗi đạt (ôn ≥ 3 ngày, kiểu THI) | Nhớ lâu | ≥ 80% |
+| K2 · tổng đạt (LUYỆN + THI THỬ + ôn) | Chống ảo | ≥ 80–85% |
+| K3 · bài ôn lỗi đạt (ôn ≥ 3 ngày, kiểu THI THỬ) | Nhớ lâu | ≥ 80% |
 | K4 · luật / lỗi sai tới lần 3 | Quá trình | 0 |
 | K5 · số ngày học | Quá trình | ≥ 4 / tuần |
 | K6 · khối lượng có hiệu quả (giờ / số bài có giờ + đề trọn) | Quá trình | theo kế hoạch tuần (mục 5c) |
@@ -141,8 +141,8 @@ Mọi lượt: dòng đầu `🏁 K1 x/y · K2 a/b (còn được sai c) · K3 m
 | 4 | Bài THI THỬ (cả ôn ≥ 3 ngày) | Chọn một / làm việc thật | Chỉ đề bài, dấu 🎯 |
 | 5 | Cặp chữa lỗi | 2 bài liền | Lời giải → bài làm lại |
 | 6 | Bài nào đoán | Chọn nhiều | Liệt kê bài 🎯 vừa làm + "Không bài nào"; đoán mà đạt vẫn đưa vào ôn |
-| 8 | 🏁 THI trọn đề | Chọn một, liên tiếp tới hết đề | Dòng đầu `🏁 THI · đề N · câu a/b · còn m phút`; không 📊, không gợi ý, không báo đúng / sai tới khi nộp; tốt nhất làm trên app / giấy có đồng hồ, rồi báo kết quả |
 | 7 | Góp ý / quyết định | Một hoặc nhiều | Phương án + vì sao; nên chọn ghi "(Khuyên dùng)", đặt đầu |
+| 8 | 🏁 THI trọn đề | Chọn một, liên tiếp tới hết đề | Dòng đầu `🏁 THI · đề N · câu a/b · còn m phút`; không 📊, không gợi ý, không báo đúng / sai tới khi nộp; tốt nhất làm trên app / giấy có đồng hồ, rồi báo kết quả |
 
 **Báo kết quả sau mỗi lượt** (chữ thường trong chat, không phải cửa sổ): mỗi bài một dòng ✓ / ✗; chỉ bài sai có lời giải ≤ 2 dòng; cuối cùng dòng 🏁 mới. THI trọn đề chỉ báo khi nộp hết.
 
@@ -176,7 +176,8 @@ Mỗi góp ý / từ chối / kết quả lạ: 1 dòng `ngày · việc · bằ
 ```
 TÌNH TRẠNG · <chủ đề> · <ngày>
 Mục tiêu: … · Mốc: … · Tầng: …
-Chặng: a/30 bài · K1 x/y · K2 a/b · K3 m/n · K5 n ngày
+Chặng: a/30 bài · K1 x/y · K2 a/b · K3 m/n · K5 n ngày · K6 giờ tuần này / kế hoạch
+THI trọn đề gần nhất: điểm (ngày) · trung bình 3 đề: …
 Lỗi đang ôn (hạn): luật 1 (ngày) · luật 2 (ngày) · …
 Lỗi cứng: …
 Nhật ký mới: …
