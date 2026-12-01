@@ -3153,7 +3153,7 @@ R.push({ lv: 'cefr', id: 'C70', ok: !C70.bad.length, msg: C70.bad.length ? C70.b
   for (const x of nv) { const t = fs.readFileSync(H + `bai/bai${x.n}.js`, 'utf8'), cc = { WHO: {} }; vm.createContext(cc); vm.runInContext(t + `;this.B=BAI${x.n}`, cc); const m = cc.B.meta.nv;
     if (!m || !m.de || !m.tl || !m.tl.items.length || m.tl.items.some(y => !y.mau)) r.push(`bài ${x.n}: thiếu đề / đề tự làm / bài mẫu`); }
   // v227: đề trọn NV_DE: mỗi đề đủ bài, đúng thứ tự dạng của đề thật, Nói 11 câu + Viết 8 câu
-  for (const k of ['nvDeView', 'nvDeGo', 'nvBar', 'data-nvde', 'Làm cả đề']) if (!h.includes(k)) r.push('trang con thiếu ' + k);
+  for (const k of ['nvDeView', 'nvDeGo', 'nvBar', 'data-nvde', 'Làm cả đề', "baiNav('hoc')"]) if (!h.includes(k)) r.push('trang con thiếu ' + k);
   const D = h.match(/const NV_DE = (\[[^;]+\]);/); if (!D) r.push('thiếu NV_DE'); else { const ds = vm.runInNewContext('(' + D[1] + ')'), CNT = { 'nv-doc': 1, 'nv-anh': 1, 'nv-hoi': 3, 'nv-tt': 3, 'nv-yk': 1, 'nv-cau': 5, 'nv-mail': 1, 'nv-luan': 1 };
     const ORD = ['nv-doc', 'nv-doc', 'nv-anh', 'nv-anh', 'nv-hoi', 'nv-tt', 'nv-yk', 'nv-cau', 'nv-mail', 'nv-mail', 'nv-luan'], used = new Set();
     if (ds.length < 2) r.push('cần ≥ 2 đề trọn');
