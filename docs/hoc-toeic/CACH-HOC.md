@@ -86,3 +86,4 @@ Mục đích: tìm cách học hợp nhất với người học để tới 990
 - 30/11 · người học muốn KPI rút ra từ tiêu chí, tiêu chí rút ra từ mục tiêu / đường hướng · tạo `MUC-TIEU-KPI.md` (mục tiêu → giai đoạn → tiêu chí → KPI → đánh giá lại).
 - 30/11 · góp ý KPI: người học chọn (1) quyết định lớn xét gộp 2 mốc, (2) câu 🎯 chỉ từ đề ETS. Chưa chọn: đối chiếu đề trọn mỗi 3–4 mốc, hỏi mức tự tin, ước thời gian.
 - 30/11 · người học: thi thật dùng quy cách đề thi; chữa / ôn / luyện được dùng thêm kiểu khác · ghi 2 chế độ THI / LUYỆN.
+- 1/12 · chốt hiển thị: câu THI giống đề thi (🏁 + câu + từ (A)–(D), không hỗ trợ); câu 🔁 theo số ngày (ôn sau 1 ngày kiểu LUYỆN, sau ≥ 3 ngày kiểu THI để đo nhớ lâu K3); THI và LUYỆN vẫn TRỘN trong một lượt (câu THI có dấu 🎯). Phần LUYỆN đang bàn tiếp.
