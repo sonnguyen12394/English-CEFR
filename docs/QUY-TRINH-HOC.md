@@ -60,8 +60,11 @@ Mỗi mốc chia thành **chặng ngắn** (vd. 30 bài / 1 tuần):
 | Chấm | Không (sai thì nhắc lại ngay) | Tính K2; sai chữa ngắn ngay | Tính K1, K3 |
 | Nguồn | Claude soạn | Nguồn chuẩn + Claude soạn | K1: chỉ nguồn chuẩn · K3: được Claude soạn, vẫn làm như THI THỬ |
 
+- **Thử trước khi dạy:** lần đầu gặp một luật → 1 bài thử trước; đúng và không đoán → bỏ thẻ HỌC, đưa luật thẳng vào LUYỆN; sai / đoán → mở thẻ HỌC.
 - **HỌC dạy gì** (ưu tiên): ① luật đang yếu sẽ gặp trong đợt → ② luật mới có trong bài sắp làm → ③ kiến thức hay gặp trong bài sắp làm.
 - **Xen kẽ:** bài LUYỆN của luật vừa HỌC không đứng liền sau thẻ HỌC; xen với luật khác (tránh đạt nhờ nhớ tạm).
+- **3 nấc hỗ trợ ở LUYỆN:** nấc 1 = nghĩa từng phương án + nghĩa cả câu · nấc 2 = chỉ nghĩa cả câu · nấc 3 = không hỗ trợ (như THI THỬ). Luật đúng 2 lần ở 2 ngày khác nhau → xuống 1 nấc; sai → lên lại 1 nấc. Luật mới bắt đầu ở nấc 1.
+- **Tự nhớ ra, không chỉ nhận ra:** khi người học rảnh tay, mỗi đợt 1 bài tự gõ / tự nói đáp án (không có phương án); bận tay thì bỏ.
 - **Bài ôn đổi chế độ theo ngày:** sau 1 ngày = kiểu LUYỆN; sau ≥ 3 ngày = kiểu THI THỬ (đo K3).
 - **Kỹ năng việc thật:** THI THỬ = làm một phần việc thật, chấm bằng bảng chấm; LUYỆN = làm có khung / mẫu / gợi ý.
 
@@ -101,9 +104,14 @@ Mọi lượt: dòng đầu `🏁 K1 x/y · K2 a/b (còn được sai c) · K3 m
 | 8 | 🏁 THI trọn đề | Chọn một, liên tiếp tới hết đề | Dòng đầu `🏁 THI · đề N · câu a/b · còn m phút`; không 📊, không gợi ý, không báo đúng / sai tới khi nộp; tốt nhất làm trên app / giấy có đồng hồ, rồi báo kết quả |
 | 7 | Góp ý / quyết định | Một hoặc nhiều | Phương án + vì sao; nên chọn ghi "(Khuyên dùng)", đặt đầu |
 
+**Báo kết quả sau mỗi lượt** (chữ thường trong chat, không phải cửa sổ): mỗi bài một dòng ✓ / ✗; chỉ bài sai có lời giải ≤ 2 dòng; cuối cùng dòng 🏁 mới. THI trọn đề chỉ báo khi nộp hết.
+
 **Luật hiển thị:**
 - Có cửa sổ bấm thì dùng cửa sổ; **không có thì ghi phương án A / B / C / D, người học gõ một chữ cái** (chọn nhiều: gõ "AC").
 - ≤ 4 bài mỗi lượt; gọn vừa một màn điện thoại.
+- **Bài có đoạn văn dài:** in đoạn trong chat trước, cửa sổ chỉ chứa câu hỏi + "đọc đoạn phía trên".
+- **Chấm bài chọn nhiều:** đạt khi chọn đủ mọi đáp án đúng và không thừa; thiếu / thừa tính sai, ghi rõ mục thiếu / thừa.
+- **Vị trí đáp án:** xáo vị trí; một lượt không quá 2 bài cùng chữ cái đúng.
 - 📊 chỉ ghi mức, không ghi tên kiến thức; nhãn, gợi ý, ví dụ không lộ đáp án; mỗi bài đúng một đáp án (bài trắc nghiệm).
 - Cần gõ dài / thu âm / chụp ảnh → hỏi trước có rảnh tay không; không thì đổi sang dạng bấm.
 - Người học đóng / từ chối → dừng, hỏi ngắn muốn đổi gì, không gửi lại y nguyên.
