@@ -1,0 +1,89 @@
+{
+ "n": 164,
+ "nguon": "Đề 4 · Part 4 · 7",
+ "id": "d04-p4-07",
+ "dang": "📢 Bài nói",
+ "kind": "meet",
+ "title": "",
+ "g": null,
+ "L": [
+  [
+   "N",
+   "OK, let's begin.",
+   "",
+   "a00a49eb7"
+  ],
+  [
+   "N",
+   "As you know, we sent a satisfaction survey to our customers last month.",
+   "",
+   "a065b177c"
+  ],
+  [
+   "N",
+   "More than two thousand people responded, which is a record for us.",
+   "",
+   "ac0cddfd2"
+  ],
+  [
+   "N",
+   "Overall, customers are happy with our products, but many said our delivery times are too long.",
+   "",
+   "a952afc76"
+  ],
+  [
+   "N",
+   "So starting next week, we'll be working with a second delivery company in the northern region.",
+   "",
+   "a385db839"
+  ],
+  [
+   "N",
+   "I'd like each of you to read the full survey report before Friday.",
+   "",
+   "a6cd3d94a"
+  ],
+  [
+   "N",
+   "I'll send it to you right after this meeting.",
+   "",
+   "a56ee44d9"
+  ]
+ ],
+ "exq": [
+  {
+   "q": "What does the speaker say about the survey?",
+   "a": "It received a record number of responses.",
+   "w": [
+    "It was sent by mail.",
+    "It was shorter than usual.",
+    "It will be repeated next month."
+   ],
+   "ty": "detail",
+   "ev": "More than two thousand people responded, which is a record for us."
+  },
+  {
+   "q": "What did many customers complain about?",
+   "a": "Slow deliveries",
+   "w": [
+    "High prices",
+    "Product quality",
+    "Rude staff"
+   ],
+   "ty": "detail",
+   "ev": "many said our delivery times are too long"
+  },
+  {
+   "q": "What will the speaker do after the meeting?",
+   "a": "Send a report",
+   "w": [
+    "Call a delivery company",
+    "Visit the northern region",
+    "Write a new survey"
+   ],
+   "ty": "next",
+   "ev": "I'll send it to you right after this meeting."
+  }
+ ],
+ "chu": "kd"
+}

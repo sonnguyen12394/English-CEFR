@@ -1,0 +1,89 @@
+{
+ "n": 148,
+ "nguon": "Đề 4 · Part 3 · 3",
+ "id": "d04-p3-03",
+ "dang": "🗣 Hội thoại",
+ "kind": "",
+ "title": "",
+ "g": null,
+ "L": [
+  [
+   "A",
+   "We need to choose a venue for the product launch by Friday. What did you two find?",
+   "",
+   "adaa8d5e1"
+  ],
+  [
+   "B",
+   "The Riverside Gallery is available, but it only holds eighty guests.",
+   "",
+   "a158d8421"
+  ],
+  [
+   "C",
+   "We've already invited a hundred and twenty people, so that's too small.",
+   "",
+   "a36ba4f3a"
+  ],
+  [
+   "A",
+   "What about the hotel downtown?",
+   "",
+   "a297fd912"
+  ],
+  [
+   "C",
+   "The Carlton has a ballroom for two hundred, and they'll include catering in the price.",
+   "",
+   "a7a0711dd"
+  ],
+  [
+   "A",
+   "That sounds perfect. Jun, could you call them today to check the date?",
+   "",
+   "a07044608"
+  ],
+  [
+   "B",
+   "Sure, I'll call right after this meeting.",
+   "",
+   "a444ba6f1"
+  ]
+ ],
+ "exq": [
+  {
+   "q": "What are the speakers planning?",
+   "a": "A product launch",
+   "w": [
+    "An art exhibition",
+    "A wedding reception",
+    "A training session"
+   ],
+   "ty": "gist",
+   "ev": "We need to choose a venue for the product launch by Friday."
+  },
+  {
+   "q": "Why is the Riverside Gallery not suitable?",
+   "a": "It is too small.",
+   "w": [
+    "It is too expensive.",
+    "It is far away.",
+    "It is closed on Fridays."
+   ],
+   "ty": "detail",
+   "ev": "so that's too small"
+  },
+  {
+   "q": "What will Jun most likely do next?",
+   "a": "Call a hotel",
+   "w": [
+    "Send invitations",
+    "Visit a gallery",
+    "Order food"
+   ],
+   "ty": "next",
+   "ev": "I'll call right after this meeting."
+  }
+ ],
+ "chu": "kd"
+}

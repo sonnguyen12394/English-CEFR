@@ -1,0 +1,112 @@
+{
+ "n": 166,
+ "nguon": "Đề 4 · Part 4 · 9",
+ "id": "d04-p4-09",
+ "dang": "📢 Bài nói",
+ "kind": "ann",
+ "title": "",
+ "g": {
+  "t": "Workshop Schedule",
+  "h": [
+   "Time",
+   "Workshop",
+   "Room"
+  ],
+  "r": [
+   [
+    "10:00",
+    "Social Media Basics",
+    "101"
+   ],
+   [
+    "11:30",
+    "Writing for the Web",
+    "204"
+   ],
+   [
+    "1:30",
+    "Video Marketing",
+    "Hall B"
+   ],
+   [
+    "3:00",
+    "Data and Analytics",
+    "305"
+   ]
+  ]
+ },
+ "L": [
+  [
+   "N",
+   "Good morning, conference attendees.",
+   "",
+   "abe064c91"
+  ],
+  [
+   "N",
+   "Please note one change to today's workshop schedule.",
+   "",
+   "ac7157a39"
+  ],
+  [
+   "N",
+   "Because the projector in Hall B isn't working, the video marketing workshop will be moved to the room used for Social Media Basics this morning.",
+   "",
+   "a13325790"
+  ],
+  [
+   "N",
+   "The time will not change.",
+   "",
+   "afee965ee"
+  ],
+  [
+   "N",
+   "Lunch will be served in the main lobby from twelve thirty.",
+   "",
+   "a5a42c141"
+  ],
+  [
+   "N",
+   "Don't forget to collect your certificate at the registration desk before you leave.",
+   "",
+   "aacb3031c"
+  ]
+ ],
+ "exq": [
+  {
+   "q": "Why is the workshop being moved?",
+   "a": "Some equipment is not working.",
+   "w": [
+    "A room is too small.",
+    "A speaker is late.",
+    "The time has changed."
+   ],
+   "ty": "detail",
+   "ev": "the projector in Hall B isn't working"
+  },
+  {
+   "q": "Look at the graphic. Where will the video marketing workshop take place?",
+   "a": "Room 101",
+   "w": [
+    "Room 204",
+    "Hall B",
+    "Room 305"
+   ],
+   "ty": "graphic",
+   "ev": "the video marketing workshop will be moved to the room used for Social Media Basics this morning"
+  },
+  {
+   "q": "What should attendees do before leaving?",
+   "a": "Pick up a certificate",
+   "w": [
+    "Return their badges",
+    "Complete a survey",
+    "Pay a fee"
+   ],
+   "ty": "next",
+   "ev": "collect your certificate at the registration desk before you leave"
+  }
+ ],
+ "chu": "vp"
+}

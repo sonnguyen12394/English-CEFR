@@ -1,0 +1,122 @@
+{
+ "n": 176,
+ "nguon": "Đề 4 · Part 7 · 7",
+ "id": "d04-p7-07",
+ "dang": "📄 Đọc hiểu",
+ "kind": "Web page",
+ "title": "Web page · Harbor Point Ferry Service",
+ "g": null,
+ "L": [
+  [
+   "W",
+   "Ferries between Harbor Point and Gull Island depart every hour from 7:00 A.M. to 7:00 P.M.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "The crossing takes about 40 minutes.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Tickets can be purchased online or at the terminal.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Online tickets are $2 cheaper than tickets bought at the terminal.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Bicycles are allowed on all ferries for an additional $5.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Please arrive at the terminal at least 15 minutes before departure.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "During stormy weather, services may be canceled; check this page for updates.",
+   "",
+   ""
+  ]
+ ],
+ "exq": [
+  {
+   "q": "How long does the crossing take?",
+   "a": "About 40 minutes",
+   "w": [
+    "About 20 minutes",
+    "About 30 minutes",
+    "About 60 minutes"
+   ],
+   "ev": "The crossing takes about 40 minutes.",
+   "why": "Bài ghi chuyến qua mất khoảng 40 phút.",
+   "lg": {
+    "og": {
+     "About 40 minutes": "Khoảng 40 phút",
+     "About 20 minutes": "Khoảng 20 phút",
+     "About 30 minutes": "Khoảng 30 phút",
+     "About 60 minutes": "Khoảng 60 phút"
+    },
+    "ly": "Đáp án \"About 40 minutes\": chuyến qua mất khoảng 40 phút.",
+    "dich": "Chuyến qua đảo mất khoảng 40 phút."
+   },
+   "ty": "detail"
+  },
+  {
+   "q": "What is indicated about online tickets?",
+   "a": "Buying them saves some money.",
+   "w": [
+    "They must be bought two days ahead.",
+    "They include an extra $5 bicycle fee.",
+    "They allow boarding 15 minutes late."
+   ],
+   "ev": "Online tickets are $2 cheaper than tickets bought at the terminal.",
+   "why": "Vé trực tuyến rẻ hơn 2 đô la.",
+   "lg": {
+    "og": {
+     "Buying them saves some money.": "Mua loại này tiết kiệm được tiền",
+     "They must be bought two days ahead.": "Phải mua trước hai ngày",
+     "They include an extra $5 bicycle fee.": "Đã gồm phí xe đạp 5 đô la",
+     "They allow boarding 15 minutes late.": "Cho phép lên phà trễ 15 phút"
+    },
+    "ly": "Vé mua trực tuyến rẻ hơn vé tại bến 2 đô la: \"Buying them saves some money.\" Không có quy định mua trước hai ngày hay lên phà trễ.",
+    "dich": "Vé trực tuyến rẻ hơn vé mua tại bến 2 đô la."
+   },
+   "ty": "true"
+  },
+  {
+   "q": "Why might services be canceled?",
+   "a": "Because of rough weather at sea",
+   "w": [
+    "Because tickets sold online run out",
+    "Because bicycles exceed the allowed number",
+    "Because the crossing takes too long"
+   ],
+   "ev": "During stormy weather, services may be canceled",
+   "why": "Khi có bão, chuyến có thể bị huỷ.",
+   "lg": {
+    "og": {
+     "Because of rough weather at sea": "Vì thời tiết xấu trên biển",
+     "Because tickets sold online run out": "Vì vé bán trực tuyến hết",
+     "Because bicycles exceed the allowed number": "Vì số xe đạp vượt mức cho phép",
+     "Because the crossing takes too long": "Vì chuyến qua lại mất quá lâu"
+    },
+    "ly": "Chuyến phà có thể bị huỷ khi trời bão: \"Because of rough weather at sea\". Vé, xe đạp và thời gian qua lại không phải lý do huỷ.",
+    "dich": "Khi có bão, các chuyến có thể bị huỷ."
+   },
+   "ty": "detail"
+  }
+ ],
+ "chu": "dl"
+}

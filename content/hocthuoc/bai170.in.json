@@ -1,0 +1,100 @@
+{
+ "n": 170,
+ "nguon": "Đề 4 · Part 6 · 4",
+ "id": "d04-p6-04",
+ "dang": "✉️ Văn bản",
+ "kind": "Memo",
+ "title": "To: All staff · From: Finance Department · Subject: New expense system",
+ "g": null,
+ "L": [
+  [
+   "W",
+   "Starting March 1, all expense claims must be submitted through our new online system.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Paper forms will no longer be accepted.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "To submit a claim, log in with your employee ID and upload a photo of each receipt.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Receipts must be clear enough to read.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Claims submitted by the 20th of each month will be paid with that month's salary.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Those submitted after the 20th will be paid the following month.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "If you have any questions, please contact the finance department at extension 2250.",
+   "",
+   ""
+  ]
+ ],
+ "exq": [
+  {
+   "q": "Part 6 · chỗ trống 1",
+   "a": "accepted",
+   "w": [
+    "accept",
+    "accepting",
+    "acceptance"
+   ],
+   "why": "Mẫu giấy được chấp nhận (bị động): will no longer be accepted.",
+   "ty": "word"
+  },
+  {
+   "q": "Part 6 · chỗ trống 2",
+   "a": "Receipts must be clear enough to read.",
+   "w": [
+    "The finance department is on the fourth floor.",
+    "Paper forms can still be collected from reception.",
+    "Each employee can now work from home on Fridays."
+   ],
+   "why": "Câu trước: tải ảnh từng hoá đơn → câu chèn: ảnh hoá đơn phải đủ rõ để đọc. \"Paper forms can still be collected…\" trái với câu trước (không dùng phiếu giấy nữa).",
+   "ty": "insert"
+  },
+  {
+   "q": "Part 6 · chỗ trống 3",
+   "a": "after",
+   "w": [
+    "before",
+    "during",
+    "until"
+   ],
+   "why": "Nộp sau ngày 20 thì trả vào tháng sau → after.",
+   "ty": "word"
+  },
+  {
+   "q": "Part 6 · chỗ trống 4",
+   "a": "contact",
+   "w": [
+    "attach",
+    "attend",
+    "approve"
+   ],
+   "why": "contact the finance department = liên hệ phòng tài chính.",
+   "ty": "word"
+  }
+ ],
+ "chu": "tc"
+}

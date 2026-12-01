@@ -1,0 +1,222 @@
+{
+ "n": 181,
+ "nguon": "Đề 4 · Part 7 · 12",
+ "id": "d04-p7-12",
+ "dang": "📄 Đọc hiểu",
+ "kind": "Invoice + e-mail",
+ "title": "Invoice · Bluebird Catering · E-mail · To: Bluebird Catering · From: Ian Fletcher, Ardent Consulting · Date: June 9",
+ "g": null,
+ "L": [
+  [
+   "W",
+   "(1) Invoice · Bluebird Catering",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Client: Ardent Consulting",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Event: Staff lunch, June 6",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Sandwich platters (6 at $45): $270.00",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Fruit trays (3 at $30): $90.00",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Beverages (40 at $2): $80.00",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Delivery: $20.00 — Total: $460.00",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Payment due by June 30.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "(2) E-mail · To: Bluebird Catering · From: Ian Fletcher, Ardent Consulting · Date: June 9",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Hello, Thank you for the excellent lunch last week.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Everyone enjoyed the food.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "However, I noticed a problem with the invoice.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "We ordered two fruit trays, not three, and only two were delivered.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Could you please send a corrected invoice?",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "I will pay the full amount as soon as I receive it.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Best regards, Ian Fletcher",
+   "",
+   ""
+  ]
+ ],
+ "exq": [
+  {
+   "q": "What event did Bluebird Catering provide food for?",
+   "a": "A staff lunch",
+   "w": [
+    "A wedding",
+    "A conference dinner",
+    "A retirement party"
+   ],
+   "ev": "Event: Staff lunch, June 6",
+   "why": "Bữa trưa của nhân viên ngày 6/6.",
+   "lg": {
+    "og": {
+     "A staff lunch": "Một bữa trưa nhân viên",
+     "A wedding": "Một đám cưới",
+     "A conference dinner": "Một bữa tối hội nghị",
+     "A retirement party": "Tiệc nghỉ hưu"
+    },
+    "ly": "Hoá đơn ghi sự kiện là bữa trưa nhân viên (Staff lunch).",
+    "dich": "Sự kiện: Bữa trưa nhân viên, ngày 6 tháng 6."
+   },
+   "ty": "detail"
+  },
+  {
+   "q": "What is the purpose of Mr. Fletcher's e-mail?",
+   "a": "To report a billing error",
+   "w": [
+    "To place a new order",
+    "To complain about the food",
+    "To change a delivery date"
+   ],
+   "ev": "I noticed a problem with the invoice",
+   "why": "Báo hoá đơn bị sai.",
+   "lg": {
+    "og": {
+     "To report a billing error": "Báo lỗi hoá đơn",
+     "To place a new order": "Đặt đơn mới",
+     "To complain about the food": "Phàn nàn về đồ ăn",
+     "To change a delivery date": "Đổi ngày giao"
+    },
+    "ly": "Ông nói hoá đơn tính ba khay trái cây trong khi chỉ đặt và nhận hai, và xin hoá đơn đã sửa.",
+    "dich": "Tôi thấy có vấn đề với hoá đơn. Chúng tôi đặt hai khay trái cây, không phải ba."
+   },
+   "ty": "purpose"
+  },
+  {
+   "q": "By how much was Ardent Consulting overcharged?",
+   "a": "$30",
+   "w": [
+    "$20",
+    "$45",
+    "$90"
+   ],
+   "x": 1,
+   "ev": "We ordered two fruit trays, not three",
+   "why": "Hoá đơn tính 3 khay trái cây × $30; thực tế 2 khay → tính thừa $30.",
+   "lg": {
+    "og": {
+     "$30": "30 đô la",
+     "$20": "20 đô la",
+     "$45": "45 đô la",
+     "$90": "90 đô la"
+    },
+    "ly": "Mỗi khay trái cây 30 đô la, bị tính thừa một khay nên thừa 30 đô la.",
+    "dich": "Khay trái cây (3 khay × 30 đô la): 90 đô la."
+   },
+   "ty": "detail"
+  },
+  {
+   "q": "What does Mr. Fletcher say about the food?",
+   "a": "His colleagues liked it.",
+   "w": [
+    "It arrived late.",
+    "It was too expensive.",
+    "Some items were missing."
+   ],
+   "ev": "Everyone enjoyed the food.",
+   "why": "Mọi người đều thích món ăn.",
+   "lg": {
+    "og": {
+     "His colleagues liked it.": "Đồng nghiệp ông thích",
+     "It arrived late.": "Giao trễ",
+     "It was too expensive.": "Quá đắt",
+     "Some items were missing.": "Thiếu một số món"
+    },
+    "ly": "Ông viết mọi người đều thích đồ ăn.",
+    "dich": "Cảm ơn bữa trưa tuyệt vời tuần trước. Mọi người đều thích đồ ăn."
+   },
+   "ty": "detail"
+  },
+  {
+   "q": "What will the corrected total most likely be?",
+   "a": "$430.00",
+   "w": [
+    "$460.00",
+    "$400.00",
+    "$490.00"
+   ],
+   "x": 1,
+   "ev": "Fruit trays (3 at $30): $90.00",
+   "why": "$460 − $30 (một khay trái cây tính thừa) = $430.",
+   "lg": {
+    "og": {
+     "$430.00": "430 đô la",
+     "$460.00": "460 đô la",
+     "$400.00": "400 đô la",
+     "$490.00": "490 đô la"
+    },
+    "ly": "Tổng 460 đô la trừ 30 đô la tiền khay thừa còn 430 đô la.",
+    "dich": "Tôi sẽ thanh toán đủ số tiền ngay khi nhận được hoá đơn đã sửa."
+   },
+   "ty": "infer"
+  }
+ ],
+ "chu": "tc"
+}

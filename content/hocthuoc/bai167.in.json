@@ -1,0 +1,112 @@
+{
+ "n": 167,
+ "nguon": "Đề 4 · Part 4 · 10",
+ "id": "d04-p4-10",
+ "dang": "📢 Bài nói",
+ "kind": "ad",
+ "title": "",
+ "g": {
+  "t": "Phone Plans",
+  "h": [
+   "Plan",
+   "Monthly data",
+   "Price"
+  ],
+  "r": [
+   [
+    "Lite",
+    "5 GB",
+    "$15"
+   ],
+   [
+    "Plus",
+    "20 GB",
+    "$25"
+   ],
+   [
+    "Max",
+    "50 GB",
+    "$35"
+   ],
+   [
+    "Unlimited",
+    "No limit",
+    "$50"
+   ]
+  ]
+ },
+ "L": [
+  [
+   "N",
+   "Is your phone bill too high?",
+   "",
+   "a176a8db6"
+  ],
+  [
+   "N",
+   "Switch to Spark Mobile this month and save.",
+   "",
+   "a0528d7cf"
+  ],
+  [
+   "N",
+   "All our plans include unlimited calls and texts.",
+   "",
+   "a6d108b85"
+  ],
+  [
+   "N",
+   "And for a limited time, our most popular plan, the one with twenty gigabytes of data, comes with a free pair of wireless headphones.",
+   "",
+   "a8bf00e02"
+  ],
+  [
+   "N",
+   "Visit any Spark Mobile store before the end of the month and bring your current phone bill.",
+   "",
+   "a0e50925b"
+  ],
+  [
+   "N",
+   "Our staff will show you how much you can save.",
+   "",
+   "af63c4c7a"
+  ]
+ ],
+ "exq": [
+  {
+   "q": "What is included in all plans?",
+   "a": "Unlimited calls and texts",
+   "w": [
+    "Free headphones",
+    "International roaming",
+    "A new phone"
+   ],
+   "ty": "detail",
+   "ev": "All our plans include unlimited calls and texts."
+  },
+  {
+   "q": "Look at the graphic. Which plan comes with free headphones?",
+   "a": "Plus",
+   "w": [
+    "Lite",
+    "Max",
+    "Unlimited"
+   ],
+   "ty": "graphic",
+   "ev": "the one with twenty gigabytes of data, comes with a free pair of wireless headphones"
+  },
+  {
+   "q": "What should listeners bring to the store?",
+   "a": "Their current phone bill",
+   "w": [
+    "A photo ID",
+    "Their old phone",
+    "A printed coupon"
+   ],
+   "ty": "next",
+   "ev": "bring your current phone bill"
+  }
+ ],
+ "chu": "mb"
+}

@@ -1,0 +1,110 @@
+{
+ "n": 187,
+ "nguon": "Đề 4 · Part 2 · bộ 3",
+ "id": "de4-p2-bo3",
+ "dang": "💬 Hỏi – đáp",
+ "kind": "Part 2 · bộ 3 · 5 câu hỏi – đáp",
+ "title": "",
+ "g": null,
+ "L": [
+  [
+   "A",
+   "Do you have time to meet this afternoon?",
+   "",
+   "a56a71a11"
+  ],
+  [
+   "B",
+   "I'm free after three.",
+   "",
+   ""
+  ],
+  [
+   "A",
+   "Why hasn't the package been delivered?",
+   "",
+   "a8b4a95d2"
+  ],
+  [
+   "B",
+   "The address on the label was wrong.",
+   "",
+   ""
+  ],
+  [
+   "A",
+   "Will the new copier be delivered this week?",
+   "",
+   "a21c7446c"
+  ],
+  [
+   "B",
+   "Actually, it arrived this morning.",
+   "",
+   ""
+  ],
+  [
+   "A",
+   "The client called to say she'll be twenty minutes late.",
+   "",
+   "a5f0c0c1e"
+  ],
+  [
+   "B",
+   "Then let's start without her.",
+   "",
+   ""
+  ],
+  [
+   "A",
+   "What's the best way to get to the convention center?",
+   "",
+   "a1819b4af"
+  ],
+  [
+   "B",
+   "The subway is fastest.",
+   "",
+   ""
+  ]
+ ],
+ "exq": [
+  {
+   "q": "Do you have time to meet this afternoon?",
+   "a": "I'm free after three.",
+   "w": [
+    "We met last year.",
+    "It's time to go."
+   ],
+   "ty": "yn"
+  },
+  {
+   "q": "Why hasn't the package been delivered?",
+   "a": "The address on the label was wrong.",
+   "w": [
+    "Yes, it was delivered.",
+    "A large package."
+   ],
+   "ty": "wh"
+  },
+  {
+   "q": "Will the new copier be delivered this week?",
+   "a": "Actually, it arrived this morning.",
+   "w": [
+    "It's been a long week.",
+    "We need more copies."
+   ],
+   "ty": "yn"
+  },
+  {
+   "q": "The client called to say she'll be twenty minutes late.",
+   "a": "Then let's start without her.",
+   "w": [
+    "Call me later, please.",
+    "It's twenty dollars."
+   ],
+   "ty": "stmt"
+  }
+ ],
+ "chu": "vp"
+}

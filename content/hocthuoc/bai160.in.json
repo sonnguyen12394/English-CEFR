@@ -1,0 +1,89 @@
+{
+ "n": 160,
+ "nguon": "Đề 4 · Part 4 · 2",
+ "id": "d04-p4-02",
+ "dang": "📢 Bài nói",
+ "kind": "ann",
+ "title": "",
+ "g": null,
+ "L": [
+  [
+   "N",
+   "Attention, visitors.",
+   "",
+   "a1c9fb1de"
+  ],
+  [
+   "N",
+   "The museum will close in thirty minutes, at five P.M.",
+   "",
+   "a9ed66eaa"
+  ],
+  [
+   "N",
+   "Please make your way toward the exits on the first floor.",
+   "",
+   "aa0e55024"
+  ],
+  [
+   "N",
+   "The gift shop will remain open until five thirty for anyone who would like to purchase souvenirs.",
+   "",
+   "a50d721b9"
+  ],
+  [
+   "N",
+   "Also, we'd like to remind you that our new photography exhibition opens this Saturday.",
+   "",
+   "ad4a47560"
+  ],
+  [
+   "N",
+   "Members can attend a special preview on Friday evening.",
+   "",
+   "a6bf084e2"
+  ],
+  [
+   "N",
+   "Thank you for visiting the Grant City Museum.",
+   "",
+   "ae27834bc"
+  ]
+ ],
+ "exq": [
+  {
+   "q": "Where is the announcement being made?",
+   "a": "At a museum",
+   "w": [
+    "At a shopping mall",
+    "At a theater",
+    "At a train station"
+   ],
+   "ty": "gist",
+   "ev": "Thank you for visiting the Grant City Museum."
+  },
+  {
+   "q": "What does the speaker say about the gift shop?",
+   "a": "It will stay open later.",
+   "w": [
+    "It is having a sale.",
+    "It is closed today.",
+    "It sells photography books."
+   ],
+   "ty": "detail",
+   "ev": "The gift shop will remain open until five thirty"
+  },
+  {
+   "q": "Who can attend a preview on Friday?",
+   "a": "Museum members",
+   "w": [
+    "Photographers",
+    "Gift shop customers",
+    "School groups"
+   ],
+   "ty": "detail",
+   "ev": "Members can attend a special preview on Friday evening."
+  }
+ ],
+ "chu": "an"
+}

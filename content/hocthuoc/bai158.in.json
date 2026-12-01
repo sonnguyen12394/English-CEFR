@@ -1,0 +1,107 @@
+{
+ "n": 158,
+ "nguon": "Đề 4 · Part 3 · 13",
+ "id": "d04-p3-13",
+ "dang": "🗣 Hội thoại",
+ "kind": "",
+ "title": "",
+ "g": {
+  "t": "Building Directory",
+  "h": [
+   "Floor",
+   "Company"
+  ],
+  "r": [
+   [
+    "2",
+    "Nolan Accounting"
+   ],
+   [
+    "3",
+    "Brightway Travel"
+   ],
+   [
+    "4",
+    "Medline Clinic"
+   ],
+   [
+    "5",
+    "Orion Software"
+   ]
+  ]
+ },
+ "L": [
+  [
+   "B",
+   "Excuse me, I have an interview at a software company in this building, but I forgot the name.",
+   "",
+   "a0cd55fb9"
+  ],
+  [
+   "A",
+   "There's only one software company here. It's on the top floor.",
+   "",
+   "a5ca95d65"
+  ],
+  [
+   "B",
+   "Thank you. Should I sign in somewhere?",
+   "",
+   "ae7cbf6ca"
+  ],
+  [
+   "A",
+   "Yes, please write your name in this visitor book and take a badge.",
+   "",
+   "a906df5ab"
+  ],
+  [
+   "B",
+   "Do I need to return the badge when I leave?",
+   "",
+   "acab70485"
+  ],
+  [
+   "A",
+   "Yes, just drop it in the box by the door.",
+   "",
+   "a7c79ec9b"
+  ]
+ ],
+ "exq": [
+  {
+   "q": "Why is the man visiting the building?",
+   "a": "To attend an interview",
+   "w": [
+    "To deliver a package",
+    "To see a doctor",
+    "To book a trip"
+   ],
+   "ty": "gist",
+   "ev": "I have an interview at a software company in this building"
+  },
+  {
+   "q": "Look at the graphic. Which floor will the man go to?",
+   "a": "Floor 5",
+   "w": [
+    "Floor 2",
+    "Floor 3",
+    "Floor 4"
+   ],
+   "ty": "graphic",
+   "ev": "It's on the top floor."
+  },
+  {
+   "q": "What does the woman ask the man to do?",
+   "a": "Sign a visitor book",
+   "w": [
+    "Show an ID card",
+    "Wait in the lobby",
+    "Call the company"
+   ],
+   "ty": "next",
+   "ev": "please write your name in this visitor book"
+  }
+ ],
+ "chu": "ns"
+}

@@ -1,0 +1,228 @@
+{
+ "n": 183,
+ "nguon": "Đề 4 · Part 7 · 14",
+ "id": "d04-p7-14",
+ "dang": "📄 Đọc hiểu",
+ "kind": "Notice + schedule + e-mail",
+ "title": "Notice · Elmwood Public Library: Free Digital Skills Workshops · Workshop Schedule · October · E-mail · To: info@elmwoodlibrary.org · From: George Patel · Date: October 2",
+ "g": null,
+ "L": [
+  [
+   "W",
+   "(1) Notice · Elmwood Public Library: Free Digital Skills Workshops",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "This October, the Elmwood Public Library is offering a series of free workshops to help residents improve their digital skills.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Each workshop lasts 90 minutes and is limited to 15 participants.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Laptops are provided, but participants are welcome to bring their own devices.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Registration is required; sign up at the information desk or on our Web site.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "(2) Workshop Schedule · October",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "October 3: Creating a Strong Password (Room A)",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "October 10: Safe Online Banking (Room A)",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "October 17: Video Calls with Family (Room A)",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "October 24: Selling Items Online (Room B)",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "All workshops begin at 6:30 P.M.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "(3) E-mail · To: info@elmwoodlibrary.org · From: George Patel · Date: October 2",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Hello, I signed up for the workshop on video calls because my grandchildren live overseas, and I'd like to talk to them more often.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Unfortunately, I have a doctor's appointment that evening.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Is there any chance the same workshop will be offered again in November?",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "If not, could I join the session on selling items online instead?",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Thank you, George Patel",
+   "",
+   ""
+  ]
+ ],
+ "exq": [
+  {
+   "q": "What is indicated about the workshops?",
+   "a": "Attendance is capped at fifteen.",
+   "w": [
+    "They run for two hours each session.",
+    "They are scheduled for early mornings.",
+    "They require a $15 registration fee."
+   ],
+   "ev": "is limited to 15 participants",
+   "why": "Mỗi buổi tối đa 15 người.",
+   "lg": {
+    "og": {
+     "Attendance is capped at fifteen.": "Số người tham dự tối đa là mười lăm",
+     "They run for two hours each session.": "Mỗi buổi kéo dài hai giờ",
+     "They are scheduled for early mornings.": "Được xếp vào sáng sớm",
+     "They require a $15 registration fee.": "Phải trả phí đăng ký 15 đô la"
+    },
+    "ly": "Mỗi buổi giới hạn 15 người: \"Attendance is capped at fifteen.\" Mỗi buổi dài 90 phút, bắt đầu 6:30 chiều và miễn phí.",
+    "dich": "Mỗi buổi kéo dài 90 phút và giới hạn 15 người tham gia."
+   },
+   "ty": "true"
+  },
+  {
+   "q": "What are participants welcome to do?",
+   "a": "Bring their own laptops",
+   "w": [
+    "Invite family members",
+    "Record the sessions",
+    "Arrive early for practice"
+   ],
+   "ev": "participants are welcome to bring their own devices",
+   "why": "Được mang máy của mình.",
+   "lg": {
+    "og": {
+     "Bring their own laptops": "Mang máy tính của mình",
+     "Invite family members": "Mời người nhà",
+     "Record the sessions": "Ghi âm buổi học",
+     "Arrive early for practice": "Đến sớm tập thêm"
+    },
+    "ly": "Thông báo nói thư viện có sẵn máy tính nhưng người tham gia được chào đón mang thiết bị riêng.",
+    "dich": "Máy tính xách tay được cung cấp, nhưng người tham gia có thể mang thiết bị của mình."
+   },
+   "ty": "detail"
+  },
+  {
+   "q": "On what date is Mr. Patel's doctor's appointment?",
+   "a": "October 17",
+   "w": [
+    "October 3",
+    "October 10",
+    "October 24"
+   ],
+   "x": 1,
+   "ev": "October 17: Video Calls with Family (Room A)",
+   "why": "E-mail: anh có hẹn bác sĩ đúng tối có lớp gọi video. Lịch: lớp gọi video ngày 17/10.",
+   "lg": {
+    "og": {
+     "October 17": "Ngày 17/10",
+     "October 3": "Ngày 3/10",
+     "October 10": "Ngày 10/10",
+     "October 24": "Ngày 24/10"
+    },
+    "ly": "Ông đăng ký buổi gọi video nhưng có hẹn bác sĩ tối đó. Lịch ghi buổi này ngày 17/10.",
+    "dich": "Ngày 17 tháng 10: Gọi video với gia đình (Phòng A)."
+   },
+   "ty": "detail"
+  },
+  {
+   "q": "Why is Mr. Patel interested in video calls?",
+   "a": "To stay in touch with relatives",
+   "w": [
+    "To make appointments with his doctor",
+    "To sell items to overseas shoppers",
+    "To finish his banking from abroad"
+   ],
+   "ev": "my grandchildren live overseas",
+   "why": "Các cháu của ông sống ở nước ngoài.",
+   "lg": {
+    "og": {
+     "To stay in touch with relatives": "Để giữ liên lạc với người thân",
+     "To make appointments with his doctor": "Để đặt lịch hẹn với bác sĩ",
+     "To sell items to overseas shoppers": "Để bán đồ cho người mua ở nước ngoài",
+     "To finish his banking from abroad": "Để làm ngân hàng từ nước ngoài"
+    },
+    "ly": "Ông muốn nói chuyện với các cháu ở nước ngoài thường xuyên hơn: \"To stay in touch with relatives\". Lịch khám bác sĩ chỉ là lý do ông phải vắng.",
+    "dich": "Các cháu của tôi sống ở nước ngoài."
+   },
+   "ty": "detail"
+  },
+  {
+   "q": "Where will Mr. Patel most likely go if he joins the other workshop?",
+   "a": "Room B",
+   "w": [
+    "Room A",
+    "The information desk",
+    "The main hall"
+   ],
+   "x": 1,
+   "ev": "October 24: Selling Items Online (Room B)",
+   "why": "Lớp bán hàng trên mạng (anh muốn chuyển sang) học ở phòng B.",
+   "lg": {
+    "og": {
+     "Room B": "Phòng B",
+     "Room A": "Phòng A",
+     "The information desk": "Quầy thông tin",
+     "The main hall": "Hội trường chính"
+    },
+    "ly": "Ông hỏi có thể dự buổi bán đồ trực tuyến, và lịch ghi buổi này ở Phòng B.",
+    "dich": "Ngày 24 tháng 10: Bán đồ trực tuyến (Phòng B)."
+   },
+   "ty": "infer"
+  }
+ ],
+ "chu": "an"
+}

@@ -1,0 +1,83 @@
+{
+ "n": 152,
+ "nguon": "Đề 4 · Part 3 · 7",
+ "id": "d04-p3-07",
+ "dang": "🗣 Hội thoại",
+ "kind": "",
+ "title": "",
+ "g": null,
+ "L": [
+  [
+   "B",
+   "I'd like to book the three-day mountain tour that's advertised in your window.",
+   "",
+   "a86365bc1"
+  ],
+  [
+   "A",
+   "Of course. The tour leaves every Saturday. How many people are in your group?",
+   "",
+   "a9d852eb4"
+  ],
+  [
+   "B",
+   "Just two, my wife and me.",
+   "",
+   "a6ace28fd"
+  ],
+  [
+   "A",
+   "This weekend's tour is full, but there are seats on the one after that.",
+   "",
+   "a3625b1c3"
+  ],
+  [
+   "B",
+   "That's fine. Is hotel accommodation included?",
+   "",
+   "adb70acbf"
+  ],
+  [
+   "A",
+   "Yes, the price includes two nights at a mountain lodge and all breakfasts.",
+   "",
+   "a7b19061e"
+  ]
+ ],
+ "exq": [
+  {
+   "q": "What does the man want to do?",
+   "a": "Book a tour",
+   "w": [
+    "Rent a car",
+    "Change a flight",
+    "Cancel a hotel reservation"
+   ],
+   "ty": "detail",
+   "ev": "I'd like to book the three-day mountain tour"
+  },
+  {
+   "q": "What does the woman say about this weekend's tour?",
+   "a": "It has no seats left.",
+   "w": [
+    "It has been canceled.",
+    "It is more expensive.",
+    "It leaves on Sunday."
+   ],
+   "ty": "detail",
+   "ev": "This weekend's tour is full"
+  },
+  {
+   "q": "What is included in the price?",
+   "a": "Hotel stays and breakfasts",
+   "w": [
+    "All meals and drinks",
+    "Travel insurance",
+    "Ski equipment"
+   ],
+   "ty": "detail",
+   "ev": "the price includes two nights at a mountain lodge and all breakfasts"
+  }
+ ],
+ "chu": "dl"
+}

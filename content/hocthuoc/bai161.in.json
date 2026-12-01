@@ -1,0 +1,77 @@
+{
+ "n": 161,
+ "nguon": "Đề 4 · Part 4 · 4",
+ "id": "d04-p4-04",
+ "dang": "📢 Bài nói",
+ "kind": "news",
+ "title": "",
+ "g": null,
+ "L": [
+  [
+   "N",
+   "In business news today, Coastal Airways announced that it will begin direct flights between Port Elling and Singapore in October.",
+   "",
+   "a137b820f"
+  ],
+  [
+   "N",
+   "The airline says the new route will cut travel time by about four hours.",
+   "",
+   "ae097b754"
+  ],
+  [
+   "N",
+   "Tickets go on sale next Monday, with introductory fares starting at six hundred dollars.",
+   "",
+   "af78c5080"
+  ],
+  [
+   "N",
+   "Coastal Airways also plans to hire around one hundred new flight attendants this year to support its growing network.",
+   "",
+   "a111c3fdf"
+  ],
+  [
+   "N",
+   "Applications can be submitted on the company's Web site.",
+   "",
+   "a8e5a00fc"
+  ]
+ ],
+ "exq": [
+  {
+   "q": "What did Coastal Airways announce?",
+   "a": "A new flight route",
+   "w": [
+    "A merger with another airline",
+    "A new airport",
+    "Lower baggage fees"
+   ],
+   "ty": "detail",
+   "ev": "it will begin direct flights between Port Elling and Singapore in October"
+  },
+  {
+   "q": "What will happen next Monday?",
+   "a": "Tickets will go on sale.",
+   "w": [
+    "The first flight will depart.",
+    "A job fair will be held.",
+    "Fares will increase."
+   ],
+   "ty": "detail",
+   "ev": "Tickets go on sale next Monday"
+  },
+  {
+   "q": "What does the airline plan to do this year?",
+   "a": "Hire flight attendants",
+   "w": [
+    "Buy new airplanes",
+    "Open a training school",
+    "Move its headquarters"
+   ],
+   "ty": "detail",
+   "ev": "plans to hire around one hundred new flight attendants this year"
+  }
+ ],
+ "chu": "pt"
+}

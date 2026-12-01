@@ -1,0 +1,170 @@
+{
+ "n": 185,
+ "nguon": "Đề 4 · Part 2 · bộ 1",
+ "id": "de4-p2-bo1",
+ "dang": "💬 Hỏi – đáp",
+ "kind": "Part 2 · bộ 1 · 10 câu hỏi – đáp",
+ "title": "",
+ "g": null,
+ "L": [
+  [
+   "A",
+   "Where is the closest post office?",
+   "",
+   "aaf9946f3"
+  ],
+  [
+   "B",
+   "Two blocks north of here.",
+   "",
+   ""
+  ],
+  [
+   "A",
+   "Have you finished the inventory report?",
+   "",
+   "ab7d0e92a"
+  ],
+  [
+   "B",
+   "I'm just checking the last page.",
+   "",
+   ""
+  ],
+  [
+   "A",
+   "Who will be leading the safety workshop?",
+   "",
+   "abf155205"
+  ],
+  [
+   "B",
+   "Someone from the fire department.",
+   "",
+   ""
+  ],
+  [
+   "A",
+   "Could you turn down the music a little?",
+   "",
+   "aefef295e"
+  ],
+  [
+   "B",
+   "Sure, is that better?",
+   "",
+   ""
+  ],
+  [
+   "A",
+   "When is the deadline for the grant application?",
+   "",
+   "a0d3c6c69"
+  ],
+  [
+   "B",
+   "The end of next month.",
+   "",
+   ""
+  ],
+  [
+   "A",
+   "Would you like the report printed or sent by e-mail?",
+   "",
+   "a106c50c3"
+  ],
+  [
+   "B",
+   "An e-mail would be fine.",
+   "",
+   ""
+  ],
+  [
+   "A",
+   "The elevator in the east wing is out of order.",
+   "",
+   "a0af6a867"
+  ],
+  [
+   "B",
+   "We can take the stairs.",
+   "",
+   ""
+  ],
+  [
+   "A",
+   "Why is the cafeteria closed today?",
+   "",
+   "affd54630"
+  ],
+  [
+   "B",
+   "They're installing new ovens.",
+   "",
+   ""
+  ],
+  [
+   "A",
+   "Is anyone sitting in this seat?",
+   "",
+   "aea7fa28e"
+  ],
+  [
+   "B",
+   "No, go ahead.",
+   "",
+   ""
+  ],
+  [
+   "A",
+   "How often do you visit the Seoul office?",
+   "",
+   "a88206bac"
+  ],
+  [
+   "B",
+   "About twice a year.",
+   "",
+   ""
+  ]
+ ],
+ "exq": [
+  {
+   "q": "Where is the closest post office?",
+   "a": "Two blocks north of here.",
+   "w": [
+    "Yes, I posted it.",
+    "By overnight delivery."
+   ],
+   "ty": "wh"
+  },
+  {
+   "q": "Have you finished the inventory report?",
+   "a": "I'm just checking the last page.",
+   "w": [
+    "In the storage room.",
+    "A detailed report."
+   ],
+   "ty": "yn"
+  },
+  {
+   "q": "Who will be leading the safety workshop?",
+   "a": "Someone from the fire department.",
+   "w": [
+    "Yes, it was very safe.",
+    "It's on the third floor."
+   ],
+   "ty": "wh"
+  },
+  {
+   "q": "Could you turn down the music a little?",
+   "a": "Sure, is that better?",
+   "w": [
+    "Turn left at the corner.",
+    "The band played last night."
+   ],
+   "ty": "req"
+  }
+ ],
+ "chu": "vp"
+}

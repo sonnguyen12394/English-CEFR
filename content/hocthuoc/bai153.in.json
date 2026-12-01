@@ -1,0 +1,83 @@
+{
+ "n": 153,
+ "nguon": "Đề 4 · Part 3 · 8",
+ "id": "d04-p3-08",
+ "dang": "🗣 Hội thoại",
+ "kind": "",
+ "title": "",
+ "g": null,
+ "L": [
+  [
+   "A",
+   "Hi, you two. I'm here to set up your new laptops.",
+   "",
+   "ad1d0e138"
+  ],
+  [
+   "B",
+   "Great. Will we lose any of the files on our old computers?",
+   "",
+   "ab5c1bf41"
+  ],
+  [
+   "A",
+   "No, I'll copy everything over. It takes about an hour per computer.",
+   "",
+   "a9d0c6edd"
+  ],
+  [
+   "C",
+   "I have a client call at two. Could you do mine first?",
+   "",
+   "a259cc490"
+  ],
+  [
+   "A",
+   "Sure, Anna. I'll start with yours right now.",
+   "",
+   "af6c7042a"
+  ],
+  [
+   "C",
+   "Thanks. I'll work in the meeting room until you're done.",
+   "",
+   "ac79d3d2c"
+  ]
+ ],
+ "exq": [
+  {
+   "q": "Why is the technician visiting the office?",
+   "a": "To set up new computers",
+   "w": [
+    "To repair a printer",
+    "To train new employees",
+    "To update a phone system"
+   ],
+   "ty": "detail",
+   "ev": "I'm here to set up your new laptops."
+  },
+  {
+   "q": "What does the man ask about?",
+   "a": "Whether files will be lost",
+   "w": [
+    "How long the training is",
+    "Which laptop is faster",
+    "Where the meeting room is"
+   ],
+   "ty": "detail",
+   "ev": "Will we lose any of the files on our old computers?"
+  },
+  {
+   "q": "Why does Anna want her computer done first?",
+   "a": "She has a call with a client.",
+   "w": [
+    "She is leaving early.",
+    "Her computer is broken.",
+    "She has a presentation."
+   ],
+   "ty": "detail",
+   "ev": "I have a client call at two."
+  }
+ ],
+ "chu": "kt"
+}

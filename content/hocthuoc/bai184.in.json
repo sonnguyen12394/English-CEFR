@@ -1,0 +1,234 @@
+{
+ "n": 184,
+ "nguon": "Đề 4 · Part 7 · 15",
+ "id": "d04-p7-15",
+ "dang": "📄 Đọc hiểu",
+ "kind": "E-mail + order form + e-mail",
+ "title": "E-mail · To: Office Mart · From: Linda Shaw, Corbin Law Firm · Date: November 3 · Order Form · Corbin Law Firm · November · E-mail · To: Linda Shaw · From: Office Mart · Date: November 4",
+ "g": null,
+ "L": [
+  [
+   "W",
+   "(1) E-mail · To: Office Mart · From: Linda Shaw, Corbin Law Firm · Date: November 3",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Hello, Please find attached our monthly supply order.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "We need everything delivered by Friday, November 7, because our new associates start work the following Monday.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "If any item is unavailable, please substitute a similar product of the same or lower price rather than delaying the order.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Thank you, Linda Shaw, Office Manager",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "(2) Order Form · Corbin Law Firm · November",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Item, quantity, unit price",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Desk chairs (black), 4, $120.00",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Whiteboard markers (box of 12), 6, $9.50",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Printer paper (box), 10, $32.00",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Desk lamps (silver), 4, $28.00",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "(3) E-mail · To: Linda Shaw · From: Office Mart · Date: November 4",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Dear Ms. Shaw,",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Thank you for your order.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "All items will be delivered on Thursday, November 6.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Please note that the silver desk lamps are out of stock, so, as you requested, we have substituted white desk lamps from the same brand, which are $25.00 each.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "The difference has been taken off your invoice.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Best regards, Office Mart Customer Service",
+   "",
+   ""
+  ]
+ ],
+ "exq": [
+  {
+   "q": "Why does Ms. Shaw need the order by November 7?",
+   "a": "New employees will start soon.",
+   "w": [
+    "The office is moving.",
+    "A client is visiting.",
+    "The firm is closing for a holiday."
+   ],
+   "ev": "our new associates start work the following Monday",
+   "why": "Nhân viên mới bắt đầu làm vào thứ Hai sau đó.",
+   "lg": {
+    "og": {
+     "New employees will start soon.": "Nhân viên mới sắp bắt đầu làm",
+     "The office is moving.": "Văn phòng sắp chuyển",
+     "A client is visiting.": "Khách sắp đến thăm",
+     "The firm is closing for a holiday.": "Hãng luật nghỉ lễ"
+    },
+    "ly": "Bà Shaw cần hàng trước 7/11 vì nhân viên mới bắt đầu làm vào thứ Hai kế tiếp.",
+    "dich": "Chúng tôi cần giao mọi thứ trước thứ Sáu, ngày 7 tháng 11, vì các cộng sự mới sẽ bắt đầu làm vào thứ Hai tuần sau đó."
+   },
+   "ty": "detail"
+  },
+  {
+   "q": "What does Ms. Shaw ask the supplier to do if an item is unavailable?",
+   "a": "Send a similar item",
+   "w": [
+    "Call her immediately",
+    "Cancel the whole order",
+    "Deliver it later"
+   ],
+   "ev": "please substitute a similar product of the same or lower price",
+   "why": "Thay bằng sản phẩm tương tự, giá bằng hoặc thấp hơn.",
+   "lg": {
+    "og": {
+     "Send a similar item": "Gửi sản phẩm tương tự",
+     "Call her immediately": "Gọi cho bà ngay",
+     "Cancel the whole order": "Huỷ cả đơn",
+     "Deliver it later": "Giao sau"
+    },
+    "ly": "Bà dặn nếu thiếu hàng thì thay bằng sản phẩm tương tự có giá bằng hoặc thấp hơn.",
+    "dich": "Nếu món nào hết hàng, xin thay bằng sản phẩm tương tự có cùng giá hoặc thấp hơn thay vì trì hoãn đơn hàng."
+   },
+   "ty": "detail"
+  },
+  {
+   "q": "How much will Corbin Law Firm save on the lamps in total?",
+   "a": "$12.00",
+   "w": [
+    "$3.00",
+    "$25.00",
+    "$28.00"
+   ],
+   "x": 1,
+   "ev": "which are $25.00 each",
+   "why": "Đèn bạc $28, đèn trắng $25 → rẻ hơn $3 mỗi cái × 4 cái = $12.",
+   "lg": {
+    "og": {
+     "$12.00": "12 đô la",
+     "$3.00": "3 đô la",
+     "$25.00": "25 đô la",
+     "$28.00": "28 đô la"
+    },
+    "ly": "Bốn đèn, mỗi cái rẻ hơn 3 đô la (28 so với 25), nên tiết kiệm tổng cộng 12 đô la.",
+    "dich": "Đèn màu trắng cùng thương hiệu, giá 25 đô la mỗi chiếc. Phần chênh lệch đã được trừ khỏi hoá đơn của bà."
+   },
+   "ty": "detail"
+  },
+  {
+   "q": "When will the items be delivered?",
+   "a": "On November 6",
+   "w": [
+    "On November 3",
+    "On November 7",
+    "On November 10"
+   ],
+   "ev": "All items will be delivered on Thursday, November 6.",
+   "why": "Giao ngày thứ Năm 6/11.",
+   "lg": {
+    "og": {
+     "On November 6": "Ngày 6/11",
+     "On November 3": "Ngày 3/11",
+     "On November 7": "Ngày 7/11",
+     "On November 10": "Ngày 10/11"
+    },
+    "ly": "E-mail của Office Mart nói mọi món sẽ giao vào thứ Năm, ngày 6/11.",
+    "dich": "Mọi món sẽ được giao vào thứ Năm, ngày 6 tháng 11."
+   },
+   "ty": "detail"
+  },
+  {
+   "q": "What is suggested about the substitution?",
+   "a": "It matches what the buyer approved.",
+   "w": [
+    "It caused the delivery to arrive late.",
+    "It increased the total on the invoice.",
+    "It involved a product from another brand."
+   ],
+   "x": 1,
+   "ev": "as you requested, we have substituted white desk lamps from the same brand",
+   "why": "Cô Shaw đã yêu cầu thay bằng sản phẩm tương tự nếu hết hàng.",
+   "lg": {
+    "og": {
+     "It matches what the buyer approved.": "Phù hợp với điều người mua đã cho phép",
+     "It caused the delivery to arrive late.": "Khiến việc giao hàng bị trễ",
+     "It increased the total on the invoice.": "Làm tăng tổng tiền trên hoá đơn",
+     "It involved a product from another brand.": "Dùng sản phẩm của hãng khác"
+    },
+    "ly": "Cô Shaw cho phép thay bằng hàng tương tự; bên bán đổi đèn sang màu trắng đúng như vậy: \"It matches what the buyer approved.\" Giao hàng sớm một ngày, giá rẻ hơn, cùng hãng.",
+    "dich": "Như cô yêu cầu, chúng tôi đã thay bằng đèn bàn màu trắng cùng hãng."
+   },
+   "ty": "infer"
+  }
+ ],
+ "chu": "mb"
+}

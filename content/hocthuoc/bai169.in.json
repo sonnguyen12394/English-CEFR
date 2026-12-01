@@ -1,0 +1,106 @@
+{
+ "n": 169,
+ "nguon": "Đề 4 · Part 6 · 2",
+ "id": "d04-p6-02",
+ "dang": "✉️ Văn bản",
+ "kind": "Notice",
+ "title": "Fairfield Charity Run",
+ "g": null,
+ "L": [
+  [
+   "W",
+   "The Fairfield Charity Run will take place on Sunday, September 8, at Lakeside Park.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Runners can choose between a five-kilometer course and a ten-kilometer course.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "The registration fee is $25 for adults and $10 for children.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "All money raised will go to the Fairfield Children's Hospital.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Participants who register before August 15 will receive a free T-shirt.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Volunteers are also needed to help at water stations along the course.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "If you are interested in volunteering, please contact the event office at 555-0170.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Last year's run attracted more than 1,500 participants, and organizers are expecting an even larger crowd this year.",
+   "",
+   ""
+  ]
+ ],
+ "exq": [
+  {
+   "q": "Part 6 · chỗ trống 1",
+   "a": "The registration fee is $25 for adults and $10 for children.",
+   "w": [
+    "Lakeside Park also has a popular playground.",
+    "The children's hospital was built a century ago.",
+    "Runners should drink plenty of water."
+   ],
+   "why": "Câu chèn nói phí đăng ký; câu sau: toàn bộ tiền thu được dành cho bệnh viện.",
+   "ty": "insert"
+  },
+  {
+   "q": "Part 6 · chỗ trống 2",
+   "a": "free",
+   "w": [
+    "freely",
+    "freedom",
+    "frees"
+   ],
+   "why": "Trước danh từ T-shirt cần tính từ: free (miễn phí).",
+   "ty": "word"
+  },
+  {
+   "q": "Part 6 · chỗ trống 3",
+   "a": "interested",
+   "w": [
+    "interesting",
+    "interest",
+    "interests"
+   ],
+   "why": "be interested in = quan tâm (tính từ -ed chỉ cảm xúc của người).",
+   "ty": "word"
+  },
+  {
+   "q": "Part 6 · chỗ trống 4",
+   "a": "are expecting",
+   "w": [
+    "expecting",
+    "to expect",
+    "had expected"
+   ],
+   "why": "Nói kế hoạch, dự đoán cho năm nay (sắp diễn ra) → hiện tại tiếp diễn: are expecting.",
+   "ty": "tense"
+  }
+ ],
+ "chu": "an"
+}

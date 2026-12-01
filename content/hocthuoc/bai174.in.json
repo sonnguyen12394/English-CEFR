@@ -1,0 +1,110 @@
+{
+ "n": 174,
+ "nguon": "Đề 4 · Part 7 · 5",
+ "id": "d04-p7-05",
+ "dang": "📄 Đọc hiểu",
+ "kind": "Article",
+ "title": "Granton to Add Bike Lanes",
+ "g": null,
+ "L": [
+  [
+   "W",
+   "The city of Granton announced on Tuesday that it will add 40 kilometers of new bike lanes over the next three years.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "The plan aims to reduce traffic and make cycling safer for commuters.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "City planner Ruth Abbott said the first lanes will be built along Main Street this summer.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "\"We've seen a sharp rise in the number of people cycling to work,\" Abbott explained.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "The project will be funded mainly by a national transportation grant.",
+   "",
+   ""
+  ]
+ ],
+ "exq": [
+  {
+   "q": "What is the purpose of the article?",
+   "a": "To announce a city project",
+   "w": [
+    "To report a road closure",
+    "To promote a local event",
+    "To introduce a new official"
+   ],
+   "ev": "it will add 40 kilometers of new bike lanes over the next three years",
+   "why": "Bài báo thông báo thành phố sẽ làm thêm 40 km làn xe đạp.",
+   "lg": {
+    "og": {
+     "To announce a city project": "Để thông báo một dự án của thành phố",
+     "To report a road closure": "Để đưa tin đóng đường",
+     "To promote a local event": "Để quảng bá một sự kiện địa phương",
+     "To introduce a new official": "Để giới thiệu một viên chức mới"
+    },
+    "ly": "Đáp án \"To announce a city project\": thành phố Granton thông báo sẽ thêm 40 km làn xe đạp mới trong ba năm.",
+    "dich": "Thành phố sẽ thêm 40 km làn xe đạp mới trong ba năm tới."
+   },
+   "ty": "purpose"
+  },
+  {
+   "q": "In the article, the word \"sharp\" is closest in meaning to",
+   "a": "sudden",
+   "w": [
+    "pointed",
+    "clever",
+    "painful"
+   ],
+   "ev": "We've seen a sharp rise in the number of people cycling to work",
+   "why": "a sharp rise = tăng mạnh, đột ngột (sudden).",
+   "lg": {
+    "og": {
+     "sudden": "đột ngột",
+     "pointed": "nhọn",
+     "clever": "thông minh",
+     "painful": "đau"
+    },
+    "ly": "\"A sharp rise\" là một mức tăng đột ngột, gần nghĩa nhất với sudden.",
+    "dich": "Chúng tôi thấy số người đạp xe đi làm tăng mạnh."
+   },
+   "ty": "syn"
+  },
+  {
+   "q": "How will the project mainly be paid for?",
+   "a": "By a national grant",
+   "w": [
+    "By local businesses",
+    "By a new tax",
+    "By bicycle rental fees"
+   ],
+   "ev": "The project will be funded mainly by a national transportation grant.",
+   "why": "Chủ yếu bằng khoản tài trợ giao thông quốc gia.",
+   "lg": {
+    "og": {
+     "By a national grant": "Bằng một khoản tài trợ quốc gia",
+     "By local businesses": "Bằng doanh nghiệp địa phương",
+     "By a new tax": "Bằng một loại thuế mới",
+     "By bicycle rental fees": "Bằng phí thuê xe đạp"
+    },
+    "ly": "Bài nói dự án chủ yếu được tài trợ bằng một khoản trợ cấp giao thông quốc gia.",
+    "dich": "Dự án sẽ chủ yếu được tài trợ bằng một khoản trợ cấp giao thông quốc gia."
+   },
+   "ty": "detail"
+  }
+ ],
+ "chu": "dl"
+}

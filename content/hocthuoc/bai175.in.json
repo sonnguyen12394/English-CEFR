@@ -1,0 +1,109 @@
+{
+ "n": 175,
+ "nguon": "Đề 4 · Part 7 · 6",
+ "id": "d04-p7-06",
+ "dang": "📄 Đọc hiểu",
+ "kind": "Memo",
+ "title": "Memo · To: Sales Staff · From: Derek Wong, Sales Manager · Subject: Client visit",
+ "g": null,
+ "L": [
+  [
+   "W",
+   "Next week, representatives from Halvorsen Retail will visit our office to discuss a possible long-term contract.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "They will arrive on Tuesday at 10:00 A.M. and stay until Thursday afternoon.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "I would like each of you to prepare a short presentation about the products in your area.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Please send me your slides by Monday at noon so that I can review them.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Let's make a strong impression.",
+   "",
+   ""
+  ]
+ ],
+ "exq": [
+  {
+   "q": "Why will representatives from Halvorsen Retail visit?",
+   "a": "To discuss a business agreement",
+   "w": [
+    "To tour a manufacturing site",
+    "To interview job candidates",
+    "To introduce a new product line"
+   ],
+   "ev": "to discuss a possible long-term contract",
+   "why": "Đại diện đến để bàn một hợp đồng dài hạn.",
+   "lg": {
+    "og": {
+     "To discuss a business agreement": "Để bàn một thỏa thuận kinh doanh",
+     "To tour a manufacturing site": "Để tham quan một nơi sản xuất",
+     "To interview job candidates": "Để phỏng vấn ứng viên",
+     "To introduce a new product line": "Để giới thiệu dòng sản phẩm mới"
+    },
+    "ly": "Đáp án \"To discuss a business agreement\": họ đến văn phòng để bàn một hợp đồng dài hạn có thể có.",
+    "dich": "Tuần sau, đại diện của Halvorsen Retail sẽ đến văn phòng để bàn về một hợp đồng dài hạn có thể có."
+   },
+   "ty": "detail"
+  },
+  {
+   "q": "What are the sales staff asked to do by Monday?",
+   "a": "Send files for the manager's review",
+   "w": [
+    "Prepare a room for Tuesday's visitors",
+    "Confirm the client's arrival time",
+    "Print a contract for Thursday"
+   ],
+   "ev": "Please send me your slides by Monday at noon",
+   "why": "Gửi slide cho người viết trước trưa thứ Hai để họ xem lại.",
+   "lg": {
+    "og": {
+     "Send files for the manager's review": "Gửi tệp để quản lý xem xét",
+     "Prepare a room for Tuesday's visitors": "Chuẩn bị phòng cho khách thứ Ba",
+     "Confirm the client's arrival time": "Xác nhận giờ đến của khách",
+     "Print a contract for Thursday": "In hợp đồng cho thứ Năm"
+    },
+    "ly": "Người viết nhờ gửi slide trước trưa thứ Hai để xem lại: \"Send files for the manager's review\". Thứ Ba và thứ Năm chỉ là lịch của khách.",
+    "dich": "Vui lòng gửi tôi các slide trước trưa thứ Hai để tôi xem lại."
+   },
+   "ty": "detail"
+  },
+  {
+   "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"If signed, it would be the largest contract in our company's history.\"",
+   "a": "[1]",
+   "w": [
+    "[2]",
+    "[3]",
+    "[4]"
+   ],
+   "why": "\"it\" chỉ \"a possible long-term contract\" ở câu đầu → câu chèn đứng ngay sau câu đó (vị trí [1]); ở [2]–[4] \"it\" không có gì để chỉ.",
+   "lg": {
+    "og": {
+     "[1]": "[1]",
+     "[2]": "[2]",
+     "[3]": "[3]",
+     "[4]": "[4]"
+    },
+    "ly": "Câu chèn nói \"it\" (hợp đồng) sẽ là hợp đồng lớn nhất lịch sử công ty, nên đặt ngay sau câu nhắc đến hợp đồng dài hạn (vị trí [1]).",
+    "dich": "Nếu được ký, đó sẽ là hợp đồng lớn nhất trong lịch sử công ty chúng ta."
+   },
+   "ty": "insert"
+  }
+ ],
+ "chu": "kd"
+}

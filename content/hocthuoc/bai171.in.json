@@ -1,0 +1,88 @@
+{
+ "n": 171,
+ "nguon": "Đề 4 · Part 7 · 2",
+ "id": "d04-p7-02",
+ "dang": "📄 Đọc hiểu",
+ "kind": "Notice",
+ "title": "Notice · Elevator Maintenance",
+ "g": null,
+ "L": [
+  [
+   "W",
+   "Please be advised that Elevator B in the north lobby will be out of service from Monday, April 7, to Wednesday, April 9, for scheduled maintenance.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "During this time, please use Elevator A or the south stairway.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Visitors who need help getting to upper floors should ask the security desk for assistance.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "We apologize for the inconvenience.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Facilities Office",
+   "",
+   ""
+  ]
+ ],
+ "exq": [
+  {
+   "q": "What is the notice mainly about?",
+   "a": "A temporary equipment shutdown",
+   "w": [
+    "A change in security desk hours",
+    "Renovation of the south stairway",
+    "A new lobby entrance for visitors"
+   ],
+   "ev": "Elevator B in the north lobby will be out of service",
+   "why": "Thang máy B ngừng hoạt động để bảo trì.",
+   "lg": {
+    "og": {
+     "A temporary equipment shutdown": "Thiết bị tạm ngừng hoạt động",
+     "A change in security desk hours": "Đổi giờ làm việc của quầy an ninh",
+     "Renovation of the south stairway": "Cải tạo cầu thang phía nam",
+     "A new lobby entrance for visitors": "Lối vào sảnh mới cho khách"
+    },
+    "ly": "Thông báo nói thang máy B ngừng hoạt động để bảo trì định kỳ, tức \"A temporary equipment shutdown\". Quầy an ninh và cầu thang chỉ là chỉ dẫn phụ.",
+    "dich": "Thang máy B ở sảnh phía bắc sẽ ngừng hoạt động."
+   },
+   "ty": "purpose"
+  },
+  {
+   "q": "What should visitors who need help do?",
+   "a": "Get help from building security",
+   "w": [
+    "Call the facilities office for an escort",
+    "Reschedule the visit until Wednesday",
+    "Report to the north lobby waiting area"
+   ],
+   "ev": "Visitors who need help getting to upper floors should ask the security desk for assistance.",
+   "why": "Khách cần giúp hãy hỏi quầy an ninh.",
+   "lg": {
+    "og": {
+     "Get help from building security": "Nhờ bộ phận an ninh toà nhà giúp",
+     "Call the facilities office for an escort": "Gọi văn phòng cơ sở vật chất để có người đưa lên",
+     "Reschedule the visit until Wednesday": "Dời chuyến thăm đến thứ Tư",
+     "Report to the north lobby waiting area": "Đến khu chờ ở sảnh phía bắc"
+    },
+    "ly": "Khách cần giúp lên tầng trên thì hỏi quầy an ninh: \"Get help from building security\". Văn phòng cơ sở vật chất chỉ ký tên thông báo.",
+    "dich": "Khách cần giúp lên các tầng trên nên hỏi quầy an ninh."
+   },
+   "ty": "detail"
+  }
+ ],
+ "chu": "nha"
+}

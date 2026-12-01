@@ -1,0 +1,170 @@
+{
+ "n": 186,
+ "nguon": "Đề 4 · Part 2 · bộ 2",
+ "id": "de4-p2-bo2",
+ "dang": "💬 Hỏi – đáp",
+ "kind": "Part 2 · bộ 2 · 10 câu hỏi – đáp",
+ "title": "",
+ "g": null,
+ "L": [
+  [
+   "A",
+   "Which hotel are the conference speakers staying at?",
+   "",
+   "a02738ac8"
+  ],
+  [
+   "B",
+   "The Grandview, near the station.",
+   "",
+   ""
+  ],
+  [
+   "A",
+   "Why don't we ask Mr. Kim to review the contract?",
+   "",
+   "aa1a39d8f"
+  ],
+  [
+   "B",
+   "That's a good idea.",
+   "",
+   ""
+  ],
+  [
+   "A",
+   "What time should we leave for the airport?",
+   "",
+   "a8a00ca1a"
+  ],
+  [
+   "B",
+   "No later than six.",
+   "",
+   ""
+  ],
+  [
+   "A",
+   "Didn't you order more printer ink last week?",
+   "",
+   "abdd9d6b6"
+  ],
+  [
+   "B",
+   "Yes, but it hasn't arrived yet.",
+   "",
+   ""
+  ],
+  [
+   "A",
+   "Where are the extra chairs for the seminar?",
+   "",
+   "a8db451a1"
+  ],
+  [
+   "B",
+   "Ask Jenny at the front desk.",
+   "",
+   ""
+  ],
+  [
+   "A",
+   "Do you want to take a taxi or walk to the restaurant?",
+   "",
+   "af5924838"
+  ],
+  [
+   "B",
+   "It's only five minutes on foot.",
+   "",
+   ""
+  ],
+  [
+   "A",
+   "I think the client prefers the blue design.",
+   "",
+   "a83b141e4"
+  ],
+  [
+   "B",
+   "Then let's go with that one.",
+   "",
+   ""
+  ],
+  [
+   "A",
+   "How did you hear about our company?",
+   "",
+   "ad6bf16ee"
+  ],
+  [
+   "B",
+   "A friend recommended it.",
+   "",
+   ""
+  ],
+  [
+   "A",
+   "Would you be able to cover my shift on Saturday?",
+   "",
+   "a9b3f6c2b"
+  ],
+  [
+   "B",
+   "Sorry, I'm traveling this weekend.",
+   "",
+   ""
+  ],
+  [
+   "A",
+   "Whose idea was it to hold the party outdoors?",
+   "",
+   "a7336c8a7"
+  ],
+  [
+   "B",
+   "I think it was Mark's.",
+   "",
+   ""
+  ]
+ ],
+ "exq": [
+  {
+   "q": "Which hotel are the conference speakers staying at?",
+   "a": "The Grandview, near the station.",
+   "w": [
+    "For three nights.",
+    "They're very good speakers."
+   ],
+   "ty": "wh"
+  },
+  {
+   "q": "Why don't we ask Mr. Kim to review the contract?",
+   "a": "That's a good idea.",
+   "w": [
+    "At the annual review.",
+    "The contract is two pages long."
+   ],
+   "ty": "req"
+  },
+  {
+   "q": "What time should we leave for the airport?",
+   "a": "No later than six.",
+   "w": [
+    "Terminal B.",
+    "Yes, we should leave."
+   ],
+   "ty": "wh"
+  },
+  {
+   "q": "Didn't you order more printer ink last week?",
+   "a": "Yes, but it hasn't arrived yet.",
+   "w": [
+    "It's a color printer.",
+    "In order of importance."
+   ],
+   "ty": "yn"
+  }
+ ],
+ "chu": "vp"
+}

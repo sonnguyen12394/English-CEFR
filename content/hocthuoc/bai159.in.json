@@ -1,0 +1,101 @@
+{
+ "n": 159,
+ "nguon": "Đề 4 · Part 4 · 1",
+ "id": "d04-p4-01",
+ "dang": "📢 Bài nói",
+ "kind": "msg",
+ "title": "",
+ "g": null,
+ "L": [
+  [
+   "N",
+   "Hello, Mr.",
+   "",
+   "a49c127ec"
+  ],
+  [
+   "N",
+   "Brennan.",
+   "",
+   "af32fd02b"
+  ],
+  [
+   "N",
+   "This is Carol from Oakview Property Management.",
+   "",
+   "a5a5c2622"
+  ],
+  [
+   "N",
+   "I'm calling to let you know that the water in your building will be turned off this Thursday from nine A.M.",
+   "",
+   "ad983988d"
+  ],
+  [
+   "N",
+   "to one P.M.",
+   "",
+   "a6c576f25"
+  ],
+  [
+   "N",
+   "Plumbers will be replacing the main pipe in the basement.",
+   "",
+   "a6ceadd3a"
+  ],
+  [
+   "N",
+   "We recommend that you fill a few bottles with water beforehand.",
+   "",
+   "a0e407563"
+  ],
+  [
+   "N",
+   "If the work finishes early, we'll send a text message to all residents.",
+   "",
+   "a5c782087"
+  ],
+  [
+   "N",
+   "Thank you for your understanding.",
+   "",
+   "adb92c080"
+  ]
+ ],
+ "exq": [
+  {
+   "q": "Who most likely is the speaker?",
+   "a": "A property manager",
+   "w": [
+    "A plumber",
+    "A lawyer",
+    "A delivery driver"
+   ],
+   "ty": "gist",
+   "ev": "This is Carol from Oakview Property Management."
+  },
+  {
+   "q": "Why will the water be turned off?",
+   "a": "A pipe will be replaced.",
+   "w": [
+    "The building will be painted.",
+    "A water tank will be cleaned.",
+    "A new bathroom will be installed."
+   ],
+   "ty": "detail",
+   "ev": "Plumbers will be replacing the main pipe in the basement."
+  },
+  {
+   "q": "What does the speaker recommend?",
+   "a": "Storing some water in advance",
+   "w": [
+    "Leaving the building early",
+    "Calling a plumber",
+    "Checking the basement"
+   ],
+   "ty": "next",
+   "ev": "We recommend that you fill a few bottles with water beforehand."
+  }
+ ],
+ "chu": "nha"
+}

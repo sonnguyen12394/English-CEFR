@@ -1,0 +1,89 @@
+{
+ "n": 163,
+ "nguon": "Đề 4 · Part 4 · 6",
+ "id": "d04-p4-06",
+ "dang": "📢 Bài nói",
+ "kind": "tour",
+ "title": "",
+ "g": null,
+ "L": [
+  [
+   "N",
+   "Hi, everyone, and welcome to the Old Town walking tour.",
+   "",
+   "af8b75c0c"
+  ],
+  [
+   "N",
+   "My name is Owen.",
+   "",
+   "a24a899cf"
+  ],
+  [
+   "N",
+   "We'll start here at the clock tower, which was built in 1820, and finish at the harbor about ninety minutes from now.",
+   "",
+   "a0fd54f0a"
+  ],
+  [
+   "N",
+   "Some of the streets are quite steep, so please watch your step.",
+   "",
+   "a81d9d7ee"
+  ],
+  [
+   "N",
+   "We'll stop for a fifteen-minute break at a café near the old market.",
+   "",
+   "a80efb726"
+  ],
+  [
+   "N",
+   "And one more thing: the last tour group got caught in the rain.",
+   "",
+   "a81ffa827"
+  ],
+  [
+   "N",
+   "Make sure you have your umbrellas ready.",
+   "",
+   "ae4a66cc0"
+  ]
+ ],
+ "exq": [
+  {
+   "q": "Where does the tour begin?",
+   "a": "At a clock tower",
+   "w": [
+    "At a harbor",
+    "At a market",
+    "At a café"
+   ],
+   "ty": "detail",
+   "ev": "We'll start here at the clock tower"
+  },
+  {
+   "q": "What does the speaker warn the listeners about?",
+   "a": "Some steep streets",
+   "w": [
+    "Heavy traffic",
+    "A closed market",
+    "Expensive cafés"
+   ],
+   "ty": "detail",
+   "ev": "Some of the streets are quite steep, so please watch your step."
+  },
+  {
+   "q": "Why does the speaker say, \"the last tour group got caught in the rain\"?",
+   "a": "To suggest that listeners be prepared for rain",
+   "w": [
+    "To explain why the tour is shorter",
+    "To apologize for a delay",
+    "To recommend a different tour"
+   ],
+   "ty": "imp",
+   "ev": "the last tour group got caught in the rain"
+  }
+ ],
+ "chu": "dl"
+}

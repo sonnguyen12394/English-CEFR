@@ -1,0 +1,83 @@
+{
+ "n": 162,
+ "nguon": "Đề 4 · Part 4 · 5",
+ "id": "d04-p4-05",
+ "dang": "📢 Bài nói",
+ "kind": "intro",
+ "title": "",
+ "g": null,
+ "L": [
+  [
+   "N",
+   "Good evening, everyone.",
+   "",
+   "ab518f3c9"
+  ],
+  [
+   "N",
+   "Before dessert is served, I'd like to present this year's Employee of the Year award.",
+   "",
+   "a508fecb3"
+  ],
+  [
+   "N",
+   "This year's winner joined our customer service team just three years ago, but she has already received more positive customer reviews than anyone else in the company.",
+   "",
+   "a8026898b"
+  ],
+  [
+   "N",
+   "She also volunteered to train six new staff members this spring.",
+   "",
+   "a378fa028"
+  ],
+  [
+   "N",
+   "Please join me in congratulating Maria Santos.",
+   "",
+   "a6c50359e"
+  ],
+  [
+   "N",
+   "Maria, please come up to the stage.",
+   "",
+   "a3fdcfea2"
+  ]
+ ],
+ "exq": [
+  {
+   "q": "What is the purpose of the speech?",
+   "a": "To present an award",
+   "w": [
+    "To welcome new staff",
+    "To announce a promotion",
+    "To introduce a guest speaker"
+   ],
+   "ty": "gist",
+   "ev": "I'd like to present this year's Employee of the Year award"
+  },
+  {
+   "q": "What is said about Maria Santos?",
+   "a": "She has received many positive reviews.",
+   "w": [
+    "She manages the sales department.",
+    "She has worked at the company for ten years.",
+    "She organized the dinner."
+   ],
+   "ty": "detail",
+   "ev": "she has already received more positive customer reviews than anyone else in the company"
+  },
+  {
+   "q": "What did Maria Santos do this spring?",
+   "a": "She trained new employees.",
+   "w": [
+    "She opened a new branch.",
+    "She won a sales contest.",
+    "She led a customer survey."
+   ],
+   "ty": "detail",
+   "ev": "She also volunteered to train six new staff members this spring."
+  }
+ ],
+ "chu": "ns"
+}

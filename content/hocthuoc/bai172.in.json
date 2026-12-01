@@ -1,0 +1,81 @@
+{
+ "n": 172,
+ "nguon": "Đề 4 · Part 7 · 3",
+ "id": "d04-p7-03",
+ "dang": "📄 Đọc hiểu",
+ "kind": "Advertisement",
+ "title": "Green Leaf Garden Center",
+ "g": null,
+ "L": [
+  [
+   "W",
+   "Spring Sale! — This weekend only, all flowering plants are 25 percent off.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Customers who spend more than $100 will receive a free bag of soil.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Our gardening experts will also give free talks on planting vegetables at 11 A.M. on Saturday and Sunday.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Open daily from 8 A.M. to 6 P.M. at 300 Orchard Road.",
+   "",
+   ""
+  ]
+ ],
+ "exq": [
+  {
+   "q": "What is being offered this weekend?",
+   "a": "A discount on flowering plants",
+   "w": [
+    "A discount on gardening tools",
+    "A free gift with any purchase",
+    "Free delivery for large orders"
+   ],
+   "ev": "all flowering plants are 25 percent off",
+   "why": "Cây có hoa được giảm 25%.",
+   "lg": {
+    "og": {
+     "A discount on flowering plants": "Giảm giá cây có hoa",
+     "A discount on gardening tools": "Giảm giá dụng cụ làm vườn",
+     "A free gift with any purchase": "Quà tặng kèm khi mua bất kỳ món nào",
+     "Free delivery for large orders": "Giao hàng miễn phí cho đơn lớn"
+    },
+    "ly": "Đáp án \"A discount on flowering plants\": các loại cây có hoa được giảm 25 phần trăm cuối tuần này.",
+    "dich": "Cuối tuần này, mọi cây có hoa được giảm 25 phần trăm."
+   },
+   "ty": "detail"
+  },
+  {
+   "q": "What is NOT mentioned in the advertisement?",
+   "a": "Free parking",
+   "w": [
+    "A free bag of soil",
+    "Talks by gardening experts",
+    "Daily opening hours"
+   ],
+   "why": "Quảng cáo có tặng đất, buổi nói chuyện của chuyên gia, giờ mở cửa hằng ngày; không nói chỗ đỗ xe miễn phí.",
+   "lg": {
+    "og": {
+     "Free parking": "Chỗ đỗ xe miễn phí",
+     "A free bag of soil": "Một túi đất miễn phí",
+     "Talks by gardening experts": "Buổi nói chuyện của chuyên gia",
+     "Daily opening hours": "Giờ mở cửa hằng ngày"
+    },
+    "ly": "Quảng cáo có túi đất miễn phí, buổi nói chuyện chuyên gia và giờ mở cửa. Không nói gì về chỗ đỗ xe.",
+    "dich": "Khách chi trên 100 đô la sẽ nhận một túi đất miễn phí."
+   },
+   "ty": "not"
+  }
+ ],
+ "chu": "mb"
+}

@@ -1,0 +1,83 @@
+{
+ "n": 151,
+ "nguon": "Đề 4 · Part 3 · 6",
+ "id": "d04-p3-06",
+ "dang": "🗣 Hội thoại",
+ "kind": "",
+ "title": "",
+ "g": null,
+ "L": [
+  [
+   "B",
+   "Linda, the sales report you sent this morning shows last year's figures for March.",
+   "",
+   "a05008b19"
+  ],
+  [
+   "A",
+   "Oh no. I must have opened the wrong file. I'll fix it right away.",
+   "",
+   "a4a92460a"
+  ],
+  [
+   "B",
+   "The directors' meeting starts at eleven.",
+   "",
+   "a58c924f6"
+  ],
+  [
+   "A",
+   "I'll have the corrected version to you in fifteen minutes.",
+   "",
+   "a96df3794"
+  ],
+  [
+   "B",
+   "Thanks. Please also add a chart comparing this year with last year.",
+   "",
+   "ada93948b"
+  ],
+  [
+   "A",
+   "Sure. I'll put it on the first page.",
+   "",
+   "a57a9f28b"
+  ]
+ ],
+ "exq": [
+  {
+   "q": "What problem does the man mention?",
+   "a": "A report contains old figures.",
+   "w": [
+    "A meeting was postponed.",
+    "A file was deleted.",
+    "A chart is missing colors."
+   ],
+   "ty": "detail",
+   "ev": "shows last year's figures for March"
+  },
+  {
+   "q": "What does the man imply when he says, \"The directors' meeting starts at eleven\"?",
+   "a": "The correction must be made quickly.",
+   "w": [
+    "He cannot attend the meeting.",
+    "The meeting room has changed.",
+    "He wants the woman to present."
+   ],
+   "ty": "imp",
+   "ev": "The directors' meeting starts at eleven."
+  },
+  {
+   "q": "What does the man ask the woman to add?",
+   "a": "A comparison chart",
+   "w": [
+    "A list of directors",
+    "A sales forecast",
+    "A summary page"
+   ],
+   "ty": "detail",
+   "ev": "add a chart comparing this year with last year"
+  }
+ ],
+ "chu": "vp"
+}

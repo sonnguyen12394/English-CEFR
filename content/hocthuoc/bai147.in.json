@@ -1,0 +1,83 @@
+{
+ "n": 147,
+ "nguon": "Đề 4 · Part 3 · 2",
+ "id": "d04-p3-02",
+ "dang": "🗣 Hội thoại",
+ "kind": "",
+ "title": "",
+ "g": null,
+ "L": [
+  [
+   "A",
+   "Are you going to the marketing conference in Denver next month?",
+   "",
+   "a58d43ba9"
+  ],
+  [
+   "B",
+   "I'd like to, but the registration fee is four hundred dollars.",
+   "",
+   "a3ff68d39"
+  ],
+  [
+   "A",
+   "The company pays for one conference a year. Have you used yours?",
+   "",
+   "a42624022"
+  ],
+  [
+   "B",
+   "Not yet. I didn't know about that.",
+   "",
+   "ae72c6936"
+  ],
+  [
+   "A",
+   "Just fill out the request form on the HR page. My request was approved in two days.",
+   "",
+   "a750f4676"
+  ],
+  [
+   "B",
+   "Great. I'll do that this afternoon.",
+   "",
+   "a7e9bfa16"
+  ]
+ ],
+ "exq": [
+  {
+   "q": "What are the speakers mainly discussing?",
+   "a": "Attending a conference",
+   "w": [
+    "Hiring a speaker",
+    "Opening an office in Denver",
+    "Changing a company policy"
+   ],
+   "ty": "gist",
+   "ev": "the marketing conference in Denver next month"
+  },
+  {
+   "q": "Why does the man say, \"the registration fee is four hundred dollars\"?",
+   "a": "He is worried about the cost.",
+   "w": [
+    "He wants to register early.",
+    "He thinks the fee has changed.",
+    "He is correcting an error."
+   ],
+   "ty": "imp",
+   "ev": "the registration fee is four hundred dollars"
+  },
+  {
+   "q": "What does the woman suggest the man do?",
+   "a": "Submit a request form",
+   "w": [
+    "Ask his manager",
+    "Book a flight",
+    "Pay the fee himself"
+   ],
+   "ty": "next",
+   "ev": "Just fill out the request form on the HR page."
+  }
+ ],
+ "chu": "ns"
+}

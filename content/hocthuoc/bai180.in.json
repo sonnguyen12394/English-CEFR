@@ -1,0 +1,209 @@
+{
+ "n": 180,
+ "nguon": "Đề 4 · Part 7 · 11",
+ "id": "d04-p7-11",
+ "dang": "📄 Đọc hiểu",
+ "kind": "Web page + e-mail",
+ "title": "Web page · Northern Design Conference: Registration · E-mail · To: registration@northerndesign.org · From: Chloe Martin · Date: March 20",
+ "g": null,
+ "L": [
+  [
+   "W",
+   "(1) Web page · Northern Design Conference: Registration",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Registration rates (per person)",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Early registration (by March 15): $250",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Regular registration (March 16 to April 30): $320",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Student rate (valid student ID required): $120",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Groups of five or more from the same company receive an additional 10 percent off.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "The conference will take place May 12 to 14 at the Rivergate Convention Center.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "All rates include lunch on each day.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "(2) E-mail · To: registration@northerndesign.org · From: Chloe Martin · Date: March 20",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Hello, I would like to register six designers from our firm, Lyon & Park Studio, for the conference.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Could you tell me whether the group discount can be combined with the regular rate?",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Also, two members of our team are vegetarians.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Please let me know if this will be a problem for the lunches.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Best regards, Chloe Martin",
+   "",
+   ""
+  ]
+ ],
+ "exq": [
+  {
+   "q": "What is indicated about the conference?",
+   "a": "Food is covered by registration.",
+   "w": [
+    "It continues for two days in May.",
+    "It takes place at a university campus.",
+    "Student tickets cost less than $100."
+   ],
+   "ev": "All rates include lunch on each day.",
+   "why": "Mọi mức giá đều gồm bữa trưa mỗi ngày.",
+   "lg": {
+    "og": {
+     "Food is covered by registration.": "Bữa ăn đã gồm trong phí đăng ký",
+     "It continues for two days in May.": "Kéo dài hai ngày trong tháng Năm",
+     "It takes place at a university campus.": "Diễn ra ở một khuôn viên đại học",
+     "Student tickets cost less than $100.": "Vé sinh viên rẻ hơn 100 đô la"
+    },
+    "ly": "Mọi mức phí đều gồm bữa trưa: \"Food is covered by registration.\" Hội nghị kéo dài ba ngày, ở trung tâm hội nghị, giá sinh viên 120 đô la.",
+    "dich": "Mọi mức phí đều gồm bữa trưa mỗi ngày."
+   },
+   "ty": "true"
+  },
+  {
+   "q": "Which rate will Ms. Martin's group most likely pay?",
+   "a": "Standard price with group savings",
+   "w": [
+    "The early registration rate",
+    "The student rate",
+    "The early rate with group savings"
+   ],
+   "x": 1,
+   "ev": "Groups of five or more from the same company receive an additional 10 percent off.",
+   "why": "E-mail gửi ngày 20/3, qua hạn đăng ký sớm (15/3) nên giá thường; nhóm 6 người được giảm thêm 10%.",
+   "lg": {
+    "og": {
+     "Standard price with group savings": "Giá thường kèm ưu đãi nhóm",
+     "The early registration rate": "Mức đăng ký sớm",
+     "The student rate": "Mức sinh viên",
+     "The early rate with group savings": "Mức sớm kèm ưu đãi nhóm"
+    },
+    "ly": "Thư gửi ngày 20/3, đã qua hạn đăng ký sớm (15/3), nên áp dụng mức thường. Nhóm từ năm người còn được giảm thêm 10 phần trăm: \"Standard price with group savings\".",
+    "dich": "Nhóm năm người trở lên từ cùng một công ty được giảm thêm 10 phần trăm."
+   },
+   "ty": "infer"
+  },
+  {
+   "q": "How many designers does Ms. Martin want to register?",
+   "a": "Six",
+   "w": [
+    "Two",
+    "Five",
+    "Twelve"
+   ],
+   "ev": "I would like to register six designers from our firm",
+   "why": "Cô muốn đăng ký sáu nhà thiết kế.",
+   "lg": {
+    "og": {
+     "Six": "Sáu",
+     "Two": "Hai",
+     "Five": "Năm",
+     "Twelve": "Mười hai"
+    },
+    "ly": "Bà Martin viết muốn đăng ký sáu nhà thiết kế.",
+    "dich": "Tôi muốn đăng ký sáu nhà thiết kế của công ty chúng tôi tham dự hội nghị."
+   },
+   "ty": "detail"
+  },
+  {
+   "q": "What does Ms. Martin ask about?",
+   "a": "Special meals for two colleagues",
+   "w": [
+    "The address of the venue",
+    "The early registration deadline",
+    "Lunch times on each conference day"
+   ],
+   "ev": "two members of our team are vegetarians",
+   "why": "Bà hỏi về bữa trưa cho hai người ăn chay.",
+   "lg": {
+    "og": {
+     "Special meals for two colleagues": "Bữa ăn đặc biệt cho hai đồng nghiệp",
+     "The address of the venue": "Địa chỉ nơi tổ chức",
+     "The early registration deadline": "Hạn đăng ký sớm",
+     "Lunch times on each conference day": "Giờ ăn trưa mỗi ngày hội nghị"
+    },
+    "ly": "Bà nhắc hai thành viên ăn chay và hỏi về bữa trưa: \"Special meals for two colleagues\". Địa chỉ, hạn đăng ký sớm và giờ ăn không được hỏi.",
+    "dich": "Hai thành viên trong nhóm của chúng tôi ăn chay."
+   },
+   "ty": "detail"
+  },
+  {
+   "q": "When will the conference begin?",
+   "a": "On May 12",
+   "w": [
+    "On March 15",
+    "On March 20",
+    "On April 30"
+   ],
+   "ev": "The conference will take place May 12 to 14",
+   "why": "Hội nghị diễn ra từ 12 đến 14/5.",
+   "lg": {
+    "og": {
+     "On May 12": "Ngày 12/5",
+     "On March 15": "Ngày 15/3",
+     "On March 20": "Ngày 20/3",
+     "On April 30": "Ngày 30/4"
+    },
+    "ly": "Hội nghị diễn ra từ 12 đến 14/5.",
+    "dich": "Hội nghị sẽ diễn ra từ ngày 12 đến ngày 14 tháng 5 tại Trung tâm Hội nghị Rivergate."
+   },
+   "ty": "detail"
+  }
+ ],
+ "chu": "kd"
+}

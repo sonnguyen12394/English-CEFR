@@ -1,0 +1,83 @@
+{
+ "n": 154,
+ "nguon": "Đề 4 · Part 3 · 9",
+ "id": "d04-p3-09",
+ "dang": "🗣 Hội thoại",
+ "kind": "",
+ "title": "",
+ "g": null,
+ "L": [
+  [
+   "A",
+   "Hi, I'm organizing a lunch for our board meeting next Wednesday. Can you cater for fifteen people?",
+   "",
+   "a38b76b5b"
+  ],
+  [
+   "B",
+   "Yes, we can. Would you like sandwiches or hot dishes?",
+   "",
+   "a499dab81"
+  ],
+  [
+   "A",
+   "Sandwiches and a salad would be best, since the meeting continues during lunch.",
+   "",
+   "a30f2ea18"
+  ],
+  [
+   "B",
+   "OK. We'll also need to know about any food allergies.",
+   "",
+   "a47224080"
+  ],
+  [
+   "A",
+   "One of the board members can't eat nuts. I'll send you the details by e-mail.",
+   "",
+   "ac9be62ab"
+  ],
+  [
+   "B",
+   "Thank you. We'll deliver at noon.",
+   "",
+   "afa8da763"
+  ]
+ ],
+ "exq": [
+  {
+   "q": "What event is the woman organizing?",
+   "a": "A lunch for a meeting",
+   "w": [
+    "A company picnic",
+    "A cooking class",
+    "A retirement dinner"
+   ],
+   "ty": "detail",
+   "ev": "I'm organizing a lunch for our board meeting next Wednesday."
+  },
+  {
+   "q": "Why does the woman choose sandwiches?",
+   "a": "The meeting will continue during the meal.",
+   "w": [
+    "They are cheaper.",
+    "Some guests are vegetarians.",
+    "The kitchen is closed."
+   ],
+   "ty": "detail",
+   "ev": "since the meeting continues during lunch"
+  },
+  {
+   "q": "What will the woman send by e-mail?",
+   "a": "Information about an allergy",
+   "w": [
+    "A payment",
+    "A list of guests",
+    "A new address"
+   ],
+   "ty": "detail",
+   "ev": "One of the board members can't eat nuts. I'll send you the details by e-mail."
+  }
+ ],
+ "chu": "an"
+}

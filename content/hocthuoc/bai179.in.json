@@ -1,0 +1,150 @@
+{
+ "n": 179,
+ "nguon": "Đề 4 · Part 7 · 10",
+ "id": "d04-p7-10",
+ "dang": "📄 Đọc hiểu",
+ "kind": "Letter",
+ "title": "Letter · Brightwater Engineering",
+ "g": null,
+ "L": [
+  [
+   "W",
+   "Dear Ms. Novak,",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "We are pleased to offer you the position of project coordinator at Brightwater Engineering, beginning on July 7.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "As discussed during your interview, your starting salary will be $58,000 per year, and you will be eligible for a review after six months.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "On your first day, please report to the human resources office on the second floor at 8:30 A.M.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "You will spend the first week in training with other new employees.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Please bring a photo ID and your bank details so that we can set up your payroll account.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Kindly sign and return the enclosed contract by June 20.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Sincerely, Marcus Hale, Human Resources Director",
+   "",
+   ""
+  ]
+ ],
+ "exq": [
+  {
+   "q": "Why was the letter written?",
+   "a": "To extend a job offer",
+   "w": [
+    "To arrange an interview",
+    "To reject an application",
+    "To announce a promotion"
+   ],
+   "ev": "We are pleased to offer you the position of project coordinator",
+   "why": "Thư báo vị trí và mức lương cho bà Novak.",
+   "lg": {
+    "og": {
+     "To extend a job offer": "Để đưa ra lời mời làm việc",
+     "To arrange an interview": "Để sắp xếp buổi phỏng vấn",
+     "To reject an application": "Để từ chối hồ sơ",
+     "To announce a promotion": "Để thông báo thăng chức"
+    },
+    "ly": "Đáp án \"To extend a job offer\": thư nói rõ họ vui mừng mời bà vào vị trí điều phối dự án.",
+    "dich": "Chúng tôi vui mừng mời bà vào vị trí điều phối viên dự án tại Brightwater Engineering, bắt đầu từ ngày 7 tháng 7."
+   },
+   "ty": "purpose"
+  },
+  {
+   "q": "What is indicated about Ms. Novak's salary?",
+   "a": "It could be revised after half a year.",
+   "w": [
+    "It will rise once the training week ends.",
+    "It was negotiated again after the interview.",
+    "It will be paid beginning on June 20."
+   ],
+   "ev": "you will be eligible for a review after six months",
+   "why": "Sau sáu tháng thì lương được xét lại.",
+   "lg": {
+    "og": {
+     "It could be revised after half a year.": "Có thể được xem xét lại sau nửa năm",
+     "It will rise once the training week ends.": "Sẽ tăng khi tuần đào tạo kết thúc",
+     "It was negotiated again after the interview.": "Được thương lượng lại sau buổi phỏng vấn",
+     "It will be paid beginning on June 20.": "Trả từ ngày 20/6"
+    },
+    "ly": "Thư nói bà đủ điều kiện được xem xét lại sau sáu tháng, tức \"It could be revised after half a year.\" Tuần đào tạo, buổi phỏng vấn và ngày 20/6 (hạn ký hợp đồng) không liên quan đến việc đổi lương.",
+    "dich": "Bà sẽ đủ điều kiện được xem xét lại lương sau sáu tháng."
+   },
+   "ty": "true"
+  },
+  {
+   "q": "What will Ms. Novak do during her first week?",
+   "a": "Attend training",
+   "w": [
+    "Visit clients",
+    "Work from home",
+    "Move to a new office"
+   ],
+   "ev": "You will spend the first week in training with other new employees.",
+   "why": "Tuần đầu đi đào tạo cùng nhân viên mới.",
+   "lg": {
+    "og": {
+     "Attend training": "Dự tập huấn",
+     "Visit clients": "Đi thăm khách",
+     "Work from home": "Làm việc tại nhà",
+     "Move to a new office": "Chuyển sang văn phòng mới"
+    },
+    "ly": "Thư nói bà sẽ dành tuần đầu để tập huấn cùng nhân viên mới.",
+    "dich": "Bà sẽ dành tuần đầu tiên để tập huấn cùng các nhân viên mới khác."
+   },
+   "ty": "detail"
+  },
+  {
+   "q": "By what date should Ms. Novak return the contract?",
+   "a": "June 20",
+   "w": [
+    "July 7",
+    "June 2",
+    "July 20"
+   ],
+   "ev": "Kindly sign and return the enclosed contract by June 20.",
+   "why": "Ký và gửi lại hợp đồng trước 20/6.",
+   "lg": {
+    "og": {
+     "June 20": "Ngày 20/6",
+     "July 7": "Ngày 7/7",
+     "June 2": "Ngày 2/6",
+     "July 20": "Ngày 20/7"
+    },
+    "ly": "Thư yêu cầu ký và gửi lại hợp đồng trước ngày 20/6.",
+    "dich": "Xin ký và gửi lại hợp đồng kèm theo trước ngày 20 tháng 6."
+   },
+   "ty": "detail"
+  }
+ ],
+ "chu": "ns"
+}

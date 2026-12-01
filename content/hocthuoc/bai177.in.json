@@ -1,0 +1,180 @@
+{
+ "n": 177,
+ "nguon": "Đề 4 · Part 7 · 8",
+ "id": "d04-p7-08",
+ "dang": "📄 Đọc hiểu",
+ "kind": "Online chat discussion",
+ "title": "Online chat",
+ "g": null,
+ "L": [
+  [
+   "W",
+   "Kevin Brooks [11:02 A.M.]: Has anyone booked the venue for the client dinner on the 18th?",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Susan Park [11:03 A.M.]: Not yet.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "I called Bella Vista, but they're fully booked that night.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Kevin Brooks [11:04 A.M.]: What about the Golden Lantern?",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Our clients loved it last year.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Ahmed Saleh [11:05 A.M.]: I can check.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "I know the manager there.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Susan Park [11:06 A.M.]: That would be great.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "We need a private room for twelve people.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Ahmed Saleh [11:12 A.M.]: Just spoke to her.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Consider it done.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Kevin Brooks [11:13 A.M.]: Excellent.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "I'll send the invitations this afternoon.",
+   "",
+   ""
+  ]
+ ],
+ "exq": [
+  {
+   "q": "What are the writers discussing?",
+   "a": "Finding a place for visitors to eat",
+   "w": [
+    "Reserving Bella Vista for a staff party",
+    "Inviting twelve coworkers to a banquet",
+    "Hiring a manager for the Golden Lantern"
+   ],
+   "ev": "Has anyone booked the venue for the client dinner on the 18th?",
+   "why": "Họ tìm nhà hàng cho bữa tối với khách hàng.",
+   "lg": {
+    "og": {
+     "Finding a place for visitors to eat": "Tìm chỗ cho khách đến ăn",
+     "Reserving Bella Vista for a staff party": "Đặt Bella Vista cho tiệc nhân viên",
+     "Inviting twelve coworkers to a banquet": "Mời mười hai đồng nghiệp dự tiệc",
+     "Hiring a manager for the Golden Lantern": "Thuê quản lý cho Golden Lantern"
+    },
+    "ly": "Cả nhóm lo chỗ cho bữa tối với khách: \"Finding a place for visitors to eat\". Bella Vista đã kín, còn người quản lý chỉ giúp đặt chỗ.",
+    "dich": "Đã có ai đặt chỗ cho bữa tối với khách hàng vào ngày 18 chưa?"
+   },
+   "ty": "detail"
+  },
+  {
+   "q": "What is suggested about Bella Vista?",
+   "a": "It has no space available on the 18th.",
+   "w": [
+    "It is too expensive for the company.",
+    "It closed for renovations last year.",
+    "It has a private room for twelve people."
+   ],
+   "ev": "they're fully booked that night",
+   "why": "Bella Vista đã kín chỗ tối hôm đó.",
+   "lg": {
+    "og": {
+     "It has no space available on the 18th.": "Không còn chỗ vào ngày 18",
+     "It is too expensive for the company.": "Quá đắt với công ty",
+     "It closed for renovations last year.": "Đóng cửa sửa năm ngoái",
+     "It has a private room for twelve people.": "Có phòng riêng cho mười hai người"
+    },
+    "ly": "Bà Park nói đã gọi Bella Vista và họ kín chỗ tối hôm đó.",
+    "dich": "Tôi đã gọi Bella Vista nhưng tối đó họ kín chỗ."
+   },
+   "ty": "infer"
+  },
+  {
+   "q": "At 11:12 A.M., what does Mr. Saleh mean when he writes, \"Consider it done\"?",
+   "a": "He has secured the venue.",
+   "w": [
+    "He has sent the invitations.",
+    "He has chosen another restaurant.",
+    "He has paid a deposit."
+   ],
+   "ev": "Just spoke to her.",
+   "why": "Anh Saleh đã nói chuyện với quản lý nên việc giữ chỗ coi như xong.",
+   "lg": {
+    "og": {
+     "He has secured the venue.": "Ông đã giữ được địa điểm",
+     "He has sent the invitations.": "Ông đã gửi thư mời",
+     "He has chosen another restaurant.": "Ông đã chọn nhà hàng khác",
+     "He has paid a deposit.": "Ông đã đặt cọc"
+    },
+    "ly": "Đáp án \"He has secured the venue.\": ông vừa nói chuyện với quản lý và nói \"Consider it done\", tức là chỗ cho bữa tối đã được giữ.",
+    "dich": "Tôi vừa nói chuyện với bà ấy. Coi như xong rồi."
+   },
+   "ty": "intent"
+  },
+  {
+   "q": "What will Mr. Brooks most likely do next?",
+   "a": "Send invitations",
+   "w": [
+    "Call the Golden Lantern",
+    "Visit Bella Vista",
+    "Order food"
+   ],
+   "ev": "I'll send the invitations this afternoon.",
+   "why": "Anh sẽ gửi thư mời chiều nay.",
+   "lg": {
+    "og": {
+     "Send invitations": "Gửi lời mời",
+     "Call the Golden Lantern": "Gọi Golden Lantern",
+     "Visit Bella Vista": "Đến Bella Vista",
+     "Order food": "Gọi đồ ăn"
+    },
+    "ly": "Ông Brooks nói chiều nay sẽ gửi thiệp mời.",
+    "dich": "Tuyệt. Chiều nay tôi sẽ gửi thiệp mời."
+   },
+   "ty": "infer"
+  }
+ ],
+ "chu": "an"
+}

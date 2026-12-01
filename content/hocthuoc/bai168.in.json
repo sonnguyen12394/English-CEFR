@@ -1,0 +1,94 @@
+{
+ "n": 168,
+ "nguon": "Đề 4 · Part 6 · 1",
+ "id": "d04-p6-01",
+ "dang": "✉️ Văn bản",
+ "kind": "E-mail",
+ "title": "To: All Employees · From: Human Resources · Subject: New mentoring program",
+ "g": null,
+ "L": [
+  [
+   "W",
+   "Starting in September, our company will launch a mentoring program for employees who have joined us within the past year.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Each new employee will be paired with an experienced colleague from a different department.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "This allows new staff to learn how other teams work.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Pairs will meet for one hour every two weeks to discuss career goals and any challenges at work.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "In addition, mentors will receive a short training session before the program begins.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "If you would like to become a mentor, please complete the application form on the intranet by July 31.",
+   "",
+   ""
+  ]
+ ],
+ "exq": [
+  {
+   "q": "Part 6 · chỗ trống 1",
+   "a": "will launch",
+   "w": [
+    "launched",
+    "has launched",
+    "was launching"
+   ],
+   "why": "Bắt đầu từ tháng 9 (Starting in September), hạn đăng ký 31/7 → việc ở tương lai: will launch.",
+   "ty": "tense"
+  },
+  {
+   "q": "Part 6 · chỗ trống 2",
+   "a": "This allows new staff to learn how other teams work.",
+   "w": [
+    "Most of our employees have worked here for over ten years.",
+    "The program was canceled last year because of low interest.",
+    "Experienced colleagues may not take part in the program."
+   ],
+   "why": "\"This\" chỉ việc ghép với đồng nghiệp ở phòng ban khác vừa nêu → giúp nhân viên mới hiểu cách các nhóm khác làm việc.",
+   "ty": "insert"
+  },
+  {
+   "q": "Part 6 · chỗ trống 3",
+   "a": "In addition",
+   "w": [
+    "For example",
+    "However",
+    "Otherwise"
+   ],
+   "why": "Thêm một điểm nữa của chương trình (người kèm cặp được tập huấn) → In addition.",
+   "ty": "conn"
+  },
+  {
+   "q": "Part 6 · chỗ trống 4",
+   "a": "application",
+   "w": [
+    "apply",
+    "applicant",
+    "applied"
+   ],
+   "why": "the application form = mẫu đơn đăng ký (danh từ ghép).",
+   "ty": "word"
+  }
+ ],
+ "chu": "ns"
+}

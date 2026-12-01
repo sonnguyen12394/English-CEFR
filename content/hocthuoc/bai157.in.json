@@ -1,0 +1,112 @@
+{
+ "n": 157,
+ "nguon": "Đề 4 · Part 3 · 12",
+ "id": "d04-p3-12",
+ "dang": "🗣 Hội thoại",
+ "kind": "",
+ "title": "",
+ "g": {
+  "t": "Shipping Options",
+  "h": [
+   "Service",
+   "Delivery time",
+   "Cost"
+  ],
+  "r": [
+   [
+    "Economy",
+    "5 to 7 days",
+    "$8"
+   ],
+   [
+    "Standard",
+    "3 to 4 days",
+    "$15"
+   ],
+   [
+    "Express",
+    "2 days",
+    "$28"
+   ],
+   [
+    "Overnight",
+    "Next day",
+    "$45"
+   ]
+  ]
+ },
+ "L": [
+  [
+   "A",
+   "I need to send these samples to our client in Chicago.",
+   "",
+   "a873efb2e"
+  ],
+  [
+   "B",
+   "When do they need to arrive?",
+   "",
+   "a1acaa369"
+  ],
+  [
+   "A",
+   "The client is meeting with their team on Friday, and today is Tuesday.",
+   "",
+   "a1f07417e"
+  ],
+  [
+   "B",
+   "Then you'll need to choose this option. It gets there in two days.",
+   "",
+   "aac04ce1d"
+  ],
+  [
+   "A",
+   "But that's more than I expected to pay.",
+   "",
+   "ad817ee43"
+  ],
+  [
+   "B",
+   "The next-day option costs even more, I'm afraid.",
+   "",
+   "ad33cb55e"
+  ]
+ ],
+ "exq": [
+  {
+   "q": "What does the woman want to send?",
+   "a": "Some samples",
+   "w": [
+    "A contract",
+    "A gift",
+    "Some invoices"
+   ],
+   "ty": "detail",
+   "ev": "I need to send these samples to our client in Chicago."
+  },
+  {
+   "q": "Look at the graphic. How much will the woman most likely pay?",
+   "a": "$28",
+   "w": [
+    "$8",
+    "$15",
+    "$45"
+   ],
+   "ty": "graphic",
+   "ev": "It gets there in two days."
+  },
+  {
+   "q": "What does the woman say about the cost?",
+   "a": "It is higher than she expected.",
+   "w": [
+    "It includes insurance.",
+    "It will be paid by the client.",
+    "It is lower than last time."
+   ],
+   "ty": "detail",
+   "ev": "But that's more than I expected to pay."
+  }
+ ],
+ "chu": "mb"
+}

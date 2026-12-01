@@ -1,0 +1,252 @@
+{
+ "n": 182,
+ "nguon": "Đề 4 · Part 7 · 13",
+ "id": "d04-p7-13",
+ "dang": "📄 Đọc hiểu",
+ "kind": "Job advertisement + e-mail + e-mail",
+ "title": "Job Advertisement · Lakeside Medical Center · E-mail · To: Dana Cole · From: Rosa Jimenez · Date: October 4 · E-mail · To: Rosa Jimenez · From: Dana Cole · Date: October 12",
+ "g": null,
+ "L": [
+  [
+   "W",
+   "(1) Job Advertisement · Lakeside Medical Center",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Lakeside Medical Center is seeking a full-time receptionist for its children's clinic.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Responsibilities include greeting patients, scheduling appointments, and answering phone calls.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Applicants must have at least two years of experience in a medical office and be able to work one Saturday per month.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Knowledge of Spanish is a plus.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Send a résumé and cover letter to Dana Cole at jobs@lakesidemed.org by October 10.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "(2) E-mail · To: Dana Cole · From: Rosa Jimenez · Date: October 4",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Dear Ms. Cole,",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "I am writing to apply for the receptionist position at your children's clinic.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "For the past three years, I have worked at the front desk of Westbrook Family Dental, where I schedule appointments for more than fifty patients a day.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "I grew up speaking both English and Spanish.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "I have attached my résumé and cover letter.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Sincerely, Rosa Jimenez",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "(3) E-mail · To: Rosa Jimenez · From: Dana Cole · Date: October 12",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Dear Ms. Jimenez,",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Thank you for your application.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "We would like to invite you for an interview on October 18 at 2:00 P.M.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "The interview will take about 45 minutes and will include a short typing test.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Please let me know if this time is convenient.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Before you come, please confirm that you are available to work one Saturday a month, as this was not mentioned in your application.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Best regards, Dana Cole",
+   "",
+   ""
+  ]
+ ],
+ "exq": [
+  {
+   "q": "What is one responsibility of the position?",
+   "a": "Scheduling appointments",
+   "w": [
+    "Treating patients",
+    "Ordering medical supplies",
+    "Teaching Spanish"
+   ],
+   "ev": "scheduling appointments",
+   "why": "Một nhiệm vụ: xếp lịch hẹn.",
+   "lg": {
+    "og": {
+     "Scheduling appointments": "Xếp lịch hẹn",
+     "Treating patients": "Điều trị bệnh nhân",
+     "Ordering medical supplies": "Đặt vật tư y tế",
+     "Teaching Spanish": "Dạy tiếng Tây Ban Nha"
+    },
+    "ly": "Nhiệm vụ gồm đón bệnh nhân, xếp lịch hẹn và trả lời điện thoại.",
+    "dich": "Nhiệm vụ gồm đón tiếp bệnh nhân, xếp lịch hẹn và trả lời điện thoại."
+   },
+   "ty": "detail"
+  },
+  {
+   "q": "Why is Ms. Jimenez most likely a strong candidate?",
+   "a": "Her experience and Spanish suit it.",
+   "w": [
+    "She already knows the clinic's director.",
+    "She has agreed to work Saturdays.",
+    "She applied before the other candidates."
+   ],
+   "x": 1,
+   "ev": "I grew up speaking both English and Spanish.",
+   "why": "Cô có 3 năm ở quầy tiếp tân và nói được tiếng Tây Ban Nha, đúng yêu cầu.",
+   "lg": {
+    "og": {
+     "Her experience and Spanish suit it.": "Kinh nghiệm và tiếng Tây Ban Nha của cô phù hợp với công việc",
+     "She already knows the clinic's director.": "Cô đã quen giám đốc phòng khám",
+     "She has agreed to work Saturdays.": "Cô đã đồng ý làm việc các ngày thứ Bảy",
+     "She applied before the other candidates.": "Cô nộp hồ sơ trước các ứng viên khác"
+    },
+    "ly": "Quảng cáo cần hai năm kinh nghiệm và biết tiếng Tây Ban Nha; cô có ba năm kinh nghiệm và nói được hai thứ tiếng: \"Her experience and Spanish suit it.\" Thứ Bảy thì Cole còn phải hỏi lại.",
+    "dich": "Tôi lớn lên nói được cả tiếng Anh và tiếng Tây Ban Nha."
+   },
+   "ty": "infer"
+  },
+  {
+   "q": "What will the interview include?",
+   "a": "A typing test",
+   "w": [
+    "A meeting with doctors",
+    "A tour of the clinic",
+    "A Spanish exam"
+   ],
+   "ev": "will include a short typing test",
+   "why": "Phỏng vấn có bài kiểm tra đánh máy ngắn.",
+   "lg": {
+    "og": {
+     "A typing test": "Một bài kiểm tra đánh máy",
+     "A meeting with doctors": "Gặp các bác sĩ",
+     "A tour of the clinic": "Tham quan phòng khám",
+     "A Spanish exam": "Bài thi tiếng Tây Ban Nha"
+    },
+    "ly": "Thư mời phỏng vấn ghi buổi phỏng vấn gồm một bài kiểm tra đánh máy ngắn.",
+    "dich": "Buổi phỏng vấn kéo dài khoảng 45 phút và gồm một bài kiểm tra đánh máy ngắn."
+   },
+   "ty": "detail"
+  },
+  {
+   "q": "Which requirement did Ms. Jimenez fail to address in her application?",
+   "a": "Working on some Saturdays",
+   "w": [
+    "Having medical office experience",
+    "Speaking Spanish",
+    "Sending a cover letter"
+   ],
+   "x": 1,
+   "ev": "you are available to work one Saturday a month",
+   "why": "Quảng cáo yêu cầu làm một thứ Bảy mỗi tháng; e-mail thứ hai nói đơn của cô chưa nhắc điều này.",
+   "lg": {
+    "og": {
+     "Working on some Saturdays": "Làm việc vài ngày thứ Bảy",
+     "Having medical office experience": "Có kinh nghiệm văn phòng y tế",
+     "Speaking Spanish": "Nói tiếng Tây Ban Nha",
+     "Sending a cover letter": "Gửi thư xin việc"
+    },
+    "ly": "Bà Cole nhắc xác nhận làm một ngày thứ Bảy mỗi tháng vì đơn của bà không nhắc đến điều này.",
+    "dich": "Trước khi đến, vui lòng xác nhận bạn có thể làm một ngày thứ Bảy mỗi tháng, vì điều này chưa được nhắc trong đơn của bạn."
+   },
+   "ty": "detail"
+  },
+  {
+   "q": "When did Ms. Jimenez send her application?",
+   "a": "On October 4",
+   "w": [
+    "On October 10",
+    "On October 12",
+    "On October 18"
+   ],
+   "ev": "From: Rosa Jimenez · Date: October 4",
+   "why": "E-mail xin việc ghi ngày 4/10.",
+   "lg": {
+    "og": {
+     "On October 4": "Ngày 4/10",
+     "On October 10": "Ngày 10/10",
+     "On October 12": "Ngày 12/10",
+     "On October 18": "Ngày 18/10"
+    },
+    "ly": "E-mail xin việc của bà Jimenez đề ngày 4/10.",
+    "dich": "Ngày: 4 tháng 10."
+   },
+   "ty": "detail"
+  }
+ ],
+ "chu": "ns"
+}

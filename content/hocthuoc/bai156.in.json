@@ -1,0 +1,101 @@
+{
+ "n": 156,
+ "nguon": "Đề 4 · Part 3 · 11",
+ "id": "d04-p3-11",
+ "dang": "🗣 Hội thoại",
+ "kind": "",
+ "title": "",
+ "g": {
+  "t": "Ticket Prices",
+  "h": [
+   "Section",
+   "Price"
+  ],
+  "r": [
+   [
+    "Floor",
+    "$95"
+   ],
+   [
+    "Lower Level",
+    "$70"
+   ],
+   [
+    "Upper Level",
+    "$45"
+   ],
+   [
+    "Balcony",
+    "$30"
+   ]
+  ]
+ },
+ "L": [
+  [
+   "A",
+   "I'd like to buy tickets for our team to see the symphony on the twelfth. There are eight of us.",
+   "",
+   "a305c4220"
+  ],
+  [
+   "B",
+   "Certainly. Which section would you like?",
+   "",
+   "a03c0c9dc"
+  ],
+  [
+   "A",
+   "Our budget is about four hundred dollars in total, but we'd like the best seats we can get.",
+   "",
+   "a599e3071"
+  ],
+  [
+   "B",
+   "Then this section would be your best choice. It's eight seats together in the second row.",
+   "",
+   "a9bbc99c5"
+  ],
+  [
+   "A",
+   "Perfect. I'll take them.",
+   "",
+   "a7853dc53"
+  ]
+ ],
+ "exq": [
+  {
+   "q": "Who is the woman buying tickets for?",
+   "a": "Her team",
+   "w": [
+    "Her family",
+    "A client",
+    "A school group"
+   ],
+   "ty": "detail",
+   "ev": "I'd like to buy tickets for our team"
+  },
+  {
+   "q": "Look at the graphic. How much will each ticket most likely cost?",
+   "a": "$45",
+   "w": [
+    "$95",
+    "$70",
+    "$30"
+   ],
+   "ty": "graphic",
+   "ev": "Our budget is about four hundred dollars in total, but we'd like the best seats we can get."
+  },
+  {
+   "q": "What does the man say about the seats?",
+   "a": "They are next to each other.",
+   "w": [
+    "They are near an exit.",
+    "They have a view of the orchestra.",
+    "They come with free drinks."
+   ],
+   "ty": "detail",
+   "ev": "It's eight seats together in the second row."
+  }
+ ],
+ "chu": "an"
+}

@@ -1,0 +1,131 @@
+{
+ "n": 178,
+ "nguon": "Đề 4 · Part 7 · 9",
+ "id": "d04-p7-09",
+ "dang": "📄 Đọc hiểu",
+ "kind": "Article",
+ "title": "Millbrook Factory to Double in Size",
+ "g": null,
+ "L": [
+  [
+   "W",
+   "MILLBROOK — Tanaka Precision, a maker of parts for medical equipment, will double the size of its Millbrook factory next year.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "The company currently employs 180 people and plans to hire another 150 by the end of next year.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "According to company president Yuki Tanaka, demand for its products has grown rapidly, especially in Europe.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "\"We chose to grow here because Millbrook has given us skilled and loyal workers,\" Ms. Tanaka said.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Construction is expected to begin in March, and the new section of the factory should be operating by the following January.",
+   "",
+   ""
+  ]
+ ],
+ "exq": [
+  {
+   "q": "What is the article mainly about?",
+   "a": "A manufacturer's expansion plan",
+   "w": [
+    "A manufacturer's new product",
+    "A manufacturer's leadership change",
+    "A manufacturer's sales decline"
+   ],
+   "ev": "will double the size of its Millbrook factory next year",
+   "why": "Bài báo nói về việc nhà máy sắp mở rộng gấp đôi.",
+   "lg": {
+    "og": {
+     "A manufacturer's expansion plan": "Kế hoạch mở rộng của một nhà sản xuất",
+     "A manufacturer's new product": "Sản phẩm mới của một nhà sản xuất",
+     "A manufacturer's leadership change": "Thay đổi lãnh đạo của một nhà sản xuất",
+     "A manufacturer's sales decline": "Doanh số sụt giảm của một nhà sản xuất"
+    },
+    "ly": "Đáp án \"A manufacturer's expansion plan\": công ty sẽ nhân đôi quy mô nhà máy ở Millbrook vào năm sau và tuyển thêm người.",
+    "dich": "Tanaka Precision sẽ nhân đôi diện tích nhà máy ở Millbrook vào năm sau."
+   },
+   "ty": "purpose"
+  },
+  {
+   "q": "Where has demand for the company's products grown especially fast?",
+   "a": "In Europe",
+   "w": [
+    "In Asia",
+    "In Millbrook",
+    "In South America"
+   ],
+   "ev": "demand for its products has grown rapidly, especially in Europe",
+   "why": "Nhu cầu tăng nhanh, nhất là ở châu Âu.",
+   "lg": {
+    "og": {
+     "In Europe": "Ở châu Âu",
+     "In Asia": "Ở châu Á",
+     "In Millbrook": "Ở Millbrook",
+     "In South America": "Ở Nam Mỹ"
+    },
+    "ly": "Bà Tanaka nói nhu cầu tăng nhanh, đặc biệt ở châu Âu.",
+    "dich": "Nhu cầu về sản phẩm của công ty tăng nhanh, đặc biệt ở châu Âu."
+   },
+   "ty": "detail"
+  },
+  {
+   "q": "In the article, the word \"loyal\" is closest in meaning to",
+   "a": "faithful",
+   "w": [
+    "royal",
+    "expensive",
+    "temporary"
+   ],
+   "ev": "Millbrook has given us skilled and loyal workers",
+   "why": "loyal = trung thành, gắn bó (faithful).",
+   "lg": {
+    "og": {
+     "faithful": "trung thành",
+     "royal": "hoàng gia",
+     "expensive": "đắt",
+     "temporary": "tạm thời"
+    },
+    "ly": "\"Skilled and loyal workers\" là công nhân lành nghề và trung thành, gần nghĩa nhất với faithful.",
+    "dich": "Millbrook đã cho chúng tôi những công nhân lành nghề và trung thành."
+   },
+   "ty": "syn"
+  },
+  {
+   "q": "In which of the positions marked [1], [2], [3], and [4] does the following sentence best belong? \"Most of the new positions will be in assembly and quality control.\"",
+   "a": "[2]",
+   "w": [
+    "[1]",
+    "[3]",
+    "[4]"
+   ],
+   "why": "\"the new positions\" = 150 chỗ tuyển mới vừa nêu → câu chèn đứng sau câu tuyển thêm người (vị trí [2]).",
+   "lg": {
+    "og": {
+     "[2]": "[2]",
+     "[1]": "[1]",
+     "[3]": "[3]",
+     "[4]": "[4]"
+    },
+    "ly": "Câu chèn nói phần lớn vị trí mới thuộc lắp ráp và kiểm soát chất lượng, nên đặt ngay sau câu nói sẽ tuyển thêm 150 người (vị trí [2]).",
+    "dich": "Phần lớn vị trí mới sẽ thuộc bộ phận lắp ráp và kiểm soát chất lượng."
+   },
+   "ty": "insert"
+  }
+ ],
+ "chu": "pt"
+}

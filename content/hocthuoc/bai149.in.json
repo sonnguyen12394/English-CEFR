@@ -1,0 +1,83 @@
+{
+ "n": 149,
+ "nguon": "Đề 4 · Part 3 · 4",
+ "id": "d04-p3-04",
+ "dang": "🗣 Hội thoại",
+ "kind": "",
+ "title": "",
+ "g": null,
+ "L": [
+  [
+   "B",
+   "I bought this coffee maker here two weeks ago, and it's already leaking.",
+   "",
+   "ad164fda0"
+  ],
+  [
+   "A",
+   "Oh, that's not good. Did you keep the receipt?",
+   "",
+   "a3678b420"
+  ],
+  [
+   "B",
+   "I did. It's right here. I'd prefer a refund rather than a replacement.",
+   "",
+   "afcb05cf9"
+  ],
+  [
+   "A",
+   "No problem. Since it's within thirty days, I can refund the full amount to your credit card.",
+   "",
+   "a827e920e"
+  ],
+  [
+   "B",
+   "Thank you. How long will that take?",
+   "",
+   "a397fdb73"
+  ],
+  [
+   "A",
+   "It usually appears on your account within five business days.",
+   "",
+   "ad7ae5d10"
+  ]
+ ],
+ "exq": [
+  {
+   "q": "What problem does the man report?",
+   "a": "An appliance is leaking.",
+   "w": [
+    "A part is missing.",
+    "A receipt is wrong.",
+    "A delivery was late."
+   ],
+   "ty": "detail",
+   "ev": "it's already leaking"
+  },
+  {
+   "q": "What does the man want?",
+   "a": "His money back",
+   "w": [
+    "A newer model",
+    "A free repair",
+    "A store credit"
+   ],
+   "ty": "detail",
+   "ev": "I'd prefer a refund rather than a replacement."
+  },
+  {
+   "q": "According to the woman, what will happen within five business days?",
+   "a": "A refund will appear on an account.",
+   "w": [
+    "A new item will be delivered.",
+    "A technician will call.",
+    "A store will reopen."
+   ],
+   "ty": "detail",
+   "ev": "It usually appears on your account within five business days."
+  }
+ ],
+ "chu": "mb"
+}

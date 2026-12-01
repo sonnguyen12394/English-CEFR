@@ -1,0 +1,83 @@
+{
+ "n": 150,
+ "nguon": "Đề 4 · Part 3 · 5",
+ "id": "d04-p3-05",
+ "dang": "🗣 Hội thoại",
+ "kind": "",
+ "title": "",
+ "g": null,
+ "L": [
+  [
+   "A",
+   "Westside Dental, how can I help you?",
+   "",
+   "a66e8db8b"
+  ],
+  [
+   "B",
+   "Hi, this is Paul Mendez. I have a cleaning appointment tomorrow at nine, but something has come up at work.",
+   "",
+   "a3518cd95"
+  ],
+  [
+   "A",
+   "Would you like to reschedule?",
+   "",
+   "a522e7518"
+  ],
+  [
+   "B",
+   "Yes, do you have anything later in the week?",
+   "",
+   "a1538feb9"
+  ],
+  [
+   "A",
+   "Dr. Lowe has an opening on Friday at four thirty.",
+   "",
+   "a2ebbfa30"
+  ],
+  [
+   "B",
+   "That's perfect. I'll take it.",
+   "",
+   "a02068951"
+  ]
+ ],
+ "exq": [
+  {
+   "q": "Why is the man calling?",
+   "a": "To change an appointment",
+   "w": [
+    "To ask about a bill",
+    "To cancel a membership",
+    "To request a prescription"
+   ],
+   "ty": "gist",
+   "ev": "I have a cleaning appointment tomorrow at nine, but something has come up at work."
+  },
+  {
+   "q": "Where does the woman most likely work?",
+   "a": "At a dental clinic",
+   "w": [
+    "At a pharmacy",
+    "At a gym",
+    "At a law firm"
+   ],
+   "ty": "gist",
+   "ev": "Westside Dental, how can I help you?"
+  },
+  {
+   "q": "When will the man see Dr. Lowe?",
+   "a": "On Friday afternoon",
+   "w": [
+    "Tomorrow morning",
+    "On Thursday",
+    "Next Monday"
+   ],
+   "ty": "detail",
+   "ev": "Dr. Lowe has an opening on Friday at four thirty."
+  }
+ ],
+ "chu": "sk"
+}

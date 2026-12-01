@@ -1,0 +1,100 @@
+{
+ "n": 173,
+ "nguon": "Đề 4 · Part 7 · 4",
+ "id": "d04-p7-04",
+ "dang": "📄 Đọc hiểu",
+ "kind": "E-mail",
+ "title": "E-mail · To: Ben Okafor · From: Tech Depot · Subject: Order A3307",
+ "g": null,
+ "L": [
+  [
+   "W",
+   "Dear Mr. Okafor,",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Thank you for your order of a Lumina wireless printer.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Your payment has been received, and the item will be shipped from our Dallas warehouse within two business days.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Because your order is over $150, shipping is free.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "You will receive a tracking number by e-mail once the package leaves the warehouse.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "If you need to change your delivery address, please contact us within 24 hours.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Tech Depot Customer Service",
+   "",
+   ""
+  ]
+ ],
+ "exq": [
+  {
+   "q": "Why was the e-mail sent?",
+   "a": "To confirm an order",
+   "w": [
+    "To report a shipping delay",
+    "To request billing details",
+    "To announce a price change"
+   ],
+   "ev": "Thank you for your order of a Lumina wireless printer.",
+   "why": "E-mail cảm ơn đơn hàng, báo đã nhận tiền và sẽ giao hàng.",
+   "lg": {
+    "og": {
+     "To confirm an order": "Để xác nhận một đơn hàng",
+     "To report a shipping delay": "Để báo giao hàng bị chậm",
+     "To request billing details": "Để yêu cầu thông tin thanh toán",
+     "To announce a price change": "Để thông báo đổi giá"
+    },
+    "ly": "Đáp án \"To confirm an order\": e-mail cảm ơn đơn máy in, báo đã nhận tiền và sẽ gửi hàng trong hai ngày làm việc.",
+    "dich": "Cảm ơn ông đã đặt máy in không dây Lumina."
+   },
+   "ty": "purpose"
+  },
+  {
+   "q": "Why does Mr. Okafor not have to pay for shipping?",
+   "a": "His total passes a set minimum.",
+   "w": [
+    "He lives near the Dallas warehouse.",
+    "He paid within twenty-four hours.",
+    "He ordered a wireless printer."
+   ],
+   "ev": "Because your order is over $150, shipping is free.",
+   "why": "Đơn trên 150 đô la nên miễn phí vận chuyển.",
+   "lg": {
+    "og": {
+     "His total passes a set minimum.": "Tổng đơn của ông vượt mức tối thiểu quy định",
+     "He lives near the Dallas warehouse.": "Ông sống gần kho ở Dallas",
+     "He paid within twenty-four hours.": "Ông thanh toán trong vòng 24 giờ",
+     "He ordered a wireless printer.": "Ông đặt một máy in không dây"
+    },
+    "ly": "Thư nói đơn trên 150 đô la thì miễn phí vận chuyển, tức \"His total passes a set minimum.\" Vị trí kho, thời hạn 24 giờ và loại máy in không phải lý do.",
+    "dich": "Vì đơn hàng của ông trên 150 đô la, phí vận chuyển được miễn."
+   },
+   "ty": "detail"
+  }
+ ],
+ "chu": "mb"
+}

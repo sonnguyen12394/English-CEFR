@@ -1,0 +1,89 @@
+{
+ "n": 165,
+ "nguon": "Đề 4 · Part 4 · 8",
+ "id": "d04-p4-08",
+ "dang": "📢 Bài nói",
+ "kind": "msg",
+ "title": "",
+ "g": null,
+ "L": [
+  [
+   "N",
+   "Hi Daniel, this is Grace Holloway from Pinecrest Hotels.",
+   "",
+   "adc6a5d60"
+  ],
+  [
+   "N",
+   "Thanks for sending the designs for our new Web site.",
+   "",
+   "a26d45eef"
+  ],
+  [
+   "N",
+   "Our managers really like the home page, especially the photos.",
+   "",
+   "a704a2673"
+  ],
+  [
+   "N",
+   "However, they found the booking page a bit confusing.",
+   "",
+   "a8a2b1028"
+  ],
+  [
+   "N",
+   "We'd like to discuss some changes at a meeting next week.",
+   "",
+   "a1c44c107"
+  ],
+  [
+   "N",
+   "I'm free on Tuesday or Thursday afternoon.",
+   "",
+   "a58bf9649"
+  ],
+  [
+   "N",
+   "Please call me back at 555-0193 to let me know which day works for you.",
+   "",
+   "aa08939b4"
+  ]
+ ],
+ "exq": [
+  {
+   "q": "What is the message mainly about?",
+   "a": "A Web site design",
+   "w": [
+    "A hotel reservation",
+    "A photography contract",
+    "A job application"
+   ],
+   "ty": "gist",
+   "ev": "Thanks for sending the designs for our new Web site."
+  },
+  {
+   "q": "What problem does the speaker mention?",
+   "a": "A page is difficult to use.",
+   "w": [
+    "Some photos are missing.",
+    "A deadline was missed.",
+    "The price is too high."
+   ],
+   "ty": "detail",
+   "ev": "they found the booking page a bit confusing"
+  },
+  {
+   "q": "What is the listener asked to do?",
+   "a": "Choose a meeting day",
+   "w": [
+    "Send more photos",
+    "Reduce a price",
+    "Visit a hotel"
+   ],
+   "ty": "next",
+   "ev": "Please call me back at 555-0193 to let me know which day works for you."
+  }
+ ],
+ "chu": "kt"
+}

@@ -1,0 +1,83 @@
+{
+ "n": 146,
+ "nguon": "Đề 4 · Part 3 · 1",
+ "id": "d04-p3-01",
+ "dang": "🗣 Hội thoại",
+ "kind": "",
+ "title": "",
+ "g": null,
+ "L": [
+  [
+   "B",
+   "Hi, I recently started a small landscaping business, and I'd like to open a business account.",
+   "",
+   "abf06f14f"
+  ],
+  [
+   "A",
+   "Certainly. Do you have your business registration certificate with you?",
+   "",
+   "aa1a0eebb"
+  ],
+  [
+   "B",
+   "I have a copy on my phone. Is that OK?",
+   "",
+   "a17a9d79d"
+  ],
+  [
+   "A",
+   "I'm afraid we need the original document. You can bring it in any time this week.",
+   "",
+   "ad81e8eba"
+  ],
+  [
+   "B",
+   "All right. I'll come back on Thursday.",
+   "",
+   "a5512bd5a"
+  ],
+  [
+   "A",
+   "Here's a checklist of everything you'll need. It'll save you time.",
+   "",
+   "af4b4fc37"
+  ]
+ ],
+ "exq": [
+  {
+   "q": "Where most likely does the woman work?",
+   "a": "At a bank",
+   "w": [
+    "At a law office",
+    "At a garden center",
+    "At a city hall"
+   ],
+   "ty": "gist",
+   "ev": "I'd like to open a business account."
+  },
+  {
+   "q": "What problem does the man have?",
+   "a": "He does not have an original document.",
+   "w": [
+    "He forgot his password.",
+    "He lost his phone.",
+    "He missed an appointment."
+   ],
+   "ty": "detail",
+   "ev": "we need the original document"
+  },
+  {
+   "q": "What does the woman give the man?",
+   "a": "A checklist",
+   "w": [
+    "A business card",
+    "An application form",
+    "A receipt"
+   ],
+   "ty": "detail",
+   "ev": "Here's a checklist of everything you'll need."
+  }
+ ],
+ "chu": "tc"
+}

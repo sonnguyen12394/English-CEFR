@@ -1,0 +1,83 @@
+{
+ "n": 155,
+ "nguon": "Đề 4 · Part 3 · 10",
+ "id": "d04-p3-10",
+ "dang": "🗣 Hội thoại",
+ "kind": "",
+ "title": "",
+ "g": null,
+ "L": [
+  [
+   "B",
+   "Did you hear that the company parking lot will be repaved next week?",
+   "",
+   "acba1c4a9"
+  ],
+  [
+   "A",
+   "Yes. Where are we supposed to park?",
+   "",
+   "abed21fb8"
+  ],
+  [
+   "B",
+   "The company has rented spaces in the garage on Hill Street.",
+   "",
+   "a1848f23a"
+  ],
+  [
+   "A",
+   "That's a ten-minute walk. Is there a shuttle?",
+   "",
+   "a7601b7e5"
+  ],
+  [
+   "B",
+   "There will be one every fifteen minutes in the morning and evening.",
+   "",
+   "a9b5c13ac"
+  ],
+  [
+   "A",
+   "OK. I'll check the shuttle schedule on the intranet.",
+   "",
+   "ad95bce7d"
+  ]
+ ],
+ "exq": [
+  {
+   "q": "What will happen next week?",
+   "a": "A parking lot will be resurfaced.",
+   "w": [
+    "An office will move.",
+    "A new garage will open.",
+    "A shuttle service will end."
+   ],
+   "ty": "detail",
+   "ev": "the company parking lot will be repaved next week"
+  },
+  {
+   "q": "Where will employees park?",
+   "a": "In a garage on Hill Street",
+   "w": [
+    "On the street",
+    "At a train station",
+    "Behind the office"
+   ],
+   "ty": "detail",
+   "ev": "The company has rented spaces in the garage on Hill Street."
+  },
+  {
+   "q": "What will the woman do?",
+   "a": "Check a schedule online",
+   "w": [
+    "Walk to the garage",
+    "Call the shuttle driver",
+    "Rent a parking space"
+   ],
+   "ty": "next",
+   "ev": "I'll check the shuttle schedule on the intranet."
+  }
+ ],
+ "chu": "nha"
+}
