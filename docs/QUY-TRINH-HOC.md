@@ -80,6 +80,22 @@ Mỗi chế độ một việc, không chồng chất.
 - Người học đóng / từ chối khung → dừng, hỏi ngắn muốn đổi gì, không gửi lại y nguyên.
 - Cuối mỗi câu trả lời: gợi ý model lượt sau.
 
+## 7b. Các loại cửa sổ lựa chọn (người học xem mẫu, chốt 1/12/2026)
+Mọi cửa sổ: dòng đầu `🏁 KPI`, dòng thứ hai ghi chế độ + loại (vd. `📘 HỌC · Loại 1`), tối đa 4 câu / lượt.
+
+| # | Cửa sổ | Chế độ | Kiểu chọn | Trong câu hỏi | Phương án (label · mô tả) |
+|---|---|---|---|---|---|
+| 1 | Thẻ HỌC · chọn mọi đáp án đúng | HỌC | Chọn nhiều | Tên luật + 📊 độ khó + Luật · Khi nào dùng · Vì sao + 1 cụm / ví dụ + "Chọn MỌI … đúng" | Cụm / mục · nghĩa (có cả mục sai) |
+| 2 | Thẻ HỌC · tách 2 bước | HỌC | Chọn một, 2 câu nối nhau | Bước 1: "Chỗ trống cần loại gì?" · Bước 2: cùng câu, chọn đáp án | Bước 1: các loại · Bước 2: đáp án + loại + nghĩa |
+| 3 | Câu LUYỆN | LUYỆN | Chọn một | 📊 độ khó + câu hỏi + giải nghĩa câu (+ 💡 gợi ý khi vừa sai) | Đáp án · (loại) nghĩa |
+| 4 | Câu THI (cả ôn lỗi sau ≥ 3 ngày) | THI | Chọn một | Chỉ câu hỏi, đúng quy cách bài thi; dấu 🎯 | Đáp án · (A)–(D) |
+| 5 | Cặp chữa lỗi | Chữa | Chọn một, 2 câu liền | ① 📘 tên luật + 📊 + Luật · Khi nào dùng · Vì sao + ví dụ KHÁC câu hỏi + giải nghĩa · ② câu làm lại mới, bỏ lời giải | Đáp án · (loại) nghĩa |
+| 6 | Mức tự tin | Tự kiểm | Chọn một (cuối lượt) | "Bạn chắc mấy câu vừa làm?" | Chắc · Phân vân · Đoán (đúng nhờ đoán không tính là nhớ) |
+| 7 | Góp ý / quyết định | Bàn | Chọn một hoặc nhiều | Câu tự đủ ý (người học có thể chỉ thấy cửa sổ này) | Phương án · vì sao ngắn; nên chọn ghi "(Khuyên dùng)" đặt đầu; có thể kèm mẫu xem trước |
+
+- Trộn trong một lượt: loại 3 + 4 (+ 5 khi có lỗi); loại 1, 2 ở đầu đợt; loại 6 sau lượt cuối.
+- Câu mẫu khi giới thiệu cửa sổ: ghi "(mẫu)", không tính điểm.
+
 ## 8. Nhật ký cách học
 Mỗi góp ý / từ chối / kết quả lạ: 1 dòng `ngày · việc · bằng chứng · rút ra` (Hợp / Không hợp / Chưa rõ). Mỗi chặng đọc lại; chỉ đổi cách học khi đủ bằng chứng.
 
