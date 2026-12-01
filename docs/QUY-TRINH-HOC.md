@@ -2,7 +2,9 @@
 
 Chốt 1/12/2026, rút từ cách học TOEIC. Ví dụ áp dụng: `docs/hoc-toeic/`. Các con số (tỉ lệ tầng, ngưỡng 80%, lịch ôn) là ý kiến của Claude; chủ đề mới giữ nguyên 2 chặng đầu rồi chỉnh theo kết quả thật.
 
-**Chuỗi:** Phiếu khởi tạo → Mục tiêu → Lộ trình → Bộ tiêu chí từng mốc → KPI từng chặng → học bằng HỌC · LUYỆN · THI theo tầng trình độ → hết chặng quay lại đánh giá → chỉnh KPI / tầng / lộ trình.
+**Chuỗi:** Phiếu khởi tạo → Mục tiêu → Lộ trình → Bộ tiêu chí từng mốc → KPI từng chặng → học bằng HỌC · LUYỆN · THI THỬ theo tầng trình độ → hết chặng quay lại đánh giá → cuối mốc làm THI trọn đề → chỉnh KPI / tầng / lộ trình.
+
+**THI THỬ ≠ THI:** THI THỬ = vài bài kiểu thi rút ra trong lượt học, chỉ để xem khả năng (ước lượng). THI = làm TRỌN một đề trong một lần, đúng giờ, đúng quy chế; chỉ THI cho điểm thật để kết luận và qua mốc.
 
 **Đơn vị:** "bài" = một câu hỏi (kỹ năng trắc nghiệm được) hoặc một lượt làm việc thật (nói, viết, đàn, code…). Khung dưới đây đếm theo "bài".
 
@@ -22,11 +24,11 @@ Chốt 1/12/2026, rút từ cách học TOEIC. Ví dụ áp dụng: `docs/hoc-to
 ## 2. Lộ trình (các mốc)
 - Mỗi giai đoạn ghi **học gì** và **điều kiện qua mốc**.
 - Thứ tự thường gặp: GĐ1 nạp nền → GĐ2 mở rộng phần khó → GĐ3 kết hợp, làm bài trọn → GĐ4 tốc độ / điều kiện thật, đo bằng nguồn chuẩn định kỳ.
-- Điều kiện qua mốc lấy từ bộ tiêu chí (mục 3), xét gộp 2 chặng liền.
+- Điều kiện qua mốc lấy từ bộ tiêu chí (mục 3): KPI xét gộp 2 chặng liền **và** một lần THI trọn đề đạt ngưỡng của mốc.
 
 ## 3. Bộ tiêu chí từng mốc
 - Bảng `Mã · Tiêu chí · Cách đo · Ngưỡng qua mốc · Bắt buộc?`, 5–10 tiêu chí, đủ 5 loại:
-  1. **Kết quả:** điểm thật (bài THI, không hỗ trợ).
+  1. **Kết quả:** điểm THI trọn đề (cuối mốc); giữa mốc theo dõi điểm THI THỬ để thấy xu hướng.
   2. **Chống ảo:** điểm có hỗ trợ (LUYỆN) trừ điểm thật; càng nhỏ càng hiểu thật.
   3. **Nhớ lâu:** lỗi cũ làm lại sau ≥ 3 ngày (kiểu THI) đạt ≥ 80%.
   4. **Quá trình:** học đều, lỗi lặp giảm dần.
@@ -38,41 +40,50 @@ Mỗi mốc chia thành **chặng ngắn** (vd. 30 bài / 1 tuần):
 
 | KPI | Phục vụ | Đích mỗi chặng |
 |---|---|---|
-| K1 · bài THI đạt (chỉ nguồn chuẩn; bài "đoán" tính là chưa chắc) | Kết quả | ≥ 2/3 |
+| K1 · bài THI THỬ đạt (chỉ nguồn chuẩn; bài "đoán" tính là chưa chắc) | Kết quả (ước lượng) | ≥ 2/3 |
 | K2 · tổng đạt (LUYỆN + THI + ôn) | Chống ảo | ≥ 80–85% |
 | K3 · bài ôn lỗi đạt (ôn ≥ 3 ngày, kiểu THI) | Nhớ lâu | ≥ 80% |
 | K4 · luật / lỗi sai tới lần 3 | Quá trình | 0 |
 | K5 · số ngày học | Quá trình | ≥ 4 / tuần |
 
+- K1 chỉ là ước lượng giữa mốc; kết luận "đang ở mức nào" và qua mốc dùng điểm THI trọn đề (mục 5b).
 - K2 để tạo động lực, không một mình chứng minh tiến bộ: K2 đạt mà K1 thấp hơn K2 > 15 điểm % thì chặng sau **bớt hỗ trợ** ở LUYỆN.
 - **Hết chặng:** ① chấm KPI → ② **cổng**: chữa hết lỗi của chặng theo cặp (mục 6) rồi mới sang chặng mới → ③ cập nhật bảng tiêu chí, thêm một dòng lịch sử → ④ quyết định theo luật (xét gộp 2 chặng): đạt 2 chặng liền → nâng KPI; trượt 2 chặng liền → đổi cách học; tiêu chí đạt ngưỡng → sang mốc sau, đặt tiêu chí + KPI mới → ⑤ báo ngắn: đạt / trượt, chỗ yếu nhất, việc chặng sau, độ chắc.
 
-## 5. Ba chế độ: HỌC · LUYỆN · THI
+## 5. Ba chế độ trong lượt học: HỌC · LUYỆN · THI THỬ
 
-| | 📘 HỌC | 🏋️ LUYỆN | 🎯 THI |
+| | 📘 HỌC | 🏋️ LUYỆN | 🎯 THI THỬ |
 |---|---|---|---|
-| Mục đích | Nạp kiến thức mới | Áp dụng điều vừa học | Đo điểm thật |
-| Nội dung | Tên luật + 📊 độ khó + **Luật · Khi nào dùng · Vì sao** + 1–2 ví dụ + 1 bài nhẹ | 📊 + bài + giải thích ngữ cảnh + 💡 gợi ý (chỉ khi vừa sai luật đó) | Chỉ đề bài, đúng quy cách bài thi / việc thật |
+| Mục đích | Nạp kiến thức mới | Áp dụng điều vừa học | Xem khả năng (ước lượng) |
+| Nội dung | Tên luật + 📊 độ khó + **Luật · Khi nào dùng · Vì sao** + 1–2 ví dụ + 1 bài nhẹ | 📊 + bài + giải thích ngữ cảnh + 💡 gợi ý (chỉ khi vừa sai luật đó) | Vài bài lẻ rút từ đề, đúng quy cách bài thi / việc thật |
 | Trả lời | Chọn nhiều hoặc tách 2 bước | Có hỗ trợ (nghĩa, gợi ý, khung) | Không hỗ trợ |
 | Chấm | Không (sai thì nhắc lại ngay) | Tính K2; sai chữa ngắn ngay | Tính K1, K3 |
-| Nguồn | Claude soạn | Nguồn chuẩn + Claude soạn | K1: chỉ nguồn chuẩn · K3: được Claude soạn, vẫn làm như THI |
+| Nguồn | Claude soạn | Nguồn chuẩn + Claude soạn | K1: chỉ nguồn chuẩn · K3: được Claude soạn, vẫn làm như THI THỬ |
 
 - **HỌC dạy gì** (ưu tiên): ① luật đang yếu sẽ gặp trong đợt → ② luật mới có trong bài sắp làm → ③ kiến thức hay gặp trong bài sắp làm.
 - **Xen kẽ:** bài LUYỆN của luật vừa HỌC không đứng liền sau thẻ HỌC; xen với luật khác (tránh đạt nhờ nhớ tạm).
-- **Bài ôn đổi chế độ theo ngày:** sau 1 ngày = kiểu LUYỆN; sau ≥ 3 ngày = kiểu THI (đo K3).
-- **Kỹ năng việc thật:** THI = làm việc thật, chấm bằng bảng chấm của phiếu khởi tạo; LUYỆN = làm có khung / mẫu / gợi ý.
+- **Bài ôn đổi chế độ theo ngày:** sau 1 ngày = kiểu LUYỆN; sau ≥ 3 ngày = kiểu THI THỬ (đo K3).
+- **Kỹ năng việc thật:** THI THỬ = làm một phần việc thật, chấm bằng bảng chấm; LUYỆN = làm có khung / mẫu / gợi ý.
+
+## 5b. 🏁 THI trọn đề (riêng, ngoài lượt học)
+- **Là gì:** làm hết MỘT đề / bài kiểm tra chuẩn trong một lần, đúng giờ, đúng quy chế thật; không gợi ý, không chấm giữa chừng, nộp hết mới chấm.
+- **Khi nào:** cuối mỗi mốc (trước khi xét qua mốc), và đầu vào nếu có đề; không làm giữa chặng.
+- **Chấm:** điểm thật duy nhất của khung; ghi riêng một dòng, KHÔNG gộp vào K1 / K2 / chặng.
+- **Sau khi thi:** lỗi vào chữa theo cặp + lịch ôn như mọi lỗi; so điểm THI với K1 cùng mốc: lệch > 15 điểm % thì THI THỬ đang không đại diện cho đề (chỉnh cách rút bài).
+- **Đề đã làm** coi như đã lộ: lần THI sau dùng đề khác.
+- **Kỹ năng việc thật:** THI = làm trọn một việc thật hoàn chỉnh (vd. một bài nói / bài viết đủ phần), có người chấm hoặc bảng chấm đủ tiêu chí.
 
 ## 6. Nhịp đợt, tầng trình độ, chữa lỗi, nhớ lâu
-Tầng xét theo điểm thật 2 chặng gần nhất; phần mới luôn tầng A.
+Tầng xét theo điểm THI THỬ 2 chặng gần nhất (có THI trọn đề mới hơn thì theo nó); phần mới luôn tầng A.
 
-| Tầng | Dấu hiệu | HỌC · LUYỆN · THI · ôn |
+| Tầng | Dấu hiệu | HỌC · LUYỆN · THI THỬ · ôn |
 |---|---|---|
 | A · chưa có kiến thức | < 50% hoặc phần mới | 4 · 4 · 2 · 2 |
 | B · nắm chưa vững | 50–75% | 3 · 4 · 3 · 3 |
 | C · đã có kiến thức | ≥ 75% | 1 · 3 · 5 · 3 |
 
-- **Xếp lượt:** HỌC đầu đợt; LUYỆN + THI trộn, bài THI có dấu 🎯; sau lượt có bài THI hỏi "bài 🎯 nào bạn đoán?".
-- Chặng chỉ đếm LUYỆN + THI + ôn (HỌC không đếm).
+- **Xếp lượt:** HỌC đầu đợt; LUYỆN + THI THỬ trộn, bài THI THỬ có dấu 🎯; sau lượt có bài 🎯 hỏi "bài 🎯 nào bạn đoán?".
+- Chặng chỉ đếm LUYỆN + THI THỬ + ôn (HỌC và THI trọn đề không đếm).
 - **Chữa lỗi = cặp:** ① bài có lời giải (Luật · Khi nào · Vì sao + ví dụ KHÁC bài vừa sai) → ② bài làm lại mới, bỏ lời giải, giữ hỗ trợ cơ bản. Sai thì lặp cặp mới tới khi đạt. Không liệt kê lỗi thành đoạn chữ dài.
 - **Nhớ lâu:** lỗi vào lịch ôn 1 → 3 → 7 ngày; đạt trong ngày chưa tính là nhớ; bỏ dần hỗ trợ ở luật đã vững; lỗi cứng hỏi mọi đợt.
 
@@ -84,9 +95,10 @@ Mọi lượt: dòng đầu `🏁 K1 x/y · K2 a/b (còn được sai c) · K3 m
 | 1 | Thẻ HỌC · chọn mọi đáp án đúng | Chọn nhiều | Luật + 📊 + Khi nào · Vì sao + ví dụ + "Chọn MỌI … đúng" |
 | 2 | Thẻ HỌC · tách 2 bước | 2 câu nối | Bước 1 nhận dạng → bước 2 chọn đáp án |
 | 3 | Bài LUYỆN | Chọn một | 📊 + bài + giải thích (+ 💡 khi vừa sai) |
-| 4 | Bài THI (cả ôn ≥ 3 ngày) | Chọn một / làm việc thật | Chỉ đề bài, dấu 🎯 |
+| 4 | Bài THI THỬ (cả ôn ≥ 3 ngày) | Chọn một / làm việc thật | Chỉ đề bài, dấu 🎯 |
 | 5 | Cặp chữa lỗi | 2 bài liền | Lời giải → bài làm lại |
 | 6 | Bài nào đoán | Chọn nhiều | Liệt kê bài 🎯 vừa làm + "Không bài nào"; đoán mà đạt vẫn đưa vào ôn |
+| 8 | 🏁 THI trọn đề | Chọn một, liên tiếp tới hết đề | Dòng đầu `🏁 THI · đề N · câu a/b · còn m phút`; không 📊, không gợi ý, không báo đúng / sai tới khi nộp; tốt nhất làm trên app / giấy có đồng hồ, rồi báo kết quả |
 | 7 | Góp ý / quyết định | Một hoặc nhiều | Phương án + vì sao; nên chọn ghi "(Khuyên dùng)", đặt đầu |
 
 **Luật hiển thị:**
