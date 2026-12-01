@@ -21,6 +21,20 @@ Mọi câu có dòng đầu `🏁 K1 🎯 x/9 · K2 tổng a/b (còn được sa
 - Claude tự xen thêm kiểu khác khi hợp: chọn nhiều (loại mọi nhiễu, chọn mọi collocation / dấu hiệu), tách 2 bước (loại từ → từ), chữa ngắn sau lượt, rút gọn, bỏ dần loại từ ở luật đã vững.
 - Kiểm trước khi gửi: đúng MỘT đáp án; nhiễu không cũng đúng ngữ pháp; không lộ đáp án qua nhãn / 🧩 / ví dụ; dịch đúng (đọc lại). Câu lỗi của Claude → nhận lỗi, loại khỏi điểm.
 
+## 2b. Ba chế độ HỌC · LUYỆN · THI (người học chốt 1/12, bản thiết kế chờ góp ý)
+- **📘 HỌC** (nạp kiến thức, KHÔNG chấm): thẻ = tên luật + 📊 cấp + Luật · Khi nào dùng · Vì sao + 🧩 1–2 cụm (loại + nghĩa + ví dụ) + 1 câu hỏi nhẹ (chọn nhiều cụm đúng / tách 2 bước). Sai câu hỏi nhẹ thì nhắc lại ngay, không tính điểm. Ghi "đã học".
+  Chọn gì để HỌC (Claude tự chọn, ưu tiên): ① lỗi cứng / luật đang yếu sẽ gặp trong đợt → ② luật / dạng mới chưa học có trong câu sắp làm → ③ cụm từ hay gặp trong câu đề sắp làm. Câu sai trong LUYỆN / THI → cặp chữa lỗi (mục 4) như cũ.
+- **🏋️ LUYỆN** (áp dụng, tính K2): 📊 cấp + câu + 🇻🇳 dịch + 💡 (khi vừa sai); phương án (loại từ) nghĩa; KHÔNG 🧩 (đã ở HỌC); chữa ngắn ngay câu sai.
+- **🎯 THI** (đo, K1, K3 ôn ≥ 3 ngày): giống đề thật. LUYỆN + THI trộn trong lượt.
+- **Tỉ lệ theo trình độ** (xét điểm thật 2 chặng gần nhất; luật / dạng mới luôn coi là "chưa có"):
+
+| Tầng | Dấu hiệu | Đợt (HỌC · LUYỆN · THI · 🔁 ôn) |
+|---|---|---|
+| A · chưa có kiến thức | điểm thật < 50% hoặc phần mới | 4 · 4 · 2 · 2 |
+| B · nắm chưa vững | 50–75% | 3 · 4 · 3 · 3 |
+| C · đã có kiến thức | ≥ 75% | 1 · 3 · 5 · 3 |
+Hiện tại (điểm thật ~55%): tầng B. Mốc 30 câu chỉ đếm LUYỆN + THI + ôn (HỌC không đếm).
+
 ## 3. Nhịp một đợt 10 câu
 - ~4 câu thường mới · **3 câu 🎯** · **3 câu 🔁** lỗi đến hạn; 3 lượt (4 + 4 + 2), giữa lượt một dòng ✅/❌.
 - Hết đợt chữa: ✅/❌ · bạn chọn · đáp án; câu sai thêm vì sao + mẹo 1 dòng; điểm thật, dòng KPI, bộ đếm x/30.

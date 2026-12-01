@@ -78,6 +78,16 @@ Luật chung:
 - Người học đóng / từ chối khung: dừng, hỏi ngắn muốn đổi gì.
 - Bớt hỗ trợ dần ở phần đã vững; giữ hỗ trợ khi điểm thật tụt.
 
+## 5b. Ba chế độ và tỉ lệ theo trình độ
+- **HỌC** (không chấm): thẻ luật / kiến thức (Luật · Khi nào dùng · Vì sao · ví dụ) + câu hỏi nhẹ. **LUYỆN** (có hỗ trợ, tính tổng đúng). **THI** (không hỗ trợ, tính điểm thật).
+- Tỉ lệ một đợt theo trình độ (xét điểm thật 2 chặng gần nhất; phần mới luôn là "chưa có"):
+
+| Tầng | Dấu hiệu | HỌC · LUYỆN · THI · ôn |
+|---|---|---|
+| A · chưa có kiến thức | điểm thật < 50% hoặc phần mới | 4 · 4 · 2 · 2 |
+| B · nắm chưa vững | 50–75% | 3 · 4 · 3 · 3 |
+| C · đã có kiến thức | ≥ 75% | 1 · 3 · 5 · 3 |
+
 ## Chuỗi gắn kết
 **Mục tiêu** → quyết định **lộ trình** → mỗi mốc có **bộ tiêu chí** → tiêu chí sinh **KPI** từng chặng → hết chặng **quay lại đánh giá** theo tiêu chí → chỉnh KPI / lộ trình. **Khung lựa chọn** là cách học hằng ngày để đạt KPI.
 
