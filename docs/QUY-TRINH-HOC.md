@@ -32,12 +32,13 @@ Chốt 1/12/2026, rút từ cách học TOEIC. Ví dụ áp dụng: `docs/hoc-to
 
 | KPI | Phục vụ tiêu chí | Đích mỗi chặng |
 |---|---|---|
-| K1 · câu THI đúng | Kết quả | ≥ 2/3 |
+| K1 · câu THI đúng (chỉ nguồn chuẩn; câu đánh dấu "đoán" tính là chưa chắc) | Kết quả | ≥ 2/3 |
 | K2 · tổng đúng (LUYỆN + THI + ôn) | Chống ảo | ≥ 80–85% |
-| K3 · câu ôn lỗi đúng | Nhớ lâu | ≥ 80% |
+| K3 · câu ôn lỗi đúng (ôn ≥ 3 ngày, kiểu THI) | Nhớ lâu | ≥ 80% |
 | K4 · luật sai tới lần 3 | Quá trình | 0 |
 | K5 · số ngày học | Quá trình | ≥ 4 / tuần |
 
+- K2 giữ làm đích tạo động lực, nhưng KHÔNG một mình chứng minh tiến bộ: nếu K2 đạt mà K1 thấp hơn K2 > 15 điểm % thì chặng sau **bớt hỗ trợ** ở LUYỆN (chống phụ thuộc hỗ trợ).
 - **Hết chặng:**
   1. Chấm KPI: đạt / trượt.
   2. **Cổng:** chữa hết lỗi của chặng theo cặp (mục 6) rồi mới sang chặng mới.
@@ -54,9 +55,10 @@ Mỗi chế độ một việc, không chồng chất.
 | Nội dung | Tên luật + 📊 độ khó + **Luật · Khi nào dùng · Vì sao** + 1–2 cụm / ví dụ (loại + nghĩa + ví dụ đi kèm) + 1 câu hỏi nhẹ | 📊 độ khó + câu hỏi + giải nghĩa câu + 💡 gợi ý (chỉ khi vừa sai luật đó) | Chỉ câu hỏi, đúng quy cách bài thi thật |
 | Phương án | Chọn nhiều hoặc tách 2 bước | Mỗi phương án ghi loại + nghĩa | Chỉ phương án + (A)–(D) |
 | Chấm | Không (ghi "đã học"; sai thì nhắc lại ngay) | Tính K2; câu sai chữa ngắn ngay | Tính K1, K3 |
-| Nguồn | Claude soạn | Nguồn chuẩn + Claude soạn | Chỉ nguồn chuẩn |
+| Nguồn | Claude soạn | Nguồn chuẩn + Claude soạn | Câu đo K1: chỉ nguồn chuẩn · câu ôn K3: được Claude soạn (nguồn chuẩn không đủ câu mới cho mỗi luật), vẫn hiện như THI |
 
 - **HỌC dạy gì** (Claude tự chọn, theo ưu tiên): ① lỗi cứng / luật đang yếu sẽ gặp trong đợt → ② luật / dạng mới chưa học có trong câu sắp làm → ③ cụm / kiến thức hay gặp trong câu sắp làm.
+- **Xen kẽ, không học xong làm ngay:** câu LUYỆN của luật vừa HỌC không đứng liền sau thẻ; xen với luật cũ / luật khác trong lượt (tránh đúng nhờ nhớ tạm, đo cho thật).
 - **Câu ôn lỗi đổi chế độ theo số ngày:** ôn sau 1 ngày = kiểu LUYỆN; ôn sau ≥ 3 ngày = kiểu THI (đo nhớ lâu K3).
 
 ## 6. Nhịp một đợt, tỉ lệ theo trình độ, chữa lỗi, nhớ lâu
@@ -68,7 +70,7 @@ Mỗi chế độ một việc, không chồng chất.
 | B · nắm chưa vững | 50–75% | 3 · 4 · 3 · 3 |
 | C · đã có kiến thức | ≥ 75% | 1 · 3 · 5 · 3 |
 
-- **Xếp lượt:** HỌC ở đầu đợt; LUYỆN và THI **trộn** trong một lượt, câu THI có dấu 🎯; hỏi mức tự tin sau lượt cuối.
+- **Xếp lượt:** HỌC ở đầu đợt; LUYỆN và THI **trộn** trong một lượt, câu THI có dấu 🎯; sau lượt có câu THI hỏi "câu 🎯 nào bạn đoán?" (cửa sổ 6).
 - Chặng chỉ đếm LUYỆN + THI + ôn (HỌC không đếm).
 - **Chữa lỗi = cặp 2 câu:** ① câu có lời giải (📊 độ khó + Luật · Khi nào dùng · Vì sao + ví dụ KHÁC câu hỏi) → ② câu làm lại mới, bỏ lời giải, giữ hỗ trợ cơ bản. Sai thì lặp cặp mới tới khi đúng. Không liệt kê lỗi thành đoạn chữ dài.
 - **Nhớ lâu:** lỗi vào lịch ôn 1 → 3 → 7 ngày; đúng trong ngày chưa tính là nhớ; bỏ dần hỗ trợ ở luật đã vững; lỗi cứng hỏi mọi đợt.
@@ -83,7 +85,7 @@ Mọi cửa sổ: dòng đầu `🏁 K1 x/y · K2 a/b (còn được sai c) · K
 | 3 | Câu LUYỆN | LUYỆN | Chọn một | 📊 + câu hỏi + giải nghĩa câu (+ 💡 khi vừa sai) | Đáp án · (loại) nghĩa |
 | 4 | Câu THI (cả ôn lỗi sau ≥ 3 ngày) | THI | Chọn một | Chỉ câu hỏi, đúng quy cách bài thi; dấu 🎯 | Đáp án · (A)–(D) |
 | 5 | Cặp chữa lỗi | Chữa | Chọn một, 2 câu liền | ① 📘 tên luật + 📊 + Luật · Khi nào dùng · Vì sao + ví dụ KHÁC câu hỏi + giải nghĩa → ② câu làm lại mới, bỏ lời giải | Đáp án · (loại) nghĩa |
-| 6 | Mức tự tin | Tự kiểm | Chọn một, sau lượt cuối | "Bạn chắc mấy câu vừa làm?" | Chắc · Phân vân · Đoán (đúng nhờ đoán không tính là nhớ) |
+| 6 | Câu nào đoán | Tự kiểm | Chọn nhiều, sau lượt có câu THI | "Câu 🎯 nào bạn đoán?" | Liệt kê các câu 🎯 vừa làm + "Không câu nào"; câu đoán mà đúng không tính là nhớ, đưa vào ôn |
 | 7 | Góp ý / quyết định | Bàn | Chọn một hoặc nhiều | Câu tự đủ ý (người học có thể chỉ thấy cửa sổ này) | Phương án · vì sao ngắn; nên chọn ghi "(Khuyên dùng)" đặt đầu; có thể kèm mẫu xem trước |
 
 **Luật hiển thị chung:**
