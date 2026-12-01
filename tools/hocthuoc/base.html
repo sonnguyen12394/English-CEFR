@@ -279,7 +279,7 @@ const ipaOn = re => app.querySelectorAll('[data-lay]').forEach(b => b.onclick = 
 const lnHtml = (i, inner, btn) => `<div class="ln"><div class="who ${L[i][0]}" aria-label="${WHO[L[i][0]][0]}">${WHO[L[i][0]][1]}</div>${btn ? `<button class="say" data-p="${i}">${inner}</button>` : `<div class="say">${inner}</div>`}</div>`;
 
 // ① nghe + đọc
-function learn() { app.innerHTML = `${head()}<h1>${esc(BAIS[BAI_I].meta.t)}</h1><p class="mute sm">${esc(BAIS[BAI_I].meta.sub)}</p>
+function learn() { app.innerHTML = `${head()}<h1>${esc(BAIS[BAI_I].meta.t)}</h1>${typeof BAI_ALL !== 'undefined' ? baiNav('hoc') : ''}<p class="mute sm">${esc(BAIS[BAI_I].meta.sub)}</p>
   <button class="sec" id="all">🔊 Nghe cả ${KIND() === 'hoi' ? 'đoạn' : 'bài'}</button>${ipaTg()}
   ${nvM() ? `<details class="card nvde"><summary>📋 Đề của bài mẫu</summary>${nvDeHtml(nvM().de)}</details>` : ''}${bodyHtml()}
 
@@ -1460,12 +1460,12 @@ function phanxa() { const P2 = (BAIS[BAI_I].meta || {}).p2 || []; let k = 0, fir
 // v36 (người sáng lập: "cùng dạng bài thì chọn liên tiếp bài tiếp theo để làm tiếp sau khi xong bài hiện tại"): ‹ Bài trước · Bài tiếp › trong cùng dạng (theo số bài)
 const sibXs = () => typeof BAI_ALL === 'undefined' ? [] : BAI_ALL.filter(x => kindOf(x.dang) === KIND() && mucOf(x) === curMuc()).sort((p, q) => p.n - q.n);
 const baiSib = d => { if (typeof BAI_ALL === 'undefined') return null; const k = KIND(), xs = BAI_ALL.filter(x => kindOf(x.dang) === k && mucOf(x) === curMuc()).sort((a, b) => a.n - b.n), i = xs.findIndex(x => x.n === BAI_I + 1); return i < 0 ? null : xs[i + d] || null; };
-const baiNav = () => { const nd = curMuc() === 'nv' ? nvDeOf(BAI_I + 1) : null;
+const baiNav = ex => { const nd = curMuc() === 'nv' ? nvDeOf(BAI_I + 1) : null, X = ex ? ` data-ex="${ex}"` : '';
   if (nd) { const i = nd.b.indexOf(BAI_I + 1), a = nd.b[i - 1], b = nd.b[i + 1], ok = n => n && nvIdx(n);
-    return `<div class="bainav"><button class="sec" data-go-bai="${ok(a) ? a - 1 : ''}" ${ok(a) ? '' : 'disabled'}>‹ Câu trước</button><button class="link tap" data-nvde="${nd.n}">📝 Đề ${nd.n} · ${i + 1}/${nd.b.length}</button><button class="sec" data-go-bai="${ok(b) ? b - 1 : ''}" ${ok(b) ? '' : 'disabled'}>Câu tiếp ›</button></div>`; }
+    return `<div class="bainav"><button class="sec" data-go-bai="${ok(a) ? a - 1 : ''}"${X} ${ok(a) ? '' : 'disabled'}>‹ Câu trước</button><button class="link tap" data-nvde="${nd.n}">📝 Đề ${nd.n} · ${i + 1}/${nd.b.length}</button><button class="sec" data-go-bai="${ok(b) ? b - 1 : ''}"${X} ${ok(b) ? '' : 'disabled'}>Câu tiếp ›</button></div>`; }
   const a = baiSib(-1), b = baiSib(1), K = KINDS.find(x => x[0] === KIND()), xs = sibXs();
-  return `<div class="bainav"><button class="sec" data-go-bai="${a ? a.n - 1 : ''}" ${a ? '' : 'disabled'}>‹ Bài trước</button><span class="sm mute">${K[1]} ${xs.findIndex(x => x.n === BAI_I + 1) + 1}/${xs.length}</span><button class="sec" data-go-bai="${b ? b.n - 1 : ''}" ${b ? '' : 'disabled'}>Bài tiếp ›</button></div>`; };
-document.addEventListener('click', e => { const b = e.target.closest('[data-go-bai]'); if (!b || b.dataset.goBai === '') return; const n = +b.dataset.goBai; baiLoad(n + 1, () => { useBai(n); hub(); }); });
+  return `<div class="bainav"><button class="sec" data-go-bai="${a ? a.n - 1 : ''}"${X} ${a ? '' : 'disabled'}>‹ Bài trước</button><span class="sm mute">${K[1]} ${xs.findIndex(x => x.n === BAI_I + 1) + 1}/${xs.length}</span><button class="sec" data-go-bai="${b ? b.n - 1 : ''}"${X} ${b ? '' : 'disabled'}>Bài tiếp ›</button></div>`; };
+document.addEventListener('click', e => { const b = e.target.closest('[data-go-bai]'); if (!b || b.dataset.goBai === '') return; const n = +b.dataset.goBai, ex = b.dataset.ex; baiLoad(n + 1, () => { useBai(n); ex ? run(ex) : hub(); }); });
 // v37 (người sáng lập: "làm chức năng chọn bài tiếp cùng dạng trong bài tập nhớ"): đang ở bài tập nhớ thì sang thẳng CÙNG bài tập của bài trước / bài tiếp cùng dạng
 const sibBtn = ex => { const b = baiSib(1); return b ? `<button class="pri" style="margin-top:8px" data-sib="1" data-ex="${ex}">⏭ Làm tiếp bài sau: Bài ${b.n}<small>${esc(b.t)}</small></button>` : '<p class="sm mute" style="text-align:center">Đây là bài cuối của dạng này.</p>'; };
 const sibNav = ex => { const a = baiSib(-1), b = baiSib(1), xs = sibXs(), K = KINDS.find(x => x[0] === KIND());
