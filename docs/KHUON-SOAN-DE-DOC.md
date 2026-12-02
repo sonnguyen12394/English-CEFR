@@ -123,3 +123,11 @@ Mỗi bộ nhiều văn bản có ≥ 1 câu **đối chiếu** (phải ghép th
 
 ---
 Đề nộp về được kiểm bằng máy (cơ cấu, 13 số đo khuôn, câu gần trùng đề cũ), giải mù (một phiên AI làm đề không xem đáp án) và đoán khi che bài đọc trước khi đưa vào Sổ luyện.
+
+## Luật từ điển (2/12/2026)
+
+Phần Học của mỗi đề chỉ lấy từ và luật ngữ pháp có trong 📖 Từ điển của Sổ luyện (`tuvung.json` = từ vựng, `lotrinh.json` = luật ngữ pháp). Vì vậy một đề mới chỉ được đưa vào khi:
+
+1. **Từ vựng: 0 từ thiếu.** Chạy `node thieu.mjs` (bản lưu ở `docs/hoc-toeic/tudien/`; chạy trong thư mục chứa `so-luyen/v2/`). Từ nào báo thiếu thì soạn mục từ (nghĩa đầu theo đúng câu trong đề, loại từ, IPA, ví dụ, dịch, câu điền) rồi thêm vào `tuvung.json` (chặng `b: 7`, trường `de` ghi đề). Tên riêng và dạng biến đổi của từ quá cơ bản (Pre-A1) không tính.
+2. **Ngữ pháp: mọi câu ngữ pháp có luật.** Mỗi câu Part 5 / 6 thuộc dạng loại từ, động từ, đại từ, lượng từ, giới từ, liên từ, cấu trúc, thì, từ nối được gắn đúng một luật trong `luat-de.json` (`"đề": {"số câu": "mã luật"}`). Chạy `node luat.mjs` SAU `chuyen.mjs` (bước chuyển đề làm mất trường `law`). Câu cần kiến thức chưa có luật thì thêm luật mới vào `lotrinh.json` trước (ít nhất 8 câu luyện, không chép câu của đề).
+3. Mở tab 📖 Từ điển, chọn đề mới: phải ghi "✓ Mọi từ của Đề N đã có trong từ điển".
