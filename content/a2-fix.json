@@ -4,7 +4,14 @@
  "chName": "Bổ sung Key",
  "pic": {},
  "drop": [],
- "word": {},
+ "word": {
+  "either": {
+   "pos": "determiner / adverb"
+  },
+  "further": {
+   "pos": "adverb / adjective"
+  }
+ },
  "units": [
   {
    "id": "a2-c20-b1",
