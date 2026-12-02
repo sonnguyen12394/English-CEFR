@@ -63,6 +63,7 @@ Mỗi mốc chia thành **chặng ngắn** (vd. 30 bài / 1 tuần):
 | Chấm | Không (sai thì nhắc lại ngay) | Tính K2; sai chữa ngắn ngay | Tính K1, K3 |
 | Nguồn | Claude soạn | Nguồn chuẩn + Claude soạn | K1: chỉ nguồn chuẩn · K3: được Claude soạn, vẫn làm như THI THỬ |
 
+- **THI THỬ không bắt buộc (người học 2/12/2026):** khi đã có THI trọn đề, bỏ phần THI THỬ riêng (trùng với THI, chỉ ít câu hơn). Giữa mốc, K1 đo bằng câu ở nấc 3 (không hỗ trợ) trong lúc học; K3 đo bằng ôn ≥ 3 ngày. Chỉ giữ THI THỬ riêng khi không có đề trọn, hoặc đề trọn quá dài để làm định kỳ. Trên giao diện người học, phần học có hỗ trợ gọi là "Học".
 - **HỌC gộp vào LUYỆN (mặc định, người học chọn 2/12/2026):** không bắt buộc thẻ HỌC riêng. Dạng / luật mới vào thẳng LUYỆN ở nấc 1; sau mỗi câu (đúng hay sai) hiện Luật · Khi nào · Vì sao + lời giải; thẻ luật mở được trước khi làm nhưng không bắt buộc. Tách HỌC riêng chỉ khi người học muốn, hoặc khi nấc 1 vẫn sai ≥ 3 câu liền (lúc đó cần ví dụ có lời giải trước).
 - **Thử trước khi dạy:** lần đầu gặp một luật → 1 bài thử trước; đúng và không đoán → bỏ thẻ HỌC, đưa luật thẳng vào LUYỆN; sai / đoán → mở thẻ HỌC.
 - **HỌC dạy gì** (ưu tiên): ① luật đang yếu sẽ gặp trong đợt → ② luật mới có trong bài sắp làm → ③ kiến thức hay gặp trong bài sắp làm.
