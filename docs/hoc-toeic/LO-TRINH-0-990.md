@@ -36,6 +36,14 @@ Giờ ước theo mức hay gặp ở các trang luyện thi (200–300 giờ / 
 - Chép chính tả (Luyện → Nghe): nghe 1 câu thật của Part 2–4 (Đề 7–8 + kho), chọn từ còn thiếu trong 4 từ cùng chữ đầu, không cần gõ. Nấc 1: 1 chỗ, nghe 3 lần · nấc 2: 2 chỗ, 2 lần · nấc 3: 3 chỗ, 1 lần.
 - Ghi điểm đề làm ngoài app (Thi đề → 📝): số câu đúng Nghe / Đọc, hoặc điểm thật IIG; Lộ trình lấy điểm mới nhất (điểm thật ưu tiên hơn quy đổi).
 
+## 📝 Luật theo đề (người học chốt 2/12/2026)
+- Bỏ Đề 3–6 (Phần Đọc ngắn bằng nửa đề thật, 9–10 / 13 số đo ngoài khuôn ETS). Danh sách đề: Đề 17 → Đề 18 (chỉ Đọc, soạn theo khuôn ETS).
+- Mỗi đề 3 bước, bước sau chỉ mở khi bước trước xong:
+  1. **Học kiến thức nền của đề:** mọi từ (A1+) xuất hiện trong đề, chọn đúng nghĩa 1 lần không gợi ý (từ đã biết ở 📚 Từ vựng tính luôn; sai thì quay lại cuối lượt); mỗi câu ngữ pháp Part 5 / thì, từ nối Part 6 là 1 điểm: đọc luật + cấu trúc rồi làm đúng 1 câu KHÁC cùng nhóm luật (kho 704 câu).
+  2. **Luyện:** 100 câu của đề, có nghĩa phương án + lời giải, phương án xáo; sai thì quay lại tới khi đúng hết.
+  3. **Thi:** 75 phút, không hỗ trợ; đúng 100 / 100 mới mở đề kế, chưa đủ thì thi lại.
+- Claude đã nói rõ: thi lại chính đề đã học và luyện chủ yếu đo trí nhớ; người học chọn không thêm thi đầu vào. Điểm trình độ thật lấy từ đề ETS làm ngoài app (ô 📝 ghi điểm).
+
 ## Còn thiếu (bước sau)
 - So với giáo trình thực tế còn thiếu: nhiều giọng (Úc, Canada), đề ETS thật nhiều bộ trong trang, giáo viên kiểm.
 - Lưu tiến độ trên máy chủ (hiện chỉ trình duyệt).
