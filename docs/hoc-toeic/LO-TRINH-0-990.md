@@ -39,10 +39,10 @@ Giờ ước theo mức hay gặp ở các trang luyện thi (200–300 giờ / 
 ## 📝 Luật theo đề (người học chốt 2/12/2026)
 - Bỏ Đề 3–6 (Phần Đọc ngắn bằng nửa đề thật, 9–10 / 13 số đo ngoài khuôn ETS). Danh sách đề: Đề 17 → Đề 18 (chỉ Đọc, soạn theo khuôn ETS).
 - Mỗi đề 3 bước, bước sau chỉ mở khi bước trước xong:
-  1. **Học kiến thức nền của đề:** mọi từ (A1+) xuất hiện trong đề, chọn đúng nghĩa 1 lần không gợi ý (từ đã biết ở 📚 Từ vựng tính luôn; sai thì quay lại cuối lượt); mỗi câu ngữ pháp Part 5 / thì, từ nối Part 6 là 1 điểm: đọc luật + cấu trúc rồi làm đúng 1 câu KHÁC cùng nhóm luật (kho 704 câu).
-  2. **Luyện (sửa 2/12):** giống bài thi (từng câu / đoạn / bộ văn bản như đề, không gợi ý trước khi chọn, phương án xáo mỗi lượt); chọn xong hiện đáp án + nghĩa + vì sao + câu chứa đáp án để nhớ lỗi. Một lượt = 100 câu theo thứ tự; hết lượt còn câu sai thì làm lại lượt mới TỪ ĐẦU. Xong khi một lượt đúng hết 100.
+  1. **Học kiến thức nền của đề:** mọi từ (A1+) xuất hiện trong đề, nối từ → loại từ → nghĩa 1 lần không gợi ý; nối đúng loại từ thì hiện loại từ đó là gì, đứng ở đâu; nối đúng nghĩa thì hiện nghĩa + ví dụ theo từng loại từ (sửa 3/12) (từ đã biết ở 📚 Từ vựng tính luôn; sai thì quay lại cuối lượt); mỗi câu ngữ pháp Part 5 / thì, từ nối Part 6 là 1 điểm: đọc luật + cấu trúc rồi làm đúng 1 câu KHÁC cùng nhóm luật (kho 704 câu).
+  2. **Luyện (sửa 2/12):** giống bài thi (từng câu / đoạn / bộ văn bản như đề, không gợi ý trước khi chọn, phương án xáo mỗi lượt); chọn xong hiện đáp án + nghĩa + vì sao + câu chứa đáp án để nhớ lỗi. Sửa 3/12 (người học: "luyện giống như học"): đi lần lượt 100 câu, câu đúng được giữ, câu sai quay lại ở vòng sau (phương án xáo lại) tới khi đúng hết 100; không còn làm lại từ đầu.
   - Nội dung Học (từ + ngữ pháp, câu khác cùng luật) khác nội dung Luyện / Thi (câu của chính đề).
-  3. **Thi:** 75 phút, không hỗ trợ, chọn hết rồi chấm 1 lần; đúng 100 / 100 mới mở đề kế, chưa đủ thì không mở khoá, thi lại.
+  3. **Thi:** 75 phút, không hỗ trợ, phải chọn đủ 100 câu mới nộp được (hết giờ thì máy tự nộp), chấm 1 lần; đúng 100 / 100 mới mở đề kế, chưa đủ thì không mở khoá, thi lại.
 - Claude đã nói rõ: thi lại chính đề đã học và luyện chủ yếu đo trí nhớ; người học chọn không thêm thi đầu vào. Điểm trình độ thật lấy từ đề ETS làm ngoài app (ô 📝 ghi điểm).
 
 ## Còn thiếu (bước sau)
