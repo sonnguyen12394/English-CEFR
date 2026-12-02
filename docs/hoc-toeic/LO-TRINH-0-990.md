@@ -21,7 +21,12 @@
 - 🏁 Đề trọn: nhắc khi chưa có hoặc quá 14 ngày (bậc 5: 7 ngày; bậc 6+: 3 ngày).
 - K6 = phút tuần này so với phút / ngày × 6.
 
+## 🏋️ Luyện Part 1–7 (thêm 2/12/2026)
+- Bài lấy từ Đề 7–8 + kho luyện của app (Part 1: 12 · Part 2: 60 · Part 3: 28 · Part 4: 27 · Part 6: 24 · Part 7: 43 bài kho), không đụng Đề 3–6.
+- Mỗi Part 3 nấc: Nghe nấc 1 nghe tối đa 3 lần + nghĩa phương án, nấc 2 hai lần, nấc 3 một lần như đề; Đọc nấc 1 có nghĩa phương án, giờ 45 giây / câu Part 6, 60 giây / câu Part 7. Đúng cả bài 2 lần liền lên nấc, sai xuống nấc.
+- Sau mỗi bài Nghe: lời thoại (chạm từng câu để nghe lại), câu chứa đáp án tô màu, 🗣 nói đuổi (phát từng câu, dừng cho người học nói theo, dùng được khi lái xe).
+- Câu sai vào lịch ôn. Việc hôm nay có thêm ~1 bài nghe / đọc mỗi 12 phút.
+
 ## Còn thiếu (bước sau)
-- Luyện Nghe Part 1–4, luyện Đọc Part 6–7 có giờ (hiện tạm làm trong Thi đề).
 - Lưu tiến độ trên máy chủ (hiện chỉ trình duyệt).
 - Bảng quy đổi gần ETS; đề ETS ngoài app.
