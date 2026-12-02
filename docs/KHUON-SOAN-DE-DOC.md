@@ -95,6 +95,10 @@ Mỗi bộ nhiều văn bản có ≥ 1 câu **đối chiếu** (phải ghép th
 - Tên người / công ty lặp giữa các bộ; dùng tên hãng có thật (vd. Harbor Freight).
 - Từ tiếng Anh không tự nhiên ("a blend is grown by…" → "the beans in our blend are grown by…").
 - Lời giải tiếng Việt sai nghĩa phương án ("attend" dịch thành "tổ chức").
+- **Câu hỏi này lộ đáp án câu khác** trong cùng bộ: câu sau ghi "the Training Coordinator position" thì câu trước hỏi "What is the purpose of the posting?" đoán ra ngay; câu sau ghi "the late fee" thì câu hỏi mục đích e-mail lộ. Câu hỏi chỉ nói chung ("the job", "the fee").
+- Câu NOT có đáp án khác hẳn chủ đề 3 phương án kia (3 việc đào tạo + "tuyển công nhân kho") → đoán ra; đáp án NOT phải cùng loại với 3 phương án kia.
+- Lặp tình huống giữa Part 5 và Part 7 (3 câu Part 5 về xe buýt + một bộ Part 7 xe buýt).
+- Viết lại phương án sai mà vẫn để đáp án là câu điển hình nhất thì tỉ lệ đoán gần như không giảm (Đề 17: 81% → 77% sau khi sửa 41 câu); phải sửa đúng dấu hiệu người đoán đã dùng.
 
 ## 6. Định dạng nộp (JSON)
 ```json
