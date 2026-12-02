@@ -3,16 +3,16 @@
 2/12/2026. Ngưỡng và số giờ là ý kiến của Claude; tính lại sau 2 bậc theo tốc độ tăng điểm thật.
 
 ## Bậc
-| Bậc | Tới | Trọng tâm | Qua bậc khi (đủ cả 3) | Giờ ước |
+| Bậc | Tới | Trọng tâm | Qua bậc khi (đủ cả 3) | Giờ ước (sửa 2/12) |
 |---|---|---|---|---|
-| 1 | 250 | Nền Pre-A1 → A2 ở app chính (🧱 Nền) | tự xác nhận xong Nền A2 | ~250 |
-| 2 | 450 | Câu cơ bản, loại từ | ngữ pháp chặng 1–2 vững · độ phủ từ ≥ 86% · đề trọn ≥ 450 | ~150 |
-| 3 | 550 | Đủ nền Part 5 | chặng 1–3 · ≥ 90% · ≥ 550 | ~120 |
-| 4 | 650 | Nối câu, đọc đoạn | chặng 1–4 · ≥ 93% · ≥ 650 | ~130 |
-| 5 | 750 | Cấu trúc, đọc nhanh | chặng 1–5 · ≥ 95% · ≥ 750 | ~150 |
-| 6 | 850 | Vững mọi luật | 56 luật · ≥ 96,5% · ≥ 850 | ~180 |
-| 7 | 950 | Tốc độ, sức bền | 56 luật · ≥ 98% · ≥ 950 | ~220 |
-| 8 | 990 | Không sai câu nào | 56 luật · ≥ 99% · 990 (2 đề liền) | ~250 |
+| 1 | 250 | Nền Pre-A1 → A2 ở app chính (🧱 Nền) | tự xác nhận xong Nền A2 | 250–350 |
+| 2 | 450 | Câu cơ bản, loại từ | ngữ pháp chặng 1–2 vững · độ phủ từ ≥ 86% · đề trọn ≥ 450 | 300–400 |
+| 3 | 550 | Đủ nền Part 5 | chặng 1–3 · ≥ 90% · ≥ 550 | 150–250 |
+| 4 | 650 | Nối câu, đọc đoạn | chặng 1–4 · ≥ 93% · ≥ 650 | 200–250 |
+| 5 | 750 | Cấu trúc, đọc nhanh | chặng 1–5 · ≥ 95% · ≥ 750 | 200–300 |
+| 6 | 850 | Vững mọi luật | 56 luật · ≥ 96,5% · ≥ 850 | 250–300 |
+| 7 | 950 | Tốc độ, sức bền | 56 luật · ≥ 98% · ≥ 950 | 250–350 |
+| 8 | 990 | Không sai câu nào | 56 luật · ≥ 99% · 990 (2 đề liền) | 150–250 |
 
 Điểm đang ở: điểm đề trọn gần nhất (Nghe + Đọc, quy đổi thẳng); chưa có thì người học tự chọn.
 
@@ -27,6 +27,12 @@
 - Sau mỗi bài Nghe: lời thoại (chạm từng câu để nghe lại), câu chứa đáp án tô màu, 🗣 nói đuổi (phát từng câu, dừng cho người học nói theo, dùng được khi lái xe).
 - Câu sai vào lịch ôn. Việc hôm nay có thêm ~1 bài nghe / đọc mỗi 12 phút.
 
+Giờ ước theo mức hay gặp ở các trang luyện thi (200–300 giờ / 100 điểm; studying.jp, Prep), không có số chính thức của ETS: 450 → 990 khoảng 1.200–1.700 giờ.
+
+## 📘 Mẹo & chiến lược từng Part (thêm 2/12/2026)
+32 bài lấy từ bài học TOEIC của app chính (baihoc.js `XL_TXT.to`, toeic.js `TO_HOW`, `TO_TRAP`): dạng là gì · cách làm · bẫy · nút luyện Part đó. Có ở Luyện (nút riêng + ô 💡 trong màn luyện từng Part) và việc hôm nay (đọc 1 bài / ngày tới khi hết).
+
 ## Còn thiếu (bước sau)
+- So với giáo trình thực tế còn thiếu: chép chính tả phần Nghe, nhiều giọng (Úc, Canada), đề ETS thật nhiều bộ, giáo viên kiểm.
 - Lưu tiến độ trên máy chủ (hiện chỉ trình duyệt).
 - Bảng quy đổi gần ETS; đề ETS ngoài app.
