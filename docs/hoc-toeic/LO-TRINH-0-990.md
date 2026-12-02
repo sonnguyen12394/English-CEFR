@@ -32,7 +32,11 @@ Giờ ước theo mức hay gặp ở các trang luyện thi (200–300 giờ / 
 ## 📘 Mẹo & chiến lược từng Part (thêm 2/12/2026)
 32 bài lấy từ bài học TOEIC của app chính (baihoc.js `XL_TXT.to`, toeic.js `TO_HOW`, `TO_TRAP`): dạng là gì · cách làm · bẫy · nút luyện Part đó. Có ở Luyện (nút riêng + ô 💡 trong màn luyện từng Part) và việc hôm nay (đọc 1 bài / ngày tới khi hết).
 
+## ✍️ Chép chính tả + 📝 điểm đề ngoài (thêm 2/12/2026)
+- Chép chính tả (Luyện → Nghe): nghe 1 câu thật của Part 2–4 (Đề 7–8 + kho), chọn từ còn thiếu trong 4 từ cùng chữ đầu, không cần gõ. Nấc 1: 1 chỗ, nghe 3 lần · nấc 2: 2 chỗ, 2 lần · nấc 3: 3 chỗ, 1 lần.
+- Ghi điểm đề làm ngoài app (Thi đề → 📝): số câu đúng Nghe / Đọc, hoặc điểm thật IIG; Lộ trình lấy điểm mới nhất (điểm thật ưu tiên hơn quy đổi).
+
 ## Còn thiếu (bước sau)
-- So với giáo trình thực tế còn thiếu: chép chính tả phần Nghe, nhiều giọng (Úc, Canada), đề ETS thật nhiều bộ, giáo viên kiểm.
+- So với giáo trình thực tế còn thiếu: nhiều giọng (Úc, Canada), đề ETS thật nhiều bộ trong trang, giáo viên kiểm.
 - Lưu tiến độ trên máy chủ (hiện chỉ trình duyệt).
 - Bảng quy đổi gần ETS; đề ETS ngoài app.
