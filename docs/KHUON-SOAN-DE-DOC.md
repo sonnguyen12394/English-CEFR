@@ -120,9 +120,10 @@ Mỗi bộ nhiều văn bản có ≥ 1 câu **đối chiếu** (phải ghép th
 5. Che bài Part 7, đọc câu hỏi + 4 phương án: đoán ra thì viết lại phương án sai (theo mục "chống đoán").
 6. Mọi `ev` có nguyên văn trong bài; mọi `a` nằm trong `o` (Part 5–6).
 7. Không lặp tên / tình huống; không tên hãng thật; tiếng Anh chuẩn Mỹ.
+8. Vốn từ (thêm 3/12/2026): Phần Đọc phải có ≥ 1.060 từ khác nhau, ≥ 200 từ cấp B2 trở lên, ≥ 120 từ công sở TOEIC (đo bằng `docs/hoc-toeic/tudien/vontu.mjs`, cấp theo từ điển app). Đề ETS 9–16: 1.059–1.149 · 180–266 · 122–148. Đề Claude 17–19 lúc đầu chỉ 970–1.019 từ khác nhau vì lặp từ quen (request, room, form, office, staff, send, receive, schedule…): mỗi văn bản dùng từ đồng nghĩa công sở (inquiry, personnel, revision, dispatch, obtain, itinerary…), nhưng không đổi chữ trong bài cho giống chữ của phương án đúng.
 
 ---
-Đề nộp về được kiểm bằng máy (cơ cấu, 13 số đo khuôn, câu gần trùng đề cũ), giải mù (một phiên AI làm đề không xem đáp án) và đoán khi che bài đọc trước khi đưa vào Sổ luyện.
+Đề nộp về được kiểm bằng máy (cơ cấu, 13 số đo khuôn, vốn từ, câu gần trùng đề cũ), giải mù (một phiên AI làm đề không xem đáp án) và đoán khi che bài đọc trước khi đưa vào Sổ luyện.
 
 ## Luật từ điển (2/12/2026)
 
