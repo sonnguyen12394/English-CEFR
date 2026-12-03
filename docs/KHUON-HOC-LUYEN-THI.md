@@ -134,6 +134,7 @@ Có 2 phần, đều phải xong mới mở Luyện.
   - thanh trên chỉ còn ✕ Thoát · 🔊 Tiếng · 🎵 Nhạc;
   - thanh tiến độ ghim đầu màn: `tên bước · % · còn N`.
 - **Âm thanh** tự tổng hợp (Web Audio, không tệp): đúng / sai; nhạc nền nhẹ, bật / tắt riêng.
+  - **Giữ tiếng khi ra vào trang** (lỗi gặp 3/12): rời trang thì tắt nhạc và xoá hàng đợi giọng đọc. Quay lại thì ở cú chạm đầu tiên dựng lại AudioContext nếu nó không ở trạng thái `running` (iPhone để `suspended` / `interrupted`, chỉ cho mở tiếng trong cú chạm), phát 1 mẫu im, rồi bật lại nhạc nếu màn đang cần.
 - **Chữ to:** câu ≥ 18 px, nút ≥ 44 px, chạy được ở khổ 320 px.
 - **Lời giải** luôn có: đáp án · nghĩa · vì sao · cấu trúc · 📍 câu chứa đáp án · dịch.
 
