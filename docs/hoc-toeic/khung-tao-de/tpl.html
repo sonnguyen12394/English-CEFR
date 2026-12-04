@@ -47,7 +47,7 @@ details summary{min-height:44px;display:flex;align-items:center;cursor:pointer;f
 @media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:8px;border:0;padding:2px 0}.stack td::before{content:attr(data-l);color:var(--mut);font-size:13px}}
 </style>
 <header class="band"><div class="wrap top">
-<div><h1>Khung tạo đề TOEIC Đọc</h1><p class="lead">Đề mới phải viết câu chữ mới hoàn toàn; từ vựng và luật được lặp vừa phải như đề ETS. Trang này gom khuôn soạn đề, số đo 8 đề ETS và mọi nội dung Đề 9–19 đã dùng, để soạn đề sau không trùng.</p>
+<div><h1>Khung tạo đề TOEIC Đọc</h1><p class="lead">Đề mới phải viết câu chữ mới hoàn toàn; từ vựng và luật được lặp vừa phải như đề ETS. Trang này gom khuôn soạn đề, số đo 8 đề ETS và mọi nội dung Đề 9–20 đã dùng, để soạn đề sau không trùng.</p>
 <div class="figs" id="figs"><div class="fg"><b>…</b><span>đang tải 11 đề</span></div></div></div>
 <div><div class="bars" id="bars"></div><p class="cap" id="barcap">Phần từ chưa gặp ở các đề trước, theo thứ tự đề (xanh: ETS, cam: Claude soạn).</p></div>
 </div></header>
@@ -63,7 +63,7 @@ details summary{min-height:44px;display:flex;align-items:center;cursor:pointer;f
 </div></main>
 <script>
 {
-const K=[9,10,11,12,13,14,15,16,17,18,19],ETS=k=>k<=16,D={};let CORE=new Set();
+const K=[9,10,11,12,13,14,15,16,17,18,19,20],ETS=k=>k<=16,D={};let CORE=new Set();
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=id=>document.getElementById(id);
 const W=t=>String(t||'').toLowerCase().replace(/é/g,'e').replace(/[^a-z' ]/g,' ').split(/\s+/).map(w=>w.replace(/^'+|'+$/g,'').replace(/'s$/,'')).filter(Boolean);
