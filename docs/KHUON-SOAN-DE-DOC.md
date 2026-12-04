@@ -124,7 +124,7 @@ Mỗi bộ nhiều văn bản có ≥ 1 câu **đối chiếu** (phải ghép th
 9. Lặp / mới (thêm 4/12/2026): theo ngưỡng mục 8: từ lõi 50–65%, từ chưa có ở đề trước 8–20%, 13–16 luật, cụm 6 từ trùng ≤ 0,5% và chỉ câu khuôn, đáp án Part 5 trùng ≤ 6 / 30.
 
 ## 8. Lặp và mới giữa các đề (đo 8 đề ETS, 4/12/2026)
-Đề ETS không chép câu của nhau, nhưng dùng lại nhiều từ, luật ngữ pháp và khung đề. Đề mới phải giống vậy: **câu chữ mới hoàn toàn, từ và luật thì lặp vừa phải**. Đo bằng `node docs/hoc-toeic/tudien/lap.mjs deN.json` (chạy trong thư mục chứa `so-luyen/v2/`). Ngưỡng là ý kiến của Claude rút từ 8 đề.
+Đề ETS không chép câu của nhau, nhưng dùng lại nhiều từ, luật ngữ pháp và khung đề. Đề mới phải giống vậy: **câu chữ mới hoàn toàn, từ và luật thì lặp vừa phải**. Đo bằng `node docs/hoc-toeic/tudien/lap.mjs deN.json` (chạy trong thư mục chứa `so-luyen/v2/`), hoặc tab 🔎 Kiểm đề mới của trang riêng tư "Khung tạo đề TOEIC" (có danh sách mọi nội dung Đề 9–19 đã dùng theo Part; trang chứa đề ETS nên giữ riêng tư). Ngưỡng là ý kiến của Claude rút từ 8 đề.
 
 **Số đo 8 đề ETS (Phần Đọc, Đề 9–16)**
 
@@ -163,7 +163,7 @@ Mỗi bộ nhiều văn bản có ≥ 1 câu **đối chiếu** (phải ghép th
 | Từ chưa có ở mọi đề trước | 8–20% | 9 · 10 · 10% |
 | Số luật ngữ pháp | 13–16 | 18 · 18 · 17 (hơi nhiều) |
 | Cụm 6 từ trùng đề trước | ≤ 0,5%, chỉ câu khuôn | 0,3 · 0,4 · 0,3% |
-| Đáp án Part 5 trùng đề trước | ≤ 6 / 30 | 6 · **10** · 4 |
+| Đáp án Part 5 trùng đề trước | ≤ 6 / 30 (mục tiêu); tối đa 10 / 30 khi so với cả kho (đề ETS so với 10 đề còn lại: tới 10) | 6 · **10** · 4 |
 
 **Bài học khi đo Đề 17–19:**
 - Đề 17 và 18 trùng cả cụm không phải câu khuôn ("to apply, submit a résumé and a brief…", "cannot be combined with other…", "fee equal to … percent of the…"). Cùng người soạn nên lặp cách viết. Mỗi đề phải tự viết lại câu tuyển dụng, câu điều kiện coupon, câu phí.
