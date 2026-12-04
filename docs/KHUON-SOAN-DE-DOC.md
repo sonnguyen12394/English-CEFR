@@ -101,6 +101,7 @@ Gom từ sổ lỗi Đề 1–8 của app (`content/toeic/so-loi.json`, tab 🛡
 | Đáp án trùng đề trước quá nhiều | Đề 18: 10 / 30 đáp án đã có ở đề khác | Đề 18 | Xem danh sách đáp án đã dùng trước khi soạn; mục tiêu ≤ 6 / 30 · tab 🔎 |
 | Câu gần trùng câu kho / đề cũ | "…second floor is out of toner again" (kho: third floor) | Đề 3–8 | Câu mới, tình huống mới · máy (Jaccard) |
 | Lặp tình huống với Part 7 | 3 câu Part 5 về xe buýt + một bộ Part 7 xe buýt | Đề 17 | Liệt kê tình huống cả đề trước khi soạn · soát |
+| Một từ vừa làm nhiễu vừa làm đáp án, hoặc làm nhiễu nhiều lần | "whereas" là nhiễu câu 113 và đáp án câu 115; "accelerate", "instead" mỗi từ làm nhiễu 2 câu | Đề 20 | Lập danh sách mọi phương án của Part 5 trước khi nộp; mỗi từ một lần · soát |
 
 ### 5.2 Part 6
 | Lỗi | Ví dụ thật | Gặp ở | Cách tránh · bắt bằng |
@@ -109,13 +110,21 @@ Gom từ sổ lỗi Đề 1–8 của app (`content/toeic/so-loi.json`, tab 🛡
 | Lặp từ nối làm đáp án | "However" là đáp án 2 lần | Đề 1, 7, 8 | Mỗi từ nối một lần, khác loại quan hệ · máy |
 | Câu chèn có phương án sai lạc đề | "Water boils at 100 degrees." | kho cũ | 3 câu sai cùng chủ đề, sai vì mạch · soát |
 | Câu chèn đặt được 2 chỗ | câu 157 hợp cả [2] và [4] | Đề 19 | Thử câu đúng ở mọi chỗ; móc câu chèn vào chi tiết chỉ có ở câu trước · giải mù |
-| Thì không có mốc trong đoạn | "…the boxes ------- near the entrance": were placed cũng được | Đề 3 | Thêm mốc ở câu kề · giải mù |
+| Thì không có mốc trong đoạn | "…the boxes ------- near the entrance": were placed cũng được; "Beginning April 5, … {1}" không nói là tương lai | Đề 3, 20 | Thêm mốc ở câu kề ("Beginning next month, on April 5") · giải mù, soát |
+| Tiêu đề lộ đáp án chỗ trống | tiêu đề "… Unveils Paid Apprenticeship", chỗ {1} đáp án "unveiled" | Đề 20 | Tiêu đề không chứa chữ (hay gốc từ) của đáp án nào · soát |
+| Phương án động từ đọc được theo nội động từ | "your cards ------- on Monday": "are printing" (= đang được in) cũng đọc được | Đề 20 | Phương án sai không dùng động từ có nghĩa bị động khi để nội động từ (print, sell, read) · soát |
+| Tình huống tự mâu thuẫn trong đoạn | "máy in kín lịch tuần sau" mà danh thiếp "in vào thứ Hai" tuần sau | Đề 20 | Đọc lại cả đoạn với đáp án đã điền · soát |
 
 ### 5.3 Part 7
 | Lỗi | Ví dụ thật | Gặp ở | Cách tránh · bắt bằng |
 |---|---|---|---|
 | Bài quá ngắn | Đề 4: Part 7 1.492 từ, văn bản đơn 79 từ | Đề 1–8 | Văn bản đơn 130–170, bộ nhiều văn bản 330–400, tổng ≥ 3.000 · máy |
-| Đoán được khi che bài | Đề 17: 81%, Đề 19: 90% (ETS ~67%) | Đề 1–8, 17, 19 | Theo mục "chống đoán bằng lẽ thường"; ≤ 70% · che bài |
+| Đoán được khi che bài | Đề 17: 81%, Đề 19: 90%, Đề 20 lần đầu 85% dù thợ soạn tự ước 40% (ETS ~67%) | Đề 1–8, 17, 19, 20 | Theo mục "chống đoán bằng lẽ thường"; ≤ 70%; không tin con số thợ tự ước, phải đo (Đề 20: viết lại 43 câu, đổi chi tiết trong bài → 31%) · che bài |
+| Phương án sai đúng nhờ kiến thức đời thường | 2 người "không ăn được lúa mì": đáp án bánh mì dẹt, nhưng phương án sai "súp chowder" cũng thường có bột mì | Đề 20 | Phương án sai phải sai rõ với người có hiểu biết thường, không chỉ sai theo chữ của bài · soát |
+| Phương án sai là hệ quả tất yếu của đáp án / của điều kiện | "đặt cả tháng giá $240" ⇒ phương án sai "trả trước tiền cả tháng" gần như cũng đúng | Đề 20 | Với mỗi phương án sai hỏi: nếu đáp án đúng thì điều này có tự đúng theo không? · soát |
+| Câu ý định mà lời đáp sau làm phương án sai bảo vệ được | "Thursday is inspection day" → người kia "Never mind" rồi "No, wait": phương án sai "ông đang từ chối" bảo vệ được | Đề 20 | Phương án sai không trùng cách hiểu của nhân vật khác trong chuỗi · soát |
+| Hỏi suy luận cho điều bài nói thẳng | câu 170 hỏi "can be concluded" cho điều bài nói thẳng; 6 câu "suggested / most likely" có chữ bài trùng đáp án; cả đề 18 câu suggested (ETS ~12) | Đề 20 | Bài nói thẳng thì hỏi "What is indicated / According to"; câu suy luận phải ghép 2 chỗ · máy (đếm) + soát |
+| Quy định tự mâu thuẫn trong một văn bản đơn | biển sạc xe: sau 6 giờ tối được cắm qua đêm, nhưng cũng bắt dời xe 15 phút sau khi sạc xong | Đề 20 | Mỗi quy định ghi rõ khung giờ áp dụng · soát |
 | Sửa phương án sai mà đáp án vẫn điển hình nhất | Đề 17: thợ sửa 41 câu, đoán chỉ giảm 81% → 77%; Đề 1–8: 101 câu sửa vẫn bị đoán 84% | Đề 1–8, 17 | Giao kèm lý do người đoán đã dùng; 3 phương án sai cũng điển hình; có khi phải đổi chi tiết trong bài (Đề 19: 30 câu, 4 vòng) · che bài |
 | Câu hỏi lộ đáp án câu khác cùng bộ | câu sau ghi "the Training Coordinator position" → câu trước hỏi mục đích tin tuyển dụng đoán ra ngay | Đề 17 | Câu hỏi nói chung ("the job", "the fee") · che bài |
 | Tiêu đề văn bản lộ đáp án | câu 160: tiêu đề nói thẳng điều câu hỏi hỏi | Đề 19 | Đọc tiêu đề cùng câu hỏi; đổi đáp án hoặc tiêu đề · che bài |
@@ -136,24 +145,31 @@ Gom từ sổ lỗi Đề 1–8 của app (`content/toeic/so-loi.json`, tab 🛡
 | Lặp câu riêng giữa các đề | "to apply, submit a résumé and a brief…", "cannot be combined with other…", "fee equal to … percent of the…" | Đề 17–18 | Câu thư từ được lặp, câu riêng của bài thì không · lap.mjs, tab 🔎 |
 | Lặp tình huống trong một đề | 2 bài trả áo hết cỡ, 2 bản tin kẹt xe cùng đường | Đề 1–3, 7 | Liệt kê 15 tình huống trước khi soạn · tab 🔎 |
 | Lặp tên trong đề hoặc với đề trước | "Maria Lopez" ở 2 bài; Đề 19 dùng lại "Imani Okoro", "Cedar Point" của Đề 18 | Đề 1, 2, 7, 19 | Xem danh sách tên đã dùng · tab 🔎 |
-| Tên hãng có thật | Harbor Freight | Đề 18 | Tên hư cấu · soát |
+| Tên gần giống / trùng họ trong đề | "Quillon" ở Part 6 và Part 7; Teodor Vance / Teodora Vance / Teodora Brisbane; Kessrin / Kessler; Calderwood / Calderon; Giulia Ferrante / Hugo Ferrante | Đề 20 | Bảng tên cả đề: không trùng họ, tên riêng, 4 chữ cái đầu · soát (máy chỉ bắt trùng nguyên tên) |
+| Lặp tình huống chéo Part 6 – Part 7 và lặp chi tiết phụ | 2 e-mail nhà in gửi bản in thử (Part 6 và bộ 196–200); 2 bộ có người kiêng lúa mì / gluten; "Closed-toe shoes are required" 2 lần | Đề 20 | Bảng tình huống ghi cả chi tiết phụ (dị ứng, trang phục, bản in thử…) · soát |
+| Ít từ lõi | 48–49% (ngưỡng 50–65%) vì nhiều từ hiếm (chowder, glazer, skewer) | Đề 20 | Bối cảnh công sở thường thay bối cảnh chuyên nghề · lap.mjs |
+| Thứ trong tuần lệch năm | Thu June 12 khớp 2025, Wed April 17 khớp 2024 | Đề 20 | Không bắt buộc; nếu ghi cả thứ và ngày thì theo một năm · soát |
 | Thứ tự loại văn bản Part 7 trùng đề trước | chuỗi Part 7 Đề 8 y hệt Đề 7 | Đề 3–8 | Dàn chuỗi 15 loại khác các đề trước · tab 🔎 |
 | Vị trí đáp án dồn một chữ | Part 3: B 17 / 39, C 4 / 39 | Đề 1–8 | Mỗi chữ ~1/4, ≤ 3 câu liền cùng chữ · máy |
 | Phương án số không xếp tăng dần | Floor 2 · Floor 4 · Floor 1 · Floor 3 | Đề 1–8 | Xếp tăng dần · máy |
 | Vốn từ thấp vì lặp từ quen | 920–936 từ khác nhau (ETS ~1.075) | Đề 17–19 | ≥ 1.060 từ, dùng từ đồng nghĩa công sở · vontu.mjs |
 | Ít từ chưa gặp ở đề trước | 9–10% (ETS các đề sau ~18%) | Đề 17–19 | Thêm 50–100 từ công sở mới mỗi đề · lap.mjs |
-| Nhiều luật ngữ pháp hơn ETS | 17–18 luật / đề (ETS 13–16) | Đề 17–19 | 13–16 luật · lap.mjs |
+| Nhiều luật ngữ pháp hơn ETS | 17–18 luật / đề (ETS 13–16); Đề 20 lần gắn đầu 17 | Đề 17–20 | 13–16 luật; gắn một luật chung cho câu giống nhau (trạng từ giữa has và V3 = "sau động từ") · lap.mjs |
 | Tiếng Anh không tự nhiên | "a blend is grown by…" | Đề 2, 4, 5, 18 | Sửa câu cho tự nhiên; tiếng Anh Mỹ · soát |
 | Tình huống không hợp lý | "All our compact cars are out. A customer returned one late." | Đề 1, 5–8 | Đọc như người thật · soát |
 
 ### 5.5 Lời giải và phần Học
 | Lỗi | Ví dụ thật | Gặp ở | Cách tránh · bắt bằng |
 |---|---|---|---|
-| Lời giải dịch sai nghĩa phương án | "attend" dịch thành "tổ chức" | Đề 18 | Soát lời giải như soát đề · soát |
+| Lời giải dịch sai nghĩa phương án | "attend" dịch thành "tổ chức"; "municipal clients" dịch "khách hàng địa phương"; "a proof" dịch "bản in thử kỹ thuật số"; og "audits" thiếu nghĩa | Đề 18, 20 | Soát lời giải như soát đề · soát |
+| Quy ước luật không đều giữa các đề | "Several of" gắn luật số nhiều, app quy ước lượng từ + of → luật "+ of" | Đề 20 | Xem quy ước trong lotrinh.json trước khi gắn · soát |
 | Câu đề gắn sai luật ngữ pháp | Đề 17 câu 113, Đề 18 câu 104 | Đề 17–18 | Gắn luật bằng luat-de.json, chạy luat.mjs SAU chuyen.mjs · soát |
 | Đề có từ chưa có trong từ điển | Đề 19 thiếu 118 từ | Đề 17–19 | thieu.mjs về 0 trước khi đưa lên · máy |
 | Nghĩa trong từ điển khác nghĩa trong đề | rose (tăng), trainers (huấn luyện viên), statement (sao kê), quote (báo giá) | từ điển | Nghĩa đầu theo câu trong đề · soát |
-| Câu điền của từ có 2 đáp án | "I'm ___ to meet you": glad / delighted | từ điển (31 câu) | Thêm ngữ cảnh chỉ hợp một từ · soát |
+| Câu điền của từ có 2 đáp án | "I'm ___ to meet you": glad / delighted; từ khó điền được bằng từ dễ cùng nghĩa: minimize / reduce, meticulous / careful, ambiguous / unclear, surrender / return (11 / 131 mục) | từ điển (31 câu), Đề 20 | Thêm ngữ cảnh chỉ hợp một từ (cặp đối: maximize … minimize; định nghĩa: "read in two different ways") · soát |
+| Câu ví dụ dùng nghĩa khác nghĩa trong đề | dot: đề "300 dots per inch" (điểm ảnh), ví dụ "dấu chấm"; genuine: đề "thực sự", ví dụ "hàng thật"; idle: đề là tính từ, loại đầu là động từ | Đề 20 | Ví dụ đầu và loại đầu theo đúng câu trong đề · soát |
+| Cấp ghi theo nghĩa thường, không theo nghĩa trong đề | draw ghi A1 (vẽ), nghĩa trong đề "thu hút" ~B2 | Đề 20 | Cấp theo nghĩa trong đề; thợ tự ước ~100 cấp, chưa đối chiếu · soát |
+| Máy đếm từ thiếu dạng bất quy tắc | thrown, drawn bị báo "thiếu trong từ điển" dù có throw, draw | Đề 20 | Thêm dạng vào TD_IRR (thieu.mjs và trang) khi gặp · máy |
 | Thợ nối thêm chữ vào câu ví dụ | thêm "today", "this week" vào 122 câu | từ điển | Không cho thợ sửa câu ví dụ ngoài danh sách · soát |
 | Phương án sai trùng nghĩa đáp án | "will": phương án sai "muốn; sẽ (quá khứ của will)" | Học từ | Máy bỏ phương án có nghĩa trùng · máy |
 
@@ -161,6 +177,8 @@ Gom từ sổ lỗi Đề 1–8 của app (`content/toeic/so-loi.json`, tab 🛡
 - **Giải mù cũng sai:** Đề 17 câu chèn 174, phiên giải đặt [2] nhưng "that date" chỉ ngày ở ngay trước [3]. Câu lệch phải đọc lại trước khi sửa, không sửa theo phiên giải.
 - **Che bài là bước tốn công nhất:** soạn 3 bộ Part 7 đầu thì đo che bài ngay, lỗi lẽ thường lộ sớm, đỡ viết lại cả đề.
 - **Sửa xong phải đo lại cả 3 bước** (máy, giải mù, che bài): sửa một câu có thể làm lộ câu khác hoặc làm bộ văn bản mâu thuẫn.
+- **Máy 0 lệch + giải mù 100/100 vẫn chưa đủ** (Đề 20): soát Opus đọc hết 100 câu còn bắt 3 lỗi nặng (đời thường, hệ quả tất yếu, câu ý định) và ~24 lỗi nhẹ (tên gần giống, lặp tình huống chéo Part, tiêu đề lộ đáp án). Soát người đọc là bước bắt buộc, không thay bằng giải mù.
+- **Lời giao việc phải chép số từ mục 1, không gõ tay:** Đề 20 phiên chính ghi "bộ 1–10 có 30 câu" (đúng là 29); thợ làm đúng nhờ theo chuỗi 2·2·2·2·3·3·3·4·4·4.
 - **Giải mù và che bài đều là Claude**, cùng dòng mô hình với người soạn, nên có thể chung điểm mù. Độ khó chưa đối chiếu người thật: nên làm 1 đề mới và 1 đề ETS trong cùng tuần rồi so điểm.
 
 ## 6. Định dạng nộp (JSON)
@@ -184,6 +202,9 @@ Gom từ sổ lỗi Đề 1–8 của app (`content/toeic/so-loi.json`, tab 🛡
 6. Mọi `ev` có nguyên văn trong bài; mọi `a` nằm trong `o` (Part 5–6).
 7. Không lặp tên / tình huống; không tên hãng thật; tiếng Anh chuẩn Mỹ.
 8. Vốn từ (thêm 3/12/2026): Phần Đọc phải có ≥ 1.060 từ khác nhau, ≥ 200 từ cấp B2 trở lên, ≥ 120 từ công sở TOEIC (đo bằng `docs/hoc-toeic/tudien/vontu.mjs`, cấp theo từ điển app). Đề ETS 9–16: 1.059–1.149 · 180–266 · 122–148. Đề Claude 17–19 lúc đầu chỉ 970–1.019 từ khác nhau vì lặp từ quen (request, room, form, office, staff, send, receive, schedule…): mỗi văn bản dùng từ đồng nghĩa công sở (inquiry, personnel, revision, dispatch, obtain, itinerary…), nhưng không đổi chữ trong bài cho giống chữ của phương án đúng.
+10. Phương án sai (thêm sau Đề 20): thử với kiến thức đời thường; hỏi "nếu đáp án đúng thì điều này có tự đúng theo không?"; không trùng cách hiểu của nhân vật khác trong chuỗi tin nhắn.
+11. Bảng tên + tình huống cả đề, ghi cả chi tiết phụ (dị ứng, trang phục, bản in thử): không trùng họ, không tên gần giống (Kessrin / Kessler), không lặp tình huống chéo Part 6 – Part 7.
+12. Tiêu đề Part 6 không chứa chữ của đáp án; bài nói thẳng thì hỏi "indicated / according to", không hỏi "suggested / concluded".
 9. Lặp / mới (thêm 4/12/2026): theo ngưỡng mục 8: từ lõi 50–65%, từ chưa có ở đề trước 8–20%, 13–16 luật, cụm 6 từ trùng ≤ 0,5% và chỉ câu khuôn, đáp án Part 5 trùng ≤ 6 / 30.
 
 ## 8. Lặp và mới giữa các đề (đo 8 đề ETS, 4/12/2026)
