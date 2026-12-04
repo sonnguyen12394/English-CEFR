@@ -121,9 +121,63 @@ Mỗi bộ nhiều văn bản có ≥ 1 câu **đối chiếu** (phải ghép th
 6. Mọi `ev` có nguyên văn trong bài; mọi `a` nằm trong `o` (Part 5–6).
 7. Không lặp tên / tình huống; không tên hãng thật; tiếng Anh chuẩn Mỹ.
 8. Vốn từ (thêm 3/12/2026): Phần Đọc phải có ≥ 1.060 từ khác nhau, ≥ 200 từ cấp B2 trở lên, ≥ 120 từ công sở TOEIC (đo bằng `docs/hoc-toeic/tudien/vontu.mjs`, cấp theo từ điển app). Đề ETS 9–16: 1.059–1.149 · 180–266 · 122–148. Đề Claude 17–19 lúc đầu chỉ 970–1.019 từ khác nhau vì lặp từ quen (request, room, form, office, staff, send, receive, schedule…): mỗi văn bản dùng từ đồng nghĩa công sở (inquiry, personnel, revision, dispatch, obtain, itinerary…), nhưng không đổi chữ trong bài cho giống chữ của phương án đúng.
+9. Lặp / mới (thêm 4/12/2026): theo ngưỡng mục 8: từ lõi 50–65%, từ chưa có ở đề trước 8–20%, 13–16 luật, cụm 6 từ trùng ≤ 0,5% và chỉ câu khuôn, đáp án Part 5 trùng ≤ 6 / 30.
+
+## 8. Lặp và mới giữa các đề (đo 8 đề ETS, 4/12/2026)
+Đề ETS không chép câu của nhau, nhưng dùng lại nhiều từ, luật ngữ pháp và khung đề. Đề mới phải giống vậy: **câu chữ mới hoàn toàn, từ và luật thì lặp vừa phải**. Đo bằng `node docs/hoc-toeic/tudien/lap.mjs deN.json` (chạy trong thư mục chứa `so-luyen/v2/`). Ngưỡng là ý kiến của Claude rút từ 8 đề.
+
+**Số đo 8 đề ETS (Phần Đọc, Đề 9–16)**
+
+| Đề | Số từ | Mới so với các đề trước | Chỉ có ở đề này | Thuộc từ lõi | Luật (mới) | Cụm 6 từ trùng đề khác |
+|---|---|---|---|---|---|---|
+| 9 | 1.112 | 100% | 169 | 60% | 13 (13) | 0,3% |
+| 10 | 1.015 | 49% | 160 | 61% | 14 (4) | 0,1% |
+| 11 | 1.095 | 34% | 147 | 62% | 16 (5) | 0,2% |
+| 12 | 1.095 | 28% | 178 | 58% | 13 (3) | 0,2% |
+| 13 | 1.075 | 22% | 158 | 60% | 16 (2) | 0,1% |
+| 14 | 1.082 | 19% | 165 | 59% | 14 (3) | 0,3% |
+| 15 | 1.077 | 18% | 168 | 60% | 15 (2) | 0,0% |
+| 16 | 1.049 | 18% | 190 | 58% | 13 (1) | 0,2% |
+
+- **Câu chữ:** gần như 100% mới. Phần trùng chỉ là câu khuôn thư từ ("thank you for your e-mail", "by the end of the day", "I look forward to hearing from you", "from … a.m. to … p.m."). Không có bài, đoạn, câu Part 5 nào dùng lại.
+- **Từ vựng:**
+  - Cả 8 đề có 3.115 từ khác nhau. 196 từ có ở cả 8 đề. 883 từ có ở ≥ 4 đề: gọi là **từ lõi**, danh sách ở `docs/hoc-toeic/tudien/tu-loi.json`. 1.334 từ (43%) chỉ ở 1 đề.
+  - Hai đề bất kỳ chung khoảng 50% số từ. Mỗi đề có khoảng 60% số từ là từ lõi, và chứa khoảng 60% danh sách từ lõi.
+  - Đề sau vẫn còn 18–20% từ chưa gặp (~190 từ), không giảm về 0. Mỗi đề có 150–190 từ chỉ đề đó dùng.
+- **Ngữ pháp:** cả 8 đề chỉ dùng 33 luật, mỗi đề 13–16. Từ đề thứ 3 trở đi, mỗi đề chỉ thêm 1–5 luật mới. Số câu mỗi dạng Part 5 gần cố định (mục 2).
+- **Đáp án Part 5:** hiếm lặp. Chỉ 23 / 207 đáp án có ở ≥ 2 đề; tính cả phương án: 113 / 781.
+- **Khung cố định ở mọi đề:**
+  - 1 chuỗi tin nhắn và 1 trò chuyện nhiều người ở bộ 10.
+  - 2 câu ý định, 2 câu chèn câu, 1–3 câu từ gần nghĩa.
+- **Khung thay đổi mỗi đề:**
+  - Loại văn bản và thứ tự Part 7: 8 đề có 66 kiểu văn bản / ghép văn bản khác nhau.
+  - Số câu theo mẫu hỏi dao động: "indicated / true" 7–13, "most likely" 1–8, NOT 0–4, hỏi thẳng 0–5.
+
+**Ngưỡng cho đề mới** (máy in số, người soạn sửa nếu lệch)
+
+| Số đo | Ngưỡng | Đề 17 · 18 · 19 (4/12) |
+|---|---|---|
+| Từ có trong 8 đề ETS | 80–92% | 87 · 87 · 86% |
+| Từ thuộc từ lõi | 50–65% | 54 · 54 · 51% |
+| Phủ danh sách từ lõi | ≥ 55% | 62 · 61 · 60% |
+| Từ chưa có ở mọi đề trước | 8–20% | 9 · 10 · 10% |
+| Số luật ngữ pháp | 13–16 | 18 · 18 · 17 (hơi nhiều) |
+| Cụm 6 từ trùng đề trước | ≤ 0,5%, chỉ câu khuôn | 0,3 · 0,4 · 0,3% |
+| Đáp án Part 5 trùng đề trước | ≤ 6 / 30 | 6 · **10** · 4 |
+
+**Bài học khi đo Đề 17–19:**
+- Đề 17 và 18 trùng cả cụm không phải câu khuôn ("to apply, submit a résumé and a brief…", "cannot be combined with other…", "fee equal to … percent of the…"). Cùng người soạn nên lặp cách viết. Mỗi đề phải tự viết lại câu tuyển dụng, câu điều kiện coupon, câu phí.
+- Đề 18 có 10 / 30 đáp án Part 5 trùng đề trước. Trước khi soạn Part 5, lấy danh sách đáp án các đề cũ, chọn đáp án khác.
+- Đề Claude dùng ít từ "chỉ đề này" hơn ETS (9–10% so với 18% ở các đề sau), vì soạn bám từ điển. Mỗi đề cần thêm ~50–100 từ công sở chưa dùng ở đề trước (vẫn phải có trong từ điển hoặc thêm vào từ điển).
+
+**Cách soạn để đạt:**
+1. Trước khi soạn: chạy `lap.mjs` cho đề gần nhất, xem danh sách đáp án Part 5 và cụm đã dùng.
+2. Dàn đề: chọn 15 loại văn bản Part 7 khác thứ tự các đề trước; giữ phần khung cố định ở trên.
+3. Viết bài: khoảng 60% từ lõi là tự nhiên (văn công sở); thêm từ mới đúng chủ đề, không nhồi.
+4. Sau khi soạn: `lap.mjs deN.json` phải trong ngưỡng; cụm trùng in ra phải là câu khuôn.
 
 ---
-Đề nộp về được kiểm bằng máy (cơ cấu, 13 số đo khuôn, vốn từ, câu gần trùng đề cũ), giải mù (một phiên AI làm đề không xem đáp án) và đoán khi che bài đọc trước khi đưa vào Sổ luyện.
+Đề nộp về được kiểm bằng máy (cơ cấu, 13 số đo khuôn, vốn từ, lặp / mới so đề trước theo mục 8, câu gần trùng đề cũ), giải mù (một phiên AI làm đề không xem đáp án) và đoán khi che bài đọc trước khi đưa vào Sổ luyện.
 
 ## Luật từ điển (2/12/2026)
 
