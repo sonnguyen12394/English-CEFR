@@ -52,10 +52,11 @@ details summary{min-height:44px;display:flex;align-items:center;cursor:pointer;f
 <div><div class="bars" id="bars"></div><p class="cap" id="barcap">Phần từ chưa gặp ở các đề trước, theo thứ tự đề (xanh: ETS, cam: Claude soạn).</p></div>
 </div></header>
 <nav class="tabs" id="tabs"><div class="wrap" style="display:flex;gap:4px;width:100%">
-<button data-t="khung">📐 Khung soạn đề</button><button data-t="dung">📚 Nội dung đã dùng</button><button data-t="so-do">📊 Số đo từng đề</button><button data-t="kiem">🔎 Kiểm đề mới</button><button data-t="khuon">📏 Khuôn đầy đủ</button></div></nav>
+<button data-t="khung">📐 Khung soạn đề</button><button data-t="loi">🛡️ Lỗi đã mắc</button><button data-t="dung">📚 Nội dung đã dùng</button><button data-t="so-do">📊 Số đo từng đề</button><button data-t="kiem">🔎 Kiểm đề mới</button><button data-t="khuon">📏 Khuôn đầy đủ</button></div></nav>
 <main class="band"><div class="wrap">
 <section id="v-khung"><!--KHUNG--></section>
 <section id="v-khuon" hidden><p class="note">Bản đầy đủ của khuôn đề thử TOEIC (cả Phần Nghe), dùng cho đề của app.</p><!--KHUON--></section>
+<section id="v-loi" hidden><!--LOI--><div class="sec" id="soloi"><h3>Sổ lỗi đầy đủ của app (Đề 1–8, cả Phần Nghe)</h3><p class="note">Đang tải…</p></div></section>
 <section id="v-dung" hidden></section>
 <section id="v-so-do" hidden></section>
 <section id="v-kiem" hidden></section>
@@ -152,12 +153,14 @@ function vKiem(){$('v-kiem').innerHTML=`<p class="lead">Dán đề mới (JSON t
  $('kgo').onclick=()=>{let j;try{j=JSON.parse($('kj').value)}catch(e){$('kout').innerHTML=`<div class="res no">JSON chưa đúng: ${esc(e.message)}</div>`;return}show(norm(j),0,'Đề dán vào')};
  show(D[19],19,'Đề 19 (ví dụ)')}
 /* ---------- điều hướng ---------- */
-const TB=['khung','dung','so-do','kiem','khuon'];let built={};
+const TB=['khung','loi','dung','so-do','kiem','khuon'];let built={};
 function go(){const t=TB.includes(location.hash.slice(1))?location.hash.slice(1):'khung';TB.forEach(x=>$('v-'+x).hidden=x!==t);document.querySelectorAll('[data-t]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t));
- if(!M){if(t!=='khung'&&t!=='khuon')$('v-'+t).innerHTML='<p>Đang tải 11 đề…</p>';return}
+ if(!M){if(t!=='khung'&&t!=='khuon'&&t!=='loi')$('v-'+t).innerHTML='<p>Đang tải 11 đề…</p>';return}
  if(!built[t]){built[t]=1;if(t==='dung')vDung();if(t==='so-do')vSo();if(t==='kiem')vKiem()}}
 document.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{location.hash=b.dataset.t;const r=$('tabs').getBoundingClientRect();if(r.top>0)$('tabs').scrollIntoView({block:'start'})});addEventListener('hashchange',go);go();
-(async()=>{try{const c=await (await fetch('tu-loi.json')).json();CORE=new Set(c.w);let n=0;
+(async()=>{try{const sl=await (await fetch('so-loi.json')).json();const TT={chan:'🔒 máy chặn',nhac:'🔔 máy nhắc',nho:'👁 người soát',mo:'⏳ còn mở'},NH=Object.fromEntries(sl.nhom.map(x=>[x.id,x.t]));
+ $('soloi').innerHTML=`<h3>Sổ lỗi đầy đủ của app (Đề 1–8, cả Phần Nghe) · ${sl.muc.length} loại</h3><p class="note">Nguồn: content/toeic/so-loi.json (tab 🛡️ Kiểm đề của app). Mỗi mục: mô tả, ví dụ trước → sau, đề đã gặp, cách bắt.</p>`+sl.nhom.map(g=>{const ms=sl.muc.filter(m=>m.nhom===g.id);return ms.length?`<details><summary>${esc(g.t)} (${ms.length})</summary>${ms.map(m=>`<div class="res"><b class="t">${esc(m.ten)}</b><span class="note">${esc(m.ma)} · ${TT[m.tt]||esc(m.tt)} · gặp ở ${esc((m.gap||[]).map(x=>x.de).join(', ')||'–')}</span><p style="margin:4px 0">${esc(m.mo)}</p>${(m.vd||[]).map(v=>`<p style="margin:4px 0">✗ ${esc(v.truoc)}<br>✓ ${esc(v.sau)}</p>`).join('')}</div>`).join('')}</details>`:''}).join('')}catch(e){$('soloi').innerHTML='<p class="note">Không tải được sổ lỗi app.</p>'}
+ try{const c=await (await fetch('tu-loi.json')).json();CORE=new Set(c.w);let n=0;
  await Promise.all(K.map(async k=>{D[k]=await (await fetch('de'+k+'.json')).json();n++;$('figs').innerHTML=`<div class="fg"><b>${n}/11</b><span>đề đã tải</span></div>`}));
  K.forEach(k=>D[k].u.forEach(u=>(txtU(u)+' '+u.qs.map(q=>(q.q||'')+' '+(q.o||[]).join(' ')).join(' ')).split(/[^A-Za-z]+/).forEach(w=>{if(w&&w===w.toLowerCase())LOW.add(w)})));
  M=model();BL={ra:99,pq:99,rp:''};const E=K.filter(ETS).map(k=>check(D[k],k).m);BL={ra:Math.max(...E.map(m=>m.ra)),pq:Math.max(...E.map(m=>m.pq)),rp:Math.min(...E.map(m=>m.rp*100)).toFixed(2)+'–'+Math.max(...E.map(m=>m.rp*100)).toFixed(2)+'%'};head();built={};go()}catch(e){$('figs').innerHTML=`<div class="fg"><b>Lỗi</b><span>${esc(e.message)}</span></div>`}})();

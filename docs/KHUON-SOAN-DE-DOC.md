@@ -86,19 +86,82 @@ Mỗi bộ nhiều văn bản có ≥ 1 câu **đối chiếu** (phải ghép th
 - Không để từ tuyệt đối (every, all, only, never, no extra charge) chỉ nằm ở phương án sai.
 - Mục tiêu: che bài đọc, chỉ đọc câu hỏi + 4 phương án, người giỏi đoán đúng **không quá 70%** câu (đề ETS khoảng 67%).
 
-## 5. Lỗi đã gặp khi soạn đề thử (đừng lặp lại)
-- Part 5: phương án "sai" mà vẫn đúng ở cách đọc khác: "Anyone who ___ a defective product should contact…" thì cả "receives" lẫn "received" đều được → bỏ phương án quá khứ, thay bằng V-ing.
-- Câu thì không có dấu hiệu thời gian nên 2 thì cùng đúng; câu "By the time … arrive" phải chọn rõ thì hoàn thành.
-- Câu suy luận không suy ra được từ bài (người làm chỉ chọn nhờ loại trừ).
-- Câu hỏi mơ hồ khi bài có 2 mốc giờ (giờ báo danh chung và giờ một đội bắt đầu): hỏi rõ "report to … at what time".
-- Bộ nhiều văn bản tự mâu thuẫn (lịch nói xe đạp chỉ ở chuyến sáng, câu đối chiếu lại cần chuyến chiều).
-- Tên người / công ty lặp giữa các bộ; dùng tên hãng có thật (vd. Harbor Freight).
-- Từ tiếng Anh không tự nhiên ("a blend is grown by…" → "the beans in our blend are grown by…").
-- Lời giải tiếng Việt sai nghĩa phương án ("attend" dịch thành "tổ chức").
-- **Câu hỏi này lộ đáp án câu khác** trong cùng bộ: câu sau ghi "the Training Coordinator position" thì câu trước hỏi "What is the purpose of the posting?" đoán ra ngay; câu sau ghi "the late fee" thì câu hỏi mục đích e-mail lộ. Câu hỏi chỉ nói chung ("the job", "the fee").
-- Câu NOT có đáp án khác hẳn chủ đề 3 phương án kia (3 việc đào tạo + "tuyển công nhân kho") → đoán ra; đáp án NOT phải cùng loại với 3 phương án kia.
-- Lặp tình huống giữa Part 5 và Part 7 (3 câu Part 5 về xe buýt + một bộ Part 7 xe buýt).
-- Viết lại phương án sai mà vẫn để đáp án là câu điển hình nhất thì tỉ lệ đoán gần như không giảm (Đề 17: 81% → 77% sau khi sửa 41 câu); phải sửa đúng dấu hiệu người đoán đã dùng.
+## 5. Sổ lỗi đã mắc khi soạn đề (đừng lặp lại)
+Gom từ sổ lỗi Đề 1–8 của app (`content/toeic/so-loi.json`, tab 🛡️ Kiểm đề) và lỗi gặp khi soạn Đề 17–19 cho Sổ luyện (2–4/12/2026). Chỉ ghi lỗi của Phần Đọc; lỗi Phần Nghe xem sổ lỗi app. "Bắt bằng": máy (kiem.mjs, lap.mjs, tab 🔎 Kiểm đề mới), giải mù (làm đề không xem đáp án), che bài (đoán Part 7 chỉ từ câu hỏi + phương án), soát (người / Opus đọc).
+
+### 5.1 Part 5
+| Lỗi | Ví dụ thật | Gặp ở | Cách tránh · bắt bằng |
+|---|---|---|---|
+| Câu ngắn, ít câu từ vựng | Đề 3: 5 / 30 câu từ vựng, 12 từ / câu; Đề 19: 12,2 từ / câu | Đề 1–8, 19 | 11–13 câu từ vựng, câu 13–16 từ có mệnh đề phụ · máy |
+| Phương án "sai" vẫn đúng ở cách đọc khác | "Anyone who ------- a defective product should contact…": cả receives lẫn received | Đề 17 | Đặt từng phương án vào câu; bỏ thì quá khứ, thay V-ing · giải mù |
+| Câu chọn thì không có mốc | 2 thì cùng đúng; "By the time … arrive" chưa chốt thì hoàn thành | Đề 3, 17 | Câu hoặc câu kề phải có mốc (next week, since, by the time) · giải mù |
+| Nhiễu ghép giả "từ + giới từ" | conveniently · handily to · rapidly · eagerly | Đề 1–2 | 4 phương án là từ thật, cùng hình · soát |
+| Câu dạng từ trộn gốc khác | 4 phương án không cùng gốc thành câu từ vựng | Đề 7 | Dạng từ = 4 dạng của một gốc · máy |
+| Hai câu cùng đáp án / cùng ý kiểm | "present" là đáp án câu 103 và 127 | Đề 2, 7 | Mỗi đáp án một lần trong đề · máy |
+| Đáp án trùng đề trước quá nhiều | Đề 18: 10 / 30 đáp án đã có ở đề khác | Đề 18 | Xem danh sách đáp án đã dùng trước khi soạn; mục tiêu ≤ 6 / 30 · tab 🔎 |
+| Câu gần trùng câu kho / đề cũ | "…second floor is out of toner again" (kho: third floor) | Đề 3–8 | Câu mới, tình huống mới · máy (Jaccard) |
+| Lặp tình huống với Part 7 | 3 câu Part 5 về xe buýt + một bộ Part 7 xe buýt | Đề 17 | Liệt kê tình huống cả đề trước khi soạn · soát |
+
+### 5.2 Part 6
+| Lỗi | Ví dụ thật | Gặp ở | Cách tránh · bắt bằng |
+|---|---|---|---|
+| Đoạn ngắn, nhiều chỗ từ nối | Đề 8: 3 chỗ trạng từ nối, đoạn 89 từ | Đề 1–8 | Đoạn 90–110 từ, ≤ 1 chỗ từ nối cả đề · máy |
+| Lặp từ nối làm đáp án | "However" là đáp án 2 lần | Đề 1, 7, 8 | Mỗi từ nối một lần, khác loại quan hệ · máy |
+| Câu chèn có phương án sai lạc đề | "Water boils at 100 degrees." | kho cũ | 3 câu sai cùng chủ đề, sai vì mạch · soát |
+| Câu chèn đặt được 2 chỗ | câu 157 hợp cả [2] và [4] | Đề 19 | Thử câu đúng ở mọi chỗ; móc câu chèn vào chi tiết chỉ có ở câu trước · giải mù |
+| Thì không có mốc trong đoạn | "…the boxes ------- near the entrance": were placed cũng được | Đề 3 | Thêm mốc ở câu kề · giải mù |
+
+### 5.3 Part 7
+| Lỗi | Ví dụ thật | Gặp ở | Cách tránh · bắt bằng |
+|---|---|---|---|
+| Bài quá ngắn | Đề 4: Part 7 1.492 từ, văn bản đơn 79 từ | Đề 1–8 | Văn bản đơn 130–170, bộ nhiều văn bản 330–400, tổng ≥ 3.000 · máy |
+| Đoán được khi che bài | Đề 17: 81%, Đề 19: 90% (ETS ~67%) | Đề 1–8, 17, 19 | Theo mục "chống đoán bằng lẽ thường"; ≤ 70% · che bài |
+| Sửa phương án sai mà đáp án vẫn điển hình nhất | Đề 17: thợ sửa 41 câu, đoán chỉ giảm 81% → 77%; Đề 1–8: 101 câu sửa vẫn bị đoán 84% | Đề 1–8, 17 | Giao kèm lý do người đoán đã dùng; 3 phương án sai cũng điển hình; có khi phải đổi chi tiết trong bài (Đề 19: 30 câu, 4 vòng) · che bài |
+| Câu hỏi lộ đáp án câu khác cùng bộ | câu sau ghi "the Training Coordinator position" → câu trước hỏi mục đích tin tuyển dụng đoán ra ngay | Đề 17 | Câu hỏi nói chung ("the job", "the fee") · che bài |
+| Tiêu đề văn bản lộ đáp án | câu 160: tiêu đề nói thẳng điều câu hỏi hỏi | Đề 19 | Đọc tiêu đề cùng câu hỏi; đổi đáp án hoặc tiêu đề · che bài |
+| Đáp án là phương án dài nhất quá nhiều | 14 / 54 câu | Đề 19 | ≤ 10–13 / 54, mỗi bộ ≤ 1 · máy |
+| Đáp án chép chữ của bài | "Keeping display cases clean" chép nguyên bài | Đề 3, 6 | Đáp án diễn đạt lại; phương án sai cũng mang chữ của bài · máy |
+| Câu NOT có đáp án khác loại | 3 việc đào tạo + "tuyển công nhân kho" | Đề 17 | Đáp án NOT cùng loại 3 phương án kia · che bài |
+| Câu hỏi mơ hồ khi bài có 2 mốc | giờ báo danh chung và giờ một đội bắt đầu | Đề 18 | Hỏi rõ "report to … at what time" · giải mù |
+| Câu suy luận không suy ra được | người làm chỉ chọn nhờ loại trừ | Đề 18 | Suy luận phải ghép 2 chỗ của bài · soát |
+| Hai phương án cùng đúng | "every" cũng hợp như đáp án "both … and" | Đề 2, 4–7, 18 | Giải mù đánh dấu "2 phương án đều được" thì sửa · giải mù |
+| Câu hỏi / đáp án nói khác bài | bài "can be reserved", đáp án "must be reserved" | Đề 3, 6, 8 | Đáp án giữ đúng mức của bài · soát |
+| Ít câu indicated / true, nhiều câu hỏi thẳng | Đề 2: 3 / 54 câu indicated | Đề 1–8 | ≥ 8 câu indicated / true, hỏi thẳng ≤ 3 · máy |
+| Bộ nhiều văn bản tự mâu thuẫn | lịch nói xe đạp chỉ chuyến sáng, câu đối chiếu cần chuyến chiều | Đề 17 | Đọc lại cả bộ sau khi sửa · soát |
+
+### 5.4 Cả đề
+| Lỗi | Ví dụ thật | Gặp ở | Cách tránh · bắt bằng |
+|---|---|---|---|
+| Chép khuôn bài cũ, chỉ đổi tên | thư hết hàng ghế văn phòng giống bài kho | Đề 3–8 | Tình huống mới · máy |
+| Lặp câu riêng giữa các đề | "to apply, submit a résumé and a brief…", "cannot be combined with other…", "fee equal to … percent of the…" | Đề 17–18 | Câu thư từ được lặp, câu riêng của bài thì không · lap.mjs, tab 🔎 |
+| Lặp tình huống trong một đề | 2 bài trả áo hết cỡ, 2 bản tin kẹt xe cùng đường | Đề 1–3, 7 | Liệt kê 15 tình huống trước khi soạn · tab 🔎 |
+| Lặp tên trong đề hoặc với đề trước | "Maria Lopez" ở 2 bài; Đề 19 dùng lại "Imani Okoro", "Cedar Point" của Đề 18 | Đề 1, 2, 7, 19 | Xem danh sách tên đã dùng · tab 🔎 |
+| Tên hãng có thật | Harbor Freight | Đề 18 | Tên hư cấu · soát |
+| Thứ tự loại văn bản Part 7 trùng đề trước | chuỗi Part 7 Đề 8 y hệt Đề 7 | Đề 3–8 | Dàn chuỗi 15 loại khác các đề trước · tab 🔎 |
+| Vị trí đáp án dồn một chữ | Part 3: B 17 / 39, C 4 / 39 | Đề 1–8 | Mỗi chữ ~1/4, ≤ 3 câu liền cùng chữ · máy |
+| Phương án số không xếp tăng dần | Floor 2 · Floor 4 · Floor 1 · Floor 3 | Đề 1–8 | Xếp tăng dần · máy |
+| Vốn từ thấp vì lặp từ quen | 920–936 từ khác nhau (ETS ~1.075) | Đề 17–19 | ≥ 1.060 từ, dùng từ đồng nghĩa công sở · vontu.mjs |
+| Ít từ chưa gặp ở đề trước | 9–10% (ETS các đề sau ~18%) | Đề 17–19 | Thêm 50–100 từ công sở mới mỗi đề · lap.mjs |
+| Nhiều luật ngữ pháp hơn ETS | 17–18 luật / đề (ETS 13–16) | Đề 17–19 | 13–16 luật · lap.mjs |
+| Tiếng Anh không tự nhiên | "a blend is grown by…" | Đề 2, 4, 5, 18 | Sửa câu cho tự nhiên; tiếng Anh Mỹ · soát |
+| Tình huống không hợp lý | "All our compact cars are out. A customer returned one late." | Đề 1, 5–8 | Đọc như người thật · soát |
+
+### 5.5 Lời giải và phần Học
+| Lỗi | Ví dụ thật | Gặp ở | Cách tránh · bắt bằng |
+|---|---|---|---|
+| Lời giải dịch sai nghĩa phương án | "attend" dịch thành "tổ chức" | Đề 18 | Soát lời giải như soát đề · soát |
+| Câu đề gắn sai luật ngữ pháp | Đề 17 câu 113, Đề 18 câu 104 | Đề 17–18 | Gắn luật bằng luat-de.json, chạy luat.mjs SAU chuyen.mjs · soát |
+| Đề có từ chưa có trong từ điển | Đề 19 thiếu 118 từ | Đề 17–19 | thieu.mjs về 0 trước khi đưa lên · máy |
+| Nghĩa trong từ điển khác nghĩa trong đề | rose (tăng), trainers (huấn luyện viên), statement (sao kê), quote (báo giá) | từ điển | Nghĩa đầu theo câu trong đề · soát |
+| Câu điền của từ có 2 đáp án | "I'm ___ to meet you": glad / delighted | từ điển (31 câu) | Thêm ngữ cảnh chỉ hợp một từ · soát |
+| Thợ nối thêm chữ vào câu ví dụ | thêm "today", "this week" vào 122 câu | từ điển | Không cho thợ sửa câu ví dụ ngoài danh sách · soát |
+| Phương án sai trùng nghĩa đáp án | "will": phương án sai "muốn; sẽ (quá khứ của will)" | Học từ | Máy bỏ phương án có nghĩa trùng · máy |
+
+### 5.6 Bài học về cách kiểm
+- **Giải mù cũng sai:** Đề 17 câu chèn 174, phiên giải đặt [2] nhưng "that date" chỉ ngày ở ngay trước [3]. Câu lệch phải đọc lại trước khi sửa, không sửa theo phiên giải.
+- **Che bài là bước tốn công nhất:** soạn 3 bộ Part 7 đầu thì đo che bài ngay, lỗi lẽ thường lộ sớm, đỡ viết lại cả đề.
+- **Sửa xong phải đo lại cả 3 bước** (máy, giải mù, che bài): sửa một câu có thể làm lộ câu khác hoặc làm bộ văn bản mâu thuẫn.
+- **Giải mù và che bài đều là Claude**, cùng dòng mô hình với người soạn, nên có thể chung điểm mù. Độ khó chưa đối chiếu người thật: nên làm 1 đề mới và 1 đề ETS trong cùng tuần rồi so điểm.
 
 ## 6. Định dạng nộp (JSON)
 ```json
