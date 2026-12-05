@@ -22,7 +22,7 @@ export const laTen = h => h.length > 3 && !dict().has(h.toLowerCase()) && !dict(
 export function allText(d) { const t = []; d.p5.forEach(q => t.push(q.s)); d.p6.forEach(x => t.push(x.title || '', x.text)); d.p7.forEach(s => { s.docs.forEach(y => t.push(y.title || '', y.text)); s.qs.forEach(q => t.push(q.q, q.a, ...q.w)) }); return t.join('\n') }
 export function units(d) { const u = []; d.p6.forEach(x => u.push({ id: x.id, part: 6, kind: x.kind, title: x.title || '', text: x.text })); d.p7.forEach(s => u.push({ id: s.id, part: 7, kind: s.kind, title: s.docs.map(y => y.title || '').join(' / '), text: s.docs.map(y => y.text).join('\n') })); return u }
 
-export function luatMoi(d, bang = null, cu = null) {
+export function luatMoi(d, bang = null, cu = null, o = {}) {
   const R = []; const add = (ma, muc, tin) => R.push({ ma, muc, tin });
   // 1. Vị trí câu chèn Part 6 rải đều
   const pos = d.p6.map(x => x.gaps.findIndex(g => g.t === 'insert') + 1);
@@ -42,9 +42,13 @@ export function luatMoi(d, bang = null, cu = null) {
   // 4. Chữ của đáp án Part 6 xuất hiện trong đoạn / tiêu đề
   d.p6.forEach((x, j) => x.gaps.forEach((g, i) => { if (g.t === 'insert') return; const a = low(g.a); const w = a.split(' ').filter(z => z.length > 4); const body = low((x.title || '') + ' ' + x.text.replace('{' + (i + 1) + '}', '')); const stem = s => s.slice(0, Math.max(5, s.length - 3)); for (const z of w) if (body.includes(stem(z))) add('M-P6-LO', 'nhac', 'câu ' + (131 + j * 4 + i) + ': gốc "' + stem(z) + '" của đáp án có trong đoạn / tiêu đề') }));
   // 5. og khớp phương án (bắt sửa phương án quên sửa lời giải)
-  d.p5.forEach((q, i) => { const k = Object.keys((q.lg || {}).og || {}); if (k.sort().join('|') !== [...q.o].sort().join('|')) add('M-OG', 'loi', 'câu ' + (101 + i) + ' og không khớp 4 phương án') });
-  d.p6.forEach((x, j) => x.gaps.forEach((g, i) => { if (g.t === 'insert') return; const k = Object.keys((g.lg || {}).og || {}); if (k.sort().join('|') !== [...g.o].sort().join('|')) add('M-OG', 'loi', 'câu ' + (131 + j * 4 + i) + ' og không khớp') }));
-  let n = 147; d.p7.forEach(s => s.qs.forEach(q => { const k = Object.keys((q.lg || {}).og || {}); const o = [q.a, ...q.w]; if (!/\[\d\]/.test(q.a) && k.sort().join('|') !== o.sort().join('|')) add('M-OG', 'loi', 'câu ' + n + ' og không khớp phương án'); n++ }));
+  d.p5.forEach((q, i) => { if (!q.lg && !o.chot) return; const k = Object.keys((q.lg || {}).og || {}); if (k.sort().join('|') !== [...q.o].sort().join('|')) add('M-OG', 'loi', 'câu ' + (101 + i) + ' og không khớp 4 phương án') });
+  d.p6.forEach((x, j) => x.gaps.forEach((g, i) => { if (g.t === 'insert' || (!g.lg && !o.chot)) return; const k = Object.keys((g.lg || {}).og || {}); if (k.sort().join('|') !== [...g.o].sort().join('|')) add('M-OG', 'loi', 'câu ' + (131 + j * 4 + i) + ' og không khớp') }));
+  let n = 147; d.p7.forEach(s => s.qs.forEach(q => { const k = Object.keys((q.lg || {}).og || {}); const o = [q.a, ...q.w]; if ((q.lg || o.chot) && !/\[\d\]/.test(q.a) && k.sort().join('|') !== o.sort().join('|')) add('M-OG', 'loi', 'câu ' + n + ' og không khớp phương án'); n++ }));
+  // 5b. Bảng sự thật: mỗi câu Part 7 (trừ câu chèn) ghi `sai` = { phương án sai: vì sao sai, dựa vào bài } TRƯỚC khi viết lời giải.
+  n = 147; let thieuSai = 0; d.p7.forEach(s => s.qs.forEach(q => { if (!/^\[\d\]$/.test(q.a)) { const S = q.sai || {}; const ok = q.w.every(w => String(S[w] || '').trim().length >= 8); if (!ok) thieuSai++; else if (q.w.some(w => /^(sai|không đúng|không phải)\.?$/i.test(String(S[w]).trim()))) add('M-SAI', 'nhac', 'câu ' + n + ': lý do sai quá chung') } n++ }));
+  if (thieuSai) add('M-SAI', d.moi ? 'loi' : 'nhac', thieuSai + ' câu Part 7 chưa có bảng sự thật `sai` (lý do từng phương án sai)');
+  if (o.chot) { const thieuLg = [...d.p5.map(q => q.lg), ...d.p6.flatMap(x => x.gaps.map(g => g.lg)), ...d.p7.flatMap(s => s.qs.map(q => q.lg))].filter(x => !x).length; if (thieuLg) add('M-LG', 'loi', thieuLg + ' câu chưa có lời giải lg (đề đã chốt)') }
   // 6. Chữ cũ còn sót trong lời giải (cần bản cũ)
   if (cu) { const oldT = new Set(words(allText(cu))); const newT = new Set(words(allText(d))); const gone = [...oldT].filter(w => w.length > 4 && !newT.has(w));
     const lgText = JSON.stringify([d.p5.map(q => [q.why, q.lg]), d.p6.map(x => x.gaps.map(g => [g.why, g.lg])), d.p7.map(s => s.qs.map(q => [q.why, q.lg]))]).toLowerCase();

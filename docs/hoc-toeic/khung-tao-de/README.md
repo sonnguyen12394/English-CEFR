@@ -9,4 +9,7 @@ Chạy từ thư mục này. Đề nguồn là JSON {p5, p6, p7} theo mục 6 c�
 3. `node kiem.mjs de.json --de N [--cu ban-cu.json] [--so de-khac.json …]` — khuôn ETS + cơ cấu + gần trùng kho app + luật mới (`luat-moi.mjs`, mã `M-…`). Thoát 1 khi có lỗi. `--cu` bắt chữ đã bỏ khỏi đề mà còn trong lời giải.
 4. `node chuyen.mjs de.json N out.json phieu.txt` — đổi sang khuôn Sổ luyện + phiếu giải mù; `node kb.mjs out.json kb.txt` — phiếu che bài.
 5. Xong đề: `node bang-chung.mjs 17=deA.json … N=de-moi.json` dựng lại `bang-chung.json` (nhãn của đề cũ ở `nhan-cu.json`).
+6. `node ap-sua.mjs de.json sua.json [--thu]` — áp danh sách sửa JSON của thợ soát (câu, trường, chữ cũ, chữ mới); báo chỗ không áp được; giữ bản cũ `de.truoc-sua.json` để chạy `kiem.mjs --cu`.
+7. `kiem.mjs … --chot` khi đề đã chốt và đã viết lời giải; trước đó lời giải chưa cần, nhưng Part 7 cần bảng sự thật `sai`. `chuyen.mjs … chon` ra phiếu giải mù bỏ Part 5 từ vựng.
+Quy trình đầy đủ: mục 4b của `docs/KHUON-SOAN-DE-DOC.md`.
 Bảng chung chỉ có tóm tắt (tên, tiêu đề, nhãn), không có nội dung đề.

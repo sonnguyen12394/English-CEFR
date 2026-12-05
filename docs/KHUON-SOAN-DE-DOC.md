@@ -91,18 +91,31 @@ Mỗi bộ nhiều văn bản có ≥ 1 câu **đối chiếu** (phải ghép th
 
 | Bước | Ai làm | Việc | Qua khi |
 |---|---|---|---|
-| 1. Dàn đề | phiên chính (Opus medium) | `node dan-de.mjs` xem đã dùng gì → viết **phiếu dàn đề**: 19 nhãn tình huống (Part 6 + Part 7, tiếng Anh: việc · chủ đề · chi tiết phụ), bảng tên, vị trí câu chèn Part 6 (rải {1}–{4}), khuôn 4 chỗ thì, đáp án Part 5 dự kiến, loại văn bản Part 7 | `node dan-de.mjs phieu.json` 0 lỗi. Chưa qua thì KHÔNG soạn |
-| 2. Soạn từng phần | thợ Sonnet (medium) theo phiếu | Part 5 + 6 trước; Part 7 từng nhóm 5 bộ. Mỗi đoạn / bộ ghi `tinh` đúng nhãn trong phiếu | `node kiem.mjs` 0 lỗi cho phần đó, rồi mới soạn phần sau |
-| 3. Giải mù + che bài | thợ giải mù | sau mỗi phần (Part 7: sau mỗi nhóm 5 bộ) | giải mù không câu sai / không "2 đáp án"; che bài ≤ 70% |
-| 4. Soát một lượt | thợ Opus (high) đọc hết 100 câu + soát chéo với bảng chung | theo mục 5 + 7 | ≤ 1 lỗi nặng / 10 câu |
-| 5. Sửa lỗi nặng | phiên chính | chỉ sửa lỗi NẶNG + lỗi máy; sửa xong chạy `kiem.mjs --cu ban-cu.json` (bắt chữ cũ còn trong lời giải) | máy 0 lỗi; giải mù lại CHỈ câu đã sửa |
-| 6. Dừng | — | ghi lỗi mới vào mục 5, dựng lại `bang-chung.json` | — |
+| 1. Dàn đề | phiên chính (Opus medium) | `node dan-de.mjs` xem đã dùng gì → viết **phiếu dàn đề**: 19 nhãn tình huống (Part 6 + Part 7, tiếng Anh: việc · chủ đề · chi tiết phụ), bảng tên, vị trí câu chèn Part 6 (rải {1}–{4}), khuôn 4 chỗ thì, đáp án Part 5 dự kiến, loại văn bản Part 7. Có thể lấy ≤ 5 bộ Part 7 làm **đề song song** (mục dưới) | `node dan-de.mjs phieu.json` 0 lỗi. Chưa qua thì KHÔNG soạn |
+| 2. Soạn từng phần, CHƯA viết lời giải | thợ Sonnet (medium) theo phiếu | Part 5 + 6 trước; Part 7 từng nhóm 5 bộ. Mỗi đoạn / bộ ghi `tinh`. Part 7: viết **bảng sự thật** trước bài: mỗi câu có `a`, `ev`, và `sai` = { phương án sai: vì sao sai ("bài không nói…", "bài nói ngược: …", "đúng ở bài nhưng không trả lời câu hỏi") }. KHÔNG viết `why` / `lg` | `node kiem.mjs de.json --de N` 0 lỗi cho phần đó (đề mới ghi `"moi": true` để thiếu `sai` là lỗi) |
+| 3. Giải mù + che bài | thợ giải mù (Sonnet medium) | sau mỗi phần; phiếu chọn lọc `node chuyen.mjs de.json N out.json phieu.txt chon` (bỏ Part 5 từ vựng, ít khi sai ở giải mù) | giải mù không câu sai / không "2 đáp án"; che bài ≤ 70% |
+| 4. Bạn làm thử (tuỳ chọn, 0 token) | người sáng lập | làm nhóm 5 bộ Part 7 đầu, đánh dấu câu thấy lạ | sửa trước khi soạn nhóm sau |
+| 5. Soát một lượt | thợ Opus (high) đọc hết 100 câu + bảng sự thật + soát chéo với bảng chung | trả **danh sách sửa JSON** (`ap-sua.mjs`: câu, trường, chữ cũ, chữ mới, lý do) + chỉ nêu lỗi NẶNG trong báo cáo (≤ 1 trang) | ≤ 1 lỗi nặng / 10 câu |
+| 6. Áp sửa | phiên chính | `node ap-sua.mjs de.json sua.json` (máy áp, báo chỗ không áp được) → `node kiem.mjs de.json --cu de.truoc-sua.json` → giải mù lại CHỈ câu đã sửa | máy 0 lỗi |
+| 7. Chốt rồi mới viết lời giải | thợ Sonnet (medium), một lượt | viết `why` + `lg` cho cả đề dựa vào bảng sự thật (lý do sai đã có sẵn); thợ soát đọc ngẫu nhiên 10 câu lời giải | `node kiem.mjs de.json --de N --chot` 0 lỗi |
+| 8. Dừng | phiên chính | ghi lỗi mới vào mục 5; `node bang-chung.mjs …` thêm đề mới vào bảng chung | — |
 
 **Ngưỡng dừng cứng (không soát lượt 2):** máy 0 lỗi + giải mù đúng hết + che bài ≤ 70% + 1 lượt soát ĐẠT và đã sửa lỗi nặng. Lỗi nhẹ (văn, dịch, tên hơi giống) ghi vào sổ, KHÔNG sửa vòng lại. Lý do: mỗi lượt soát thêm tốn như soạn một phần đề, mà vẫn tìm ra lỗi nhẹ mới; đề ETS cũng có câu gây tranh cãi. Người thật làm đề (người sáng lập, giáo viên) bắt lỗi rẻ hơn Claude soát Claude.
 
-**Máy bắt thay người soát** (`luat-moi.mjs`, thử trên Đề 17–20 bắt lại được các lỗi soát lần 2 đã tìm): `M-CHEN-VT` câu chèn dồn một chỗ · `M-THI-KHUON` chỗ thì cùng khuôn · `M-NHIEU-DAP` / `M-NHIEU-LAP` nhiễu lặp, vừa nhiễu vừa đáp án · `M-P6-LO` chữ đáp án trong đoạn / tiêu đề · `M-OG` lời giải không khớp phương án · `M-SOT` chữ cũ còn trong lời giải · `M-X` bộ nhiều văn bản thiếu câu đối chiếu · `M-SUY` / `M-IND` số câu suy luận · `M-THU-TU` câu hỏi không theo thứ tự bài (ETS 0–2 / đề) · `M-TEN-GAN` / `M-TEN-CU` tên gần giống trong đề và với đề trước (lọc danh từ chung bằng từ điển app) · `M-HANG` / `M-MAIL` tên hãng thật, e-mail không khớp · `M-CUM` cụm quen tay · `M-TINH` nhãn tình huống trùng trong đề / đề trước (từ 0,34 là lỗi, 0,2–0,34 là nhắc) · `M-P5-CU` đáp án Part 5 trùng đề trước.
+**Máy bắt thay người soát** (`luat-moi.mjs`, thử trên Đề 17–20 bắt lại được các lỗi soát lần 2 đã tìm): `M-CHEN-VT` câu chèn dồn một chỗ · `M-THI-KHUON` chỗ thì cùng khuôn · `M-NHIEU-DAP` / `M-NHIEU-LAP` nhiễu lặp, vừa nhiễu vừa đáp án · `M-P6-LO` chữ đáp án trong đoạn / tiêu đề · `M-OG` lời giải không khớp phương án · `M-SOT` chữ cũ còn trong lời giải · `M-X` bộ nhiều văn bản thiếu câu đối chiếu · `M-SUY` / `M-IND` số câu suy luận · `M-THU-TU` câu hỏi không theo thứ tự bài (ETS 0–2 / đề) · `M-TEN-GAN` / `M-TEN-CU` tên gần giống trong đề và với đề trước (lọc danh từ chung bằng từ điển app) · `M-HANG` / `M-MAIL` tên hãng thật, e-mail không khớp · `M-CUM` cụm quen tay · `M-TINH` nhãn tình huống trùng trong đề / đề trước (từ 0,34 là lỗi, 0,2–0,34 là nhắc) · `M-P5-CU` đáp án Part 5 trùng đề trước · `M-SAI` câu Part 7 thiếu bảng sự thật / lý do sai quá chung · `M-LG` đề chốt mà còn câu chưa có lời giải.
 
 **Máy KHÔNG bắt được (vẫn cần người soát):** phương án sai đúng nhờ kiến thức đời thường hoặc là hệ quả tất yếu của đáp án; câu suy luận không suy ra được; tình huống vô lý; tiếng Anh không tự nhiên; câu x:1 mà một văn bản đủ trả lời. So nội dung bài với bài cũ bằng từ khoá cũng không được (đo: cặp lặp thật giống 0,13–0,15, lẫn với cặp không lặp 0,10–0,16), nên phải dùng nhãn `tinh` do người dàn đề ghi.
+
+**Vì sao làm như vậy (bài học Đề 17–20):**
+- **Lời giải viết sau cùng:** ở Đề 20, mỗi lần đổi một phương án lại phải sửa why / ly / dich, và lỗi nặng của lượt soát lần 2 chính là lời giải cũ còn sót. Viết lời giải khi đề đã chốt thì chỉ viết một lần.
+- **Thợ soát trả danh sách sửa máy đọc được:** báo cáo soát mỗi đề dài 5–10 nghìn chữ, phiên chính (Opus, tốn nhất) phải đọc hết rồi tự viết script sửa. Danh sách JSON để máy áp, phiên chính chỉ xem chỗ máy không áp được và lỗi nặng.
+- **Bảng sự thật trước khi viết bài Part 7:** 3 loại lỗi nặng hay gặp nhất (phương án sai bảo vệ được, hệ quả tất yếu, kiến thức đời thường) đều do không nghĩ trước vì sao từng phương án sai. Ghi lý do trước thì người soạn tự thấy; người soát đọc bảng nhanh hơn đọc cả bài; lời giải sau này dùng lại lý do.
+
+**Đề song song (tuỳ chọn, ≤ 1/3 số bộ Part 7):** lấy một bộ đã qua giải mù + soát của đề cũ, giữ khung logic (loại câu hỏi, chỗ chứa đáp án, cách phương án sai sai), đổi hẳn tình huống, tên, số, loại văn bản. Nhãn `tinh` mới không được trùng nhãn bộ gốc (máy kiểm). Rẻ vì logic đã được kiểm; không dùng quá 1/3 vì học viên làm nhiều đề sẽ thấy quen khung.
+
+**Không nên:** dùng Haiku giải mù / che bài (model yếu đoán kém hơn nên che bài đo ra thấp giả); bỏ lượt soát người đọc (máy chưa bắt được lỗi logic); soát lượt 2 để sửa lỗi nhẹ.
+
+**Rẻ nhất là không soạn:** trước khi soạn đề mới, xem người học đã làm hết đề có sẵn chưa (8 đề ETS, Đề 17–20, Đề 1–8 của app).
 
 ## 5. Sổ lỗi đã mắc khi soạn đề (đừng lặp lại)
 Gom từ sổ lỗi Đề 1–8 của app (`content/toeic/so-loi.json`, tab 🛡️ Kiểm đề) và lỗi gặp khi soạn Đề 17–19 cho Sổ luyện (2–4/12/2026). Chỉ ghi lỗi của Phần Đọc; lỗi Phần Nghe xem sổ lỗi app. "Bắt bằng": máy (kiem.mjs, lap.mjs, tab 🔎 Kiểm đề mới), giải mù (làm đề không xem đáp án), che bài (đoán Part 7 chỉ từ câu hỏi + phương án), soát (người / Opus đọc).
@@ -230,7 +243,7 @@ Gom từ sổ lỗi Đề 1–8 của app (`content/toeic/so-loi.json`, tab 🛡
 {
   "p5": [{"id": "dX-p5-01", "t": "voc|form|verb|prep|conj|pron|det|struct", "s": "Câu có ------- ở chỗ trống.", "o": ["4 phương án"], "a": "đáp án (một phần tử của o)", "why": "vì sao (tiếng Việt, 1 câu)", "lg": {"og": {"phương án": "loại từ: nghĩa", "...": "..."}, "ly": "vì sao đúng, vì sao các phương án khác sai", "ct": "cấu trúc / cụm hay dùng (tuỳ chọn)", "dich": "dịch cả câu"}}],
   "p6": [{"id": "dX-p6-01", "tinh": "nhãn tình huống: việc · chủ đề · chi tiết phụ (tiếng Anh, như phiếu dàn đề)", "kind": "E-mail", "title": "To: … · From: … · Subject: …", "text": "Đoạn văn có {1} {2} {3} {4} ở chỗ trống.", "gaps": [{"o": ["4 phương án"], "a": "đáp án", "t": "word|tense|conn|insert", "why": "…", "lg": {"og": {}, "ly": "…", "dich": "…"}}]}],
-  "p7": [{"id": "dX-p7-01", "tinh": "…", "kind": "Text message chain", "docs": [{"title": "…", "text": "…"}], "qs": [{"q": "Câu hỏi?", "a": "đáp án", "w": ["3 phương án sai"], "ev": "câu chứa đáp án, chép NGUYÊN VĂN từ bài (bỏ trống với câu NOT / chèn câu)", "x": 1, "why": "…", "lg": {"og": {"phương án": "nghĩa tiếng Việt"}, "ly": "…", "dich": "dịch câu chứa đáp án"}}]}]
+  "p7": [{"id": "dX-p7-01", "tinh": "…", "kind": "Text message chain", "docs": [{"title": "…", "text": "…"}], "qs": [{"q": "Câu hỏi?", "a": "đáp án", "w": ["3 phương án sai"], "sai": {"phương án sai": "vì sao sai, dựa vào bài (viết TRƯỚC lời giải)"}, "ev": "câu chứa đáp án, chép NGUYÊN VĂN từ bài (bỏ trống với câu NOT / chèn câu)", "x": 1, "why": "…", "lg": {"og": {"phương án": "nghĩa tiếng Việt"}, "ly": "…", "dich": "dịch câu chứa đáp án"}}]}]
 }
 ```
 - Part 5 / Part 6: đặt đáp án ở vị trí xáo trong mảng `o`. Part 7: tách `a` và `w` (máy tự xáo).
