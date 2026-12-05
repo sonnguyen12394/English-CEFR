@@ -141,6 +141,24 @@ Thêm: đáp án diễn đạt lại ~90% (gần nguyên văn ~10%); câu chứa
 
 **Từ Đề 22: lời giao mẫu cho từng thợ ở `docs/hoc-toeic/khung-tao-de/LOI-GIAO.md`** (6 phiên thay 11: soạn A = Part 5 + 6 + bộ 1–8, soạn B = bộ 9–15 song song; che bài + giải mù một phiên; soát; lời giải + từ điển một phiên; thử lại câu đổi bằng phiếu nhỏ). Phiếu dàn đề chia tên theo thợ (`"ten": {"A": […], "B": […]}`, `dan-de.mjs` báo tên có ở 2 nhóm). CLAUDE.md đã gọt còn 8 KB (5/12/2026) nên mỗi phiên thợ khởi động ~30–60 nghìn token thay ~190 nghìn: chỉ có tác dụng ở PHIÊN MỚI (phiên đang chạy giữ bản CLAUDE.md lúc mở).
 
+**Đề 22 (5/12/2026), lần đầu chạy 6 phiên + CLAUDE.md đã gọt:**
+
+| Phiên thợ | Đề 21 (nghìn token) | Đề 22 |
+|---|---|---|
+| Soạn Part 5–6 + Part 7 bộ 1–8 | 270 + 247 (2 phiên) | 181 (1 phiên) |
+| Soạn Part 7 bộ 9–15 | 259 | 134 |
+| Che bài + giải mù | 200 + 212 (2 phiên) | 42 (1 phiên) |
+| Soát | 298 | 145 |
+| Che bài + giải mù lại | 200 + 213 + 194 (3 phiên) | 41 (1 phiên) |
+| Lời giải + từ điển | 277 + 223 (2 phiên) | 138 (1 phiên) |
+| **Cộng** | **~2.590 (11 phiên)** | **~680 (6 phiên), ≈ 26%** |
+
+- Phần giảm lớn nhất là khởi động mỗi phiên: phiên che bài + giải mù đọc ~9 nghìn chữ chỉ còn ~42 nghìn token (trước ~200 nghìn chỉ để nạp CLAUDE.md cũ). Chưa tính token của phiên chính.
+- Chất lượng ngang Đề 21: máy 0 lỗi; giải mù 89/89 hai lần; che bài 88% → 73% sau 1 lượt soát (dừng theo luật, sai số ±6%); soát 4 lỗi nặng (1 đáp án chưa duy nhất, 3 tên trùng đề trước mà máy bỏ sót: đã sửa máy).
+- Che bài lần đầu vẫn cao (83–88% ở cả 2 đề): soạn chưa làm được phương án sai điển hình, lượt soát phải viết lại ~30 câu. Đề sau: thêm vào lời giao soạn danh sách 5 câu Part 7 của Đề 21–22 bị đoán đúng + bản đã sửa làm ví dụ trước / sau.
+- `lap2` báo đáp án Part 5 trùng đề trước 8 / 30 (ngưỡng ≤ 6) và `vontu` 1.018 từ khác nhau (≥ 1.060): `dan-de.mjs` chỉ so đáp án Part 5 với Đề 17–21. Đề sau chạy `lap2` / `vontu` NGAY sau bước soạn, không đợi cuối.
+- Lượt soát đổi tên trong bài, câu chứa đáp án (`ev`) còn tên cũ: `ap-sua.mjs` nay tự đổi `ev` theo.
+
 **Rẻ nhất là không soạn:** trước khi soạn đề mới, xem người học đã làm hết đề có sẵn chưa (8 đề ETS, Đề 17–20, Đề 1–8 của app).
 
 ## 5. Sổ lỗi đã mắc khi soạn đề (đừng lặp lại)

@@ -12,7 +12,7 @@ let ok = 0; const fail = [];
 for (const x of L) { const { q, unit } = find(+x.cau); if (!q) { fail.push(x.cau + ': không có câu'); continue }
   const T = x.truong;
   if (T === 'o' || T === 'w') { const arr = q[T] || []; const i = arr.findIndex(v => v.includes(x.cu)); if (i < 0 || arr.filter(v => v.includes(x.cu)).length > 1) { fail.push(x.cau + ' ' + T + ': không thấy đúng 1 phương án chứa "' + x.cu + '"'); continue } const old = arr[i], nw = old.replace(x.cu, x.moi); arr[i] = nw; if (q.a === old) q.a = nw; if (q.lg) q.lg.og = rekey(q.lg.og, old, nw); q.sai = rekey(q.sai, old, nw); ok++; continue }
-  if (T === 'text' || T === 'title') { const tg = unit && unit.docs ? unit.docs.find(y => (y[T] || '').includes(x.cu)) : unit; if (!tg || once(tg[T] || '', x.cu) !== 1) { fail.push(x.cau + ' ' + T + ': "' + x.cu + '" không xuất hiện đúng 1 lần'); continue } tg[T] = tg[T].replace(x.cu, x.moi); ok++; continue }
+  if (T === 'text' || T === 'title') { const tg = unit && unit.docs ? unit.docs.find(y => (y[T] || '').includes(x.cu)) : unit; if (!tg || once(tg[T] || '', x.cu) !== 1) { fail.push(x.cau + ' ' + T + ': "' + x.cu + '" không xuất hiện đúng 1 lần'); continue } tg[T] = tg[T].replace(x.cu, x.moi); if (unit && unit.qs) for (const q of unit.qs) if (q.ev && q.ev.includes(x.cu)) q.ev = q.ev.replace(x.cu, x.moi); /* ev chép từ bài: đổi theo (Đề 22: đổi tên trong bài, ev còn tên cũ) */ ok++; continue }
   const holder = T === 'lg' || T === 'sai' ? q[T] : q; const key = T === 'lg' || T === 'sai' ? null : T;
   const str = key ? String(q[key] ?? '') : JSON.stringify(holder || {});
   if (once(str, x.cu) !== 1) { fail.push(x.cau + ' ' + T + ': "' + x.cu + '" không xuất hiện đúng 1 lần'); continue }
