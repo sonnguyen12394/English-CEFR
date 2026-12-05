@@ -11,5 +11,6 @@ Chạy từ thư mục này. Đề nguồn là JSON {p5, p6, p7} theo mục 6 c�
 5. Xong đề: `node bang-chung.mjs 17=deA.json … N=de-moi.json` dựng lại `bang-chung.json` (nhãn của đề cũ ở `nhan-cu.json`).
 6. `node ap-sua.mjs de.json sua.json [--thu]` — áp danh sách sửa JSON của thợ soát (câu, trường, chữ cũ, chữ mới); báo chỗ không áp được; giữ bản cũ `de.truoc-sua.json` để chạy `kiem.mjs --cu`.
 7. `kiem.mjs … --chot` khi đề đã chốt và đã viết lời giải; trước đó lời giải chưa cần, nhưng Part 7 cần bảng sự thật `sai`. `chuyen.mjs … chon` ra phiếu giải mù bỏ Part 5 từ vựng.
+8. `node thiet-ke.mjs N` — bốc bản thiết kế đề mới theo 8 đề ETS (`thiet-ke-ets.json`, dựng lại bằng `node do-ets.mjs <thư mục đề ETS> nhan.jsonl…` trên máy có đề ETS riêng tư); `kiem.mjs … --tk thiet-ke-N.json` so đề với thiết kế.
 Quy trình đầy đủ: mục 4b của `docs/KHUON-SOAN-DE-DOC.md`.
 Bảng chung chỉ có tóm tắt (tên, tiêu đề, nhãn), không có nội dung đề.

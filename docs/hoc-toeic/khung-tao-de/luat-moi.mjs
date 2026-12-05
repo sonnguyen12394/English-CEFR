@@ -57,6 +57,8 @@ export function luatMoi(d, bang = null, cu = null, o = {}) {
       if (qt.join(',') !== want.join(',')) add('M-TK-P7', 'loi', 'bộ ' + (i + 1) + ' loại câu hỏi ' + qt.join(',') + ' ≠ thiết kế ' + want.join(','));
       const code = s.qs.flatMap(q => Object.values(q.sai || {}).map(v => String(v).slice(0, 2))).sort().join(','); const wc = b.cau.flatMap(q => q.sai || []).sort().join(',');
       if (wc && code !== wc) add('M-TK-SAI', 'nhac', 'bộ ' + (i + 1) + ' kiểu sai ' + (code || 'chưa ghi mã') + ' ≠ thiết kế ' + wc) }) }
+  // 5d. Phương án sai tuyệt đối: ETS: sai vì tuyệt đối ~0,2%, có từ tuyệt đối ~2,3% = ~4 / đề (đo 8 đề); Claude hay dùng nên đề bị đoán khi che bài.
+  { const cd = d.p7.flatMap(s => s.qs.flatMap(q => q.w.filter(w => /\b(all|always|never|only|every|entirely|completely|any)\b/i.test(w)))); if (cd.length > 5) add('M-CD', 'nhac', cd.length + ' phương án sai Part 7 có từ tuyệt đối (ETS ~4 / đề): ' + cd.slice(0, 4).join(' | ')) }
   // 6. Chữ cũ còn sót trong lời giải (cần bản cũ)
   if (cu) { const oldT = new Set(words(allText(cu))); const newT = new Set(words(allText(d))); const gone = [...oldT].filter(w => w.length > 4 && !newT.has(w));
     const lgText = JSON.stringify([d.p5.map(q => [q.why, q.lg]), d.p6.map(x => x.gaps.map(g => [g.why, g.lg])), d.p7.map(s => s.qs.map(q => [q.why, q.lg]))]).toLowerCase();
