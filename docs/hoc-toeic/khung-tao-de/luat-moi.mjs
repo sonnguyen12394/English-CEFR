@@ -17,7 +17,8 @@ export function names(text) {
   while ((m = re.exec(String(text)))) out.add((m[1] || m[2]).trim());
   return [...out];
 }
-export const ho = n => n.split(/[ -]/).pop();
+// họ = từ cuối không phải từ thường ("Calloway Park" → Calloway, Đề 21 lọt vì lấy "Park")
+export const ho = n => { const w = n.split(/[ -]/); return w.filter(x => laTen(x)).pop() || w.pop() };
 export const laTen = h => h.length > 3 && !dict().has(h.toLowerCase()) && !dict().has(h.toLowerCase().replace(/s$/,''));
 export function allText(d) { const t = []; d.p5.forEach(q => t.push(q.s)); d.p6.forEach(x => t.push(x.title || '', x.text)); d.p7.forEach(s => { s.docs.forEach(y => t.push(y.title || '', y.text)); s.qs.forEach(q => t.push(q.q, q.a, ...q.w)) }); return t.join('\n') }
 export function units(d) { const u = []; d.p6.forEach(x => u.push({ id: x.id, part: 6, kind: x.kind, title: x.title || '', text: x.text })); d.p7.forEach(s => u.push({ id: s.id, part: 7, kind: s.kind, title: s.docs.map(y => y.title || '').join(' / '), text: s.docs.map(y => y.text).join('\n') })); return u }
@@ -79,6 +80,10 @@ export function luatMoi(d, bang = null, cu = null, o = {}) {
   const T = allText(d); const ns = names(T); const H = [...new Set(ns.map(ho))].filter(laTen);
   for (let i = 0; i < H.length; i++) for (let j = i + 1; j < H.length; j++) if (H[i].slice(0, 4) === H[j].slice(0, 4)) add('M-TEN-GAN', 'nhac', 'tên gần giống trong đề: ' + H[i] + ' / ' + H[j]);
   if (bang) { const B = new Map(bang.ten.map(x => [x.ho.slice(0, 4).toLowerCase(), x])); for (const h of H) { const b = B.get(h.slice(0, 4).toLowerCase()); if (b) add('M-TEN-CU', 'nhac', '"' + h + '" gần / trùng "' + b.ho + '" (' + b.de + ')') } }
+  // 10b. Tên Part 5 dùng lại ở Part 6–7 (sổ 5.4; Đề 21: 8 tên, do thợ Part 5 và Part 7 chạy song song cùng danh sách)
+  { const h5 = new Set(names(d.p5.map(q => q.s).join('\n')).map(ho).filter(laTen)); const r = allText({ p5: [], p6: d.p6, p7: d.p7 }); const lap = [...h5].filter(h => new RegExp('\\b' + h + '\\b').test(r)); if (lap.length) add('M-TEN-LAP', 'nhac', 'tên Part 5 dùng lại ở Part 6–7: ' + lap.join(', ')) }
+  // 10c. Giới tính lệch: câu hỏi / phương án nói Mr. X mà dùng she / her (hoặc Ms. X với he / his) (Đề 21 câu 183, 185)
+  n = 147; d.p7.forEach(s => s.qs.forEach(q => { /* chỉ câu hỏi + từ đầu phương án: "the only place she visited" có thể nói người khác */ const t = [q.q, ...[q.a, ...q.w].map(x => String(x).split(' ')[0])].join(' '); const m = /\b(Mr|Ms|Mrs)\.\s[A-Z]/.exec(q.q); if (m) { const nam = m[1] === 'Mr'; if (nam ? /\b(she|her|hers|herself)\b/i.test(t) : /\b(he|him|his|himself)\b/i.test(t)) add('M-GIOI', 'loi', 'câu ' + n + ': ' + m[0] + '… nhưng dùng đại từ giới tính khác') } n++ }));
   // 11. Hãng thật, e-mail không khớp
   const tl = low(T); BRAND.forEach(b => { if (new RegExp('\\b' + b + '\\b').test(tl)) add('M-HANG', 'loi', 'tên có thật: ' + b) });
   for (const m of T.matchAll(/[\w.]+@([\w-]+)\./g)) { const dom = m[1].toLowerCase(); if (!tl.replace(/[^a-z]/g, '').includes(dom.replace(/[^a-z]/g, '').slice(0, 6))) add('M-MAIL', 'nhac', 'e-mail @' + dom + ' không khớp tên nào trong đề') }
