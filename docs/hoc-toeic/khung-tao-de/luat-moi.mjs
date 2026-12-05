@@ -54,7 +54,9 @@ export function luatMoi(d, bang = null, cu = null, o = {}) {
     for (const [k, v] of Object.entries(tk.p5)) if (Math.abs((c5[k] || 0) - v) > 1) add('M-TK-P5', 'loi', 'Part 5 dạng ' + k + ': ' + (c5[k] || 0) + ' câu, thiết kế ' + v);
     d.p6.forEach((x, i) => { const p = x.gaps.findIndex(g => g.t === 'insert') + 1; if (tk.p6[i] && p !== tk.p6[i].chen) add('M-TK-P6', 'loi', 'đoạn ' + (i + 1) + ' câu chèn ở {' + p + '}, thiết kế {' + tk.p6[i].chen + '}') });
     d.p7.forEach((s, i) => { const b = tk.p7[i]; if (!b) return; const qt = s.qs.map(q => q.qt || '?'); const want = b.cau.map(q => q.qt);
-      if (qt.join(',') !== want.join(',')) add('M-TK-P7', 'loi', 'bộ ' + (i + 1) + ' loại câu hỏi ' + qt.join(',') + ' ≠ thiết kế ' + want.join(','));
+      // Thứ tự loại câu trong bộ đi theo vị trí câu chứa đáp án nên không so; đổi qua lại detail ↔ infer chỉ nhắc (ETS ~14 infer / đề, Đề 21 học được); khác loại khác (insert, not, syn, purpose) là lỗi.
+      const srt = a => [...a].sort().join(','), ky = a => srt(a.filter(x => x !== 'detail' && x !== 'infer'));
+      if (srt(qt) !== srt(want)) add('M-TK-P7', ky(qt) === ky(want) ? 'nhac' : 'loi', 'bộ ' + (i + 1) + ' loại câu hỏi ' + qt.join(',') + ' ≠ thiết kế ' + want.join(','));
       const code = s.qs.flatMap(q => Object.values(q.sai || {}).map(v => String(v).slice(0, 2))).sort().join(','); const wc = b.cau.flatMap(q => q.sai || []).sort().join(',');
       if (wc && code !== wc) add('M-TK-SAI', 'nhac', 'bộ ' + (i + 1) + ' kiểu sai ' + (code || 'chưa ghi mã') + ' ≠ thiết kế ' + wc) }) }
   // 5d. Phương án sai tuyệt đối: ETS: sai vì tuyệt đối ~0,2%, có từ tuyệt đối ~2,3% = ~4 / đề (đo 8 đề); Claude hay dùng nên đề bị đoán khi che bài.
