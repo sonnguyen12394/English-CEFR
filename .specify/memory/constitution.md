@@ -27,7 +27,7 @@ Nội dung Claude soạn ghi "chưa giáo viên kiểm". Không chép đề Camb
 ## Quy trình làm việc
 - Spec Kit (`/speckit-specify` → `/speckit-clarify` → `/speckit-plan` → `/speckit-tasks` → `/speckit-implement`) dùng cho tính năng MỚI hoặc thay đổi lớn (nhiều tệp, đổi luồng màn, đổi dữ liệu). Sửa nhỏ, sửa lỗi, sửa chữ thì làm thẳng.
 - Góp ý người dùng (bảng `gopy`): chọn vai trò chuyên môn phù hợp để phản biện trước, rồi mới làm.
-- Mỗi bản phát hành ghi một đoạn vN vào `CLAUDE.md`.
+- Mỗi bản phát hành ghi một đoạn vN vào `docs/LICH-SU-PHIEN-BAN.md` (dời khỏi `CLAUDE.md` 5/12/2026 để giảm token mỗi phiên).
 
 ## Quản trị
 Hiến pháp này phục vụ `CLAUDE.md`, không thay thế nó. Sửa đổi cần người sáng lập đồng ý.
