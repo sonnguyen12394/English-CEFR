@@ -49,6 +49,14 @@ export function luatMoi(d, bang = null, cu = null, o = {}) {
   n = 147; let thieuSai = 0; d.p7.forEach(s => s.qs.forEach(q => { if (!/^\[\d\]$/.test(q.a)) { const S = q.sai || {}; const ok = q.w.every(w => String(S[w] || '').trim().length >= 8); if (!ok) thieuSai++; else if (q.w.some(w => /^(sai|không đúng|không phải)\.?$/i.test(String(S[w]).trim()))) add('M-SAI', 'nhac', 'câu ' + n + ': lý do sai quá chung') } n++ }));
   if (thieuSai) add('M-SAI', d.moi ? 'loi' : 'nhac', thieuSai + ' câu Part 7 chưa có bảng sự thật `sai` (lý do từng phương án sai)');
   if (o.chot) { const thieuLg = [...d.p5.map(q => q.lg), ...d.p6.flatMap(x => x.gaps.map(g => g.lg)), ...d.p7.flatMap(s => s.qs.map(q => q.lg))].filter(x => !x).length; if (thieuLg) add('M-LG', 'loi', thieuLg + ' câu chưa có lời giải lg (đề đã chốt)') }
+  // 5c. So với bản thiết kế (thiet-ke.mjs): Part 5 số câu mỗi dạng, Part 6 vị trí câu chèn, Part 7 loại văn bản / chuỗi loại câu hỏi / kiểu sai.
+  if (o.tk) { const tk = o.tk; const c5 = {}; d.p5.forEach(q => c5[q.t] = (c5[q.t] || 0) + 1);
+    for (const [k, v] of Object.entries(tk.p5)) if (Math.abs((c5[k] || 0) - v) > 1) add('M-TK-P5', 'loi', 'Part 5 dạng ' + k + ': ' + (c5[k] || 0) + ' câu, thiết kế ' + v);
+    d.p6.forEach((x, i) => { const p = x.gaps.findIndex(g => g.t === 'insert') + 1; if (tk.p6[i] && p !== tk.p6[i].chen) add('M-TK-P6', 'loi', 'đoạn ' + (i + 1) + ' câu chèn ở {' + p + '}, thiết kế {' + tk.p6[i].chen + '}') });
+    d.p7.forEach((s, i) => { const b = tk.p7[i]; if (!b) return; const qt = s.qs.map(q => q.qt || '?'); const want = b.cau.map(q => q.qt);
+      if (qt.join(',') !== want.join(',')) add('M-TK-P7', 'loi', 'bộ ' + (i + 1) + ' loại câu hỏi ' + qt.join(',') + ' ≠ thiết kế ' + want.join(','));
+      const code = s.qs.flatMap(q => Object.values(q.sai || {}).map(v => String(v).slice(0, 2))).sort().join(','); const wc = b.cau.flatMap(q => q.sai || []).sort().join(',');
+      if (wc && code !== wc) add('M-TK-SAI', 'nhac', 'bộ ' + (i + 1) + ' kiểu sai ' + (code || 'chưa ghi mã') + ' ≠ thiết kế ' + wc) }) }
   // 6. Chữ cũ còn sót trong lời giải (cần bản cũ)
   if (cu) { const oldT = new Set(words(allText(cu))); const newT = new Set(words(allText(d))); const gone = [...oldT].filter(w => w.length > 4 && !newT.has(w));
     const lgText = JSON.stringify([d.p5.map(q => [q.why, q.lg]), d.p6.map(x => x.gaps.map(g => [g.why, g.lg])), d.p7.map(s => s.qs.map(q => [q.why, q.lg]))]).toLowerCase();

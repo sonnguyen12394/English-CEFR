@@ -1,4 +1,4 @@
-// node kiem.mjs <de.json> [--de N] [--chot] [--cu ban-cu.json] [--so de-khac.json ...]
+// node kiem.mjs <de.json> [--de N] [--chot] [--tk thiet-ke-N.json] [--cu ban-cu.json] [--so de-khac.json ...]
 // --chot: đề đã chốt, bắt buộc có lời giải lg. Chưa chốt: lời giải chưa cần (soạn sau cùng), nhưng bắt buộc bảng sự thật `sai` ở Part 7.
 // Đo khuôn Phần Đọc (tools/do-khuon.mjs) + cơ cấu + gần trùng kho app + luật mới (luat-moi.mjs, so với bang-chung.json trừ chính đề N).
 // Mã thoát 1 khi có lỗi; nhắc thì người soát xem, không chặn.
@@ -24,6 +24,6 @@ d.p5.forEach(q=>chk(q.id,q.s,0.55));d.p6.forEach(x=>chk(x.id,x.text,0.4));d.p7.f
 const la={};d.p5.forEach(q=>{const i=[q.a,...q.o.filter(x=>x!==q.a)];});
 console.log(e.length?'LỖI:\n- '+e.join('\n- '):'✓ cơ cấu, đáp án, gần trùng: ổn');console.log('Khuôn lệch: '+bad);
 const { luatMoi } = await import('./luat-moi.mjs');let bang=null;try{bang=JSON.parse(fs.readFileSync(new URL('./bang-chung.json',import.meta.url)));const N=opt('--de');if(N){const t='Đề '+N;const keep=x=>x.de!==t;bang={...bang,ten:bang.ten.filter(keep),tinh:bang.tinh.filter(keep),p5:bang.p5.filter((_,i)=>bang.p5de?bang.p5de[i]!==t:true),chen:[]}}}catch(x){}
-const cu=opt('--cu')?JSON.parse(fs.readFileSync(opt('--cu'),'utf8')):null;const L=luatMoi(d,bang,cu,{chot:A.includes('--chot')});const nl=L.filter(x=>x.muc==='loi');
+const cu=opt('--cu')?JSON.parse(fs.readFileSync(opt('--cu'),'utf8')):null;const tk=opt('--tk')?JSON.parse(fs.readFileSync(opt('--tk'),'utf8')):null;const L=luatMoi(d,bang,cu,{chot:A.includes('--chot'),tk});const nl=L.filter(x=>x.muc==='loi');
 console.log('Luật mới: '+nl.length+' lỗi, '+(L.length-nl.length)+' nhắc');for(const x of L)console.log((x.muc==='loi'?'  ✗ ':'  · ')+x.ma+' '+x.tin);
 process.exit(e.length||bad||nl.length?1:0);
