@@ -18,7 +18,10 @@ const P = JSON.parse(fs.readFileSync(f, 'utf8')); const E = [], N = [];
 const tags = Object.entries(P.tinh || {}); if (tags.length !== 19) E.push('cần 19 nhãn tình huống (4 đoạn Part 6 + 15 bộ Part 7), có ' + tags.length);
 for (let i = 0; i < tags.length; i++) for (let j = i + 1; j < tags.length; j++) { const v = J(keyw(tags[i][1]), keyw(tags[j][1])); if (v >= 0.2) (v >= 0.34 ? E : N).push('trong đề ' + tags[i][0] + ' ≈ ' + tags[j][0] + ' (' + v.toFixed(2) + ')') }
 for (const [id, t] of tags) for (const b of B.tinh.filter(b => b.nhan)) { const v = J(keyw(t), keyw(b.nhan)); if (v >= 0.2) (v >= 0.34 ? E : N).push(id + ' "' + t + '" ≈ ' + b.de + ' "' + b.nhan + '" (' + v.toFixed(2) + ')') }
-const H = (P.ten || []).map(n => n.split(/[ -]/).pop()); const HB = B.ten.map(t => t.ho);
+// ten: mảng, hoặc { A: [...], B: [...] } chia cho từng thợ soạn song song (Đề 21: thợ dùng chung danh sách nên 8 tên Part 5 trùng Part 7)
+const TEN = Array.isArray(P.ten) ? P.ten : Object.values(P.ten || {}).flat();
+if (P.ten && !Array.isArray(P.ten)) { const g = Object.values(P.ten); for (let i = 0; i < g.length; i++) for (let j = i + 1; j < g.length; j++) for (const n of g[i]) if (g[j].includes(n)) console.log('✗ tên "' + n + '" có ở 2 nhóm thợ') }
+const H = TEN.map(n => n.split(/[ -]/).pop()); const HB = B.ten.map(t => t.ho);
 H.forEach((h, i) => { H.forEach((g, j) => { if (j > i && h.slice(0, 4) === g.slice(0, 4)) E.push('tên gần giống trong phiếu: ' + h + ' / ' + g) }); const b = HB.find(x => x.slice(0, 4).toLowerCase() === h.slice(0, 4).toLowerCase()); if (b) E.push('họ "' + h + '" gần / trùng "' + b + '" đã dùng') });
 const c = P.chen || []; if (c.length !== 4 || new Set(c).size < 3) E.push('câu chèn Part 6 cần rải ít nhất 3 vị trí khác nhau: ' + c.join(','));
 const th = P.thi || []; if (th.length && new Set(th).size < th.length) N.push('chỗ thì Part 6 lặp khuôn: ' + th.join(', '));

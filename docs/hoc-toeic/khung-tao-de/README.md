@@ -14,3 +14,8 @@ Chạy từ thư mục này. Đề nguồn là JSON {p5, p6, p7} theo mục 6 c�
 8. `node thiet-ke.mjs N` — bốc bản thiết kế đề mới theo 8 đề ETS (`thiet-ke-ets.json`, dựng lại bằng `node do-ets.mjs <thư mục đề ETS> nhan.jsonl…` trên máy có đề ETS riêng tư); `kiem.mjs … --tk thiet-ke-N.json` so đề với thiết kế.
 Quy trình đầy đủ: mục 4b của `docs/KHUON-SOAN-DE-DOC.md`.
 Bảng chung chỉ có tóm tắt (tên, tiêu đề, nhãn), không có nội dung đề.
+
+## Từ Đề 22
+- `LOI-GIAO.md`: chuẩn bị phiên mới (tải Sổ luyện về scratchpad) + lời giao mẫu cho 5 thợ + bước đưa lên Sổ luyện.
+- `srv.cjs`: máy chủ thử trang (`node srv.cjs <thư mục> `, cổng 8766). `tpl.html`, `build.mjs` đã có Đề 21.
+- Script từ điển Sổ luyện ở `docs/hoc-toeic/tudien/` (bản mới nhất sau Đề 21; `nhap-mau.mjs` đổi NN).

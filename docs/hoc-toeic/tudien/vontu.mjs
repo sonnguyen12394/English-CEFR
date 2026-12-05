@@ -1,6 +1,6 @@
 // node tudien/vontu.mjs de19.json [...] : đo vốn từ Phần Đọc (từ khác nhau, B2+, từ công sở TOEIC) theo từ điển app + ngưỡng từ đề ETS
 import fs from 'node:fs';import {toks,deTexts,TD_IRR} from './thieu.mjs';
-const R=new URL('../../../', import.meta.url).pathname;const LV={};const LM={pre:'A1',a1:'A1',a2:'A2',a2p:'A2',b1:'B1',b1p:'B1',b2:'B2',b2p:'B2',c1:'C1',c2:'C2'};
+const R='/home/user/English-CEFR/';const LV={};const LM={pre:'A1',a1:'A1',a2:'A2',a2p:'A2',b1:'B1',b1p:'B1',b2:'B2',b2p:'B2',c1:'C1',c2:'C2'};
 for(const f of ['a1','a2','b'])JSON.parse(fs.readFileSync(R+f+'.json')).units.forEach(u=>(u.words||[]).forEach(w=>{if(!LV[w.w])LV[w.w]=LM[u.lv]}));
 const TO=new Set();JSON.parse(fs.readFileSync(R+'toeic.json')).voc.forEach(g=>g.w.forEach(x=>TO.add(x[0].toLowerCase())));
 const STOP=new Set('the a an and or but of to in on at for with by from as is are was were be been being it its this that these those he she they we you i his her their our your my me him them us not no yes do does did have has had will would can could may might must should shall'.split(' '));

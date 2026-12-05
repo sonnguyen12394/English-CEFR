@@ -139,6 +139,8 @@ Thêm: đáp án diễn đạt lại ~90% (gần nguyên văn ~10%); câu chứa
   - Che bài đo trên 52 câu nên lệch khoảng ±6% giữa hai phiên (Đề 21: hai phiên khác nhau 2 / 4 câu cùng một bộ); chỉ đo lại 1 lần, không sửa tới khi chạm đúng 70%.
   - Câu mục đích ("What is the purpose…") gần như luôn đoán được; ETS cũng vậy. Dồn công chống đoán vào câu chi tiết và suy luận.
 
+**Từ Đề 22: lời giao mẫu cho từng thợ ở `docs/hoc-toeic/khung-tao-de/LOI-GIAO.md`** (6 phiên thay 11: soạn A = Part 5 + 6 + bộ 1–8, soạn B = bộ 9–15 song song; che bài + giải mù một phiên; soát; lời giải + từ điển một phiên; thử lại câu đổi bằng phiếu nhỏ). Phiếu dàn đề chia tên theo thợ (`"ten": {"A": […], "B": […]}`, `dan-de.mjs` báo tên có ở 2 nhóm). CLAUDE.md đã gọt còn 8 KB (5/12/2026) nên mỗi phiên thợ khởi động ~30–60 nghìn token thay ~190 nghìn: chỉ có tác dụng ở PHIÊN MỚI (phiên đang chạy giữ bản CLAUDE.md lúc mở).
+
 **Rẻ nhất là không soạn:** trước khi soạn đề mới, xem người học đã làm hết đề có sẵn chưa (8 đề ETS, Đề 17–20, Đề 1–8 của app).
 
 ## 5. Sổ lỗi đã mắc khi soạn đề (đừng lặp lại)
