@@ -28,6 +28,7 @@ dgBestGet = () => +HT.best['dg' + BAI_I + dgCapSuf()] || 0; dgBestSet = v => { H
 dgCapGet = () => { if (HT.cap != null) return +HT.cap; try { const v = window.parent !== window && window.parent.htLv && window.parent.htLv(); if (typeof v === "number") return v; } catch (e) {} return -1; };
 dgCapSet = v => { HT.cap = v; htSave(); };
 dgOptGet = () => HT.dgo || {}; dgOptSet = o => { HT.dgo = o; htSave(); };  // v219
+nvDeGet = () => HT.nvde || {}; nvDeSet = o => { HT.nvde = o; htSave(); };  // v227: kết quả làm cả đề Nói – Viết
 dvBestGet = () => +HT.best['dv' + BAI_I] || 0; dvBestSet = v => { HT.best['dv' + BAI_I] = v; htSave(); };
 if (HT.cur) baiLoad(HT.cur + 1, () => { _useBai(HT.cur); hub(); }); else hub();""")
 # v216: tệp bài kèm ?v=<dấu nội dung> để iPhone không giữ danh sách bài cũ (trước: thấy 66 bài, chủ đề nào cũng 0)

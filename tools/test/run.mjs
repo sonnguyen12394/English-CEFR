@@ -3118,7 +3118,7 @@ R.push({ lv: 'cefr', id: 'C70', ok: !C70.bad.length, msg: C70.bad.length ? C70.b
     const idx = fs.readFileSync(H + 'bai/index.js', 'utf8'), ns = JSON.parse(idx.slice(idx.indexOf('['), idx.lastIndexOf(']') + 1)).map(x => x.n);
     for (const n of ns) if (!fs.existsSync(H + `bai/bai${n}.js`)) r.push('thiếu bài ' + n);
     if (ns.length < 60) r.push('ít bài: ' + ns.length);
-    const CHU = ['vp', 'ns', 'kd', 'tc', 'mb', 'sx', 'dl', 'an', 'nha', 'sk', 'kt', 'pt'], bad = JSON.parse(idx.slice(idx.indexOf('['), idx.lastIndexOf(']') + 1)).filter(x => !(x.muc === 'toeic' && CHU.includes(x.chu)) && !(x.muc === 'gt' && /^gt-(bt|bb|st|cx|kc|hn|hd|kh)$/.test(x.chu))).map(x => x.n);
+    const CHU = ['vp', 'ns', 'kd', 'tc', 'mb', 'sx', 'dl', 'an', 'nha', 'sk', 'kt', 'pt'], bad = JSON.parse(idx.slice(idx.indexOf('['), idx.lastIndexOf(']') + 1)).filter(x => !(x.muc === 'toeic' && CHU.includes(x.chu)) && !(x.muc === 'gt' && /^gt-(bt|bb|st|cx|kc|hn|hd|kh)$/.test(x.chu)) && !(x.muc === 'nv' && /^nv-(doc|anh|hoi|tt|yk|cau|mail|luan)$/.test(x.chu))).map(x => x.n);
     if (bad.length) r.push('bài thiếu mục tiêu / mã chủ đề: ' + bad.slice(0, 6).join(', '));
     if (ns.some(n => /Đề (9|1[0-6])\\b/.test(fs.readFileSync(H + `bai/bai${n}.js`, 'utf8').slice(0, 400)))) r.push('có bài từ đề riêng'); }
   if (!fs.readFileSync(root + 'toeic.js', 'utf8').includes('htRow()')) r.push('màn TOEIC chưa có dòng');
@@ -3139,10 +3139,42 @@ R.push({ lv: 'cefr', id: 'C70', ok: !C70.bad.length, msg: C70.bad.length ? C70.b
     if (reW('in').test('Linh turns twenty')) r.push('chỗ trống "in" khớp trong "Linh"'); if (!reW('in').test('Count me in!')) r.push('không khớp "in" nguyên từ'); }
   R.push({ lv: 'cefr', id: 'C104', ok: !r.length, msg: r.length ? r.slice(0, 8).join(' | ') : 'Học thuộc 2 mục tiêu: chọn mục tiêu → chủ đề → dạng, bài Giao tiếp có chủ đề, cụm thân mật, chỗ trống khớp nguyên từ' }); }
 
+// v226 C106 🎤 Học thuộc TOEIC Nói – Viết (đặc tả 023): mục tiêu thứ ba, 8 dạng câu theo đề thật, bài 2001+ có đề + đề tự làm đúng giờ; bài cũ giữ nguyên
+{ const r = [];
+  const fs = await import('node:fs'), vm = await import('node:vm'), root = new URL('../../', import.meta.url).pathname, H = root + 'hoc-thuoc/', h = fs.readFileSync(H + 'index.html', 'utf8');
+  for (const k of ["['nv', '🎤', 'TOEIC Nói – Viết']", 'nv-doc', 'nv-luan', 'NV_GIO', 'nvRun', 'nvDeHtml', 'nvPrompt', "'tulam'"]) if (!h.includes(k)) r.push('trang con thiếu ' + k);
+  const G = h.match(/const NV_GIO = (\{[^;]+\});/); if (!G) r.push('thiếu NV_GIO'); else { const g = vm.runInNewContext('(' + G[1] + ')');
+    const want = { 'nv-doc': [[45, 45]], 'nv-anh': [[45, 30]], 'nv-hoi': [[3, 15], [3, 15], [3, 30]], 'nv-tt': [[45, 15], [3, 15], [3, 30]], 'nv-yk': [[45, 60]], 'nv-cau': 480, 'nv-mail': 600, 'nv-luan': 1800 };
+    if (JSON.stringify(g) !== JSON.stringify(want)) r.push('giờ đề NV_GIO lệch đề thật: ' + JSON.stringify(g)); }
+  const c = {}; vm.createContext(c); vm.runInContext(fs.readFileSync(H + 'bai/index.js', 'utf8').replace(/^const /m, 'this.'), c); const I = c.BAI_IDX;
+  const nv = I.filter(x => x.muc === 'nv'), old = I.filter(x => x.muc !== 'nv');
+  if (nv.length < 2) r.push('chưa có bài Nói – Viết'); if (nv.some(x => x.n < 2001 || !/^nv-/.test(x.chu))) r.push('bài Nói – Viết phải số 2001+ và chu nv-*');
+  if (old.length < 223) r.push(`bài cũ còn ${old.length + 2} (cần ≥ 225 kể cả bài 1–2)`);
+  for (const x of nv) { const t = fs.readFileSync(H + `bai/bai${x.n}.js`, 'utf8'), cc = { WHO: {} }; vm.createContext(cc); vm.runInContext(t + `;this.B=BAI${x.n}`, cc); const m = cc.B.meta.nv;
+    if (!m || !m.de || !m.tl || !m.tl.items.length || m.tl.items.some(y => !y.mau)) r.push(`bài ${x.n}: thiếu đề / đề tự làm / bài mẫu`); }
+  // v227: đề trọn NV_DE: mỗi đề đủ bài, đúng thứ tự dạng của đề thật, Nói 11 câu + Viết 8 câu
+  for (const k of ['nvDeView', 'nvDeGo', 'nvBar', 'data-nvde', 'Làm cả đề', "baiNav('hoc')"]) if (!h.includes(k)) r.push('trang con thiếu ' + k);
+  const D = h.match(/const NV_DE = (\[[^;]+\]);/); if (!D) r.push('thiếu NV_DE'); else { const ds = vm.runInNewContext('(' + D[1] + ')'), CNT = { 'nv-doc': 1, 'nv-anh': 1, 'nv-hoi': 3, 'nv-tt': 3, 'nv-yk': 1, 'nv-cau': 5, 'nv-mail': 1, 'nv-luan': 1 };
+    const ORD = ['nv-doc', 'nv-doc', 'nv-anh', 'nv-anh', 'nv-hoi', 'nv-tt', 'nv-yk', 'nv-cau', 'nv-mail', 'nv-mail', 'nv-luan'], used = new Set();
+    if (ds.length < 2) r.push('cần ≥ 2 đề trọn');
+    for (const d of ds) { const cs = d.b.map(n => (I.find(x => x.n === n) || {}).chu);
+      if (cs.some(c => !c)) { r.push(`Đề ${d.n}: thiếu bài ${d.b.filter((n, i) => !cs[i]).join(', ')}`); continue; }
+      if (cs.join() !== ORD.join()) r.push(`Đề ${d.n}: thứ tự dạng lệch đề thật`);
+      const noi = cs.slice(0, 7).reduce((a, c) => a + CNT[c], 0), viet = cs.slice(7).reduce((a, c) => a + CNT[c], 0); if (noi !== 11 || viet !== 8) r.push(`Đề ${d.n}: Nói ${noi} câu, Viết ${viet} câu`);
+      d.b.forEach(n => { if (used.has(n)) r.push(`bài ${n} ở 2 đề`); used.add(n); }); } }
+  // v228: bài mẫu đạt độ dài mức điểm tối đa (bảng ở tools/hocthuoc/LUAT-SOAN.md, ý kiến của Claude) + hướng dẫn mỗi nhóm câu như tờ đề
+  for (const k of ['NV_DIR', 'Respond to a written request', 'TOEIC Speaking Test', 'TOEIC Writing Test']) if (!h.includes(k)) r.push('trang con thiếu ' + k);
+  const WR = { 'nv-doc': [[55, 85]], 'nv-anh': [[55, 80]], 'nv-hoi': [[28, 42], [28, 42], [62, 82]], 'nv-tt': [[18, 36], [18, 36], [58, 78]], 'nv-yk': [[118, 142]], 'nv-cau': [[7, 16]], 'nv-mail': [[108, 142]], 'nv-luan': [[295, 340]] }, wc = t => (String(t).match(/[A-Za-z0-9'’]+/g) || []).length;
+  for (const x of nv) { const t = fs.readFileSync(H + `bai/bai${x.n}.js`, 'utf8'), cc = { WHO: {} }; vm.createContext(cc); vm.runInContext(t + `;this.B=BAI${x.n}`, cc); const L = cc.B.L, ch = x.chu;
+    let ws; if (ch === 'nv-hoi' || ch === 'nv-tt') { ws = []; let pa = ''; L.forEach(l => { if (l[0] === 'A') { if (pa !== 'A') ws.push(0); } else if (ws.length) ws[ws.length - 1] += wc(l[1]); pa = l[0]; }); }
+    else if (ch === 'nv-cau') ws = L.map(l => wc(l[1])); else ws = [L.reduce((a2, l) => a2 + wc(l[1]), 0)];
+    ws.forEach((w, i) => { const [lo, hi] = WR[ch][Math.min(i, WR[ch].length - 1)]; if (w < lo || w > hi) r.push(`bài ${x.n} câu ${i + 1}: bài mẫu ${w} từ (cần ${lo}–${hi})`); });
+    for (const m of cc.B.MU || []) { const t = String((m.b1 || {}).s || '').replace(/\[\[|\]\]/g, ''); if (t && !String((L[m.line] || [])[1] || '').includes(t)) r.push(`bài ${x.n} ${m.id}: câu luyện không nằm ở dòng ${m.line}`); } }
+  R.push({ lv: 'cefr', id: 'C106', ok: !r.length, msg: r.length ? r.slice(0, 8).join(' | ') : `Học thuộc Nói – Viết: ${nv.length} bài, 8 dạng giờ đúng đề thật, đề trọn 11 Nói + 8 Viết, bài mẫu đủ độ dài mức tối đa, ${old.length + 2} bài cũ giữ nguyên` }); }
 // v218 C105 📖 ⚡ Đua giờ theo cấp: bảng cấp từng từ (bai/capw.js) phủ ≥ 90% từ của bài, số 0–6, từ quen đúng cấp; trang có ô chọn cấp, từ vàng tự bỏ qua; app đưa cấp đang học
 { const r = [];
   const fs = await import('node:fs'), vm = await import('node:vm'), root = new URL('../../', import.meta.url).pathname, H = root + 'hoc-thuoc/', h = fs.readFileSync(H + 'index.html', 'utf8');
-  for (const k of ['bai/capw.js?v=', 'dgCapBox', 'gw-sk', 'dgOver', 'window.parent.htLv', 'data-dgo="name"', 'data-dgo="fill"', 'dgSkip', 'HT.dgo', 'dgSkCls', 'lvleg', '--lv6bg']) if (!h.includes(k)) r.push('trang con thiếu ' + k);
+  for (const k of ['bai/capw.js?v=', 'dgCapBox', 'gw-sk', 'dgOver', 'window.parent.htLv', 'data-dgo="name"', 'data-dgo="fill"', 'dgSkip', 'HT.dgo', 'dgSkCls', 'lvleg', '--lv6bg', 'id="dgsz"', 'dgHMax', 'n+a+h+|y+e+p+']) if (!h.includes(k)) r.push('trang con thiếu ' + k);
   if (!fs.readFileSync(root + 'hocthuoc.js', 'utf8').includes('window.htLv')) r.push('app thiếu htLv');
   const c = {}; vm.createContext(c); vm.runInContext(fs.readFileSync(H + 'bai/capw.js', 'utf8') + ';this.X=CAPW', c); const X = c.X;
   if (Object.values(X).some(v => !(v >= 0 && v <= 6))) r.push('cấp ngoài 0–6');

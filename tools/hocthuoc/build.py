@@ -11,7 +11,7 @@ def R(a, b):
 idx = []
 CHU = json.load(open(T + '/chu.json'))
 HOAN = set(json.load(open(T + '/hoan.json'))['bai'])
-for n in list(range(1, 400)) + list(range(1001, 1200)):  # 1001+: bài 💬 Giao tiếp (đặc tả 022)
+for n in list(range(1, 400)) + list(range(1001, 1200)) + list(range(2001, 2200)):  # 1001+: bài 💬 Giao tiếp (đặc tả 022) · 2001+: 🎤 TOEIC Nói – Viết (đặc tả 023)
     if n <= 2:
         continue
     f = f'{B}/bai{n}.js'
@@ -20,7 +20,9 @@ for n in list(range(1, 400)) + list(range(1001, 1200)):  # 1001+: bài 💬 Giao
     r = subprocess.run(['node', T + '/check.mjs', f], capture_output=True, text=True)
     if r.returncode: print('BỎ bài', n, r.stdout.strip().splitlines()[:3]); continue
     meta = json.loads(subprocess.run(['node', '-e', f"const fs=require('fs'),vm=require('vm');const c={{WHO:{{}}}};vm.createContext(c);vm.runInContext(fs.readFileSync('{f}','utf8')+';this.B=BAI{n}',c);console.log(JSON.stringify(c.B.meta))"], capture_output=True, text=True).stdout)
-    extra = subprocess.run(['node', T + '/meta.mjs', B, str(n)], capture_output=True, text=True, cwd=ROOT).stdout.strip() or '{}'
+    rm = subprocess.run(['node', T + '/meta.mjs', B, str(n)], capture_output=True, text=True, cwd=ROOT)
+    if rm.returncode: sys.exit(f'meta.mjs lỗi ở bài {n}: ' + rm.stderr.strip()[-300:])
+    extra = rm.stdout.strip() or '{}'
     open(f'{OUT}/bai/bai{n}.js', 'w').write(open(f).read() + f'\nObject.assign(BAI{n}.meta, {extra});\n'); ex = json.loads(extra); idx.append({ 'n': n, 'de': meta['de'], 'dang': meta['dang'], 't': meta['t'], 'muc': ex.get('muc', 'toeic'), 'chu': ex.get('chu', '') })
 open(OUT + '/bai/index.js', 'w').write('// Danh sách bài học thuộc (dựng bởi build.py)\nconst BAI_IDX = ' + json.dumps(idx, ensure_ascii=False) + ';\n')
 R('<div class="app" id="app"></div>', '<div class="app" id="app"></div>\n<script src="bai/index.js"></script>\n<script src="bai/nham.js"></script>\n<script src="bai/capw.js"></script>')
@@ -44,12 +46,13 @@ s = s[:i] + """const baiDe = x => (x.de.match(/^Đề \\d+/) || ['Khác'])[0];
 let PICK = null;   // { m: mục tiêu, c: chủ đề, k: dạng | 'all' } đang xem trong ô Đổi bài
 const baiTag = x => mucOf(x) === 'gt' ? '' : (x.de.match(/^Đề \\d+ · Part \\d/) || [''])[0];
 const baiBar = () => { const cur = BAI_ALL.find(x => x.n === BAI_I + 1) || BAI_ALL[0], P = PICK || { m: mucOf(cur), c: cur.chu, k: kindOf(cur.dang) };
+  if (P.m === 'nv' && typeof nvBar === 'function') return nvBar(P, cur);   // v227: 🎤 chọn theo đề trọn
   const inM = BAI_ALL.filter(x => mucOf(x) === P.m), cs = MUC_CHU[P.m], c = cs.includes(P.c) && inM.some(x => x.chu === P.c) ? P.c : (cs.find(k => inM.some(x => x.chu === k)) || cs[0]);
   const inC = inM.filter(x => x.chu === c), ks = KINDS.filter(k => inC.some(x => kindOf(x.dang) === k[0])), k = P.k !== 'all' && ks.some(x => x[0] === P.k) ? P.k : 'all';
   const xs = inC.filter(x => k === 'all' || kindOf(x.dang) === k).sort((a, b) => a.n - b.n), on = (a, b) => `${a === b ? ' on' : ''}" aria-pressed="${a === b}`;
   return `<details class="card baipick"${PICK ? ' open' : ''}><summary><span><span class="tag">Bài ${BAI_I + 1} · ${CHU[cur.chu] ? CHU[cur.chu].slice(0, 2).join(' ') + ' · ' : ''}${cur.dang}</span><br><b>Đổi bài ›</b></span></summary>
   <div class="mucbar" role="group" aria-label="Mục tiêu">${MUC.map(m => `<button class="lay${on(m[0], P.m)}" data-pm="${m[0]}">${m[1]} ${m[2]}<br><span class="sm">${BAI_ALL.filter(x => mucOf(x) === m[0]).length} bài</span></button>`).join('')}</div>
-  <p class="tag" style="margin:10px 0 4px">Chủ đề</p><div class="chubar" role="group" aria-label="Chủ đề">${cs.map(ch => { const n = inM.filter(x => x.chu === ch).length;
+  <p class="tag" style="margin:10px 0 4px">${P.m === \'nv\' ? \'Dạng câu (theo đề thật)\' : \'Chủ đề\'}</p><div class="chubar" role="group" aria-label="Chủ đề">${cs.map(ch => { const n = inM.filter(x => x.chu === ch).length;
     return `<button class="lay${on(ch, c)}" data-pc="${ch}"${n ? '' : ' disabled'}>${CHU[ch][0]} ${CHU[ch][2] || CHU[ch][1]}<span class="sm"> · ${n}</span></button>`; }).join('')}</div>${cs.some(ch => !inM.some(x => x.chu === ch)) ? '<p class="sm mute" style="margin:4px 0 0">Viền đứt: chủ đề sắp có bài.</p>' : ''}
   ${inC.length ? `<p class="tag" style="margin:10px 0 4px">Dạng bài</p><div class="dangbar" role="group" aria-label="Dạng bài"><button class="lay${on('all', k)}" data-pk="all">Tất cả · ${inC.length}</button>${ks.map(x => `<button class="lay${on(x[0], k)}" data-pk="${x[0]}">${x[1]} ${x[2]} · ${inC.filter(y => kindOf(y.dang) === x[0]).length}</button>`).join('')}</div>
   <div class="baibar" style="margin-top:10px">${xs.map(x => `<button class="lay${x.n === BAI_I + 1 ? ' on' : ''}" data-bai="${x.n - 1}" aria-pressed="${x.n === BAI_I + 1}"><b>Bài ${x.n}</b>${k === 'all' ? ' · ' + KINDS.find(y => y[0] === kindOf(x.dang)).slice(1, 3).join(' ') : ''}<span class="sm mute">${baiTag(x) ? ' · ' + baiTag(x) : ''}</span><br><span class="sm">${esc(x.t)}</span></button>`).join('')}</div>` : '<p class="sm mute">Chủ đề này sắp có bài.</p>'}</details>`; };""" + s[j:]

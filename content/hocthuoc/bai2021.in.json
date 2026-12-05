@@ -1,0 +1,160 @@
+{
+ "n": 2021,
+ "nguon": "🎤 TOEIC Nói – Viết · bài tự soạn",
+ "id": "nv-hoi-01",
+ "muc": "nv",
+ "chu": "nv-hoi",
+ "dang": "💬 Hỏi – đáp",
+ "kind": "Trả lời câu hỏi · khảo sát đi lại",
+ "title": "",
+ "p2": [
+  {
+   "q": "How do you usually get to work or school?",
+   "o": [
+    "I usually take the train.",
+    "I was born in 1990.",
+    "It cost twenty dollars."
+   ],
+   "a": 0
+  },
+  {
+   "q": "What is the most difficult part of your trip?",
+   "o": [
+    "It is on the second floor.",
+    "Finding a seat during rush hour.",
+    "I bought two tickets."
+   ],
+   "a": 1
+  },
+  {
+   "q": "Do you think more cities should build bike lanes, and why?",
+   "o": [
+    "I bought it last week.",
+    "At seven thirty.",
+    "Yes, because they make riding safer."
+   ],
+   "a": 2
+  },
+  {
+   "q": "How long does your trip take?",
+   "o": [
+    "About forty minutes by bus.",
+    "It is on Main Street.",
+    "Every Friday, I think."
+   ],
+   "a": 0
+  },
+  {
+   "q": "When do you usually leave home?",
+   "o": [
+    "By bus, usually.",
+    "Around seven thirty.",
+    "It is quite expensive."
+   ],
+   "a": 1
+  },
+  {
+   "q": "Would you ever ride a bike to work?",
+   "o": [
+    "I work at a bank.",
+    "The door is open.",
+    "Maybe in summer, if there were a safe lane."
+   ],
+   "a": 2
+  }
+ ],
+ "g": null,
+ "L": [
+  [
+   "A",
+   "How do you usually get to work or school?",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "I usually take the bus because it is cheap and stops near my house.",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "Sometimes, when the weather is nice, I ride my bike instead.",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "That also helps me stay active and save money.",
+   "",
+   ""
+  ],
+  [
+   "A",
+   "What is the most difficult part of your trip?",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "The most difficult part is the traffic in the morning.",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "The bus is often late, so I have to leave home earlier than I would like.",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "Because of that, my mornings can feel quite stressful.",
+   "",
+   ""
+  ],
+  [
+   "A",
+   "Do you think more cities should build bike lanes, and why?",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "Yes, I think it is a very good idea.",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "First, bike lanes make riding safer, so more people will choose bikes.",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "Also, fewer cars on the road mean less traffic and cleaner air.",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "Cycling would also save me money.",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "For example, my cousin started cycling last year, and she now arrives at work faster and happier.",
+   "",
+   ""
+  ],
+  [
+   "B",
+   "If my city built more lanes, I would ride to work every day.",
+   "",
+   ""
+  ]
+ ],
+ "exq": []
+}

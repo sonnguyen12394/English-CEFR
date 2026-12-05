@@ -1,0 +1,44 @@
+{
+ "n": 2052,
+ "nguon": "🎤 TOEIC Nói – Viết · bài tự soạn",
+ "id": "nv-cau-02",
+ "muc": "nv",
+ "chu": "nv-cau",
+ "dang": "✉️ Văn bản",
+ "kind": "Viết câu tả ảnh · 5 ảnh, mỗi câu 2 từ cho sẵn",
+ "title": "",
+ "g": null,
+ "L": [
+  [
+   "W",
+   "A woman is carrying a briefcase near a tall building.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "Four chairs are arranged around a long table.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "A boy is playing with a ball on the grass.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "The woman is wearing a scarf because it is snowing.",
+   "",
+   ""
+  ],
+  [
+   "W",
+   "A man is working at his computer while he listens to music.",
+   "",
+   ""
+  ]
+ ],
+ "exq": []
+}
