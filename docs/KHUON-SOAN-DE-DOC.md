@@ -128,6 +128,17 @@ Thêm: đáp án diễn đạt lại ~90% (gần nguyên văn ~10%); câu chứa
 
 **Không nên:** dùng Haiku giải mù / che bài (model yếu đoán kém hơn nên che bài đo ra thấp giả); bỏ lượt soát người đọc (máy chưa bắt được lỗi logic); soát lượt 2 để sửa lỗi nhẹ.
 
+**Thử quy trình mới ở Đề 21 (5/12/2026):**
+- Kết quả: máy 0 lỗi; giải mù 89/89 câu cả 2 lần; che bài 83% lần đầu → 73% sau lượt soát → ~69% sau khi sửa thêm 2 câu (dừng theo ngưỡng); 1 lượt soát ĐẠT (7 lỗi nặng, đã sửa); lời giải viết một lượt sau khi chốt.
+- Số lượt: 2 lượt giải mù cả đề, 2 lượt che bài cả đề + 1 lượt 4 câu, 1 lượt soát. Đề 20 cần 4 lượt giải mù, 3 lượt che bài, 2 lượt soát + soát lần 2.
+- Token thợ: ~2,6 triệu (mỗi phiên 200–300 nghìn, phần lớn là đọc khung + đề). Chạm hạn mức 5 giờ của gói khi tới bước lời giải.
+- Soạn song song 3 thợ (Part 5 + 6, Part 7 bộ 1–8, bộ 9–15): mỗi thợ 3–5 phút, nhưng dùng chung danh sách tên nên 8 tên Part 5 trùng Part 7.
+- **Lần sau:**
+  - Phiếu dàn đề chia danh sách tên cho từng thợ (máy nhắc `M-TEN-LAP`).
+  - Che bài và giải mù làm trong CÙNG một phiên thợ, che bài trước, ghi tệp, rồi mới mở phiếu có bài; bớt 1 phiên ~200 nghìn token mỗi vòng. Không làm ngược lại vì đã xem bài thì đoán không còn mù.
+  - Che bài đo trên 52 câu nên lệch khoảng ±6% giữa hai phiên (Đề 21: hai phiên khác nhau 2 / 4 câu cùng một bộ); chỉ đo lại 1 lần, không sửa tới khi chạm đúng 70%.
+  - Câu mục đích ("What is the purpose…") gần như luôn đoán được; ETS cũng vậy. Dồn công chống đoán vào câu chi tiết và suy luận.
+
 **Rẻ nhất là không soạn:** trước khi soạn đề mới, xem người học đã làm hết đề có sẵn chưa (8 đề ETS, Đề 17–20, Đề 1–8 của app).
 
 ## 5. Sổ lỗi đã mắc khi soạn đề (đừng lặp lại)
@@ -196,6 +207,8 @@ Gom từ sổ lỗi Đề 1–8 của app (`content/toeic/so-loi.json`, tab 🛡
 | Câu hỏi / đáp án nói khác bài | bài "can be reserved", đáp án "must be reserved" | Đề 3, 6, 8 | Đáp án giữ đúng mức của bài · soát |
 | Ít câu indicated / true, nhiều câu hỏi thẳng | Đề 2: 3 / 54 câu indicated | Đề 1–8 | ≥ 8 câu indicated / true, hỏi thẳng ≤ 3 · máy |
 | Bộ nhiều văn bản tự mâu thuẫn | lịch nói xe đạp chỉ chuyến sáng, câu đối chiếu cần chuyến chiều | Đề 17 | Đọc lại cả bộ sau khi sửa · soát |
+| Câu đối chiếu (x: 1) trả lời được bằng 1 văn bản | e-mail 2 tự viết "a filling can take up to an hour"; "no extra charge" nói thẳng ở e-mail 2; "awarded to Harlow" chỉ cần bài báo | Đề 21 câu 191, 194, 198 | Thử che từng văn bản: câu x: 1 phải KHÔNG trả lời được khi chỉ đọc một văn bản · soát |
+| Phương án sai của câu "suggested about" là sự thật trong bài | "She asked about the available budget" (bà Zhou có hỏi lúc 2:18) | Đề 21 câu 166 | Với câu suggested / indicated about người X, đặt từng phương án sai vào bài: không câu nào được đúng · giải mù không bắt, soát bắt |
 
 ### 5.4 Cả đề
 | Lỗi | Ví dụ thật | Gặp ở | Cách tránh · bắt bằng |
@@ -220,6 +233,9 @@ Gom từ sổ lỗi Đề 1–8 của app (`content/toeic/so-loi.json`, tab 🛡
 | Ít từ chưa gặp ở đề trước | 9–10% (ETS các đề sau ~18%) | Đề 17–19 | Thêm 50–100 từ công sở mới mỗi đề · lap.mjs |
 | Nhiều luật ngữ pháp hơn ETS | 17–18 luật / đề (ETS 13–16); Đề 20 lần gắn đầu 17 | Đề 17–20 | 13–16 luật; gắn một luật chung cho câu giống nhau (trạng từ giữa has và V3 = "sau động từ") · lap.mjs |
 | Tiếng Anh không tự nhiên | "a blend is grown by…" | Đề 2, 4, 5, 18 | Sửa câu cho tự nhiên; tiếng Anh Mỹ · soát |
+| Tên Part 5 dùng lại ở Part 6–7 | 8 tên (Haverty, Benning, Achterberg…) do thợ Part 5 và thợ Part 7 chạy song song cùng danh sách | Đề 21 | Chia danh sách tên theo thợ · máy `M-TEN-LAP` |
+| Giới tính lệch tên | "Mr. Quaye" mà câu hỏi / phương án dùng she | Đề 21 | Ghi giới tính cạnh tên trong phiếu · máy `M-GIOI` |
+| Địa danh lặp đề trước lọt máy | "Calloway Park" (Đề 18, 19) vì máy lấy "Park" làm họ | Đề 21 | Đã sửa: họ = từ cuối không phải từ thường · máy `M-TEN-CU` |
 | Tình huống không hợp lý | "All our compact cars are out. A customer returned one late." | Đề 1, 5–8 | Đọc như người thật · soát |
 
 ### 5.5 Lời giải và phần Học
@@ -238,6 +254,8 @@ Gom từ sổ lỗi Đề 1–8 của app (`content/toeic/so-loi.json`, tab 🛡
 | Lời giải trích sai chữ của bài / nói sai ngữ pháp của nhiễu | why trích "Can you request it?", bài là "Can you arrange for one?"; ly nói "has to redesign" sai ngữ pháp (thật ra đúng); "during cần danh từ chỉ sự kiện" (the end cũng là danh từ); og động từ chỉ ghi dạng, không có nghĩa | Đề 17, 18, 19 | Lời giải chép trích dẫn từ bài; lý do loại nhiễu phải đúng với cả cách đọc khác · soát |
 | Gắn nhãn dạng câu sai | "until + mệnh đề" gắn t = prep (phải là conj) | Đề 17 | Nhãn theo chức năng của đáp án trong câu · soát |
 | Thợ nối thêm chữ vào câu ví dụ | thêm "today", "this week" vào 122 câu | từ điển | Không cho thợ sửa câu ví dụ ngoài danh sách · soát |
+| Lời giải tiếng Việt gọi sai giới tính | bà Fenwick thành "ông" ở why / sai / ly của 3 câu | Đề 21 | Lời giao lời giải kèm bảng tên → ông / bà; phiên chính quét ông / bà theo Mr. / Ms. của câu hỏi |
+| Câu không có luật hợp để gắn | "Apart from + cụm danh từ" (giới từ hay liên từ) | Đề 21 | Chưa có luật "giới từ hay liên từ"; để trống, không gắn luật gần đúng |
 | Phương án sai trùng nghĩa đáp án | "will": phương án sai "muốn; sẽ (quá khứ của will)" | Học từ | Máy bỏ phương án có nghĩa trùng · máy |
 
 ### 5.6 Bài học về cách kiểm
