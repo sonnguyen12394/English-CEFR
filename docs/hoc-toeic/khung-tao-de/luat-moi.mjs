@@ -13,11 +13,13 @@ export const keyw = s => new Set(words(s).filter(w => w.length > 3 && !STOP.has(
 const J = (a, b) => { let i = 0; for (const x of a) if (b.has(x)) i++; return i / (a.size + b.size - i || 1) };
 // tên: chuỗi viết hoa liền nhau (bỏ từ đầu câu đơn lẻ)
 export function names(text) {
-  const out = new Set(); const re = /\b(?:Mr\.|Ms\.|Mrs\.|Dr\.)?\s?([A-Z][a-z]+(?:[ -](?:&\s)?[A-Z][a-z]+)+)\b|\b(?:Mr\.|Ms\.|Mrs\.|Dr\.)\s([A-Z][a-z]+)/g; let m;
+  const out = new Set(); const re = /\b(?:Mr\.|Ms\.|Mrs\.|Dr\.)?\s?((?!(?:Mr|Ms|Mrs|Dr)\b)[A-Z][a-z]+(?:[ -](?:&\s)?(?!(?:Mr|Ms|Mrs|Dr)\b)[A-Z][a-z]+)+)\b|\b(?:Mr\.|Ms\.|Mrs\.|Dr\.)\s([A-Z][a-z]+)/g; let m;
   while ((m = re.exec(String(text)))) out.add((m[1] || m[2]).trim());
   return [...out];
 }
 // họ = từ cuối không phải từ thường ("Calloway Park" → Calloway, Đề 21 lọt vì lấy "Park")
+// hos: mọi từ không phải từ thường trong tên ("Rosewood Dental Group" → Rosewood, Dental; Đề 22 lọt Rosewood vì chỉ lấy một từ)
+export const hos = n => n.split(/[ -]/).filter(x => laTen(x));
 export const ho = n => { const w = n.split(/[ -]/); return w.filter(x => laTen(x)).pop() || w.pop() };
 export const laTen = h => h.length > 3 && !dict().has(h.toLowerCase()) && !dict().has(h.toLowerCase().replace(/s$/,''));
 export function allText(d) { const t = []; d.p5.forEach(q => t.push(q.s)); d.p6.forEach(x => t.push(x.title || '', x.text)); d.p7.forEach(s => { s.docs.forEach(y => t.push(y.title || '', y.text)); s.qs.forEach(q => t.push(q.q, q.a, ...q.w)) }); return t.join('\n') }
@@ -77,7 +79,7 @@ export function luatMoi(d, bang = null, cu = null, o = {}) {
   n = 147; const tt = []; d.p7.forEach(s => { const T = s.docs.map(y => y.text).join('\n'); let last = -1; s.qs.forEach(q => { if (s.docs.length === 1 && q.ev && !/\[\d\]/.test(q.a) && !/purpose|mainly|why .* (written|sent)/i.test(q.q)) { const p = T.indexOf(q.ev); if (p >= 0 && p < last) tt.push(n); if (p >= 0) last = Math.max(last, p) } n++ }) });
   if (tt.length > 3) add('M-THU-TU', 'nhac', tt.length + ' câu không theo thứ tự bài (ETS 0–2 / đề): ' + tt.join(', '));
   // 10. Tên: gần giống trong đề và với đề trước
-  const T = allText(d); const ns = names(T); const H = [...new Set(ns.map(ho))].filter(laTen);
+  const T = allText(d); const ns = names(T); const H = [...new Set(ns.flatMap(hos))];
   for (let i = 0; i < H.length; i++) for (let j = i + 1; j < H.length; j++) if (H[i].slice(0, 4) === H[j].slice(0, 4)) add('M-TEN-GAN', 'nhac', 'tên gần giống trong đề: ' + H[i] + ' / ' + H[j]);
   if (bang) { const B = new Map(bang.ten.map(x => [x.ho.slice(0, 4).toLowerCase(), x])); for (const h of H) { const b = B.get(h.slice(0, 4).toLowerCase()); if (b) add('M-TEN-CU', 'nhac', '"' + h + '" gần / trùng "' + b.ho + '" (' + b.de + ')') } }
   // 10b. Tên Part 5 dùng lại ở Part 6–7 (sổ 5.4; Đề 21: 8 tên, do thợ Part 5 và Part 7 chạy song song cùng danh sách)
