@@ -6,6 +6,7 @@ Bản đầy đủ, ví dụ thật, lịch sử lỗi: `docs/KHUON-SOAN-DE-DOC.
 ## 0. Chung
 - Người, công ty, nơi chốn hư cấu; không tên hãng, thành phố, công viên có thật. Tiếng Anh Mỹ, văn phong công sở. KHÔNG chép câu ETS hay sách luyện thi.
 - Chỉ dùng tên trong nhóm tên của bạn ở phiếu (`ten.A` / `ten.B`). Ghi Mr. / Ms. đúng giới tính trong phiếu; câu hỏi, phương án dùng he / she khớp.
+- **Mỗi tên người, công ty, số hiệu (hoá đơn, đơn hàng) chỉ dùng trong MỘT đoạn / bộ.** Nhóm tên có 10–14 tên cho cả phần của bạn: chia trước tên nào cho bộ nào (Đề 24: 11 tên + 1 số hoá đơn lặp ở 2–3 bộ). Cần thêm tên thì tự đặt tên hư cấu mới, họ hiếm, rồi chạy kiem.
 - Một năm lịch cho cả đề (phiếu ghi năm). Mọi "thứ + ngày" phải khớp năm đó.
 - Cụm thời gian tương đối (this week, the rest of the week, next month, tomorrow) phải khớp ngày gửi văn bản (Đề 23: thư thứ Năm 6/3 viết "bận cả phần còn lại của tuần" mà buổi họp ở tuần sau).
 - Viết `sai` (bảng sự thật) cho Part 7 TRƯỚC khi viết bài cho xong; KHÔNG viết `why` / `lg` (phiên sau làm).

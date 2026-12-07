@@ -167,6 +167,25 @@ Thêm: đáp án diễn đạt lại ~90% (gần nguyên văn ~10%); câu chứa
 - Tên "Henrik", "Cormorant" gần tên đề trước (nhắc nhẹ, để nguyên).
 - Soát cuối sau lời giải (Opus high, ~108 nghìn token, theo yêu cầu người sáng lập) bắt thêm 3 lỗi nặng mà máy, giải mù và lượt soát 1 đều lọt: câu chèn Part 6 có phương án sai vẫn nối mạch (144); "for the rest of the week" trong thư ngày 6/3 (thứ Năm) không vướng buổi phỏng vấn tuần sau (190); lời giải dịch "no later than" thành "sớm nhất" (198). Thêm 5 lỗi nhẹ (135 phương án nối được khi đọc lỏng, 171 "hire" vênh câu chèn nói nhân viên nội bộ…). Bài học: (1) đề nào cũng soát cuối một lượt SAU lời giải, vì lời giải lộ chỗ người soát đọc lướt; (2) lời giao soát ghi rõ: cụm thời gian tương đối (rest of the week, next month) đối chiếu với ngày gửi thư; "no later than / at the earliest" phải dịch đúng chiều.
 
+**Đề 24 (7/12/2026), lần đầu chạy `lam-de.mjs` + `PHIEU-SOAN.md` + 1 lượt soát sau lời giải — nhưng chạy trong phiên cũ (người sáng lập chọn "làm ở đây"):**
+
+| Thợ (nghìn token) | Đề 23 | Đề 24 |
+|---|---|---|
+| Soạn A + B | 148 + 144 | 129 + 126 |
+| Che bài + giải mù | 41 | 40 |
+| Lời giải + từ điển | 111 | 126 |
+| Soát | 214 + 108 (soát cuối) | 257 (1 lượt, bị ngắt giữa chừng vì hết hạn mức 5 giờ rồi làm tiếp) |
+| Thử lại | 34 | 37 |
+| **Cộng thợ** | **~800** | **~715 (−11%)** |
+| Phiên chính | 138 lượt · 21,6 triệu token đọc đệm · 258 nghìn ghi | 106 lượt · 32,9 triệu đọc đệm · 670 nghìn ghi |
+
+- **Không đạt đích một nửa.** Thợ chỉ giảm 11%; phiên chính còn TỐN HƠN vì ngữ cảnh phiên cũ đã ~300 nghìn token mỗi lượt. Bằng chứng rõ: phải làm mỗi đề trong phiên mới (luật 1 của LOI-GIAO), đây là phần tiết kiệm lớn nhất chưa thử được.
+- Chất lượng tốt hơn: che bài lần đầu 75% (Đề 21–23: 81–88%), sau soát 73%; giải mù 89/89 và 61/61; máy 0 lỗi.
+- Lỗi mới: 2 thợ soạn dùng lại tên trong nhóm của mình ở 2–3 bộ (11 tên + 1 số hoá đơn) mà máy không bắt; thợ lời giải phát hiện. Đã thêm luật "mỗi tên một bộ" vào `PHIEU-SOAN.md`. Nên thêm vào máy (`M-TEN-LAP` trong một đề).
+- Soát Opus high viết lại 22 câu chống đoán + 310 dòng sửa → 257 nghìn: lượt soát là bước tốn nhất. Đề sau: thợ soạn làm kỹ chống đoán hơn để soát nhẹ đi.
+- Vốn từ thiếu sau soát (1.057 từ, 111 từ công sở): phiên chính thêm 8 câu kết trung tính vào văn bản đơn (kiểm không đụng phương án nào) → 1.077 / 212 / 120.
+- `M-SOT` báo nhầm khi chữ chỉ còn ở phương án Part 5 (instead, regularly).
+
 **Rẻ nhất là không soạn:** trước khi soạn đề mới, xem người học đã làm hết đề có sẵn chưa (8 đề ETS, Đề 17–20, Đề 1–8 của app).
 
 ## 5. Sổ lỗi đã mắc khi soạn đề (đừng lặp lại)

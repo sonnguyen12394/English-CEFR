@@ -63,7 +63,7 @@ details summary{min-height:44px;display:flex;align-items:center;cursor:pointer;f
 </div></main>
 <script>
 {
-const K=[9,10,11,12,13,14,15,16,17,18,19,20,21,22,23],ETS=k=>k<=16,D={};let CORE=new Set();
+const K=[9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24],ETS=k=>k<=16,D={};let CORE=new Set();
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=id=>document.getElementById(id);
 const W=t=>String(t||'').toLowerCase().replace(/é/g,'e').replace(/[^a-z' ]/g,' ').split(/\s+/).map(w=>w.replace(/^'+|'+$/g,'').replace(/'s$/,'')).filter(Boolean);
