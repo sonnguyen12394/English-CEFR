@@ -32,4 +32,5 @@ Rules:
 
 # Học TOEIC cá nhân (người sáng lập, 26/11/2026)
 Khi học TOEIC với người sáng lập: đọc `docs/hoc-toeic/CACH-HOC.md` và `docs/hoc-toeic/TIEN-DO.md` trước, theo đúng cách học trong đó; cuối mỗi câu trả lời đề xuất model cho lượt sau.
+Khi người sáng lập nói "Làm Đề NN" (đề Đọc mới cho Sổ luyện): làm theo `docs/hoc-toeic/khung-tao-de/LOI-GIAO.md` (script `lam-de.mjs`, phiếu `PHIEU-SOAN.md`), mỗi đề một phiên mới.
 Khi người sáng lập muốn học chủ đề MỚI: theo `docs/QUY-TRINH-HOC.md` (khởi tạo mục tiêu → giai đoạn → tiêu chí → KPI, rồi hai chế độ THI / LUYỆN, chữa lỗi theo cặp, mốc + cổng), tạo thư mục `docs/hoc-<chủ đề>/`.

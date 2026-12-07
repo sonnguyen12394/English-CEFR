@@ -15,6 +15,11 @@ Chạy từ thư mục này. Đề nguồn là JSON {p5, p6, p7} theo mục 6 c�
 Quy trình đầy đủ: mục 4b của `docs/KHUON-SOAN-DE-DOC.md`.
 Bảng chung chỉ có tóm tắt (tên, tiêu đề, nhãn), không có nội dung đề.
 
+## Từ Đề 24 (7/12/2026): làm đề bằng `lam-de.mjs`
+- `lam-de.mjs <khoi|gop|cham|sua|chot|luat|dang> NN S [X]`: mọi việc máy của một đề mới, mỗi bước 1 lệnh, chỉ in kết luận (gợi ý luật Part 5–6 tự động, phiếu thử lại chỉ gồm bài có câu đã sửa, thử trang bằng `thu-trang.cjs`). Thứ tự và lời giao thợ: `LOI-GIAO.md`.
+- `PHIEU-SOAN.md`: phiếu gọn cho thợ soạn (~1.500 chữ) thay việc đọc cả `docs/KHUON-SOAN-DE-DOC.md`.
+- `bang-chung.mjs --them N=de.json`: thêm một đề vào bảng chung mà không cần đề nguồn các đề trước.
+
 ## Từ Đề 22
 - `LOI-GIAO.md`: chuẩn bị phiên mới (tải Sổ luyện về scratchpad) + lời giao mẫu cho 5 thợ + bước đưa lên Sổ luyện.
 - `srv.cjs`: máy chủ thử trang (`node srv.cjs <thư mục> `, cổng 8766). `tpl.html`, `build.mjs` đã có Đề 21.
