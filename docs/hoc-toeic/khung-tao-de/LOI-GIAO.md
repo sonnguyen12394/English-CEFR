@@ -26,10 +26,10 @@ Bước 2: đọc S/deNN/phieu-gm.txt, giải như thí sinh, ghi S/deNN/tra-gm.
 Không đọc tệp nào khác.
 
 ## 4. Thợ soát (Opus high, soat-lai): một lượt
-Như lời giao soát Đề 21 (xem đoạn "Thử quy trình mới ở Đề 21" trong khung §4b): lỗi nặng + soát kỹ câu Part 5 từ vựng (phiếu giải mù bỏ qua) + chống đoán ≥ 12 câu bị đoán đúng khi che bài; trả JSON cho `ap-sua.mjs`, ghi ra tệp S/soatNN/sua-soat.json.
+Như lời giao soát Đề 21 (xem đoạn "Thử quy trình mới ở Đề 21" trong khung §4b): lỗi nặng + soát kỹ câu Part 5 từ vựng (phiếu giải mù bỏ qua) + chống đoán ≥ 12 câu bị đoán đúng khi che bài; trả JSON cho `ap-sua.mjs`, ghi ra tệp S/soatNN/sua-soat.json. Bắt buộc ghi trong lời giao: với MỌI câu x: 1, che lần lượt từng văn bản, câu phải không trả lời được (Đề 21: bảng ghi sẵn tên người, văn bản sau nói lại sự kiện, lọt qua soát lần 1). Chạy `kiem.mjs` trước: mọi `M-TEN-TRUNG` phải đổi tên trước khi soát.
 
 ## 5. Thợ sau chốt (Sonnet medium): lời giải + từ điển trong MỘT phiên
-Bước 1: why + lg cho 100 câu, viết lại `sai` theo phương án hiện tại (lượt soát thay nhiều phương án), ông / bà theo Mr. / Ms. Ghi tệp sau mỗi Part. `kiem.mjs … --chot` 0 lỗi.
+Bước 1: why + lg cho 100 câu, viết lại `sai` theo phương án hiện tại (lượt soát thay nhiều phương án), ông / bà theo Mr. / Ms. Ghi tệp sau mỗi Part. `kiem.mjs … --chot` 0 lỗi. Sau bước này: thợ soát (Opus medium) đọc ngẫu nhiên ≥ 10 câu lời giải (og dịch sai, lý do sai, `sai` lệch câu hỏi, tên cũ, ông / bà).
 Bước 2: từ điển: `node tudien/thieu.mjs` → S/deNN/dataNN.txt (+ ltNN.json) theo khuôn dòng mẫu dưới đây → `node tudien/nhapNN.mjs` → thieu về 0 → báo `lap2` / `vontu`.
 
 Dòng mẫu từ điển (`w|toks|pos|ipa|vi|lv|ex|exVi|form`; ex là câu công sở tự soạn, chứa đúng chuỗi form; từ nhiều loại ghi "verb / adjective" và thêm mục ltNN.json `{"từ":[[pos, nghĩa, câu, dịch], …]}`):

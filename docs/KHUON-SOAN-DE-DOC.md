@@ -229,6 +229,8 @@ Gom từ sổ lỗi Đề 1–8 của app (`content/toeic/so-loi.json`, tab 🛡
 | Bộ nhiều văn bản tự mâu thuẫn | lịch nói xe đạp chỉ chuyến sáng, câu đối chiếu cần chuyến chiều | Đề 17 | Đọc lại cả bộ sau khi sửa · soát |
 | Câu đối chiếu (x: 1) trả lời được bằng 1 văn bản | e-mail 2 tự viết "a filling can take up to an hour"; "no extra charge" nói thẳng ở e-mail 2; "awarded to Harlow" chỉ cần bài báo | Đề 21 câu 191, 194, 198 | Thử che từng văn bản: câu x: 1 phải KHÔNG trả lời được khi chỉ đọc một văn bản · soát |
 | Phương án sai của câu "suggested about" là sự thật trong bài | "She asked about the available budget" (bà Zhou có hỏi lúc 2:18) | Đề 21 câu 166 | Với câu suggested / indicated about người X, đặt từng phương án sai vào bài: không câu nào được đúng · giải mù không bắt, soát bắt |
+| Câu x: 1 có bảng / lịch ghi sẵn tên người được hỏi | lịch ghi "10:30 Filling (O. Varnum)" nên chỉ đọc lịch là trả lời được | Đề 21 câu 191 (soát lần 2) | Bảng không ghi tên người được hỏi; câu hỏi gọi người bằng chi tiết chỉ văn bản kia có · soát |
+| Văn bản sau nói lại sự kiện của văn bản trước | lịch "10:00 Open" và e-mail "has an opening"; bài đánh giá chép câu quy định "the Gallery is reached by stairs only" | Đề 21 câu 189, 193 (soát lần 2) | Che lần lượt TỪNG văn bản: câu x: 1 phải không trả lời được; ở văn bản thứ hai chỉ để hệ quả, không nhắc lại sự kiện · soát |
 
 ### 5.4 Cả đề
 | Lỗi | Ví dụ thật | Gặp ở | Cách tránh · bắt bằng |
@@ -256,6 +258,8 @@ Gom từ sổ lỗi Đề 1–8 của app (`content/toeic/so-loi.json`, tab 🛡
 | Tên Part 5 dùng lại ở Part 6–7 | 8 tên (Haverty, Benning, Achterberg…) do thợ Part 5 và thợ Part 7 chạy song song cùng danh sách | Đề 21 | Chia danh sách tên theo thợ · máy `M-TEN-LAP` |
 | Giới tính lệch tên | "Mr. Quaye" mà câu hỏi / phương án dùng she | Đề 21 | Ghi giới tính cạnh tên trong phiếu · máy `M-GIOI` |
 | Địa danh lặp đề trước lọt máy | "Calloway Park" (Đề 18, 19) vì máy lấy "Park" làm họ | Đề 21 | Đã sửa: họ = từ cuối không phải từ thường · máy `M-TEN-CU` |
+| Trùng hẳn tên / địa danh đề trước, lượt soát không thấy | Westbrook (Đề 18), Fenwick (19), Pike (17), Marlowe (20), Alder (19), Orchard (17), Harlow (19) trong Đề 21 đã qua soát | Đề 21 | Máy `M-TEN-TRUNG` (từ 7/12/2026; trước đó máy chỉ lấy một từ làm họ nên bỏ sót) · đổi tên trước khi soát |
+| Năm của lịch có thứ không áp cho các bộ khác | cả đề theo năm 2024 (Mon June 10) nhưng "July 8" rơi vào thứ Hai trong khi tuyến chỉ bay thứ Ba / Năm / Bảy | Đề 21 câu 161 | Chọn một năm cho cả đề, soát mọi ngày + thứ theo năm đó · soát |
 | Tình huống không hợp lý | "All our compact cars are out. A customer returned one late." | Đề 1, 5–8 | Đọc như người thật · soát |
 
 ### 5.5 Lời giải và phần Học
@@ -276,6 +280,8 @@ Gom từ sổ lỗi Đề 1–8 của app (`content/toeic/so-loi.json`, tab 🛡
 | Thợ nối thêm chữ vào câu ví dụ | thêm "today", "this week" vào 122 câu | từ điển | Không cho thợ sửa câu ví dụ ngoài danh sách · soát |
 | Lời giải tiếng Việt gọi sai giới tính | bà Fenwick thành "ông" ở why / sai / ly của 3 câu | Đề 21 | Lời giao lời giải kèm bảng tên → ông / bà; phiên chính quét ông / bà theo Mr. / Ms. của câu hỏi |
 | Câu không có luật hợp để gắn | "Apart from + cụm danh từ" (giới từ hay liên từ) | Đề 21 | Chưa có luật "giới từ hay liên từ"; để trống, không gắn luật gần đúng |
+| Lý do trong `sai` lệch khỏi điều câu hỏi hỏi | câu hỏi về công việc chung của tiệm, `sai` bác bằng "không phải bảo hành" | Đề 21 câu 157 | Lý do sai trả lời đúng câu hỏi: "phương án này sai vì bài nói …" · soát |
+| Đổi đáp án Part 7 mà khoá og không đổi | `ap-sua.mjs` chỉ đổi khoá og khi sửa phương án sai | Đề 21 (soát lần 2) | Đã sửa công cụ 7/12/2026: sửa trường `a` cũng đổi khoá og |
 | Phương án sai trùng nghĩa đáp án | "will": phương án sai "muốn; sẽ (quá khứ của will)" | Học từ | Máy bỏ phương án có nghĩa trùng · máy |
 
 ### 5.6 Bài học về cách kiểm
@@ -287,6 +293,8 @@ Gom từ sổ lỗi Đề 1–8 của app (`content/toeic/so-loi.json`, tab 🛡
 - **Soát từng đề không thấy lặp giữa các đề:** chỉ soát chéo 4 đề cùng lúc mới thấy 8 tình huống lặp, câu chèn Part 6 luôn ở {2}, kho tên nhỏ và các thói quen người soạn. Mỗi đề mới: soát riêng + soát chéo với mọi đề Claude đã soạn.
 - **Lỗi đã ghi trong sổ mà chưa sửa trong đề:** "Imani Okoro", "Cedar Point", câu "To apply, submit a résumé…", câu "cannot be combined with other…" đã ghi ở 5.4 nhưng vẫn còn trong Đề 17–19. Ghi sổ xong phải sửa luôn trong đề, hoặc ghi rõ "chưa sửa" kèm lý do.
 - **Lời giao việc phải chép số từ mục 1, không gõ tay:** Đề 20 phiên chính ghi "bộ 1–10 có 30 câu" (đúng là 29); thợ làm đúng nhờ theo chuỗi 2·2·2·2·3·3·3·4·4·4.
+- **Soát lần 2 của Đề 21 (7/12/2026) vẫn tìm 3 lỗi nặng**, cả 3 là câu đối chiếu (x: 1) trả lời được bằng 1 văn bản, theo 2 kiểu mới (bảng ghi sẵn tên, văn bản sau nói lại sự kiện) + 7 tên trùng hẳn đề trước + 5 lỗi lời giải. Giải mù không bắt được loại x: 1 vì người giải vẫn trả lời đúng. Lần sau: lời giao soát ghi rõ "che từng văn bản cho mọi câu x: 1"; lời giải nên có 1 lượt soát nhỏ (đọc ngẫu nhiên 10 câu) như bước 7 đã ghi.
+- **Máy kiểm cũng báo nhầm:** `M-SOT` từng so chuỗi con ("reserved" trong "preserved", "vance" trong "advance"); đã sửa thành so nguyên từ.
 - **Giải mù và che bài đều là Claude**, cùng dòng mô hình với người soạn, nên có thể chung điểm mù. Độ khó chưa đối chiếu người thật: nên làm 1 đề mới và 1 đề ETS trong cùng tuần rồi so điểm.
 
 ## 6. Định dạng nộp (JSON)

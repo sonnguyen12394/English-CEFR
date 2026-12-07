@@ -67,7 +67,7 @@ export function luatMoi(d, bang = null, cu = null, o = {}) {
   // 6. Chữ cũ còn sót trong lời giải (cần bản cũ)
   if (cu) { const oldT = new Set(words(allText(cu))); const newT = new Set(words(allText(d))); const gone = [...oldT].filter(w => w.length > 4 && !newT.has(w));
     const lgText = JSON.stringify([d.p5.map(q => [q.why, q.lg]), d.p6.map(x => x.gaps.map(g => [g.why, g.lg])), d.p7.map(s => s.qs.map(q => [q.why, q.lg]))]).toLowerCase();
-    const sot = gone.filter(w => lgText.includes(w)); if (sot.length) add('M-SOT', 'loi', 'chữ đã bỏ khỏi đề nhưng còn trong lời giải: ' + sot.slice(0, 15).join(', ')) }
+    const sot = gone.filter(w => new RegExp('(^|[^a-z])' + w.replace(/[.*+?^${}()|[\]\\]/g, '') + '([^a-z]|$)').test(lgText)); /* nguyên từ: 'reserved' trong 'preserved' không tính */ if (sot.length) add('M-SOT', 'loi', 'chữ đã bỏ khỏi đề nhưng còn trong lời giải: ' + sot.slice(0, 15).join(', ')) }
   // 7. Bộ nhiều văn bản phải có câu đối chiếu x:1
   d.p7.forEach(s => { if (s.docs.length > 1 && !s.qs.some(q => q.x)) add('M-X', 'loi', s.id + ': bộ nhiều văn bản không có câu đối chiếu x:1') });
   // 8. Số câu suy luận / indicated

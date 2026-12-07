@@ -16,7 +16,7 @@ for (const x of L) { const { q, unit } = find(+x.cau); if (!q) { fail.push(x.cau
   const holder = T === 'lg' || T === 'sai' ? q[T] : q; const key = T === 'lg' || T === 'sai' ? null : T;
   const str = key ? String(q[key] ?? '') : JSON.stringify(holder || {});
   if (once(str, x.cu) !== 1) { fail.push(x.cau + ' ' + T + ': "' + x.cu + '" không xuất hiện đúng 1 lần'); continue }
-  if (key) { if (T === 'a' && q.o) { const i = q.o.indexOf(q.a); q.a = q.a.replace(x.cu, x.moi); if (i >= 0) q.o[i] = q.a } else q[key] = q[key].replace(x.cu, x.moi) } else q[T] = JSON.parse(str.replace(x.cu, x.moi.replace(/"/g, '\\"')));
+  if (key) { if (T === 'a') { const old = q.a; const i = q.o ? q.o.indexOf(q.a) : -1; q.a = q.a.replace(x.cu, x.moi); if (i >= 0) q.o[i] = q.a; if (q.lg && q.lg.og) q.lg.og = rekey(q.lg.og, old, q.a) /* Đề 21: đổi đáp án Part 7 mà khoá og không đổi theo */ } else q[key] = q[key].replace(x.cu, x.moi) } else q[T] = JSON.parse(str.replace(x.cu, x.moi.replace(/"/g, '\\"')));
   ok++ }
 console.log('áp được', ok, '/', L.length); if (fail.length) console.log('KHÔNG áp được (phiên chính xem):\n- ' + fail.join('\n- '));
 if (flag !== '--thu') { fs.copyFileSync(f, f.replace(/\.json$/, '.truoc-sua.json')); fs.writeFileSync(f, JSON.stringify(d, null, 1)); console.log('đã ghi; bản cũ:', f.replace(/\.json$/, '.truoc-sua.json'), '→ chạy kiem.mjs --cu với bản này') }
