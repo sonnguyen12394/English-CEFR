@@ -79,9 +79,13 @@ export function luatMoi(d, bang = null, cu = null, o = {}) {
   n = 147; const tt = []; d.p7.forEach(s => { const T = s.docs.map(y => y.text).join('\n'); let last = -1; s.qs.forEach(q => { if (s.docs.length === 1 && q.ev && !/\[\d\]/.test(q.a) && !/purpose|mainly|why .* (written|sent)/i.test(q.q)) { const p = T.indexOf(q.ev); if (p >= 0 && p < last) tt.push(n); if (p >= 0) last = Math.max(last, p) } n++ }) });
   if (tt.length > 3) add('M-THU-TU', 'nhac', tt.length + ' câu không theo thứ tự bài (ETS 0–2 / đề): ' + tt.join(', '));
   // 10. Tên: gần giống trong đề và với đề trước
+  // tên riêng đầu (Carla, Martin) và từ địa danh chung (Harbor, Riverside) lặp giữa các đề là bình thường: không tính TRÙNG HẲN
+  const GEN = new Set(['harbor', 'riverside', 'dental', 'quarry', 'lakeside', 'hillside', 'downtown', 'northside', 'southside', 'eastside', 'westside', 'midtown', 'uptown', 'bayside', 'parkside', 'seaside']);
+  const laTen1 = (ten, h) => { const w = String(ten).replace(/^(Mr|Ms|Mrs|Dr)\. /, '').split(' '); return w.length >= 2 && w[0] === h && laTen(w[1]) && !GEN.has(w[1].toLowerCase()) && !/^Caf/.test(w[1]) };
+  const TEN1 = new Set(names(allText(d)).filter(n => { const w = n.split(' '); return w.length >= 2 && laTen(w[1]) && !GEN.has(w[1].toLowerCase()) && !/^Caf/.test(w[1]) }).map(n => n.split(' ')[0]));
   const T = allText(d); const ns = names(T); const H = [...new Set(ns.flatMap(hos))];
   for (let i = 0; i < H.length; i++) for (let j = i + 1; j < H.length; j++) if (H[i].slice(0, 4) === H[j].slice(0, 4)) add('M-TEN-GAN', 'nhac', 'tên gần giống trong đề: ' + H[i] + ' / ' + H[j]);
-  if (bang) { const B = new Map(bang.ten.map(x => [x.ho.slice(0, 4).toLowerCase(), x])); for (const h of H) { const b = B.get(h.slice(0, 4).toLowerCase()); if (b) add('M-TEN-CU', 'nhac', '"' + h + '" gần / trùng "' + b.ho + '" (' + b.de + ')') } }
+  if (bang) { const B = new Map(bang.ten.map(x => [x.ho.slice(0, 4).toLowerCase(), x])); for (const h of H) { const b = B.get(h.slice(0, 4).toLowerCase()); if (b) { const hn = !GEN.has(h.toLowerCase()) && !TEN1.has(h) && bang.ten.find(x => x.ho.toLowerCase() === h.toLowerCase() && !laTen1(x.ten, h)); if (hn) add('M-TEN-TRUNG', 'nhac', 'TRÙNG HẲN "' + h + '" = "' + hn.ten + '" (' + hn.de + '): đổi tên (Đề 21: Westbrook, Fenwick, Pike, Marlowe… lọt qua lượt soát)'); else add('M-TEN-CU', 'nhac', '"' + h + '" gần "' + b.ho + '" (' + b.de + ')') } } }
   // 10b. Tên Part 5 dùng lại ở Part 6–7 (sổ 5.4; Đề 21: 8 tên, do thợ Part 5 và Part 7 chạy song song cùng danh sách)
   { const h5 = new Set(names(d.p5.map(q => q.s).join('\n')).map(ho).filter(laTen)); const r = allText({ p5: [], p6: d.p6, p7: d.p7 }); const lap = [...h5].filter(h => new RegExp('\\b' + h + '\\b').test(r)); if (lap.length) add('M-TEN-LAP', 'nhac', 'tên Part 5 dùng lại ở Part 6–7: ' + lap.join(', ')) }
   // 10c. Giới tính lệch: câu hỏi / phương án nói Mr. X mà dùng she / her (hoặc Ms. X với he / his) (Đề 21 câu 183, 185)
