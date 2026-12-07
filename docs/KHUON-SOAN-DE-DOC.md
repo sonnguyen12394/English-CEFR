@@ -165,6 +165,7 @@ Thêm: đáp án diễn đạt lại ~90% (gần nguyên văn ~10%); câu chứa
 - Phiếu thử lại chỉ gồm bài có câu đã sửa (50 câu, ~26 nghìn chữ): phiên thử lại ~34 nghìn token; lời giải + từ điển 1 phiên ~111 nghìn token (thêm 92 từ). Các phiên khác chưa ghi số.
 - Câu 181: soát đổi 3 phương án sai thành điểm trong bài (lệch chi tiết), nhưng `sai` vẫn ghi "bài không nói" → phải sửa tay. `ap-sua.mjs` đổi khoá `sai` theo phương án nhưng không đổi lý do: lời giao soát phải kèm dòng sửa `sai` khi đổi phương án.
 - Tên "Henrik", "Cormorant" gần tên đề trước (nhắc nhẹ, để nguyên).
+- Soát cuối sau lời giải (Opus high, ~108 nghìn token, theo yêu cầu người sáng lập) bắt thêm 3 lỗi nặng mà máy, giải mù và lượt soát 1 đều lọt: câu chèn Part 6 có phương án sai vẫn nối mạch (144); "for the rest of the week" trong thư ngày 6/3 (thứ Năm) không vướng buổi phỏng vấn tuần sau (190); lời giải dịch "no later than" thành "sớm nhất" (198). Thêm 5 lỗi nhẹ (135 phương án nối được khi đọc lỏng, 171 "hire" vênh câu chèn nói nhân viên nội bộ…). Bài học: (1) đề nào cũng soát cuối một lượt SAU lời giải, vì lời giải lộ chỗ người soát đọc lướt; (2) lời giao soát ghi rõ: cụm thời gian tương đối (rest of the week, next month) đối chiếu với ngày gửi thư; "no later than / at the earliest" phải dịch đúng chiều.
 
 **Rẻ nhất là không soạn:** trước khi soạn đề mới, xem người học đã làm hết đề có sẵn chưa (8 đề ETS, Đề 17–20, Đề 1–8 của app).
 
