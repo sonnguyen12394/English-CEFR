@@ -159,6 +159,13 @@ Thêm: đáp án diễn đạt lại ~90% (gần nguyên văn ~10%); câu chứa
 - `lap2` báo đáp án Part 5 trùng đề trước 8 / 30 (ngưỡng ≤ 6) và `vontu` 1.018 từ khác nhau (≥ 1.060): `dan-de.mjs` chỉ so đáp án Part 5 với Đề 17–21. Đề sau chạy `lap2` / `vontu` NGAY sau bước soạn, không đợi cuối.
 - Lượt soát đổi tên trong bài, câu chứa đáp án (`ev`) còn tên cũ: `ap-sua.mjs` nay tự đổi `ev` theo.
 
+**Đề 23 (7/12/2026), 6 phiên như Đề 22:**
+- Máy 0 lỗi; soát áp 169 / 169 sửa, 10 lỗi nặng; giải mù 89/89 lần đầu, thử lại 50 câu đã sửa 50/50; che bài 81% → 73% (dừng theo luật); lời giải soát tay 12/12 đạt.
+- `lap2` / `vontu` chạy ngay sau soạn như bài học Đề 22: lần cuối đạt hết (từ mới 11%, đáp án P5 trùng 6/30, 16 luật, 1.062 / 207 / 138).
+- Phiếu thử lại chỉ gồm bài có câu đã sửa (50 câu, ~26 nghìn chữ): phiên thử lại ~34 nghìn token; lời giải + từ điển 1 phiên ~111 nghìn token (thêm 92 từ). Các phiên khác chưa ghi số.
+- Câu 181: soát đổi 3 phương án sai thành điểm trong bài (lệch chi tiết), nhưng `sai` vẫn ghi "bài không nói" → phải sửa tay. `ap-sua.mjs` đổi khoá `sai` theo phương án nhưng không đổi lý do: lời giao soát phải kèm dòng sửa `sai` khi đổi phương án.
+- Tên "Henrik", "Cormorant" gần tên đề trước (nhắc nhẹ, để nguyên).
+
 **Rẻ nhất là không soạn:** trước khi soạn đề mới, xem người học đã làm hết đề có sẵn chưa (8 đề ETS, Đề 17–20, Đề 1–8 của app).
 
 ## 5. Sổ lỗi đã mắc khi soạn đề (đừng lặp lại)
