@@ -5,9 +5,9 @@ Dùng trong Sổ luyện TOEIC (artifact, phần 📘 Học), 2/12/2026. Câu l�
 ## Tiêu chí
 | Mã | Tiêu chí | Cách đo | Ngưỡng |
 |---|---|---|---|
-| LT1 | Luật vững | đúng ở nấc 3 (không nghĩa, không dịch) trong 2 ngày khác nhau; sai ở nấc 3 thì mất vững | 1 luật |
+| LT1 | Luật vững | đúng ở nấc 3 (không nghĩa, không dịch, không báo tên luật) trong 2 ngày khác nhau, đúng cả đáp án **và** câu “Vì sao?”; sai ở nấc 3 hoặc sai câu nhớ luật thì mất vững (từ 7/12/2026) | 1 luật |
 | LT2 | Chặng xong | mọi luật của chặng vững | 100% |
-| LT3 | Đủ nền làm đề | 56/56 luật vững **và** ngữ pháp Part 5–6 trong THI trọn đề | ≥ 85% |
+| LT3 | Đủ nền làm đề | 57/57 luật vững **và** ngữ pháp Part 5–6 trong THI trọn đề | ≥ 85% |
 
 Lên nấc: đúng 2 câu liền; sai: xuống 1 nấc + vào lịch ôn. Học tối đa 6 luật cùng lúc, xen kẽ; cứ 5 câu có 1 câu ôn luật đã vững.
 
@@ -91,3 +91,34 @@ Lên nấc: đúng 2 câu liền; sai: xuống 1 nấc + vào lịch ôn. Học 
 | Từ vựng · Nghĩa cả câu | B1 | Không có chữ đi kèm, phải hiểu ý cả câu | 31 |
 | Từ vựng · Từ nhiều nghĩa (Part 7) | B2 | Từ quen nhưng nghĩa khác trong câu này | 40 |
 
+## 🧠 Nhớ luật (7/12/2026)
+Người sáng lập: "Quan trọng đối với ngữ pháp là thiết kế câu để dò nhớ lý thuyết"; "Tự tính làm hết đi" (chọn hướng H3 và đổi luật vững).
+
+Căn cứ (đã kiểm chứng):
+- Tự nhớ lại giữ lâu hơn đọc lại (Roediger & Karpicke 2006).
+- Tự giải thích "vì sao" có hiệu quả cao (Dunlosky và cộng sự 2013).
+- Trộn các luật dễ lẫn giúp phân biệt luật (Rohrer & Taylor 2007).
+- Ôn lại cách ngày cho đến khi nhớ (Rawson & Dunlosky 2011).
+
+Cách làm trong Sổ luyện:
+1. **Luật mới:** đọc dấu hiệu và luật, rồi trả lời 2 câu nhớ luật, lúc này không hiện luật. Luật đã học: lần đầu mỗi ngày vào luật có 1 câu nhớ luật. Sai thì luật vào lịch 🔁 Ôn (`ln:<id>`), và luật đang vững thì mất vững.
+2. **"Vì sao?":** làm đúng câu xong phải chọn lý do, 3 phương án gồm lý do đúng `cue[ci]` và 2 lý do sai lấy từ `sai`. Đúng đáp án mà sai lý do thì tính sai. Ôn `lw:` cũng có bước này.
+3. **Nấc 3:** đầu câu không ghi tên luật, ẩn ô "Xem luật", để người học tự nhận ra luật nào áp dụng.
+
+Dữ liệu nằm trong `lotrinh.json` của Sổ luyện, mỗi luật có `cue`, `sai`, `nh`, mỗi câu có `ci`. Công cụ và lời giao ở `docs/hoc-toeic/nho-luat/` (chạy trong scratchpad, cạnh `so-luyen/v2/lotrinh.goc.json`):
+- `in.mjs`: in luật để soạn.
+- `kiem.mjs`: máy kiểm.
+- `soat-in.mjs`: in bản để soát.
+- `ap.mjs`: áp danh sách sửa.
+- `gop.mjs`: gộp vào lotrinh.json.
+
+### Bộ tiêu chí (ý kiến của Claude)
+| Mã | Tiêu chí | Cách đo | Ngưỡng | Bắt buộc? | 7/12/2026 |
+|---|---|---|---|---|---|
+| NL1 | Luật nào cũng có câu nhớ luật | `kiem.mjs` | ≥ 4 câu / luật, 57/57 | Có | ✓ 57/57 (≈ 280 câu) |
+| NL2 | Câu nào cũng có "Vì sao?" | `ci` hợp lệ | 710/710 | Có | ✓ |
+| NL3 | Lý do sai thật sự sai với mọi câu của luật | Opus soát toàn bộ phần N1 | 0 lỗi còn lại | Có | ✓ sau sửa (đợt 1: 5 lỗi N1, đã sửa) |
+| NL4 | Tỉ lệ lỗi nặng ở các luật đọc kỹ | Opus soát ≥ 10% | ≤ 1/10 | Có | ✗ đợt 1: 6/20 luật; 5 lỗi cùng một kiểu, đã sửa hết và rà kiểu đó trên cả 54 luật |
+| NL5 | Ôn trộn: nấc 3 không báo tên luật | Có / không | Có | Có | ✓ |
+| NL6 | Thời gian thêm cho mỗi câu | Người thật đo | ≤ 8 giây | Không | Chưa đo được, cần người học thật |
+| NL7 | Đúng đáp án nhưng sai lý do | Nhật ký `logA` có trường `why` | Theo dõi; > 20% ở một luật thì xem lại cue / sai của luật đó | Không | Chưa có dữ liệu |
