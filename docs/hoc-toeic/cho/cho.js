@@ -19,7 +19,7 @@ let dogRun=0,dogBad=0,dogT=null,dogLast=0;
 function dogSay(ok){if(S.dog===0)return;let el=document.getElementById('dog');if(!el){document.body.insertAdjacentHTML('beforeend',`<div id="dog" aria-hidden="true"><div class="dog-bub"></div>${DOG_SVG}</div>`);el=document.getElementById('dog')}
 if(ok){dogRun++;dogBad=0}else{dogBad++;dogRun=0}const mood=ok?([3,5,10].includes(dogRun)||dogRun>10&&dogRun%5===0?'great':'ok'):(dogBad>=3?'sad':'oops');
 const L=DOG_TXT[mood],t=mood==='great'?dogRun+' câu đúng liền! '+L[Math.floor(Math.random()*L.length)]:L[Math.floor(Math.random()*L.length)];
-el.classList.remove('on');void el.offsetWidth;el.dataset.mood=mood;el.querySelector('.dog-bub').textContent=t;el.classList.add('on');
+const fb=document.getElementById('fb'),fh=fb&&fb.childElementCount&&getComputedStyle(fb).position==='fixed'?fb.getBoundingClientRect().height:0;el.style.bottom=fh?(fh+4)+'px':'';el.classList.remove('on');void el.offsetWidth;el.dataset.mood=mood;el.querySelector('.dog-bub').textContent=t;el.classList.add('on');
 try{navigator.vibrate&&navigator.vibrate(ok?15:[25,40,25])}catch(e){}clearTimeout(dogT);dogT=setTimeout(()=>el.classList.remove('on'),mood==='great'?2300:1800)}
 new MutationObserver(ms=>{const B=[];for(const m of ms)for(const n of m.addedNodes){if(n.nodeType!==1||n.closest&&n.closest('#dog'))continue;if(n.matches('.box.ok,.box.no'))B.push(n);n.querySelectorAll&&n.querySelectorAll('.box.ok,.box.no').forEach(x=>B.push(x))}
 if(B.length!==1||Date.now()-dogLast<600)return;dogLast=Date.now();dogSay(B[0].classList.contains('ok'))}).observe(document.body,{childList:true,subtree:true});
