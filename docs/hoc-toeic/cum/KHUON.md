@@ -39,3 +39,13 @@ Một cụm: `{"p","vi","w","o":[3 nhiễu],"s":"câu có đúng một ___ thay 
 
 ## Tự kiểm
 `node S/kiem-cum.mjs <tệp> --de /tmp/claude-0/-home-user-English-CEFR/73530c6e-eab3-54c8-8d82-a9d83ae6aa9a/scratchpad/so-luyen/v2` → 0 lỗi. Sau đó đọc lại từng cụm theo luật 5 (máy không bắt được).
+
+## Lớp 2–4: cách dùng (thêm 9/12/2026; mẫu: `mau2.json`, 10 cụm đầu nhóm vn-hop)
+Mỗi cụm thêm:
+- `kh` khuôn dùng: vai của cụm trong câu + phần đổi được trong ngoặc + từ thường theo sau. Vd. "S + submit + a proposal + to + người / phòng ban". Phải chứa w.
+- `dk` 2–3 dạng khác hay gặp trong đề: động từ chia thì / bị động (submitted, was approved), chèn tính từ / trạng từ (a **tight** deadline), số nhiều, cụm đứng sau "be" (prices are competitive), theo sau bằng V-ing. Được ghi 1 trái nghĩa có "(trái nghĩa)".
+- `nk` 1–2 cách nói khác bằng tiếng Anh, kiểu Part 7 diễn đạt lại (meet a deadline → finish on time). KHÔNG chứa w. Nghĩa phải sát, người đọc thay vào câu vẫn đúng ý.
+- `tr` lỗi dịch từng chữ của người Việt (make a meeting, rise a concern, participate a conference (thiếu in)). Phải SAI thật.
+- `s2` / `w2` / `o2` / `s2Vi`: câu điền thứ hai, cụm ở DẠNG KHÁC với `s` (đổi thì, bị động, chèn từ vào giữa cụm, đổi vị trí, số nhiều). `w2` là chữ điền đúng ở dạng đó (held, submitted, taking); với tính từ / trạng từ / giới từ thì w2 có thể giống w nhưng câu phải đổi cấu trúc. `o2` 3 nhiễu cùng dạng với w2 (động từ: chia giống w2), thường lấy từ `o` rồi chia lại; đặt từng nhiễu vào câu: không được đúng.
+- s2 câu MỚI tự viết, 8–20 từ, không chép đề.
+Kiểm: `kiem-cum.mjs <tệp> --de <so-luyen/v2> --lop` (bắt buộc đủ lớp).

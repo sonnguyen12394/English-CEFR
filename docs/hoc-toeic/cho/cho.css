@@ -1,0 +1,29 @@
+/* 🐶 Bạn chó: phản hồi đúng / sai (tự vẽ, không chép linh vật app khác) */
+#dog{position:fixed;right:max(10px,env(safe-area-inset-right,0px));bottom:calc(10px + env(safe-area-inset-bottom,0px));width:92px;z-index:50;pointer-events:none;transform:translateY(150%);transition:transform .38s cubic-bezier(.3,1.5,.5,1)}
+#dog.on{transform:none}
+#dog svg{display:block;width:100%;overflow:visible}
+.dog-bub{position:absolute;right:78px;bottom:70px;width:max-content;max-width:min(62vw,230px);background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:16px 16px 4px 16px;padding:7px 11px;font-weight:700;font-size:16px;line-height:1.3;box-shadow:0 4px 14px rgba(0,0,0,.15)}
+#dog[data-mood=ok] .dog-bub,#dog[data-mood=great] .dog-bub{border-color:var(--ok)}
+#dog .e-open,#dog .e-happy,#dog .e-sad,#dog .e-star,#dog .m-open,#dog .m-smile,#dog .m-sad,#dog .tear,#dog .blush,#dog .spark{display:none}
+#dog[data-mood=ok] .e-happy,#dog[data-mood=ok] .m-open,#dog[data-mood=ok] .blush{display:inline}
+#dog[data-mood=great] .e-star,#dog[data-mood=great] .m-open,#dog[data-mood=great] .blush,#dog[data-mood=great] .spark{display:inline}
+#dog[data-mood=oops] .e-open,#dog[data-mood=oops] .m-smile{display:inline}
+#dog[data-mood=sad] .e-sad,#dog[data-mood=sad] .m-sad,#dog[data-mood=sad] .tear{display:inline}
+#dog .earL,#dog .earR,#dog .tail,#dog .head{transform-box:fill-box}
+#dog .earL{transform-origin:70% 10%}#dog .earR{transform-origin:30% 10%}#dog .tail{transform-origin:0% 100%}#dog .head{transform-origin:50% 90%}
+#dog.on[data-mood=ok] svg{animation:dogBounce .45s ease-out 2}
+#dog.on[data-mood=ok] .tail,#dog.on[data-mood=great] .tail{animation:dogWag .18s ease-in-out 8 alternate}
+#dog.on[data-mood=great] svg{animation:dogJump .7s cubic-bezier(.3,1.4,.5,1)}
+#dog.on[data-mood=great] .spark{animation:dogSpark .7s ease-out}
+#dog.on[data-mood=oops] .head{animation:dogTilt .6s ease-in-out forwards}
+#dog[data-mood=sad] .earL{transform:rotate(25deg)}#dog[data-mood=sad] .earR{transform:rotate(-25deg)}
+#dog.on[data-mood=sad] .tear{animation:dogTear 1.2s ease-in .3s}
+#dog.on[data-mood=sad] .head{animation:dogDroop .5s ease-out forwards}
+@keyframes dogBounce{0%,100%{transform:translateY(0)}40%{transform:translateY(-14px)}}
+@keyframes dogWag{from{transform:rotate(-14deg)}to{transform:rotate(18deg)}}
+@keyframes dogJump{0%{transform:translateY(0) rotate(0)}45%{transform:translateY(-34px) rotate(-12deg)}75%{transform:translateY(-6px) rotate(6deg)}100%{transform:none}}
+@keyframes dogSpark{from{opacity:0;transform:scale(.4)}60%{opacity:1}to{opacity:0;transform:scale(1.3)}}
+@keyframes dogTilt{to{transform:rotate(-12deg)}}
+@keyframes dogDroop{to{transform:translateY(4px) rotate(4deg)}}
+@keyframes dogTear{from{transform:translateY(0);opacity:1}to{transform:translateY(14px);opacity:0}}
+@media (prefers-reduced-motion:reduce){#dog,#dog *{animation:none!important;transition:none!important}}
