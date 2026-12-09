@@ -15,6 +15,6 @@ export function deTexts(D){const tx=[];D.u.forEach(u=>{if(u.text)tx.push(u.text)
 export function thieu(D,T){const {lemOf,basic}=mk(T);const tx=deTexts(D),low=new Set(),miss={},ctx={};
 for(const t of tx){const sents=t.split(/(?<=[.!?])\s+|\n/);for(const s of sents)for(const w1 of toks(s)){const w=w1.toLowerCase();if(w1===w)low.add(w);if(lemOf(w)||w.length<3||/-/.test(w))continue;miss[w]=(miss[w]||0)+1;if(!ctx[w])ctx[w]=s.trim().slice(0,220)}}
 return Object.keys(miss).filter(w=>low.has(w)&&!basic(w)).map(w=>({tok:w,n:miss[w],ctx:ctx[w]}))}
-if((process.argv[1]||'').endsWith('thieu.mjs')){const T=JSON.parse(fs.readFileSync(V+'tuvung.json'));const out={};for(const k of [17,18,19,20,21,22,23,24]){const D=JSON.parse(fs.readFileSync(V+'de'+k+'.json'));out[k]=thieu(D,T);console.log('Đề',k,out[k].length)}
-const all={};for(const k of [17,18,19,20,21,22,23,24])for(const x of out[k]){(all[x.tok]=all[x.tok]||{tok:x.tok,n:0,de:[],ctx:x.ctx}).n+=x.n;all[x.tok].de.push(k)}
+if((process.argv[1]||'').endsWith('thieu.mjs')){const T=JSON.parse(fs.readFileSync(V+'tuvung.json'));const out={};for(const k of [17,18,19,20,21,22,23,24,25]){const D=JSON.parse(fs.readFileSync(V+'de'+k+'.json'));out[k]=thieu(D,T);console.log('Đề',k,out[k].length)}
+const all={};for(const k of [17,18,19,20,21,22,23,24,25])for(const x of out[k]){(all[x.tok]=all[x.tok]||{tok:x.tok,n:0,de:[],ctx:x.ctx}).n+=x.n;all[x.tok].de.push(k)}
 const L=Object.values(all);fs.writeFileSync('tudien/thieu.json',JSON.stringify(L,null,1));console.log('chung',L.length);console.log(L.map(x=>x.tok).join(' '))}

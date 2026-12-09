@@ -37,6 +37,7 @@ Bản đầy đủ, ví dụ thật, lịch sử lỗi: `docs/KHUON-SOAN-DE-DOC.
   - **LC** (~21%): có thật trong bài nhưng không trả lời câu hỏi (sai chỗ, sai thời gian / người). Câu NOT: 3 phương án có trong bài.
   - **VK** (~3%): chi tiết của văn bản khác trong bộ (chỉ bộ nhiều văn bản).
   - Không dùng "từ tuyệt đối" (all, only, always) làm lý do sai: ETS gần như không dùng.
+- **Chỉ tiêu cả đề** (máy đo khi gộp; Đề 25 thiếu cả hai, phải sửa thêm 90k token): ≥ 10 câu "What is indicated / stated about …?" (thợ A ≥ 4, thợ B ≥ 6); vốn từ ≥ 1.060 từ khác nhau, ≥ 200 từ B2+, ≥ 120 từ TOEIC: dùng từ công sở đa dạng NGAY khi viết, đừng lặp một từ (Đề 25 thêm câu sau khi soạn làm lệch 2 đáp án).
 - Câu hỏi theo thứ tự bài. Bài nói thẳng thì hỏi "indicated / according to"; "suggested / most likely / concluded" phải ghép 2 chỗ của bài.
 - Đáp án diễn đạt lại, không chép chữ của bài nhiều hơn nhiễu. 4 phương án song song (cùng khuôn, cùng chủ ngữ), dài lệch ≤ 2 từ; đáp án dài nhất ≤ 1 lần mỗi bộ.
 - Từ gần nghĩa: 3 nhiễu là nghĩa KHÁC có thật của chính từ đó, cùng dạng.

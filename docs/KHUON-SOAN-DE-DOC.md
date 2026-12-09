@@ -188,6 +188,21 @@ Thêm: đáp án diễn đạt lại ~90% (gần nguyên văn ~10%); câu chứa
 
 **Rẻ nhất là không soạn:** trước khi soạn đề mới, xem người học đã làm hết đề có sẵn chưa (8 đề ETS, Đề 17–20, Đề 1–8 của app).
 
+### Đề 25 (9/12/2026, quy trình 7 bước, làm trong phiên cũ theo ý người sáng lập)
+| Thợ | Token |
+|---|---|
+| Soạn A (P5, P6, P7 bộ 1–8) | 107k |
+| Soạn B (bộ 9–15) | 133k |
+| Sửa thêm câu indicated + vốn từ | 90k |
+| Che bài + giải mù | 42k |
+| Lời giải + từ điển (73 từ) | 110k |
+| Soát (Opus high, một lượt) | 158k |
+| Thử lại 48 câu | 34k |
+| **Cộng** | **≈ 674k** (Đề 24 ≈ 715k, Đề 23 ≈ 800k) |
+Phiên chính ≈ 30 lượt (đích ≤ 45) nhưng mỗi lượt đọc lại ngữ cảnh phiên rất dài: vẫn chưa đo được tiết kiệm của "mỗi đề một phiên mới".
+Kết quả: che bài lần đầu 56% (tốt nhất từ trước, Đề 21–24 lần đầu 73–88%: mục Chống đoán của PHIEU-SOAN có tác dụng), giải mù 87/89 → 48/48 sau sửa, soát: 6/100 lỗi nặng (đáp án không căn cứ 192, 2 đáp án 189 và 124, nhiễu đúng 163, câu x:1 hỏng phép che 178, đáp án nói quá 185).
+Bài học: (1) Hai thợ soạn chỉ ra 2 câu "indicated / stated" (đề thật 10–13) → phải thêm một lượt sửa 90k; đã ghi chỉ tiêu vào PHIEU-SOAN. (2) Vốn từ lại thiếu (937 / 1060) → thêm câu vào bài sau khi soạn làm lệch 2 câu (189, 192) → chỉ tiêu vốn từ đưa vào lời soạn từ đầu. (3) Câu thêm để tăng từ phải đọc lại cùng câu hỏi của bộ.
+
 ## 5. Sổ lỗi đã mắc khi soạn đề (đừng lặp lại)
 Gom từ sổ lỗi Đề 1–8 của app (`content/toeic/so-loi.json`, tab 🛡️ Kiểm đề) và lỗi gặp khi soạn Đề 17–19 cho Sổ luyện (2–4/12/2026). Chỉ ghi lỗi của Phần Đọc; lỗi Phần Nghe xem sổ lỗi app. "Bắt bằng": máy (kiem.mjs, lap.mjs, tab 🔎 Kiểm đề mới), giải mù (làm đề không xem đáp án), che bài (đoán Part 7 chỉ từ câu hỏi + phương án), soát (người / Opus đọc).
 
