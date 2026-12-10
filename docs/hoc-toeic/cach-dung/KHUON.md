@@ -10,6 +10,15 @@ Người sáng lập: khi chọn đúng nghĩa, bấm mở rộng để biết t
 - `b` lưu ý: 1–2 ý, mỗi ý ≤ 220 ký tự, có ích thật: giới từ đi kèm, đếm được / không, bẫy Part 5 (loại từ, giới từ), họ từ, dễ nhầm với từ khác. Không viết câu chung chung ("từ này rất hay gặp").
 - Mẫu đã duyệt: `mau.json` (10 từ).
 
+## Luật thêm sau soát lô 1 (6/55 sai, 10/12/2026)
+1. Câu ví dụ phải chứa ĐÚNG cấu trúc ghi ở mẫu, kể cả giới từ (mẫu "supplies for + N" thì câu có "supplies for"). Mỗi mẫu một cấu trúc; không gộp N và V trong một mẫu; không có 2 mẫu trùng nhau.
+2. "Họ từ:" chỉ gồm từ CÙNG GỐC có thật (design → designer, redesign; KHÔNG designation). Từ khác gốc cần phân biệt thì ghi "Phân biệt:" hoặc "Dễ nhầm:".
+3. Chỉ viết "X khác Y" khi hai từ khác nghĩa thật. Đồng nghĩa thì ghi "= Y".
+4. Lưu ý tối đa 4–5 cụm, chỉ cụm hay gặp trong TOEIC, cụm phải có thật (supply room, packed lunch, away from one's desk). Cấm ý sáo rỗng ("item khác items").
+5. Dịch theo cảnh, đọc lại thành câu Việt tự nhiên; không dịch sát chữ, không thêm ý câu Anh không có.
+6. Phát âm: CẤM phiên âm bằng chữ Việt có dấu thanh và IPA tự chế. Chỉ được: âm câm (receipt: chữ p không đọc), nhấn âm viết hoa trên chữ Anh khi đổi theo loại từ (CON-tract n / con-TRACT v), khác Anh / Mỹ chỉ khi chắc chắn. App đọc giọng Mỹ.
+7. Đủ các nghĩa chính trong trường vi: mỗi nghĩa chính có ít nhất 1 mẫu.
+
 ## Máy gắn thêm (không soạn)
 Họ từ (`posFam`), cụm trong Cụm từ có chứa từ (`col.json`), CEFR.
 
