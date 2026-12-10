@@ -16,4 +16,17 @@ if(!h.includes('/*🔄*/')){
  rep("'<p>Làm thêm 1 câu khác của luật này.</p>'","'<p>Điểm này làm lại ở vòng sau, khi đã đi hết các điểm còn lại.</p>'");
  rep('<p class="mode">📝 Đề ${k} · Học ngữ pháp của đề · ','<p class="mode">${vgTag(x.st.vgG,\'điểm\')}📝 Đề ${k} · Học ngữ pháp của đề · ');
 }
+if(!h.includes('/*🔄TĐ*/')){
+ // Từ điển · Học từ theo nhóm: mỗi nhóm một vòng riêng, lưu S.vg['td<bài>:<nhóm>']
+ rep('vocRound({V:o.V,done:djKnown,','/*🔄TĐ*/S.vg=S.vg||{};const vk=\'td\'+b+\':\'+o.g;S.vg[vk]=S.vg[vk]||{n:1,s:{}};vocRound({V:o.V,vg:S.vg[vk],done:djKnown,');
+}
+if(!h.includes('/*🔄NP*/')){
+ // Từ điển · Ngữ pháp theo chặng / cấp: luật sai làm lại ở vòng sau, lưu S.vg['gr:h<chặng>' | 'gr:c<cấp>']
+ rep("function tdGr(id){const l=LT.L.find(x=>x.id===id);if(!l)return tdView();","function tdGr(id){const l=LT.L.find(x=>x.id===id);if(!l)return tdView();/*🔄NP*/S.vg=S.vg||{};const vk0='gr:'+(tdX()==='c'?'c'+l.lv:'h'+l.ch),vg0=S.vg[vk0]=S.vg[vk0]||{n:1,s:{}};");
+ rep('<div class="card"><p class="mode">🧱 ${esc(l.n)}','<div class="card"><p class="mode">${vgTag(vg0,\'luật\')}🧱 ${esc(l.n)}');
+ rep("logA('luyen',{ty:l.id,ok,nac:3,sec:20});if(ok){S.tdg=S.tdg||{};S.tdg[id]=1}","vg0.s[id]=1;logA('luyen',{ty:l.id,ok,nac:3,sec:20});if(ok){S.tdg=S.tdg||{};S.tdg[id]=1}");
+ rep("const nx=L.find(x=>!tdgOk(x.id)),nxt=ok?(nx?()=>tdGr(nx.id):()=>tdCh(tdX()==='c'?l.lv:l.ch)):()=>tdGr(id);","const nL=L.filter(x=>!tdgOk(x.id)),nx=nL.length?vgL(vg0,nL,x=>x.id)[0]:null,nxt=nx?()=>tdGr(nx.id):()=>tdCh(tdX()==='c'?l.lv:l.ch);");
+ rep("'<p>Làm thêm 1 câu khác của luật này. Luật đã vào lịch 🔁 Ôn.</p>'","'<p>Luật này làm lại ở vòng sau, khi đã đi hết các luật còn lại. Luật đã vào lịch 🔁 Ôn.</p>'");
+ rep("${ok?(nx?'Luật tiếp ›':'‹ Về chặng'):'Làm câu khác'}","${nx?'Luật tiếp ›':'‹ Về chặng'}");
+}
 fs.writeFileSync(F,h);console.log('đã gắn vòng');
