@@ -12,3 +12,7 @@ Học mỗi lượt 5 cụm: (1) nối cụm ↔ nghĩa; (2) chọn từ đi kè
 ## 4 lớp (9/12/2026)
 Mỗi cụm thêm `kh` khuôn, `dk` dạng khác, `nk` cách nói khác (Part 7), `tr` lỗi cần tránh, `s2/w2/o2/s2Vi` câu điền dạng khác. Lượt học: thẻ học → nối nghĩa → điền câu dạng khác → nối cách nói khác; thuộc = đúng cả 3 bước. Ôn có gợi ý dùng câu `s`, ≥ 3 ngày dùng `s2`.
 Soạn: 2 thợ Sonnet medium → máy kiểm `--lop` 0 lỗi → thợ Opus soát 60/476 (13%): nặng 3/60 = 5% (đạt), 21 sửa (`sua-lop.json`). Nhược điểm đã biết: nhiễu nhóm danh từ ghép còn dễ loại; nhiều `tr` là nhầm chính tả hơn là lỗi dịch.
+
+## Cụm của đề (10/12/2026)
+Chinh phục đề có bước ② Cụm (Từ → Cụm → Ngữ pháp → Luyện → Thi). Cụm của đề k = `de` (gắn tay) ∪ `dm` (máy dò). `do-de.cjs <so-luyen/v2> ghi` dò chặt: từ liền nhau; chỉ động từ đầu cụm VN được chia và chen ≤ 2 mạo từ / sở hữu; danh từ cuối được thêm s; cụm giới từ / tính từ khớp đúng chữ (loại "closed to traffic", "takes 25 minutes", "closest in meaning to"). Mỗi đề 16–44 cụm (Đề 9: 23). Trước khi dò chặt, cách dò cũ (`cmIn`) báo nhầm ~8%.
+Người học đã qua bước Ngữ pháp / Luyện trước khi có bước Cụm (`st.cmCu`) được tính là đã qua, vẫn học thêm được. Mã: `cmDeL`, `cmDe` cuối `khoi-cum.js`; sửa `deView` ở `buoc-de/gan-buoc.cjs` (dấu 🪜CỤM). Khối cụm trong trang không có dấu: thay bằng cách tìm nguyên văn bản cũ của `khoi-cum.js` rồi thay bản mới.
