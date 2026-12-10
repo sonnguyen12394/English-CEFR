@@ -71,7 +71,8 @@ Như bước 3 với thư mục `S/deNN/r2/`. → `LD cham NN S r2`. Che bài ch
 ## 7. Đưa lên Sổ luyện (phiên chính)
 1. `LD chot NN S X` → xem bảng gợi ý luật (máy gợi ý theo đáp án + chữ quanh chỗ trống; Đề 23 khớp 21/23 câu gắn tay). Duyệt, sửa dòng "?", ghi `S/deNN/luat-NN.json` (13–16 luật khác nhau) → `LD luat NN S ghi`.
 2. `LD dang NN S X`: thêm NN vào danh sách các trang, dựng khung, thử trang (Chromium, KHÔNG thay iPhone), chép luat-de.json, thieu.mjs, build.mjs, tpl.html về repo, cập nhật bang-chung.json.
-3. Artifact publish: url Sổ luyện, `root` S/so-luyen/v2, `files` deNN.json, tuvung.json, khung-tao-de.html (tệp đăng chưa đọc trong phiên thì `read` trước, so: bản mới chỉ thêm, không mất).
+2b. Cụm của đề (bước ② Cụm): `node docs/hoc-toeic/cum/do-de.cjs S/so-luyen/v2 ghi && cp docs/hoc-toeic/cum/col.json S/so-luyen/v2/` → đề mới có số cụm > 0.
+3. Artifact publish: url Sổ luyện, `root` S/so-luyen/v2, `files` deNN.json, tuvung.json, khung-tao-de.html, col.json (tệp đăng chưa đọc trong phiên thì `read` trước, so: bản mới chỉ thêm, không mất).
 4. Ghi số token từng thợ + số lượt phiên chính vào `docs/KHUON-SOAN-DE-DOC.md` §4b, bài học mới vào sổ lỗi (§5) và `PHIEU-SOAN.md` nếu là luật viết; commit, push.
 
 ## Số phiên thợ: 6 (A, B, thử, lời giải, soát, thử lại). Đề 21: 11 · Đề 22–23: 6–7.
