@@ -1,0 +1,8 @@
+.pmore{margin:8px 0 0;border-top:1px dashed rgba(127,127,127,.45)}
+.pmore summary{min-height:44px;display:flex;align-items:center;gap:6px;font-weight:700;cursor:pointer;list-style:none}
+.pmore summary::-webkit-details-marker{display:none}
+.pmore summary::after{content:'›';margin-left:auto;font-size:22px;transition:transform .2s}
+.pmore[open] summary::after{transform:rotate(90deg)}
+@media (prefers-reduced-motion:reduce){.pmore summary::after{transition:none}}
+.pmore .pm-h{margin:10px 0 2px;font-size:14px;font-weight:700;opacity:.75;text-transform:uppercase;letter-spacing:.02em}
+.pmore p{margin:0 0 4px}.pmore ul{margin:0 0 4px;padding-left:20px}.pmore li{margin:2px 0}
