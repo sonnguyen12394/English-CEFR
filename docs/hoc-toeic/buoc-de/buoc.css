@@ -1,0 +1,11 @@
+.dbuoc{display:flex;gap:4px;margin:0 0 6px;padding:0;list-style:none;flex-basis:100%;width:100%}
+.dbuoc li{flex:1 1 auto;min-width:0;display:flex;align-items:center;justify-content:center;gap:4px;padding:4px 8px;border-radius:999px;font-size:14px;font-weight:600;line-height:1.2;white-space:nowrap;border:1px solid rgba(255,255,255,.45);color:#fff}
+.dbuoc li b{display:inline-grid;place-items:center;width:18px;height:18px;border-radius:50%;font-size:12px;background:rgba(255,255,255,.25)}
+.dbuoc li.xong{background:rgba(255,255,255,.18)}
+.dbuoc li.dang{background:#fff;color:var(--band);border-color:#fff}
+.dbuoc li.dang b{background:var(--band);color:#fff}
+.dbuoc li.sau{opacity:.85;border-style:dashed}
+.dpart{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 0;font-size:14px;font-weight:600;color:#fff}
+.dpart span{opacity:.75}.dpart span.dang{opacity:1;text-decoration:underline;text-underline-offset:3px}
+@media (max-width:360px){.dbuoc li{font-size:13px;padding:4px 5px}}
+.dbuoc .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
