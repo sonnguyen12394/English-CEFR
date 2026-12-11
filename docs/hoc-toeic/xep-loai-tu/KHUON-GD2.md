@@ -39,3 +39,12 @@ Nhãn sai = dạy sai. Câu đề (nhất là Đề 9–16 của ETS) KHÔNG đ�
 21. "to + động từ" chỉ mục đích (to reduce costs) = cdg riêng; động từ + to + động từ (wishes to enroll, intended to absorb, would help stimulate) = một cdg.
 22. downtown, set (a set amount), same, ongoing, remaining trước danh từ = tinh.
 23. Lỗi tách chữ của đề (vd "Thelast"): máy tách sửa trước, không gắn nhãn chữ dính.
+24. Luật 16 áp cho MỌI cụm giới từ cố định (as a result of, in spite of, on behalf of, in charge of, with regard to, in response to, as part of…): mọi chữ, kể cả mạo từ / danh từ nằm giữa, = gioi.
+25. little / a little / a few / few / most / much / many / several + danh từ = hd. Tính từ chỉ lượng thường (numerous, various) = tinh.
+26. about / around / nearly / almost / approximately / roughly đứng trước số = hd (như luật 17).
+27. Sở hữu cách có cụm of đi trước (The City of X's rules): cả khối là MỘT cd, không tách cg.
+28. "The + so sánh hơn …, the + so sánh hơn …": the, so sánh hơn = trang; khối đầu = nt, khối sau = ct.
+29. "please" ở BẤT KỲ chỗ nào trong câu = trang, cụm ct riêng.
+30. Giới từ + đại từ quan hệ (after which, in which): [giới từ] cg + [which] nt.
+31. "so" nối hai vế (nên / để) = lien, cụm nt; "so" trước tính từ / trạng từ (so good) = trang.
+Lô thử Đề 9 + 17: Opus soát 60/60 câu, lần 1 KHÔNG ĐẠT (sai 14/917 chữ, đều ở luật 15–18 chốt sau khi gắn); đã áp hết sửa.
