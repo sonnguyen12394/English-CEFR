@@ -13,6 +13,7 @@ const xlIds=()=>Object.keys(POS_MORE).flatMap(p=>(POS_MORE[p].vt||[]).map((_,i)=
 const xlVt=id=>{const [p,i]=id.split(':');return POS_MORE[p].vt[+i]};const xlTxt=h=>String(h).replace(/<[^>]+>/g,'');
 const xlV=id=>!!(S.xlv||{})[id],xlKn=id=>(S.xlk||{})[id]||0;
 const xlLo=t=>t.map(w=>w[0].toLowerCase()).join(' ');
+function xlPS(it){const sq=s=>{const u=it.t.map(w=>[w[0].toLowerCase(),w[1]]);return s.split(' ').map(x=>{const j=u.findIndex(z=>z&&z[0]===x);if(j<0)return '?';const p=u[j][1];u[j]=null;return p}).join(' ')};return new Set([it.t.map(w=>w[1]).join(' '),...(it.alt||[]).map(sq)])}
 function xlPick(id){const A=XL[id],u=(S.xlu||{})[id]||[];S.xlc=S.xlc||{};let P=A.map((_,i)=>i).filter(i=>!u.includes(i));if(!P.length)P=A.map((_,i)=>i);const c=i=>(S.xlc[id+'#'+i]||0)+Math.random()*.5;return P.sort((a,b)=>c(a)-c(b))[0]}
 function xlNext(id){const L=xlIds().filter(x=>!xlV(x)),p=id?id.split(':')[0]:'';return L.find(x=>x.split(':')[0]===p&&x!==id)||L.find(x=>x!==id)||null}
 async function xlHome(){await xlLoad();const L=xlIds(),k=L.filter(xlV).length,nx=xlNext();
@@ -22,7 +23,7 @@ shell(\`<div class="card"><p class="mode">🧩 XẾP LOẠI TỪ · giai đoạn
 <p class="note">🔒 Giai đoạn 2 (gắn loại từ + cụm cho câu trong đề) mở khi nắm đủ \${L.length}/\${L.length} dạng.</p></div>
 \${Object.keys(POS_MORE).filter(p=>L.some(x=>x.startsWith(p+':'))).map(p=>{const D=L.filter(x=>x.startsWith(p+':'));return \`<div class="card"><p class="mode">\${esc(POS_TEN[p]||p)} · \${D.filter(xlV).length}/\${D.length}</p><div class="list">\${D.map(x=>\`<div><button class="btn ghost" data-xl="\${x}" style="flex:1;text-align:left;font-weight:400;min-height:44px;padding:6px 10px">\${xlTxt(xlVt(x)[0])}</button><span class="tag \${xlV(x)?'ok':''}">\${xlV(x)?'✓':xlKn(x)?xlKn(x)+'/'+XLK:'mới'}</span></div>\`).join('')}</div></div>\`}).join('')}\`)}
 async function xlRun(id){await xlLoad();if(!XL[id]){const L=xlIds().filter(x=>x.startsWith(id.split(':')[0]+':'));id=L.find(x=>!xlV(x))||L[0];if(!id)return xlHome()}
-const ii=xlPick(id),it=XL[id][ii],k=xlKn(id),n4=k===0,N=it.t.length,ok0=new Set([xlLo(it.t),...(it.alt||[])]),[p]=id.split(':'),vt=xlVt(id);
+const ii=xlPick(id),it=XL[id][ii],k=xlKn(id),n4=k===0,N=it.t.length,ok0=new Set([xlLo(it.t),...(it.alt||[])]),PS=xlPS(it),[p]=id.split(':'),vt=xlVt(id);
 const tok=it.t.map((w,i)=>({i,w:w[0],p:w[1],c:(i===0&&!w[2]&&w[0]!=='I')?w[0][0].toLowerCase()+w[0].slice(1):w[0]}));
 let sh;for(let z=0;z<30;z++){sh=tok.slice().sort(()=>Math.random()-.5);if(!ok0.has(sh.map(x=>x.w.toLowerCase()).join(' ')))break}
 const slot=Array(N).fill(null);let done=false;
@@ -38,13 +39,13 @@ s.querySelectorAll('[data-s]').forEach(e=>e.onclick=()=>{slot[+e.dataset.s]=null
 b.querySelectorAll('[data-t]').forEach(e=>e.onclick=()=>{const j=slot.indexOf(null);if(j>=0){slot[j]=sh[+e.dataset.t];draw()}});
 document.getElementById('xlk').disabled=done||slot.includes(null)}
 draw();document.getElementById('xlr').onclick=()=>{slot.fill(null);draw()};document.getElementById('bk').onclick=()=>xlHome();
-document.getElementById('xlk').onclick=()=>{if(done)return;done=true;const s=slot.map(x=>x.w.toLowerCase()).join(' '),ok=ok0.has(s)&&(!n4||slot.every((x,j)=>x.p===it.t[j][1]));
+document.getElementById('xlk').onclick=()=>{if(done)return;done=true;const s=slot.map(x=>x.w.toLowerCase()).join(' '),ps=slot.map(x=>x.p).join(' '),ok=n4?ps===it.t.map(w=>w[1]).join(' '):PS.has(ps),khac=ok&&!ok0.has(s);
 S.xlc=S.xlc||{};S.xlc[id+'#'+ii]=(S.xlc[id+'#'+ii]||0)+1;S.xlk=S.xlk||{};S.xlu=S.xlu||{};let kk=0,xong=false;
 if(ok){S.xlu[id]=[...(S.xlu[id]||[]),ii];kk=S.xlk[id]=(S.xlk[id]||0)+1;if(kk>=XLK){xong=true;S.xlv=S.xlv||{};S.xlv[id]=dkD(now());S.xlk[id]=0;S.xlu[id]=[]}try{dkHit()}catch(e){}}else{S.xlk[id]=0;S.xlu[id]=[];try{CB=0}catch(e){}}save();
 try{sfx(ok?'ok':'no')}catch(e){}draw();
 const right=it.t.map((w,j)=>\`<span class="xr pc-\${xlC(w[1])}\${it.tg.includes(j)?' tg':''}"><b>\${esc(w[0])}</b><small>\${XLP[w[1]]}</small></span>\`).join('')+\`<span class="xe">\${it.e}</span>\`;
 const nx=xong?xlNext(id):id;
-document.getElementById('fb').innerHTML=\`<div class="box \${ok?'ok':'no'}"><p><b>\${ok?'✓ Đúng':'✗ Chưa đúng. Câu đúng:'}</b></p><div class="xrr">\${right}</div>\${(it.alt||[]).length?\`<p class="note">Cũng đúng: \${it.alt.map(esc).join(' · ')}</p>\`:''}<p><b>Dịch:</b> \${esc(it.vi)}</p><p><b>Dạng:</b> \${xlTxt(vt[0])}<br><span class="note">→ \${esc(vt[1])}</span></p>
+document.getElementById('fb').innerHTML=\`<div class="box \${ok?'ok':'no'}"><p><b>\${ok?'✓ Đúng thứ tự loại từ':'✗ Chưa đúng. Câu đúng:'}</b></p>\${khac?'<p class="note">Chữ cùng loại đổi chỗ vẫn tính đúng. Câu gốc tự nhiên hơn:</p>':''}<div class="xrr">\${right}</div>\${(it.alt||[]).length?\`<p class="note">Cũng đúng: \${it.alt.map(esc).join(' · ')}</p>\`:''}<p><b>Dịch:</b> \${esc(it.vi)}</p><p><b>Dạng:</b> \${xlTxt(vt[0])}<br><span class="note">→ \${esc(vt[1])}</span></p>
 \${xong?\`<p>✓ Đúng \${XLK} câu liền: đã nắm dạng này.</p>\`:ok?\`<p>Đúng \${kk}/\${XLK}. Câu sau chỉ có màu, không có khuôn.</p>\`:'<p>Chuỗi về 0. Làm lại từ câu có khuôn.</p>'}</div><div class="row"><button class="btn" id="nx">\${ok&&!xong?'Câu tiếp ›':!ok?'Làm lại dạng này ›':nx?'Dạng tiếp ›':'‹ Danh sách dạng'}</button></div>\`;
 document.getElementById('nx').onclick=()=>nx?xlRun(nx):xlHome()}}
 document.addEventListener('click',e=>{const b=e.target.closest('[data-xl]');if(!b)return;e.preventDefault();try{hush();stopT()}catch(_){}tab='xl';cur=null;xlRun(b.dataset.xl)});
