@@ -1,7 +1,7 @@
 // node thu-xep.cjs <so-luyen/v2> [thư mục ảnh] : thử 🧩 Xếp loại từ (Chromium 375×667, không thay iPhone thật)
 const { chromium } = require('playwright'); const fs = require('fs'), R = process.argv[2] + '/', O = process.argv[3];
 (async () => {
-  const b = await chromium.launch(); const p = await (await b.newContext({ viewport: { width: 375, height: 667 } })).newPage(); const er = []; p.on('pageerror', e => er.push(e.message));
+  const b = await chromium.launch(); const p = await (await b.newContext({ viewport: { width: 375, height: 667 }, colorScheme: process.env.TOI ? "dark" : "light" })).newPage(); const er = []; p.on('pageerror', e => er.push(e.message));
   await p.route('http://sl.test/**', r => {
     const f = R + new URL(r.request().url()).pathname.slice(1); if (!fs.existsSync(f)) return r.fulfill({ status: 404, body: '' }); let bd = fs.readFileSync(f);
     if (f.endsWith('.html')) bd = bd.toString().replace('revQBu();(async()=>{', 'window.__t={xlHome,xlRun,xlLoad,get XL(){return XL},get S(){return S},save,dkN};revQBu();(async()=>{');

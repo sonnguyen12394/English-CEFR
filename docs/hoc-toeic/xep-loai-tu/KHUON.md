@@ -32,3 +32,12 @@ Xếp thành chuỗi nào thì máy so với câu gốc + `alt`. Thiếu `alt` =
 10. Không chép câu ví dụ trong `dang.json` hay `mau.json`. Không dùng tên công ty / người thật nổi tiếng.
 
 ## Mẫu đã duyệt: `mau.json` (5 câu).
+
+## Luật thêm sau soát lô đầu (11/12/2026)
+11. both / either / neither trong cặp both…and = `lien`; đứng trước danh từ (both offices) = `hd`. "because" trong "because of" = `gioi`, đứng một mình nối vế = `lien`.
+12. "to" trong "subject to change", "look forward to" (sau là danh từ / V-ing) = `gioi`.
+13. "I", chữ viết tắt luôn hoa (CEO) phải có cờ 1.
+14. Trạng từ / cụm chỉ thời gian ngắn ra đầu câu không cần dấu phẩy (tomorrow, this year) thì ghi vào `alt`.
+15. Hai vế ngang nhau (both A and B, A while B, A or B) đổi chỗ vẫn cùng nghĩa → ghi `alt`.
+16. Không lặp câu gần giống ở dạng khác (every employee / each employee).
+Máy chấm theo THỨ TỰ LOẠI TỪ: đổi chỗ hai chữ cùng loại vẫn tính đúng, nên `alt` chỉ cần cho thứ tự có chuỗi loại từ khác.

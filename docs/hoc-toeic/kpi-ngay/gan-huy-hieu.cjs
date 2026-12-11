@@ -17,6 +17,7 @@ const LAD=[['cb','⚡','Combo',[10,25,50],()=>dkX().cb||0,n=>\`Đúng \${n} câu
 ['tu','📖','Từ vựng',()=>[100,250,500,1000,2000,3000,TVD?TVD.W.length:4452],()=>{const w=new Set([...Object.keys(S.tv||{}),...Object.keys(S.tdv||{})]);let c=0;w.forEach(x=>{if(tdK(x))c++});return c},n=>\`Biết \${n.toLocaleString('vi')} từ\`],
 ['cm','🧩','Cụm từ',()=>[50,100,200,300,COL?COL.G.reduce((a,g)=>a+g.C.length,0):476],()=>{const w=new Set([...Object.keys(S.cm||{}),...Object.keys(S.tdc||{})]);let c=0;w.forEach(x=>{if(cmOk(x))c++});return c},n=>\`Biết \${n} cụm từ\`],
 ['lu','🧱','Luật ngữ pháp',()=>[5,10,20,30,45,LT?LT.L.length:57],()=>LT?LT.L.filter(l=>tdgOk(l.id)).length:null,n=>\`Nắm \${n} luật (3 câu liền)\`],
+['xl','🧩','Xếp loại từ',[5,10,20,39],()=>Object.keys(S.xlv||{}).length,n=>\`Nắm \${n} dạng vị trí loại từ\`],
 ['os','🧹','Ôn sạch',[1,7,30],()=>Object.keys(dkX().os).length,n=>\`\${n} ngày ôn hết bài đến hạn\`]];
 const CAP=[['Pre-A1',['Pre-A1']],['A1',['A1']],['A2',['A2']],['B1',['B1']],['B2–C2',['B2','C1','C2']]];
 function bdList(){const R=[];LAD.forEach(([g,ic,nm,th,v,t])=>{const T=typeof th==='function'?th():th,cur=v();T.forEach(n=>R.push({id:g+n,g:nm,ic,t:t(n),v:cur,n}))});
