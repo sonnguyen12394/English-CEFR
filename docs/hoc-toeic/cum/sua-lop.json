@@ -1,0 +1,23 @@
+[
+{"p":"prompt attention","sua":{"o2":["sudden","hasty","punctual"]}},
+{"p":"overall performance","sua":{"tr":"the overall perform (dùng động từ thay danh từ)"}},
+{"p":"search for","sua":{"nk":["try to find","seek"]}},
+{"p":"draft a report","sua":{"o2":["drawn","painted","plotted"]}},
+{"p":"fill a vacancy","sua":{"tr":"fulfill a vacancy"}},
+{"p":"fill an order","sua":{"tr":"implement an order"}},
+{"p":"provide a reference","sua":{"s2":"Ms. Tran's former manager has ___ a strong reference for her.","w2":"provided"}},
+{"p":"schedule an interview","sua":{"tr":"schedule an interview at Monday (đúng: on Monday)"}},
+{"p":"train new employees","sua":{"tr":"train for new employees (thừa for)"}},
+{"p":"repair a leak","sua":{"tr":"correct a leak"}},
+{"p":"formal attire","sua":{"tr":"polite clothes"}},
+{"p":"temporary closure","sua":{"tr":"temporarily closure (dùng trạng từ thay tính từ)"}},
+{"p":"progress report","sua":{"o2":["process","procedure","promotion"]}},
+{"p":"risk assessment","sua":{"o2":["luck","fortune","venture"]}},
+{"p":"time zone","sua":{"nk":["an area on the same local time"],"o2":["weather","season","speed"]}},
+{"p":"heavily dependent","sua":{"nk":["rely a great deal on","depend greatly on"]}},
+{"p":"insist on","sua":{"nk":["firmly demand","stubbornly want"]}},
+{"p":"familiar with","sua":{"nk":["know well","have a good knowledge of"]}},
+{"p":"on the second floor","sua":{"nk":["one level above the ground floor","on the level above the lobby"]}},
+{"p":"knowledgeable staff","sua":{"dk":["a knowledgeable guide","the staff are knowledgeable","very knowledgeable about"]}},
+{"p":"promote a brand","sua":{"nk":["advertise a brand name","raise awareness of a brand"]}}
+]

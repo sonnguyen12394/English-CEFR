@@ -1,0 +1,22 @@
+/* Khung phản hồi đáy màn (kiểu app học ngôn ngữ): #fb có nội dung → trượt lên từ đáy */
+#fb:not(:empty){position:fixed;left:0;right:0;bottom:0;z-index:40;max-height:56vh;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;
+ background:var(--card);border-top:3px solid var(--band);border-radius:18px 18px 0 0;box-shadow:0 -6px 24px rgba(0,0,0,.18);
+ padding:4px max(16px,env(safe-area-inset-right,0px)) 0 max(16px,env(safe-area-inset-left,0px));animation:fbUp .28s cubic-bezier(.2,.9,.3,1)}
+#fb:has(.box.ok):not(:has(.box.no)){background:var(--okbg);border-top-color:var(--ok)}
+#fb:has(.box.no){background:var(--nobg);border-top-color:var(--no)}
+#fb>*{max-width:640px;margin-left:auto;margin-right:auto}
+#fb .box{border-left:0;background:transparent;padding:4px 0;margin:0 0 8px}
+#fb .box>p:first-child{font-size:20px}
+#fb .box.ok>p:first-child b:first-child{color:var(--ok)}#fb .box.no>p:first-child b:first-child{color:var(--no)}
+#fb .row:last-child{position:sticky;bottom:0;margin:0 -16px;padding:10px 16px calc(12px + env(safe-area-inset-bottom,0px));background:inherit;background:linear-gradient(transparent,var(--card) 18%)}
+#fb:has(.box.ok):not(:has(.box.no)) .row:last-child{background:linear-gradient(transparent,var(--okbg) 18%)}
+#fb:has(.box.no) .row:last-child{background:linear-gradient(transparent,var(--nobg) 18%)}
+#fb .row:last-child .btn:not(.ghost){flex:1 1 100%;min-height:52px;font-size:18px;font-weight:800}
+#fb:has(.box.ok):not(:has(.box.no)) .row:last-child .btn:not(.ghost){background:var(--ok);border-color:var(--ok);color:#fff}
+#fb:has(.box.no) .row:last-child .btn:not(.ghost){background:var(--no);border-color:var(--no);color:#fff}
+.fb-tg{display:block;width:100%;min-height:44px;margin:0 0 2px;background:none;border:0;color:var(--mut);font:inherit;font-size:15px;font-weight:700;cursor:pointer}
+.fb-tg::before{content:"";display:block;width:44px;height:5px;border-radius:3px;background:var(--line);margin:4px auto 6px}
+#fb.thu{overflow:hidden}#fb.thu>*:not(.fb-tg):not(.box:first-of-type):not(.row:last-child){display:none!important}#fb.thu .box:first-of-type>*:not(:first-child){display:none!important}
+body:has(#fb:not(:empty)) main{padding-bottom:50vh}
+@keyframes fbUp{from{transform:translateY(100%)}to{transform:none}}
+@media (prefers-reduced-motion:reduce){#fb:not(:empty){animation:none}}

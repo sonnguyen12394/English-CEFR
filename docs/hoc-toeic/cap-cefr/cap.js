@@ -1,0 +1,3 @@
+/* Cấp CEFR khi chọn đúng ra nghĩa (người sáng lập 10/12/2026): từ lấy lv trong tuvung.json (Oxford 3000/5000, không có thì CEFR-J; "+" = nửa khó của cấp; TOEIC = từ công sở ngoài danh sách); cụm lấy lv trong col.json (AI ước lượng theo cách English Vocabulary Profile xếp cụm). */
+function cefrChip(lv){if(!lv)return '';const t=lv==='TOEIC'?'TOEIC':lv;return ` <span class="cefr" aria-label="${lv==='TOEIC'?'Từ công sở TOEIC, ngoài danh sách CEFR':'Cấp CEFR '+esc(lv)}">${esc(t)}</span>`}
+tvInfo=(o=>(it,kind)=>{o(it,kind);if(kind==='pos'||!it||!it.lv)return;const b=document.querySelector('#tvi b');if(b&&!b.parentNode.querySelector('.cefr'))b.insertAdjacentHTML('afterend',cefrChip(it.lv))})(tvInfo);

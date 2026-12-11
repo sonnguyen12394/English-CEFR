@@ -114,6 +114,9 @@ ETS đổi loại và thứ tự mỗi đề; tin nhắn / trò chuyện trực 
 
 Trước khi soạn: viết ra chuỗi loại văn bản của 15 bộ; không trùng chuỗi đề trước (máy so).
 
+### Lặp và mới giữa các đề (4/12/2026)
+Đo 8 đề ETS: câu chữ gần như 100% mới (cụm 6 từ trùng ≤ 0,3%, chỉ câu khuôn thư từ); từ vựng hai đề chung ~50%, mỗi đề ~60% là 883 từ lõi (có ở ≥ 4 / 8 đề, `docs/hoc-toeic/tudien/tu-loi.json`), đề sau vẫn 18–20% từ chưa gặp; cả 8 đề chỉ 33 luật ngữ pháp, mỗi đề 13–16; đáp án Part 5 chỉ 23 / 207 lặp. Ngưỡng cho đề mới và bài học từ Đề 17–19: `docs/KHUON-SOAN-DE-DOC.md` mục 8; máy đo `node docs/hoc-toeic/tudien/lap.mjs deN.json`.
+
 ## Phần Nghe (Part 1–4)
 
 Chưa có số đo đề thật. Giữ cơ cấu ở bảng trên và các luật máy đang chạy (`docs/TIEU-CHI-DE-TOEIC.md`: bẫy Part 2, câu hỏi theo thứ tự, đáp án không chép nguyên văn lời nghe, bảng phải cần mới trả lời được, giới tính người nói). Bài học áp được từ Phần Đọc: đáp án Part 3–4 diễn đạt lại, phương án sai dùng từ có trong lời nghe nhưng sai ý.

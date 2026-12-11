@@ -34,7 +34,7 @@ Người sáng lập không gõ lệnh: Claude tự chọn thợ theo BẢNG dư
 | Đổi luật đo, thiết kế màn / luồng mới (v97, v101, v112, v118, v122, v133–v134, v141–v142) | Phiên chính | Opus | **high** | Sai thì sửa lại nhiều bản, ảnh hưởng người học |
 | Máy chủ Supabase, edge function, migration, bảo mật, dữ liệu người dùng (v141, v157–v161) | Phiên chính | Opus | **high** | Lỗi lộ dữ liệu / mất dữ liệu khó gỡ |
 | Sửa lỗi khó / lỗi chập chờn | Phiên chính | Opus | **high** | Cần lần gốc nhiều bước |
-| Gộp nhánh, phát hành, viết đoạn vXXX vào CLAUDE.md, sửa lỗi thường | Phiên chính | Opus | medium | Việc quen, có test chặn |
+| Gộp nhánh, phát hành, viết đoạn vXXX vào docs/LICH-SU-PHIEN-BAN.md, sửa lỗi thường | Phiên chính | Opus | medium | Việc quen, có test chặn |
 | Nghĩ KHUÔN mới + làm 2–3 MẪU đầu (lời giải `lg` v156, bài học kỳ thi v131, dạng đề mới v129) | Phiên chính | Opus | **high** | Mẫu sai thì cả đợt Sonnet chép sai |
 | Rà / kiểm kê lớn tìm lỗi, chỗ thiếu: nội dung (v115), dạng đề (v123, v129, v132, v139–v140, v143), đề AI so đề thật (v144) | `soat-lai` (gọi với effort high) | Opus | **high** | Phải tự nghĩ ra lỗi chưa ai liệt kê |
 | Soát đầu ra của `soan-theo-khuon` (≥ 10%, ít nhất 5 mục) | `soat-lai` | Opus | medium | Đã có khuôn + tiêu chí để so |

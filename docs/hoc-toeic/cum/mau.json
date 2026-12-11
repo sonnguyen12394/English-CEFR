@@ -1,0 +1,143 @@
+{
+ "G": [
+  {
+   "id": "vn-hop",
+   "k": "VN",
+   "t": "Họp & báo cáo",
+   "C": [
+    {
+     "p": "hold a meeting",
+     "vi": "tổ chức cuộc họp",
+     "w": "hold",
+     "o": [
+      "do",
+      "put",
+      "bring"
+     ],
+     "s": "The marketing team will ___ a meeting on Thursday to review the new campaign.",
+     "sVi": "Nhóm tiếp thị sẽ họp vào thứ Năm để xem lại chiến dịch mới.",
+     "de": []
+    },
+    {
+     "p": "submit a proposal",
+     "vi": "nộp đề xuất",
+     "w": "submit",
+     "o": [
+      "apply",
+      "propose",
+      "hand"
+     ],
+     "s": "Vendors must ___ a proposal to the purchasing office no later than May 3.",
+     "sVi": "Nhà cung cấp phải nộp đề xuất cho phòng mua hàng chậm nhất ngày 3/5.",
+     "de": []
+    },
+    {
+     "p": "approve the budget",
+     "vi": "phê duyệt ngân sách",
+     "w": "approve",
+     "o": [
+      "permit",
+      "consent",
+      "admit"
+     ],
+     "s": "The directors are expected to ___ the budget for the new branch next week.",
+     "sVi": "Ban giám đốc dự kiến phê duyệt ngân sách cho chi nhánh mới vào tuần tới.",
+     "de": [
+      7
+     ]
+    },
+    {
+     "p": "reach an agreement",
+     "vi": "đạt được thoả thuận",
+     "w": "reach",
+     "o": [
+      "arrive",
+      "come",
+      "meet"
+     ],
+     "s": "After two days of talks, the two companies managed to ___ an agreement on pricing.",
+     "sVi": "Sau hai ngày đàm phán, hai công ty đã đạt được thoả thuận về giá.",
+     "de": []
+    },
+    {
+     "p": "meet a deadline",
+     "vi": "kịp hạn chót",
+     "w": "meet",
+     "o": [
+      "achieve",
+      "catch",
+      "arrive"
+     ],
+     "s": "The design team worked late every night to ___ the deadline for the catalog.",
+     "sVi": "Nhóm thiết kế làm khuya mỗi tối để kịp hạn chót cho cuốn catalog.",
+     "de": []
+    },
+    {
+     "p": "take notes",
+     "vi": "ghi chép",
+     "w": "take",
+     "o": [
+      "do",
+      "get",
+      "have"
+     ],
+     "s": "Ms. Varga asked her assistant to ___ notes during the client call.",
+     "sVi": "Bà Varga nhờ trợ lý ghi chép trong cuộc gọi với khách hàng.",
+     "de": []
+    },
+    {
+     "p": "raise a concern",
+     "vi": "nêu mối lo ngại",
+     "w": "raise",
+     "o": [
+      "rise",
+      "grow",
+      "lift"
+     ],
+     "s": "Employees can ___ a concern about the new parking rules at Friday’s staff meeting.",
+     "sVi": "Nhân viên có thể nêu lo ngại về quy định đỗ xe mới trong buổi họp thứ Sáu.",
+     "de": []
+    },
+    {
+     "p": "address an issue",
+     "vi": "giải quyết một vấn đề",
+     "w": "address",
+     "o": [
+      "speak",
+      "talk",
+      "tell"
+     ],
+     "s": "The new manual should help technicians ___ the issue quickly.",
+     "sVi": "Sổ tay mới sẽ giúp kỹ thuật viên giải quyết vấn đề nhanh chóng.",
+     "de": []
+    },
+    {
+     "p": "attend a conference",
+     "vi": "dự hội nghị",
+     "w": "attend",
+     "o": [
+      "participate",
+      "assist",
+      "appear"
+     ],
+     "s": "Mr. Okafor will ___ a conference in Denver and return to the office on Monday.",
+     "sVi": "Ông Okafor sẽ dự một hội nghị ở Denver và trở lại văn phòng vào thứ Hai.",
+     "de": []
+    },
+    {
+     "p": "conduct a survey",
+     "vi": "tiến hành khảo sát",
+     "w": "conduct",
+     "o": [
+      "lead",
+      "guide",
+      "rule"
+     ],
+     "s": "The research firm will ___ a survey of 500 shoppers before the product launch.",
+     "sVi": "Công ty nghiên cứu sẽ khảo sát 500 người mua sắm trước khi ra mắt sản phẩm.",
+     "de": []
+    }
+   ]
+  }
+ ]
+}

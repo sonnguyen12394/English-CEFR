@@ -1,0 +1,2 @@
+import fs from 'node:fs';const [,,src,ph]=process.argv;const d=JSON.parse(fs.readFileSync(src,'utf8'));let t='PHIẾU ĐOÁN KHÔNG CÓ BÀI ĐỌC · Part 7. Bài đọc bị che. Chỉ dựa vào câu hỏi và 4 phương án, đoán phương án đúng nhất.\n';
+d.u.filter(u=>u.p===7).forEach(u=>u.qs.forEach(q=>{if(q.o.every(x=>/^\[\d\]$/.test(x)))return;t+='\n'+q.n+'. '+q.q+'\n'+q.o.map((x,i)=>'  ('+'ABCD'[i]+') '+x).join('\n')+'\n'}));fs.writeFileSync(ph,t);

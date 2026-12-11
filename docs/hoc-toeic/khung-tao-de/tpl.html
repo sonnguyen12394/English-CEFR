@@ -1,0 +1,168 @@
+<title>Khung tạo đề TOEIC</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: công cụ và tài liệu cho người soạn đề
+   IDEA sổ tay của người ra đề: khuôn + sổ ghi những gì đã dùng
+   PICTURE dải cột 11 đề: phần từ mới so với đề trước, dốc xuống rồi phẳng
+   COLOUR nền trắng, mực đậm, xanh lá Sổ luyện dẫn, cam cho chỗ cần sửa
+   TYPE Be Vietnam Pro 800 + Be Vietnam Pro
+   LAYOUT tiêu đề + 4 số + dải cột; dưới là 4 thẻ; phone: xếp dọc */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1513);--ink:light-dark(#14201c,#e7efe9);--mut:light-dark(#4d5d57,#a9b8b1);--line:light-dark(#dfe6e2,#26332e);--sur:light-dark(#f3f7f5,#17211d);--g:light-dark(#0f6b4f,#4cc59a);--gb:light-dark(#0f6b4f,#1f8a66);--o:light-dark(#b4500a,#ffaa5c);--ob:light-dark(#fff1e4,#3a2612);--okb:light-dark(#e6f4ee,#143326)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif;overflow-x:clip;margin:0}
+.band{padding-block:clamp(20px,3vw,40px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1180px;margin:0 auto}
+h1{font-weight:800;font-size:clamp(32px,5vw,48px);line-height:1.05;letter-spacing:-.02em;margin:0 0 8px}
+.lead{font-size:17px;max-width:62ch;margin:0 0 16px}
+.top{display:grid;gap:24px}
+@media(min-width:900px){.top{grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:end}}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9em,1fr));gap:10px}
+.fg{background:var(--sur);border-radius:10px;padding:10px 12px}.fg b{display:block;font-size:28px;font-weight:800;line-height:1.1;white-space:nowrap}.fg span{font-size:14px;color:var(--mut)}
+.bars{display:grid;gap:5px}.br{display:grid;grid-template-columns:4.2em minmax(0,1fr) 3.2em;gap:8px;align-items:center;font-size:14px}
+.br i{display:block;height:18px;border-radius:3px;background:var(--g)}.br.c i{background:var(--o)}.br em{font-style:normal;text-align:right;font-variant-numeric:tabular-nums}
+.cap{font-size:14px;color:var(--mut);margin:6px 0 0}
+.tabs{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:4px;overflow-x:auto;padding-top:6px}
+.tabs button{flex:0 0 auto;min-height:44px;padding:0 14px;border:0;border-bottom:3px solid transparent;background:none;color:var(--mut);font:600 16px "Be Vietnam Pro",sans-serif;cursor:pointer}
+.tabs button[aria-pressed=true]{color:var(--ink);border-bottom-color:var(--g)}
+.tabs button:focus-visible,.chip:focus-visible,.btn:focus-visible{outline:2px solid var(--g);outline-offset:2px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.chip{min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:22px;background:var(--bg);color:var(--ink);font:600 15px "Be Vietnam Pro",sans-serif;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--gb);border-color:var(--gb);color:#fff}
+.btn{min-height:44px;padding:0 16px;border:0;border-radius:10px;background:var(--gb);color:#fff;font:600 16px "Be Vietnam Pro",sans-serif;cursor:pointer}.btn.gh{background:var(--sur);color:var(--ink);border:1px solid var(--line)}
+input[type=search],select,textarea{font:16px "Be Vietnam Pro",sans-serif;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);width:100%}
+textarea{min-height:160px;font-family:ui-monospace,monospace;font-size:13px}
+.scroll,pre{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}th,td{text-align:left;vertical-align:top;padding:7px 8px;border-bottom:1px solid var(--line)}th{font-weight:600;color:var(--mut);font-size:14px}
+td.n{white-space:nowrap;font-variant-numeric:tabular-nums}
+.doc{max-width:860px}.doc h2{font-size:30px;line-height:1.1;margin:8px 0 12px}.doc h3{font-size:22px;margin:28px 0 8px}.doc h4{font-size:18px;margin:20px 0 6px}.doc code{background:var(--sur);padding:1px 5px;border-radius:4px;font-size:14px;overflow-wrap:anywhere}.doc pre{background:var(--sur);padding:12px;border-radius:10px;font-size:13px}
+.toc{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 12px}.toc a{font-size:14px;color:var(--g);background:var(--sur);padding:6px 10px;border-radius:8px;text-decoration:none;min-height:36px;display:inline-flex;align-items:center}
+.sec{margin:0 0 28px}.sec h3{font-size:22px;margin:0 0 6px}
+.cloud{display:flex;flex-wrap:wrap;gap:4px 6px;font-size:15px}.cloud span{background:var(--sur);border-radius:6px;padding:2px 7px}.cloud span.r{background:var(--ob);color:var(--o);font-weight:600}
+.note{font-size:14px;color:var(--mut)}
+.res{border-radius:10px;padding:10px 14px;margin:8px 0;border:1px solid var(--line)}.res.ok{background:var(--okb)}.res.no{background:var(--ob)}.res b.t{display:block}
+.k{font-weight:600;color:var(--o)}
+details summary{min-height:44px;display:flex;align-items:center;cursor:pointer;font-weight:600}
+@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}.stack thead{display:none}.stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:8px;border:0;padding:2px 0}.stack td::before{content:attr(data-l);color:var(--mut);font-size:13px}}
+</style>
+<header class="band"><div class="wrap top">
+<div><h1>Khung tạo đề TOEIC Đọc</h1><p class="lead">Đề mới phải viết câu chữ mới hoàn toàn; từ vựng và luật được lặp vừa phải như đề ETS. Trang này gom khuôn soạn đề, số đo 8 đề ETS và mọi nội dung Đề 9–20 đã dùng, để soạn đề sau không trùng.</p>
+<div class="figs" id="figs"><div class="fg"><b>…</b><span>đang tải 11 đề</span></div></div></div>
+<div><div class="bars" id="bars"></div><p class="cap" id="barcap">Phần từ chưa gặp ở các đề trước, theo thứ tự đề (xanh: ETS, cam: Claude soạn).</p></div>
+</div></header>
+<nav class="tabs" id="tabs"><div class="wrap" style="display:flex;gap:4px;width:100%">
+<button data-t="khung">📐 Khung soạn đề</button><button data-t="loi">🛡️ Lỗi đã mắc</button><button data-t="dung">📚 Nội dung đã dùng</button><button data-t="so-do">📊 Số đo từng đề</button><button data-t="kiem">🔎 Kiểm đề mới</button><button data-t="khuon">📏 Khuôn đầy đủ</button></div></nav>
+<main class="band"><div class="wrap">
+<section id="v-khung"><!--KHUNG--></section>
+<section id="v-khuon" hidden><p class="note">Bản đầy đủ của khuôn đề thử TOEIC (cả Phần Nghe), dùng cho đề của app.</p><!--KHUON--></section>
+<section id="v-loi" hidden><!--LOI--><div class="sec" id="soloi"><h3>Sổ lỗi đầy đủ của app (Đề 1–8, cả Phần Nghe)</h3><p class="note">Đang tải…</p></div></section>
+<section id="v-dung" hidden></section>
+<section id="v-so-do" hidden></section>
+<section id="v-kiem" hidden></section>
+</div></main>
+<script>
+{
+const K=[9,10,11,12,13,14,15,16,17,18,19,20,21,22,23,24,25,26],ETS=k=>k<=16,D={};let CORE=new Set();
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const W=t=>String(t||'').toLowerCase().replace(/é/g,'e').replace(/[^a-z' ]/g,' ').split(/\s+/).map(w=>w.replace(/^'+|'+$/g,'').replace(/'s$/,'')).filter(Boolean);
+const STOP=new Set("the a an and or but of to in on at for with by from as is are was were be been being it its this that these those he she they we you i his her their our your my me him them us not no do does did have has had will would can could may might must should shall if so than then there here which who whom whose what when where why how all any each also about into over after before up out more most very just only other such some".split(' '));
+const lem=w=>{if(CORE.has(w))return w;for(const [r,s] of [[/ies$/,'y'],[/ied$/,'y'],[/es$/,''],[/s$/,''],[/(.)\1ing$/,'$1'],[/ing$/,''],[/ing$/,'e'],[/(.)\1ed$/,'$1'],[/ed$/,''],[/d$/,''],[/ily$/,'y'],[/ly$/,'']]){const y=w.replace(r,s);if(y!==w&&CORE.has(y))return y}return w.replace(/(ies|es|s|ed|ing|ly)$/,'')};
+const CHU=[['Tuyển dụng',/\b(hir|applicant|r.sum|position|job|candidate|recruit|interview)/g],['Khách sạn, đặt phòng',/\b(hotel|reservation|check-in|guest|lodging|suite)/g],['Giao hàng, đơn hàng',/\b(shipment|shipping|deliver|order|package|courier|warehouse)/g],['Hoá đơn, thanh toán',/\b(invoice|payment|bill|refund|charge|receipt|fee)/g],['Sự kiện, hội nghị',/\b(conference|festival|event|workshop|seminar|exhibit|fair|banquet|gala|ceremony)/g],['Khuyến mãi, bán hàng',/\b(discount|coupon|sale|promotion|percent off|offer)/g],['Sửa chữa, xây dựng',/\b(repair|maintenance|renovat|construction|install|plumb|paving|contractor)/g],['Đào tạo, học',/\b(training|course|instructor|class|lesson|certificat|enroll)/g],['Văn phòng, chi nhánh',/\b(relocat|headquarters|branch|office space|facility|expan)/g],['Đi lại, xe cộ',/\b(flight|airport|train|bus|shuttle|travel|itinerar|parking|vehicle)/g],['Ăn uống',/\b(restaurant|menu|catering|chef|dinner|lunch|caf|food|bakery|meal)/g],['Nhà, thuê',/\b(apartment|lease|rent|tenant|property|landlord|resident)/g],['Nhân sự, chính sách',/\b(policy|employee|staff|benefit|vacation|payroll|human resources|personnel)/g],['Sản phẩm mới',/\b(product|launch|model|device|feature|release|prototype)/g],['Cộng đồng, văn hoá',/\b(library|museum|community|volunteer|park|council|theater|theatre|art)/g],['Doanh nghiệp, thị trường',/\b(merger|acquisition|profit|revenue|market|investor|sales figures)/g],['Họp, lịch',/\b(meeting|agenda|calendar|appointment|reschedul)/g],['Khách hàng, ý kiến',/\b(survey|feedback|review|rating|complaint|customer service)/g],['Công nghệ',/\b(software|computer|website|web site|online|network|database|app)\b/g],['Sức khoẻ, thể thao',/\b(clinic|health|fitness|gym|medical|doctor|dental|patient)/g]];
+const tags=t=>{t=String(t).toLowerCase();const s=CHU.map(([n,r])=>[n,(t.match(r)||[]).length]).filter(x=>x[1]>0).sort((a,b)=>b[1]-a[1]);return s.length?s.filter((x,i)=>i===0||x[1]>=Math.max(2,s[0][1]*.6)).slice(0,2).map(x=>x[0]):['Khác']};
+const pat=q=>{q=String(q).toLowerCase();return /positions marked/.test(q)?'Chèn câu':/closest in meaning/.test(q)?'Từ gần nghĩa':/ mean when| imply when|most likely mean/.test(q)?'Ý định':/\bnot\b/.test(q)&&/(mentioned|indicated|stated|true|offered|included|listed|required)/.test(q)?'NOT':/purpose|why (was|is|did|has) .* (written|sent|posted)/.test(q)?'Mục đích':/according to/.test(q)?'According to':/(indicated|stated|mentioned|true) about|is indicated|is stated|is mentioned|is true/.test(q)?'Indicated / true':/suggested|conclude|implied|inferred/.test(q)?'Suggested':/most likely/.test(q)?'Most likely':/^(how much|how many|when|where|what time|how long|what day)/.test(q)?'Hỏi thẳng':'Khác'};
+const MON=new Set('January February March April May June July August September October November December Monday Tuesday Wednesday Thursday Friday Saturday Sunday Dear Mr Ms Mrs Dr Inc Ltd Co Corp Avenue Street Road Drive Boulevard Lane Suite Floor Room Subject Date From To Sent Re Hi Hello Thank Thanks Please Sincerely Regards Best Note PM AM Web Internet English'.split(' '));
+const txtU=u=>u.p===5?u.qs.map(q=>q.s).join(' '):u.p===6?(u.title||'')+'\n'+u.text:(u.docs||[]).map(d=>(d.title||'')+'\n'+d.text).join('\n');
+let LOW=new Set();
+const names=t=>{const o=new Set();(String(t).match(/\b[A-Z][a-z]{2,}\b/g)||[]).forEach(w=>{if(!MON.has(w)&&!LOW.has(w.toLowerCase()))o.add(w)});return o};
+const grams=u=>{const w=W(txtU(u));const s=[];for(let i=0;i+6<=w.length;i++){const g=w.slice(i,i+6);if(g.filter(x=>x.length===1).length<3)s.push(g.join(' '))}return s};
+const pairs=t=>{const o=new Set();for(const m of String(t).matchAll(/\b([A-Z][a-z]+) ([A-Z][a-z]+)\b/g)){if(MON.has(m[1])||MON.has(m[2]))continue;if(LOW.has(m[1].toLowerCase())&&LOW.has(m[2].toLowerCase()))continue;o.add(m[0])}return o};
+const vset=d=>{const s=new Set();d.u.forEach(u=>W(txtU(u)+' '+u.qs.map(q=>(q.q||'')+' '+(q.o||[]).join(' ')).join(' ')).forEach(w=>{if(w.length>2&&!STOP.has(w))s.add(lem(w))}));return s};
+const p7chain=d=>d.u.filter(u=>u.p===7).map(u=>u.kind||'');
+const tyN={voc:'Từ vựng',form:'Dạng từ',verb:'Động từ',prep:'Giới từ',conj:'Liên từ',pron:'Đại từ',det:'Lượng từ',struct:'Cấu trúc'};
+let M=null,BL={ra:6,pq:1,rp:''};
+function model(){const G=new Map(),A=new Map(),Nm=new Map(),Np=new Map(),seen=new Set(),rows={5:[],6:[],7:[]},per={};
+ K.forEach(k=>{const d=D[k],gs=new Set(),ns=new Set(),ps=new Set();d.u.forEach((u,ui)=>{grams(u).forEach(g=>gs.add(g));names(txtU(u)).forEach(n=>ns.add(n));pairs(txtU(u)).forEach(n=>ps.add(n))});ps.forEach(n=>Np.set(n,(Np.get(n)||new Set()).add(k)));gs.forEach(g=>G.set(g,(G.get(g)||new Set()).add(k)));ns.forEach(n=>Nm.set(n,(Nm.get(n)||new Set()).add(k)));
+  d.u.filter(u=>u.p===5).forEach(u=>u.qs.forEach(q=>{const a=String(q.a).toLowerCase();A.set(a,(A.get(a)||new Set()).add(k));rows[5].push({k,n:q.n,ty:q.ty,a:q.a,o:q.o,s:q.s})}));
+  let b7=0;d.u.forEach(u=>{if(u.p===6)rows[6].push({k,n:u.qs[0].n,kind:u.kind,title:u.title,tag:tags(txtU(u)),ans:u.qs.map(q=>q.a)});if(u.p===7){b7++;const t=txtU(u);rows[7].push({k,b:b7,n:u.qs[0].n,kind:u.kind,titles:(u.docs||[]).map(x=>x.title||'').filter(Boolean),tag:tags(t),nm:[...names(t)],pt:u.qs.map(q=>pat(q.q||q.s)),w:W(t).length})}});
+  const v=vset(d),nw=[...v].filter(w=>!seen.has(w)).length;v.forEach(w=>seen.add(w));const lo=[...v].filter(w=>CORE.has(w)).length;
+  const p5=d.u.filter(u=>u.p===5).flatMap(u=>u.qs),p7=d.u.filter(u=>u.p===7),pc={};p7.flatMap(u=>u.qs).forEach(q=>{const p=pat(q.q||q.s);pc[p]=(pc[p]||0)+1});
+  const tc={};p5.forEach(q=>tc[q.ty]=(tc[q.ty]||0)+1);
+  per[k]={v:v.size,nw,nwp:Math.round(nw/v.size*100),lo:Math.round(lo/v.size*100),p5w:Math.round(p5.reduce((a,q)=>a+W(q.s).length,0)/p5.length*10)/10,tc,p7w:p7.reduce((a,u)=>a+W(txtU(u)).length,0),pc,chain:p7chain(d)}});
+ K.forEach(k=>{const gs=new Set();D[k].u.forEach(u=>grams(u).forEach(g=>gs.add(g)));const r=[...gs].filter(g=>G.get(g).size>=2).length;per[k].rp=Math.round(r/gs.size*1000)/10});
+ return {G,A,Nm,Np,rows,per}}
+const head=()=>{const p=M.per,E=K.filter(ETS);const all=new Set();E.forEach(k=>{});
+ $('figs').innerHTML=[[M.A.size,'đáp án Part 5 khác nhau ở 11 đề'],[[...M.A.values()].filter(s=>s.size>=2).length,'đáp án Part 5 đã lặp ≥ 2 đề'],[[...M.G.values()].filter(s=>s.size>=2).length,'cụm 6 chữ lặp (câu khuôn)'],[M.Np.size,'tên người, công ty (2 chữ) đã dùng']].map(([b,s])=>`<div class="fg"><b>${b.toLocaleString('vi-VN')}</b><span>${s}</span></div>`).join('');
+ $('bars').innerHTML=K.map(k=>`<div class="br ${ETS(k)?'':'c'}"><span>Đề ${k}</span><i style="width:${p[k].nwp}%"></i><em>${p[k].nwp}%</em></div>`).join('')};
+/* ---------- 📚 Nội dung đã dùng ---------- */
+const DU={p:5,de:0,q:'',n:40};
+function vDung(){const R=M.rows[DU.p].filter(r=>!DU.de||r.k===DU.de),q=DU.q.trim().toLowerCase();const F=q?R.filter(r=>JSON.stringify(r).toLowerCase().includes(q)):R;const sh=F.slice(0,DU.n);
+ let top='',tb='';
+ if(DU.p===5){const A=[...M.A].filter(([a,s])=>!DU.de||s.has(DU.de)).sort((a,b)=>a[0].localeCompare(b[0]));
+  top=`<details class="sec" open><summary>Đáp án Part 5 đã dùng (${A.length}) · cam: dùng ở ≥ 2 đề</summary><div class="cloud">${A.map(([a,s])=>`<span class="${s.size>=2?'r':''}" title="Đề ${[...s].join(', ')}">${esc(a)}${s.size>=2?' ×'+s.size:''}</span>`).join('')}</div><p class="note">Soạn Part 5 mới: chọn đáp án ngoài danh sách này; tối đa 6 / 30 câu trùng.</p></details>`;
+  tb=`<table class="stack"><thead><tr><th>Đề · câu</th><th>Dạng</th><th>Đáp án</th><th>Phương án</th><th>Câu</th></tr></thead><tbody>${sh.map(r=>`<tr><td class="n" data-l="Đề · câu">${r.k} · ${r.n}</td><td data-l="Dạng">${esc(tyN[r.ty]||r.ty||'')}</td><td data-l="Đáp án"><b>${esc(r.a)}</b></td><td data-l="Phương án">${esc((r.o||[]).join(' · '))}</td><td data-l="Câu">${esc(r.s)}</td></tr>`).join('')}</tbody></table>`}
+ if(DU.p===6){tb=`<table class="stack"><thead><tr><th>Đề · câu</th><th>Loại</th><th>Tiêu đề</th><th>Chủ đề</th><th>Đáp án 4 chỗ</th></tr></thead><tbody>${sh.map(r=>`<tr><td class="n" data-l="Đề · câu">${r.k} · ${r.n}–${r.n+3}</td><td data-l="Loại">${esc(r.kind)}</td><td data-l="Tiêu đề">${esc(r.title)}</td><td data-l="Chủ đề">${esc(r.tag.join(', '))}</td><td data-l="Đáp án">${r.ans.map(a=>esc(a)).join(' · ')}</td></tr>`).join('')}</tbody></table>`}
+ if(DU.p===7){const ks=K.filter(k=>!DU.de||k===DU.de);
+  top=`<details class="sec" open><summary>Chuỗi loại văn bản Part 7 (15 bộ, theo thứ tự)</summary><div class="scroll"><table><tbody>${ks.map(k=>`<tr><td class="n">Đề ${k}</td><td>${M.per[k].chain.map(esc).join(' → ')}</td></tr>`).join('')}</tbody></table></div><p class="note">Đề mới: không trùng thứ tự loại văn bản với đề nào (máy báo khi ≥ 8 / 15 vị trí trùng).</p></details>
+  <details class="sec"><summary>Tên riêng đã dùng (${[...M.Nm].filter(([n,s])=>!DU.de||s.has(DU.de)).length}) · cam: dùng ở ≥ 2 đề</summary><div class="cloud">${[...M.Nm].filter(([n,s])=>!DU.de||s.has(DU.de)).sort((a,b)=>a[0].localeCompare(b[0])).map(([n,s])=>`<span class="${s.size>=2?'r':''}" title="Đề ${[...s].join(', ')}">${esc(n)}${s.size>=2?' ×'+s.size:''}</span>`).join('')}</div><p class="note">Máy lấy chữ viết hoa không gặp ở dạng viết thường trong 11 đề, nên có lẫn vài từ không phải tên.</p></details>
+  <details class="sec"><summary>Câu khuôn đã dùng (cụm 6 chữ có ở ≥ 2 đề)</summary><div class="cloud">${[...M.G].filter(([g,s])=>s.size>=2&&(!DU.de||s.has(DU.de))).sort((a,b)=>b[1].size-a[1].size).map(([g,s])=>`<span title="Đề ${[...s].join(', ')}">${esc(g)} ×${s.size}</span>`).join('')}</div></details>`;
+  tb=`<table class="stack"><thead><tr><th>Đề · bộ</th><th>Loại văn bản</th><th>Tiêu đề</th><th>Chủ đề</th><th>Tên riêng</th><th>Câu hỏi</th></tr></thead><tbody>${sh.map(r=>`<tr><td class="n" data-l="Đề · bộ">${r.k} · ${r.b} <span class="note">(câu ${r.n})</span></td><td data-l="Loại">${esc(r.kind)}<br><span class="note">${r.w} chữ</span></td><td data-l="Tiêu đề">${r.titles.map(esc).join('<br>')}</td><td data-l="Chủ đề">${esc(r.tag.join(', '))}</td><td data-l="Tên riêng">${esc(r.nm.slice(0,8).join(', '))}</td><td data-l="Câu hỏi">${esc(r.pt.join(' · '))}</td></tr>`).join('')}</tbody></table>`}
+ $('v-dung').innerHTML=`<div class="chips" role="group" aria-label="Part">${[5,6,7].map(p=>`<button class="chip" data-p="${p}" aria-pressed="${DU.p===p}">Part ${p}</button>`).join('')}</div>
+ <div class="chips" role="group" aria-label="Đề"><button class="chip" data-de="0" aria-pressed="${!DU.de}">Cả 11 đề</button>${K.map(k=>`<button class="chip" data-de="${k}" aria-pressed="${DU.de===k}">Đề ${k}</button>`).join('')}</div>
+ <p class="note">Đề 9–16: đề ETS của bạn (riêng tư, đáp án Claude giải). Đề 17–19: Claude soạn. Trang này riêng tư: đừng bật chia sẻ.</p>
+ ${top}<input type="search" id="dq" value="${esc(DU.q)}" placeholder="Tìm trong Part ${DU.p} (đáp án, tiêu đề, tên…)" aria-label="Tìm"><p class="note">${F.length} mục</p><div class="scroll">${tb}</div>${F.length>DU.n?`<p><button class="btn gh" id="dmore">Xem thêm ${Math.min(40,F.length-DU.n)}</button></p>`:''}`;
+ document.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>{DU.p=+b.dataset.p;DU.n=40;DU.q='';vDung()});
+ document.querySelectorAll('[data-de]').forEach(b=>b.onclick=()=>{DU.de=+b.dataset.de;DU.n=40;vDung()});
+ const m=$('dmore');if(m)m.onclick=()=>{DU.n+=40;vDung()};
+ const i=$('dq');let t;i.oninput=()=>{clearTimeout(t);t=setTimeout(()=>{DU.q=i.value;DU.n=40;vDung();const j=$('dq');j.focus();j.setSelectionRange(j.value.length,j.value.length)},250)}}
+/* ---------- 📊 Số đo ---------- */
+function vSo(){const p=M.per,PT=['Indicated / true','Suggested','Most likely','Mục đích','According to','NOT','Chèn câu','Từ gần nghĩa','Ý định','Hỏi thẳng'];
+ const c=(k,x)=>`<td class="n">${x}</td>`;
+ $('v-so-do').innerHTML=`<div class="sec"><h3>Từ vựng và lặp</h3><p class="note">Máy trong trang gom từ về dạng gốc đơn giản nên số hơi khác số trong khung (máy lap.mjs dùng từ điển Sổ luyện). Dùng để so các đề với nhau.</p><div class="scroll"><table><thead><tr><th>Đề</th><th>Từ khác nhau</th><th>Mới so với đề trước</th><th>Thuộc từ lõi</th><th>Cụm 6 chữ trùng đề khác</th></tr></thead><tbody>${K.map(k=>`<tr><td class="n">${k}${ETS(k)?' ETS':''}</td>${c(k,p[k].v)}${c(k,p[k].nwp+'%')}${c(k,p[k].lo+'%')}${c(k,p[k].rp+'%')}</tr>`).join('')}</tbody></table></div></div>
+ <div class="sec"><h3>Part 5: số câu mỗi dạng, độ dài câu</h3><div class="scroll"><table><thead><tr><th>Đề</th>${Object.keys(tyN).map(t=>`<th>${tyN[t]}</th>`).join('')}<th>Chữ / câu</th></tr></thead><tbody>${K.map(k=>`<tr><td class="n">${k}</td>${Object.keys(tyN).map(t=>c(k,p[k].tc[t]||0)).join('')}${c(k,p[k].p5w)}</tr>`).join('')}</tbody></table></div><p class="note">Khuôn: từ vựng 11–13, dạng từ 6–7, động từ 3–4, giới từ + liên từ 4–5, đại từ + lượng từ 2–3, cấu trúc ≤ 1; câu 13–16 chữ.</p></div>
+ <div class="sec"><h3>Part 7: mẫu câu hỏi và độ dài</h3><div class="scroll"><table><thead><tr><th>Đề</th>${PT.map(t=>`<th>${t}</th>`).join('')}<th>Tổng chữ</th></tr></thead><tbody>${K.map(k=>`<tr><td class="n">${k}</td>${PT.map(t=>c(k,p[k].pc[t]||0)).join('')}${c(k,p[k].p7w.toLocaleString('vi-VN'))}</tr>`).join('')}</tbody></table></div><p class="note">Máy xếp câu hỏi theo chữ trong câu nên vài câu rơi vào "Khác" (không hiện). Khuôn: indicated 8–10, suggested 4–6, most likely 7–9, mục đích 4, according 4–5, NOT 2, chèn 2, gần nghĩa 2–3, ý định 2, hỏi thẳng ≤ 3; tổng ≥ 3.000 chữ.</p></div>`}
+/* ---------- 🔎 Kiểm đề mới ---------- */
+function norm(j){if(j.u)return j;const u=[];(j.p5||[]).forEach((q,i)=>u.push({p:5,qs:[{n:101+i,s:q.s,o:q.o,a:q.a,ty:q.t}]}));let n=131;(j.p6||[]).forEach(x=>{u.push({p:6,kind:x.kind,title:x.title,text:x.text,qs:(x.gaps||[]).map(g=>({n:n++,o:g.o,a:g.a,ty:g.t}))})});
+ (j.p7||[]).forEach(x=>u.push({p:7,kind:x.kind,docs:x.docs||[],qs:(x.qs||[]).map(q=>({n:n++,q:q.q,o:[q.a,...(q.w||[])],a:q.a}))}));return {u}}
+function check(d,self){const old=K.filter(k=>k!==self),R=[];const add=(ok,t,dt)=>R.push({ok,t,dt});
+ const n5=d.u.filter(u=>u.p===5).reduce((a,u)=>a+u.qs.length,0),u6=d.u.filter(u=>u.p===6),u7=d.u.filter(u=>u.p===7),n6=u6.reduce((a,u)=>a+u.qs.length,0),n7=u7.reduce((a,u)=>a+u.qs.length,0),sz=u7.map(u=>u.qs.length).join('·');
+ add(n5===30&&n6===16&&n7===54&&sz==='2·2·2·2·3·3·3·4·4·4·5·5·5·5·5','Cơ cấu',`Part 5: ${n5} · Part 6: ${n6} · Part 7: ${n7}, số câu từng bộ ${sz}`);
+ const p5=d.u.filter(u=>u.p===5).flatMap(u=>u.qs),aw=p5.reduce((a,q)=>a+W(q.s).length,0)/Math.max(1,p5.length);add(aw>=13&&aw<=16,'Độ dài câu Part 5',`${aw.toFixed(1)} chữ / câu (khuôn 13–16)`);
+ const w6=u6.map(u=>W(u.text).length),a6=w6.reduce((a,b)=>a+b,0)/Math.max(1,w6.length);add(a6>=85&&a6<=115,'Độ dài đoạn Part 6',`trung bình ${Math.round(a6)} chữ (khuôn 90–110) · từng đoạn ${w6.join(' · ')}`);
+ const w7=u7.map(u=>W(txtU(u)).length),tot=w7.reduce((a,b)=>a+b,0);add(tot>=3000,'Độ dài Part 7',`tổng ${tot.toLocaleString('vi-VN')} chữ (khuôn ≥ 3.000) · văn bản đơn ${w7.slice(0,10).join(' · ')} · bộ nhiều văn bản ${w7.slice(10).join(' · ')}`);
+ R.m={};const ra=p5.filter(q=>{const s=M.A.get(String(q.a).toLowerCase());return s&&[...s].some(k=>k!==self)});R.m.ra=ra.length;add(ra.length<=BL.ra,'Đáp án Part 5 trùng đề khác',`${ra.length} / 30 (ngưỡng ≤ ${BL.ra}: nhiều nhất của một đề ETS so với 10 đề kia)${ra.length?': '+ra.map(q=>`<span class="k">${esc(q.a)}</span> (câu ${q.n}; Đề ${[...M.A.get(String(q.a).toLowerCase())].filter(k=>k!==self).join(', ')})`).join(', '):''}`);
+ const gs=new Set();d.u.forEach(u=>grams(u).forEach(g=>gs.add(g)));const rp=[...gs].filter(g=>{const s=M.G.get(g);return s&&[...s].some(k=>k!==self)});R.m.rp=rp.length/gs.size;const kh=rp.filter(g=>[...M.G.get(g)].filter(k=>k!==self).length>=2),la=rp.filter(g=>!kh.includes(g));
+ add(rp.length/gs.size<=.005,'Câu chữ trùng đề khác',`${(rp.length/gs.size*100).toFixed(2)}% cụm 6 chữ (ngưỡng ≤ 0,5%; đề ETS ${BL.rp}). Câu khuôn (đã có ở ≥ 2 đề): ${kh.length}. Cụm khác: ${la.length}${la.length?' → xem lại, câu thư từ thì giữ, câu riêng của bài thì viết lại: '+la.slice(0,20).map(g=>`<span class="k">${esc(g)}</span>`).join(' | '):''}`);
+ const pq=new Set();d.u.forEach(u=>pairs(txtU(u)).forEach(x=>pq.add(x)));const rq=[...pq].filter(x=>{const s=M.Np.get(x);return s&&[...s].some(k=>k!==self)});R.m.pq=rq.length;add(rq.length<=BL.pq,'Tên người / công ty trùng đề khác (cả cụm 2 chữ)',`${rq.length} (ngưỡng ≤ ${BL.pq}: nhiều nhất của một đề ETS)${rq.length?': '+rq.map(x=>`<span class="k">${esc(x)}</span> (Đề ${[...M.Np.get(x)].filter(k=>k!==self).join(', ')})`).join(', '):''}`);
+ const nm=new Set();d.u.forEach(u=>names(txtU(u)).forEach(x=>nm.add(x)));const rn=[...nm].filter(x=>{const s=M.Nm.get(x);return s&&[...s].some(k=>k!==self)});add(true,'Tên một chữ đã có ở đề khác (chỉ nhắc)',`${rn.length}: ${rn.map(x=>esc(x)).join(', ')||'không có'} · tên thường gặp (Marcus, Priya) lặp được; đổi họ / tên công ty nếu trùng`);
+ const ch=p7chain(d),best=old.map(k=>[k,M.per[k].chain.filter((x,i)=>x===ch[i]).length]).sort((a,b)=>b[1]-a[1])[0];add(best[1]<8,'Thứ tự loại văn bản Part 7',`giống nhất Đề ${best[0]}: ${best[1]} / 15 vị trí cùng loại (ngưỡng < 8)`);
+ const tg=[];u6.concat(u7).forEach((u,i)=>{const t=tags(txtU(u)),hit=M.rows[u.p].filter(r=>r.k!==self&&r.kind===u.kind&&r.tag[0]===t[0]&&t[0]!=='Khác');if(hit.length)tg.push(`Part ${u.p} ${esc(u.kind)} · ${esc(t[0])}: giống ${hit.slice(0,3).map(r=>'Đề '+r.k+' "'+esc(r.title||r.titles[0]||'')+'"').join(', ')}`)});
+ add(true,'Tình huống cùng loại văn bản + cùng chủ đề (chỉ nhắc)',tg.length?tg.join('<br>'):'không có');
+ const v=vset(d),lo=[...v].filter(w=>CORE.has(w)).length,lp=Math.round(lo/v.size*100),seen=new Set();old.forEach(k=>vset(D[k]).forEach(w=>seen.add(w)));const nw=[...v].filter(w=>!seen.has(w)).length,np=Math.round(nw/v.size*100);
+ const er=K.filter(ETS).filter(k=>k!==self).map(k=>M.per[k].lo);add(lp>=Math.min(...er)-5&&lp<=Math.max(...er)+5,'Từ lõi (ước)',`${lp}% số từ là từ lõi · đề ETS ${Math.min(...er)}–${Math.max(...er)}%`);
+ add(np>=8&&np<=25,'Từ chưa có ở mọi đề trước (ước)',`${nw} từ (${np}%) · ngưỡng 8–20%, đề ETS sau Đề 13: 18–22%`);
+ const pc={};u7.flatMap(u=>u.qs).forEach(q=>{const p=pat(q.q||q.s);pc[p]=(pc[p]||0)+1});add((pc['Chèn câu']||0)===2&&(pc['Ý định']||0)===2&&(pc['NOT']||0)<=4,'Mẫu câu hỏi Part 7',Object.entries(pc).map(([a,b])=>a+' '+b).join(' · ')+' (khuôn: chèn 2, ý định 2, NOT 2, gần nghĩa 2–3, hỏi thẳng ≤ 3)');
+ return R}
+function vKiem(){$('v-kiem').innerHTML=`<p class="lead">Dán đề mới (JSON theo mục 6 của khung, hoặc tệp đề của Sổ luyện) rồi bấm Kiểm. Máy so với cả 11 đề: cơ cấu, độ dài, đáp án Part 5, câu chữ, tên riêng, thứ tự loại văn bản, tình huống, từ vựng.</p>
+ <div class="chips"><label for="kde" class="note" style="align-self:center">Hoặc thử với đề có sẵn:</label><select id="kde" style="width:auto;min-height:44px">${K.map(k=>`<option value="${k}" ${k===19?'selected':''}>Đề ${k} (so với 10 đề kia)</option>`).join('')}</select><button class="btn gh" id="kthu">Kiểm đề này</button></div>
+ <textarea id="kj" aria-label="JSON đề mới" placeholder='{"p5":[…],"p6":[…],"p7":[…]}'></textarea><p><button class="btn" id="kgo">🔎 Kiểm đề dán vào</button></p><div id="kout"></div>`;
+ const show=(d,self,lab)=>{let R;try{R=check(d,self)}catch(e){$('kout').innerHTML=`<div class="res no">Không đọc được đề: ${esc(e.message)}</div>`;return}const no=R.filter(r=>!r.ok).length;
+  $('kout').innerHTML=`<h3>${esc(lab)}: ${no?no+' mục cần sửa':'đạt mọi mục máy đo'}</h3>`+R.map(r=>`<div class="res ${r.ok?'ok':'no'}"><b class="t">${r.ok?'✓':'✗'} ${esc(r.t)}</b>${r.dt}</div>`).join('')+`<p class="note">Máy này chỉ đo lặp và khuôn. Đáp án đúng, câu chèn, đoán khi che bài vẫn phải giải mù riêng.</p>`};
+ $('kthu').onclick=()=>{const k=+$('kde').value;show(D[k],k,'Đề '+k)};
+ $('kgo').onclick=()=>{let j;try{j=JSON.parse($('kj').value)}catch(e){$('kout').innerHTML=`<div class="res no">JSON chưa đúng: ${esc(e.message)}</div>`;return}show(norm(j),0,'Đề dán vào')};
+ show(D[19],19,'Đề 19 (ví dụ)')}
+/* ---------- điều hướng ---------- */
+const TB=['khung','loi','dung','so-do','kiem','khuon'];let built={};
+function go(){const t=TB.includes(location.hash.slice(1))?location.hash.slice(1):'khung';TB.forEach(x=>$('v-'+x).hidden=x!==t);document.querySelectorAll('[data-t]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.t===t));
+ if(!M){if(t!=='khung'&&t!=='khuon'&&t!=='loi')$('v-'+t).innerHTML='<p>Đang tải 11 đề…</p>';return}
+ if(!built[t]){built[t]=1;if(t==='dung')vDung();if(t==='so-do')vSo();if(t==='kiem')vKiem()}}
+document.querySelectorAll('[data-t]').forEach(b=>b.onclick=()=>{location.hash=b.dataset.t;const r=$('tabs').getBoundingClientRect();if(r.top>0)$('tabs').scrollIntoView({block:'start'})});addEventListener('hashchange',go);go();
+(async()=>{try{const sl=await (await fetch('so-loi.json')).json();const TT={chan:'🔒 máy chặn',nhac:'🔔 máy nhắc',nho:'👁 người soát',mo:'⏳ còn mở'},NH=Object.fromEntries(sl.nhom.map(x=>[x.id,x.t]));
+ $('soloi').innerHTML=`<h3>Sổ lỗi đầy đủ của app (Đề 1–8, cả Phần Nghe) · ${sl.muc.length} loại</h3><p class="note">Nguồn: content/toeic/so-loi.json (tab 🛡️ Kiểm đề của app). Mỗi mục: mô tả, ví dụ trước → sau, đề đã gặp, cách bắt.</p>`+sl.nhom.map(g=>{const ms=sl.muc.filter(m=>m.nhom===g.id);return ms.length?`<details><summary>${esc(g.t)} (${ms.length})</summary>${ms.map(m=>`<div class="res"><b class="t">${esc(m.ten)}</b><span class="note">${esc(m.ma)} · ${TT[m.tt]||esc(m.tt)} · gặp ở ${esc((m.gap||[]).map(x=>x.de).join(', ')||'–')}</span><p style="margin:4px 0">${esc(m.mo)}</p>${(m.vd||[]).map(v=>`<p style="margin:4px 0">✗ ${esc(v.truoc)}<br>✓ ${esc(v.sau)}</p>`).join('')}</div>`).join('')}</details>`:''}).join('')}catch(e){$('soloi').innerHTML='<p class="note">Không tải được sổ lỗi app.</p>'}
+ try{const c=await (await fetch('tu-loi.json')).json();CORE=new Set(c.w);let n=0;
+ await Promise.all(K.map(async k=>{D[k]=await (await fetch('de'+k+'.json')).json();n++;$('figs').innerHTML=`<div class="fg"><b>${n}/11</b><span>đề đã tải</span></div>`}));
+ K.forEach(k=>D[k].u.forEach(u=>(txtU(u)+' '+u.qs.map(q=>(q.q||'')+' '+(q.o||[]).join(' ')).join(' ')).split(/[^A-Za-z]+/).forEach(w=>{if(w&&w===w.toLowerCase())LOW.add(w)})));
+ M=model();BL={ra:99,pq:99,rp:''};const E=K.filter(ETS).map(k=>check(D[k],k).m);BL={ra:Math.max(...E.map(m=>m.ra)),pq:Math.max(...E.map(m=>m.pq)),rp:Math.min(...E.map(m=>m.rp*100)).toFixed(2)+'–'+Math.max(...E.map(m=>m.rp*100)).toFixed(2)+'%'};head();built={};go()}catch(e){$('figs').innerHTML=`<div class="fg"><b>Lỗi</b><span>${esc(e.message)}</span></div>`}})();
+}
+</script>

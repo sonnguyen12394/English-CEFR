@@ -1,0 +1,273 @@
+{
+ "cn:doi": {
+  "cue": [
+   "Sau ô trống là cả mệnh đề (chủ ngữ + động từ chia), hai vế ngược nhau → liên từ.",
+   "Sau ô trống là cụm danh từ hoặc V-ing, hai ý ngược nhau → giới từ.",
+   "Ô trống mở đầu câu mới, ngay sau là dấu phẩy, ý ngược câu trước → trạng từ nối."
+  ],
+  "ci": [
+   0,
+   2,
+   1,
+   1,
+   1,
+   0,
+   1,
+   0,
+   2,
+   0,
+   2,
+   1,
+   1,
+   0,
+   1,
+   0,
+   2,
+   2,
+   0,
+   0,
+   0,
+   2,
+   2
+  ],
+  "sai": [
+   "Ô trống đứng đầu câu → liên từ, không cần xem phía sau là gì.",
+   "Sau ô trống là cả mệnh đề (chủ ngữ + động từ chia) → giới từ.",
+   "Sau ô trống là cụm danh từ → trạng từ nối, vì có dấu phẩy ở giữa câu.",
+   "Từ nào nghĩa “mặc dù / nhưng” cũng điền được, không cần xem phía sau."
+  ],
+  "nh": [
+   {
+    "q": "Sau chỗ trống là cụm danh từ, hai ý ngược nhau. Cần loại từ nào?",
+    "o": [
+     "Giới từ (despite, in spite of)",
+     "Liên từ (although, whereas)",
+     "Trạng từ nối (however, nevertheless)",
+     "Liên từ chỉ nguyên nhân (because)"
+    ],
+    "a": "Giới từ (despite, in spite of)",
+    "why": "Cụm danh từ đi sau giới từ. Liên từ cần cả mệnh đề; trạng từ nối mở đầu câu mới."
+   },
+   {
+    "q": "Chỗ trống mở đầu câu mới, ngay sau là dấu phẩy, ý ngược câu trước. Chọn từ nào?",
+    "o": [
+     "However",
+     "Although",
+     "Despite",
+     "But"
+    ],
+    "a": "However",
+    "why": "Đầu câu + dấu phẩy là chỗ của trạng từ nối. Although, despite cần phần đi kèm phía sau; but nối hai vế trong một câu."
+   },
+   {
+    "q": "“Although” và “despite” khác nhau ở đâu?",
+    "o": [
+     "Although + mệnh đề; despite + cụm danh từ / V-ing",
+     "Although + cụm danh từ; despite + mệnh đề",
+     "Hai từ dùng như nhau ở mọi chỗ",
+     "Although chỉ đứng đầu câu; despite chỉ đứng giữa câu"
+    ],
+    "a": "Although + mệnh đề; despite + cụm danh từ / V-ing",
+    "why": "Cùng nghĩa “mặc dù”, khác loại từ: although là liên từ, despite là giới từ. Cả hai đứng đầu hay giữa câu đều được."
+   },
+   {
+    "q": "Câu nào đúng luật?",
+    "o": [
+     "Despite the rain, the event continued.",
+     "Despite it rained, the event continued.",
+     "Although the rain, the event continued.",
+     "However the rain, the event continued."
+    ],
+    "a": "Despite the rain, the event continued.",
+    "why": "“the rain” là cụm danh từ nên đi với despite. “it rained” là mệnh đề, phải dùng although."
+   },
+   {
+    "q": "Điền vào luật: Sau chỗ trống là ___ → chọn liên từ (although, even though, whereas).",
+    "o": [
+     "cả mệnh đề có chủ ngữ + động từ chia",
+     "cụm danh từ hoặc V-ing",
+     "dấu phẩy rồi câu mới",
+     "một tính từ đứng một mình"
+    ],
+    "a": "cả mệnh đề có chủ ngữ + động từ chia",
+    "why": "Liên từ nối hai mệnh đề. Cụm danh từ đi với giới từ; đầu câu + dấu phẩy là trạng từ nối."
+   }
+  ]
+ },
+ "g:mao": {
+  "cue": [
+   "Ngay sau the / a / his / her / your… là chỗ trống → Danh từ.",
+   "Chỗ trống nằm giữa the / a (+ tính từ) và “of” → Danh từ.",
+   "Sau the / a + tính từ, chỗ trống đứng cuối cụm, không còn danh từ khác → Danh từ.",
+   "Sau một tính từ, chỗ trống chưa có danh từ đi kèm → Danh từ.",
+   "Sau a / an / our + tính từ là Danh từ; câu nói về người làm việc đó → danh từ chỉ người."
+  ],
+  "ci": [
+   1,
+   0,
+   2,
+   1,
+   1,
+   2,
+   0,
+   1,
+   3,
+   3,
+   4,
+   4,
+   4,
+   4,
+   4
+  ],
+  "sai": [
+   "Sau the / a là chỗ trống → Tính từ, vì nó bổ nghĩa cho cả câu.",
+   "Ngay trước “of” luôn là Trạng từ, vì “of” nối hai cụm với nhau.",
+   "Sau the / a là chỗ trống → Động từ, vì câu cần một hành động.",
+   "Chọn từ dài nhất, vì danh từ lúc nào cũng dài hơn các loại từ khác."
+  ],
+  "nh": [
+   {
+    "q": "Sau the / a / her / your… có chỗ trống, ngay sau là “of”. Cần loại từ nào?",
+    "o": [
+     "Danh từ",
+     "Tính từ",
+     "Động từ",
+     "Trạng từ"
+    ],
+    "a": "Danh từ",
+    "why": "the / a / her mở đầu cụm danh từ; trước “of” cụm phải kết thúc bằng danh từ."
+   },
+   {
+    "q": "Thứ tự nào đúng trong một cụm danh từ?",
+    "o": [
+     "a + tính từ + danh từ (a clear comparison)",
+     "a + danh từ + tính từ (a comparison clear)",
+     "a + động từ + danh từ (a compare comparison)",
+     "a + trạng từ, hết cụm (a clearly)"
+    ],
+    "a": "a + tính từ + danh từ (a clear comparison)",
+    "why": "Tính từ đứng trước danh từ; cụm danh từ luôn kết thúc bằng danh từ."
+   },
+   {
+    "q": "Nhóm đuôi nào thường là danh từ?",
+    "o": [
+     "-tion, -ment, -ness, -ity",
+     "-ful, -ous, -ive, -able",
+     "-ly",
+     "-ize, -ify, -en"
+    ],
+    "a": "-tion, -ment, -ness, -ity",
+    "why": "-ful / -ous / -ive / -able thường là tính từ; -ly là trạng từ; -ize / -ify / -en là động từ."
+   },
+   {
+    "q": "Sau “a / an + tính từ”, câu nói về người làm nghề đó (works as, hired as). Chọn gì?",
+    "o": [
+     "Danh từ chỉ người (-or, -er, -ant)",
+     "Danh từ chỉ việc (-tion, -ment)",
+     "Tính từ (-ive, -al)",
+     "Động từ (-ate, -ize)"
+    ],
+    "a": "Danh từ chỉ người (-or, -er, -ant)",
+    "why": "Chỗ đó cần danh từ; “works as / hired as” nói về người, nên chọn danh từ chỉ người."
+   },
+   {
+    "q": "Câu nào đúng luật?",
+    "o": [
+     "The expansion of the office will begin soon.",
+     "The expand of the office will begin soon.",
+     "The expansive of the office will begin soon.",
+     "The expansively of the office will begin soon."
+    ],
+    "a": "The expansion of the office will begin soon.",
+    "why": "Giữa “The” và “of” là chỗ của danh từ: expansion."
+   }
+  ]
+ },
+ "dt:bd": {
+  "cue": [
+   "Chủ ngữ là vật / việc không tự làm được hành động → bị động be + V3.",
+   "Chủ ngữ được người khác làm cho, có mốc thời gian → be + V3 chia đúng thì.",
+   "Sau must / will / can cần V gốc, chủ ngữ được làm → be + V3.",
+   "Chủ ngữ bị yêu cầu / được mời, theo sau là to V → bị động (is required to…)."
+  ],
+  "ci": [
+   0,
+   2,
+   0,
+   3,
+   0,
+   1,
+   1,
+   1,
+   1,
+   1,
+   2,
+   0,
+   0,
+   1
+  ],
+  "sai": [
+   "Có mốc thời gian nên chọn chủ động, vì chủ ngữ tự làm hành động.",
+   "Chủ ngữ là vật → động từ thêm -ing, vì việc đó đang diễn ra.",
+   "Chủ ngữ số nhiều → V3 đứng một mình là đủ, không cần “be”.",
+   "Phải có “by …” mới là bị động; không có “by” thì chọn chủ động."
+  ],
+  "nh": [
+   {
+    "q": "Chủ ngữ “The report” không tự viết được. Động từ cần dạng nào?",
+    "o": [
+     "be + V3",
+     "V-ing",
+     "V gốc",
+     "to V"
+    ],
+    "a": "be + V3",
+    "why": "Chủ ngữ được làm (không tự làm) → bị động: be + V3."
+   },
+   {
+    "q": "Cấu trúc bị động là gì?",
+    "o": [
+     "be + V3",
+     "have + V3",
+     "be + V-ing",
+     "do + V gốc"
+    ],
+    "a": "be + V3",
+    "why": "have + V3 là hoàn thành; be + V-ing là tiếp diễn; bị động là be + V3."
+   },
+   {
+    "q": "Bị động tương lai của “send” là gì?",
+    "o": [
+     "will be sent",
+     "will send",
+     "will be sending",
+     "will have send"
+    ],
+    "a": "will be sent",
+    "why": "Tương lai: will + be; bị động: be + V3 (sent)."
+   },
+   {
+    "q": "Câu nào đúng luật?",
+    "o": [
+     "The invoice must be submitted by Friday.",
+     "The invoice must submit by Friday.",
+     "The invoice must submitted by Friday.",
+     "The invoice must be submitting by Friday."
+    ],
+    "a": "The invoice must be submitted by Friday.",
+    "why": "Sau must cần V gốc (be); hóa đơn được nộp → be + V3."
+   },
+   {
+    "q": "Câu bị động có bắt buộc kèm “by + người làm” không?",
+    "o": [
+     "Không: thường bỏ người làm",
+     "Có: luôn phải có by",
+     "Chỉ bỏ được ở thì quá khứ",
+     "Chỉ bỏ được khi chủ ngữ là người"
+    ],
+    "a": "Không: thường bỏ người làm",
+    "why": "Đề TOEIC hay bỏ người làm; nhận bị động bằng chủ ngữ được làm, không phải bằng “by”."
+   }
+  ]
+ }
+}
