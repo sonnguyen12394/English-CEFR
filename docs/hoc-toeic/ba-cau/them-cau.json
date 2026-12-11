@@ -1,0 +1,6344 @@
+{
+"dl:qv": [
+{
+"s": "The shuttle bus ___ runs between the airport and the hotel is free for all guests.",
+"a": "which",
+"o": [
+[
+"who",
+"chỉ người"
+],
+[
+"whose",
+"của ai"
+],
+[
+"which",
+"đại từ chỉ vật"
+],
+[
+"whom",
+"tân ngữ chỉ người"
+]
+],
+"why": "\"The shuttle bus\" là vật và ô trống đứng trước động từ \"runs\": dùng \"which\".",
+"vi": "Xe đưa đón chạy giữa sân bay và khách sạn miễn phí cho mọi khách.",
+"ci": 0
+},
+{
+"s": "The office in ___ she works has a view of the river.",
+"a": "which",
+"o": [
+[
+"who",
+"chỉ người"
+],
+[
+"which",
+"đại từ chỉ vật"
+],
+[
+"whom",
+"tân ngữ chỉ người"
+],
+[
+"whose",
+"của ai"
+]
+],
+"why": "Sau giới từ \"in\", thay cho nơi chốn (the office): dùng \"which\".",
+"vi": "Văn phòng nơi cô ấy làm việc nhìn ra sông.",
+"ci": 1
+},
+{
+"s": "The company reduced its prices, ___ attracted many new customers.",
+"a": "which",
+"o": [
+[
+"which",
+"điều đó"
+],
+[
+"who",
+"chỉ người"
+],
+[
+"whom",
+"tân ngữ chỉ người"
+],
+[
+"whose",
+"của ai"
+]
+],
+"why": "Sau dấu phẩy, ô trống thay cho cả ý \"giảm giá\" và đứng trước động từ \"attracted\": \"which\".",
+"vi": "Công ty giảm giá, điều đó thu hút nhiều khách hàng mới.",
+"ci": 2
+},
+{
+"s": "All ___ we ask is that you return the key when you check out.",
+"a": "that",
+"o": [
+[
+"who",
+"chỉ người"
+],
+[
+"whom",
+"tân ngữ chỉ người"
+],
+[
+"that",
+"đại từ quan hệ"
+],
+[
+"whose",
+"của ai"
+]
+],
+"why": "Sau \"All\" (không phải một vật cụ thể) dùng \"that\", không dùng who / whom / whose.",
+"vi": "Tất cả những gì chúng tôi nhờ là bạn trả lại chìa khóa khi trả phòng.",
+"ci": 3
+},
+{
+"s": "The brochure ___ describes our new services is available at the front desk.",
+"a": "which",
+"o": [
+[
+"who",
+"chỉ người"
+],
+[
+"whom",
+"tân ngữ chỉ người"
+],
+[
+"which",
+"đại từ chỉ vật"
+],
+[
+"whose",
+"của ai"
+]
+],
+"why": "\"The brochure\" là vật, ô trống đứng trước động từ \"describes\": dùng \"which\".",
+"vi": "Tờ giới thiệu mô tả các dịch vụ mới của chúng tôi có sẵn ở quầy lễ tân.",
+"ci": 0
+},
+{
+"s": "The warehouse behind ___ the trucks park is being expanded.",
+"a": "which",
+"o": [
+[
+"who",
+"chỉ người"
+],
+[
+"which",
+"đại từ chỉ vật"
+],
+[
+"whom",
+"tân ngữ chỉ người"
+],
+[
+"whose",
+"của ai"
+]
+],
+"why": "Sau giới từ \"behind\", thay cho nơi chốn (the warehouse): dùng \"which\".",
+"vi": "Nhà kho mà các xe tải đậu phía sau đang được mở rộng.",
+"ci": 1
+},
+{
+"s": "The new scanner, ___ costs half as much as the old one, works twice as fast.",
+"a": "which",
+"o": [
+[
+"which",
+"đại từ chỉ vật"
+],
+[
+"who",
+"chỉ người"
+],
+[
+"whom",
+"tân ngữ chỉ người"
+],
+[
+"whose",
+"của ai"
+]
+],
+"why": "Sau dấu phẩy, thêm thông tin về vật (the new scanner) và đứng trước động từ \"costs\": \"which\".",
+"vi": "Máy quét mới, giá chỉ bằng một nửa máy cũ, chạy nhanh gấp đôi.",
+"ci": 2
+},
+{
+"s": "Please read the manual ___ came with your coffee machine before using it.",
+"a": "that",
+"o": [
+[
+"who",
+"chỉ người"
+],
+[
+"whom",
+"tân ngữ chỉ người"
+],
+[
+"that",
+"đại từ quan hệ"
+],
+[
+"whose",
+"của ai"
+]
+],
+"why": "\"The manual\" là vật, ô trống đứng trước động từ \"came\": dùng \"that\" (hoặc which).",
+"vi": "Hãy đọc sách hướng dẫn đi kèm máy pha cà phê trước khi dùng.",
+"ci": 0
+},
+{
+"s": "Something ___ the report did not mention is the cost of shipping.",
+"a": "that",
+"o": [
+[
+"who",
+"chỉ người"
+],
+[
+"that",
+"đại từ quan hệ"
+],
+[
+"whom",
+"tân ngữ chỉ người"
+],
+[
+"whose",
+"của ai"
+]
+],
+"why": "Sau \"Something\" (không phải một vật cụ thể) dùng \"that\", không dùng who / whom / whose.",
+"vi": "Có một điều mà báo cáo không nhắc tới là chi phí vận chuyển.",
+"ci": 3
+}
+],
+"dt:tl": [
+{
+"s": "Our technicians ___ the air conditioning system next Tuesday.",
+"a": "will inspect",
+"o": [
+[
+"inspected",
+"đã kiểm tra"
+],
+[
+"will inspect",
+"sẽ kiểm tra"
+],
+[
+"have inspected",
+"đã kiểm tra xong"
+],
+[
+"inspecting",
+"V-ing"
+]
+],
+"why": "Mốc \"next Tuesday\" là tương lai: chia \"will inspect\".",
+"vi": "Kỹ thuật viên sẽ kiểm tra hệ thống điều hòa vào thứ Ba tuần sau.",
+"ci": 0
+},
+{
+"s": "The marketing team ___ the new campaign at tomorrow's staff meeting.",
+"a": "will present",
+"o": [
+[
+"will present",
+"sẽ trình bày"
+],
+[
+"presented",
+"đã trình bày"
+],
+[
+"has presented",
+"đã trình bày xong"
+],
+[
+"presenting",
+"V-ing"
+]
+],
+"why": "Mốc \"tomorrow's\" là tương lai: chia \"will present\".",
+"vi": "Nhóm tiếp thị sẽ trình bày chiến dịch mới tại cuộc họp nhân viên ngày mai.",
+"ci": 0
+},
+{
+"s": "The hotel ___ a complimentary breakfast to all guests starting next month.",
+"a": "will offer",
+"o": [
+[
+"offered",
+"đã tặng"
+],
+[
+"will offer",
+"sẽ tặng"
+],
+[
+"has offered",
+"đã tặng rồi"
+],
+[
+"offering",
+"V-ing"
+]
+],
+"why": "Mốc \"starting next month\" là tương lai: chia \"will offer\".",
+"vi": "Từ tháng sau, khách sạn sẽ tặng bữa sáng miễn phí cho mọi khách.",
+"ci": 0
+},
+{
+"s": "Look at those dark clouds; it ___ rain before the parade begins.",
+"a": "is going to",
+"o": [
+[
+"has gone to",
+"đã đi tới"
+],
+[
+"is going to",
+"sắp (dấu hiệu)"
+],
+[
+"was going to",
+"đã định (quá khứ)"
+],
+[
+"going to",
+"thiếu be"
+]
+],
+"why": "Có dấu hiệu nhìn thấy (mây đen) cho việc sắp xảy ra: dùng be going to, \"is going to\".",
+"vi": "Nhìn mây đen kia kìa; trời sắp mưa trước khi cuộc diễu hành bắt đầu.",
+"ci": 1
+},
+{
+"s": "Please wait here; the receptionist ___ you in a few minutes.",
+"a": "will call",
+"o": [
+[
+"called",
+"đã gọi"
+],
+[
+"has called",
+"đã gọi rồi"
+],
+[
+"will call",
+"sẽ gọi"
+],
+[
+"calling",
+"V-ing"
+]
+],
+"why": "Mốc \"in a few minutes\" là tương lai gần: chia \"will call\".",
+"vi": "Xin chờ ở đây; lễ tân sẽ gọi bạn trong vài phút nữa.",
+"ci": 0
+},
+{
+"s": "The manager says she ___ the results to the board as soon as the audit is finished.",
+"a": "will send",
+"o": [
+[
+"sent",
+"đã gửi"
+],
+[
+"will send",
+"sẽ gửi"
+],
+[
+"has sent",
+"đã gửi rồi"
+],
+[
+"sending",
+"V-ing"
+]
+],
+"why": "\"as soon as\" nói việc chưa xảy ra; vế chính chia tương lai: \"will send\".",
+"vi": "Quản lý nói bà sẽ gửi kết quả cho hội đồng ngay khi kiểm toán xong.",
+"ci": 2
+},
+{
+"s": "Next year, our firm ___ its headquarters to a larger building downtown.",
+"a": "will move",
+"o": [
+[
+"will move",
+"sẽ chuyển"
+],
+[
+"moved",
+"đã chuyển"
+],
+[
+"has moved",
+"đã chuyển rồi"
+],
+[
+"moving",
+"V-ing"
+]
+],
+"why": "Mốc \"Next year\" là tương lai: chia \"will move\".",
+"vi": "Năm sau, công ty chúng tôi sẽ dời trụ sở sang tòa nhà lớn hơn ở trung tâm.",
+"ci": 0
+},
+{
+"s": "The upcoming sale ___ for ten days, beginning on Friday.",
+"a": "will last",
+"o": [
+[
+"lasted",
+"đã kéo dài"
+],
+[
+"has lasted",
+"đã kéo dài rồi"
+],
+[
+"lasting",
+"V-ing"
+],
+[
+"will last",
+"sẽ kéo dài"
+]
+],
+"why": "\"upcoming\" và \"beginning on Friday\" nói chuyện chưa tới: chia \"will last\".",
+"vi": "Đợt giảm giá sắp tới sẽ kéo dài mười ngày, bắt đầu từ thứ Sáu.",
+"ci": 0
+}
+],
+"dl:ds": [
+{
+"s": "Ms. Tan's report is longer than ___, but both contain the same data.",
+"a": "mine",
+"o": [
+[
+"my",
+"của tôi (cần danh từ)"
+],
+[
+"mine",
+"của tôi"
+],
+[
+"me",
+"tôi (tân ngữ)"
+],
+[
+"myself",
+"chính tôi"
+]
+],
+"why": "Sau \"than\" không có danh từ, ý là báo cáo của tôi: đại từ sở hữu \"mine\".",
+"vi": "Báo cáo của cô Tan dài hơn của tôi, nhưng cả hai có cùng số liệu.",
+"ci": 0
+},
+{
+"s": "Please do not take the blue umbrella; ___ is the black one by the door.",
+"a": "mine",
+"o": [
+[
+"mine",
+"của tôi"
+],
+[
+"my",
+"của tôi (cần danh từ)"
+],
+[
+"me",
+"tôi (tân ngữ)"
+],
+[
+"I",
+"tôi (chủ ngữ)"
+]
+],
+"why": "Ô trống làm chủ ngữ của \"is\", thay cho \"ô của tôi\": đại từ sở hữu \"mine\".",
+"vi": "Đừng lấy cái ô xanh; ô của tôi là cái ô đen cạnh cửa.",
+"ci": 1
+},
+{
+"s": "We sent our proposal on Monday, and they sent ___ on Tuesday.",
+"a": "theirs",
+"o": [
+[
+"their",
+"của họ (cần danh từ)"
+],
+[
+"theirs",
+"của họ"
+],
+[
+"them",
+"họ (tân ngữ)"
+],
+[
+"they",
+"họ (chủ ngữ)"
+]
+],
+"why": "Sau \"sent\" không có danh từ, ý là đề xuất của họ: đại từ sở hữu \"theirs\".",
+"vi": "Chúng tôi gửi đề xuất hôm thứ Hai, còn họ gửi đề xuất của họ hôm thứ Ba.",
+"ci": 0
+},
+{
+"s": "Ms. Cole's desk is near the window, but Mr. Park says ___ is next to the printer.",
+"a": "his",
+"o": [
+[
+"him",
+"anh ấy (tân ngữ)"
+],
+[
+"his",
+"của anh ấy"
+],
+[
+"he",
+"anh ấy (chủ ngữ)"
+],
+[
+"himself",
+"chính anh ấy"
+]
+],
+"why": "Sau ô trống là động từ \"is\" và không có danh từ: đại từ sở hữu \"his\" (bàn của ông Park).",
+"vi": "Bàn cô Cole gần cửa sổ, nhưng ông Park nói bàn của ông ở cạnh máy in.",
+"ci": 1
+},
+{
+"s": "I left my notes at home, so could I please see ___, Ms. Park?",
+"a": "yours",
+"o": [
+[
+"your",
+"của cô (cần danh từ)"
+],
+[
+"you",
+"cô (tân ngữ)"
+],
+[
+"yours",
+"của cô"
+],
+[
+"yourselves",
+"chính các bạn"
+]
+],
+"why": "Sau \"see\" không có danh từ, ý là ghi chú của cô: đại từ sở hữu \"yours\".",
+"vi": "Tôi để quên ghi chú ở nhà, vậy tôi xem ghi chú của cô được không, cô Park?",
+"ci": 0
+},
+{
+"s": "Their department exceeded its target this quarter, and ___ did too.",
+"a": "ours",
+"o": [
+[
+"ours",
+"của chúng tôi"
+],
+[
+"our",
+"của chúng tôi (cần danh từ)"
+],
+[
+"us",
+"chúng tôi (tân ngữ)"
+],
+[
+"we",
+"chúng tôi (chủ ngữ)"
+]
+],
+"why": "Ô trống làm chủ ngữ của \"did\", thay cho \"phòng của chúng tôi\": đại từ sở hữu \"ours\".",
+"vi": "Phòng của họ vượt chỉ tiêu quý này, và phòng của chúng tôi cũng vậy.",
+"ci": 1
+},
+{
+"s": "The red folder on the desk is mine, and the blue one next to it is ___, Mr. Dunn.",
+"a": "yours",
+"o": [
+[
+"your",
+"của bạn (trước danh từ)"
+],
+[
+"yours",
+"của bạn (đứng một mình)"
+],
+[
+"you",
+"bạn"
+],
+[
+"yourself",
+"chính bạn"
+]
+],
+"why": "Sau \"is\" và không có danh từ theo sau (\"the blue one\" đã nói trước) → đại từ sở hữu đứng một mình \"yours\".",
+"vi": "Tập hồ sơ màu đỏ trên bàn là của tôi, còn tập màu xanh bên cạnh là của anh, anh Dunn.",
+"ci": 1
+},
+{
+"s": "Our supplier delivered on time, but ___ arrived three days late, as you know.",
+"a": "yours",
+"o": [
+[
+"your",
+"của bạn (cần danh từ)"
+],
+[
+"you",
+"bạn (tân ngữ)"
+],
+[
+"yourself",
+"chính bạn"
+],
+[
+"yours",
+"của bạn"
+]
+],
+"why": "Ô trống làm chủ ngữ của \"arrived\", thay cho \"hàng của nhà cung cấp bạn\": đại từ sở hữu \"yours\".",
+"vi": "Nhà cung cấp của chúng tôi giao đúng hạn, nhưng của bạn đến trễ ba ngày, như bạn biết.",
+"ci": 1
+}
+],
+"g:gioi": [
+{
+"s": "Employees are entitled to ___ for any overtime work.",
+"a": "compensation",
+"o": [
+[
+"compensate",
+"bồi thường (động từ)"
+],
+[
+"compensatory",
+"mang tính bù"
+],
+[
+"compensation",
+"tiền bồi thường"
+],
+[
+"compensatorily",
+"trạng từ"
+]
+],
+"why": "Sau giới từ \"to\" (entitled to) là ghế Danh từ.",
+"vi": "Nhân viên được quyền nhận bồi thường cho mọi giờ làm thêm.",
+"ci": 0
+},
+{
+"s": "We look forward to ___ the new branch next spring.",
+"a": "opening",
+"o": [
+[
+"opening",
+"việc mở"
+],
+[
+"opened",
+"đã mở"
+],
+[
+"open",
+"mở"
+],
+[
+"opens",
+"mở (ngôi thứ ba)"
+]
+],
+"why": "Sau giới từ \"to\" (look forward to) và có tân ngữ \"the new branch\": dùng V-ing.",
+"vi": "Chúng tôi mong được khai trương chi nhánh mới vào mùa xuân tới.",
+"ci": 1
+},
+{
+"s": "Mr. Ito is responsible for ___ of all incoming shipments.",
+"a": "inspection",
+"o": [
+[
+"inspect",
+"kiểm tra"
+],
+[
+"inspected",
+"được kiểm tra"
+],
+[
+"inspection",
+"việc kiểm tra"
+],
+[
+"inspective",
+"tính từ"
+]
+],
+"why": "Giữa giới từ \"for\" và giới từ \"of\" là ghế Danh từ.",
+"vi": "Ông Ito chịu trách nhiệm kiểm tra mọi lô hàng đến.",
+"ci": 2
+},
+{
+"s": "The contract is subject to ___ by the legal department.",
+"a": "approval",
+"o": [
+[
+"approve",
+"phê duyệt"
+],
+[
+"approved",
+"được duyệt"
+],
+[
+"approvingly",
+"trạng từ"
+],
+[
+"approval",
+"sự phê duyệt"
+]
+],
+"why": "Sau giới từ \"to\" (subject to) là ghế Danh từ.",
+"vi": "Hợp đồng phải được phòng pháp chế phê duyệt.",
+"ci": 0
+},
+{
+"s": "Mr. Park is skilled at ___ complex data for the finance team.",
+"a": "analyzing",
+"o": [
+[
+"analysis",
+"sự phân tích"
+],
+[
+"analytical",
+"mang tính phân tích"
+],
+[
+"analyzed",
+"đã phân tích"
+],
+[
+"analyzing",
+"việc phân tích"
+]
+],
+"why": "Sau giới từ \"at\" và có tân ngữ \"complex data\": dùng V-ing.",
+"vi": "Ông Park giỏi phân tích dữ liệu phức tạp cho nhóm tài chính.",
+"ci": 1
+},
+{
+"s": "We apologize for any ___ caused by the road closure.",
+"a": "inconvenience",
+"o": [
+[
+"inconvenient",
+"bất tiện"
+],
+[
+"inconveniently",
+"trạng từ"
+],
+[
+"inconvenience",
+"sự bất tiện"
+],
+[
+"inconvenienced",
+"bị làm phiền"
+]
+],
+"why": "Sau giới từ \"for any\" là ghế Danh từ.",
+"vi": "Chúng tôi xin lỗi vì mọi bất tiện do đường bị đóng.",
+"ci": 0
+},
+{
+"s": "By ___ the forms online, applicants can save a lot of time.",
+"a": "submitting",
+"o": [
+[
+"submission",
+"sự nộp"
+],
+[
+"submitted",
+"đã nộp"
+],
+[
+"submitting",
+"việc nộp"
+],
+[
+"submit",
+"nộp"
+]
+],
+"why": "Sau giới từ \"By\" và có tân ngữ \"the forms\": dùng V-ing.",
+"vi": "Bằng cách nộp mẫu đơn trực tuyến, ứng viên tiết kiệm được nhiều thời gian.",
+"ci": 1
+}
+],
+"g:tn": [
+{
+"s": "Please attach ___ of your address to the application form.",
+"a": "verification",
+"o": [
+[
+"verification",
+"sự xác minh"
+],
+[
+"verify",
+"xác minh"
+],
+[
+"verified",
+"đã xác minh"
+],
+[
+"verifiable",
+"có thể xác minh"
+]
+],
+"why": "Sau \"attach\" cần tân ngữ, trước \"of\": ghế Danh từ.",
+"vi": "Hãy đính kèm giấy xác minh địa chỉ vào đơn đăng ký.",
+"ci": 0
+},
+{
+"s": "The hotel offers free ___ to guests who book directly.",
+"a": "access",
+"o": [
+[
+"accessible",
+"dễ tiếp cận"
+],
+[
+"access",
+"quyền truy cập"
+],
+[
+"accessibly",
+"trạng từ"
+],
+[
+"accessed",
+"đã truy cập"
+]
+],
+"why": "Sau \"offers free\" (tính từ) câu chưa có tân ngữ: ghế Danh từ.",
+"vi": "Khách sạn tặng quyền truy cập miễn phí cho khách đặt phòng trực tiếp.",
+"ci": 1
+},
+{
+"s": "The survey results suggest that customers want greater ___ in pricing.",
+"a": "transparency",
+"o": [
+[
+"transparent",
+"minh bạch"
+],
+[
+"transparently",
+"trạng từ"
+],
+[
+"transparency",
+"sự minh bạch"
+],
+[
+"transpire",
+"lộ ra"
+]
+],
+"why": "Sau \"want greater\" (tính từ) cần một tân ngữ: ghế Danh từ.",
+"vi": "Kết quả khảo sát cho thấy khách hàng muốn giá cả minh bạch hơn.",
+"ci": 1
+},
+{
+"s": "Ms. Alvarez has gained valuable ___ in project management over the years.",
+"a": "experience",
+"o": [
+[
+"experienced",
+"có kinh nghiệm"
+],
+[
+"experiencing",
+"đang trải qua"
+],
+[
+"experientially",
+"trạng từ"
+],
+[
+"experience",
+"kinh nghiệm"
+]
+],
+"why": "Sau \"has gained valuable\" (tính từ) cần vật được nhận: ghế Danh từ.",
+"vi": "Cô Alvarez tích lũy được nhiều kinh nghiệm quản lý dự án qua các năm.",
+"ci": 1
+},
+{
+"s": "Our team is still waiting to receive ___ from the regional office.",
+"a": "approval",
+"o": [
+[
+"approval",
+"sự phê duyệt"
+],
+[
+"approve",
+"phê duyệt"
+],
+[
+"approved",
+"đã duyệt"
+],
+[
+"approving",
+"đang duyệt"
+]
+],
+"why": "Sau \"receive\" cần vật được nhận, trước \"from\": ghế Danh từ.",
+"vi": "Nhóm chúng tôi vẫn đang chờ nhận phê duyệt từ văn phòng khu vực.",
+"ci": 2
+},
+{
+"s": "The committee will announce its ___ at the end of the month.",
+"a": "decision",
+"o": [
+[
+"decide",
+"quyết định (động từ)"
+],
+[
+"decided",
+"đã quyết định"
+],
+[
+"decisively",
+"trạng từ"
+],
+[
+"decision",
+"quyết định"
+]
+],
+"why": "Sau \"announce its\" cần vật được công bố: ghế Danh từ.",
+"vi": "Ủy ban sẽ công bố quyết định vào cuối tháng.",
+"ci": 1
+},
+{
+"s": "The company has made a major ___ to local education this year.",
+"a": "contribution",
+"o": [
+[
+"contribute",
+"đóng góp"
+],
+[
+"contributing",
+"đang đóng góp"
+],
+[
+"contribution",
+"sự đóng góp"
+],
+[
+"contributed",
+"đã đóng góp"
+]
+],
+"why": "Sau \"made a major\" (tính từ) cần tân ngữ: ghế Danh từ.",
+"vi": "Năm nay công ty có đóng góp lớn cho giáo dục địa phương.",
+"ci": 1
+}
+],
+"dl:tn": [
+{
+"s": "The receptionist greeted the guests and showed ___ to their rooms.",
+"a": "them",
+"o": [
+[
+"they",
+"họ (chủ ngữ)"
+],
+[
+"them",
+"họ (tân ngữ)"
+],
+[
+"their",
+"của họ"
+],
+[
+"theirs",
+"của họ (đứng một mình)"
+]
+],
+"why": "Sau động từ \"showed\" cần tân ngữ chỉ người: \"them\".",
+"vi": "Lễ tân chào khách và dẫn họ về phòng.",
+"ci": 0
+},
+{
+"s": "Ms. Rossi is new, so please give ___ a copy of the employee handbook.",
+"a": "her",
+"o": [
+[
+"she",
+"cô ấy (chủ ngữ)"
+],
+[
+"hers",
+"của cô ấy"
+],
+[
+"herself",
+"chính cô ấy"
+],
+[
+"her",
+"cô ấy (tân ngữ)"
+]
+],
+"why": "Sau động từ \"give\" cần tân ngữ chỉ người nhận: \"her\".",
+"vi": "Cô Rossi mới vào, nên xin đưa cô ấy một bản cẩm nang nhân viên.",
+"ci": 0
+},
+{
+"s": "Mr. Lim called yesterday, and I will call ___ back this afternoon.",
+"a": "him",
+"o": [
+[
+"he",
+"anh ấy (chủ ngữ)"
+],
+[
+"his",
+"của anh ấy"
+],
+[
+"him",
+"anh ấy (tân ngữ)"
+],
+[
+"himself",
+"chính anh ấy"
+]
+],
+"why": "Sau động từ \"call\" cần tân ngữ: \"him\".",
+"vi": "Ông Lim gọi hôm qua, và chiều nay tôi sẽ gọi lại cho ông ấy.",
+"ci": 0
+},
+{
+"s": "The manager wants to talk with ___ about the schedule change, Mr. Hill.",
+"a": "you",
+"o": [
+[
+"your",
+"của ông"
+],
+[
+"you",
+"ông (tân ngữ)"
+],
+[
+"yours",
+"của ông (đứng một mình)"
+],
+[
+"yourself",
+"chính ông"
+]
+],
+"why": "Sau giới từ \"with\" cần đại từ tân ngữ: \"you\".",
+"vi": "Quản lý muốn trao đổi với ông về việc đổi lịch, thưa ông Hill.",
+"ci": 1
+},
+{
+"s": "The mobile app lets ___ order food from any café on campus.",
+"a": "us",
+"o": [
+[
+"we",
+"chúng tôi (chủ ngữ)"
+],
+[
+"our",
+"của chúng tôi"
+],
+[
+"ours",
+"của chúng tôi (đứng một mình)"
+],
+[
+"us",
+"chúng tôi (tân ngữ)"
+]
+],
+"why": "Ô trống nằm giữa động từ \"lets\" và động từ \"order\": đại từ tân ngữ \"us\".",
+"vi": "Ứng dụng cho phép chúng tôi gọi món từ bất kỳ quán cà phê nào trong khuôn viên.",
+"ci": 2
+},
+{
+"s": "The printer is jammed again, so please ask the technician to repair ___ today.",
+"a": "it",
+"o": [
+[
+"its",
+"của nó"
+],
+[
+"itself",
+"chính nó"
+],
+[
+"it",
+"nó (tân ngữ)"
+],
+[
+"they",
+"họ"
+]
+],
+"why": "Sau động từ \"repair\" cần tân ngữ thay cho máy in: \"it\".",
+"vi": "Máy in lại bị kẹt giấy, nên hãy nhờ kỹ thuật viên sửa nó hôm nay.",
+"ci": 0
+},
+{
+"s": "Please remind ___ to renew the software license before it expires.",
+"a": "me",
+"o": [
+[
+"I",
+"tôi (chủ ngữ)"
+],
+[
+"me",
+"tôi (tân ngữ)"
+],
+[
+"my",
+"của tôi"
+],
+[
+"mine",
+"của tôi (đứng một mình)"
+]
+],
+"why": "Sau động từ \"remind\" cần tân ngữ chỉ người: \"me\".",
+"vi": "Xin nhắc tôi gia hạn giấy phép phần mềm trước khi hết hạn.",
+"ci": 0
+}
+],
+"dt:htht": [
+{
+"s": "The company ___ its customer base by thirty percent since it launched the mobile app.",
+"a": "has increased",
+"o": [
+[
+"has increased",
+"đã tăng (đến nay)"
+],
+[
+"increased",
+"đã tăng"
+],
+[
+"will increase",
+"sẽ tăng"
+],
+[
+"increasing",
+"V-ing"
+]
+],
+"why": "Mốc \"since\" nối từ quá khứ tới nay: hiện tại hoàn thành \"has increased\".",
+"vi": "Công ty đã tăng thêm ba mươi phần trăm khách hàng kể từ khi ra mắt ứng dụng.",
+"ci": 0
+},
+{
+"s": "Ms. Gomez ___ as our senior accountant for five years.",
+"a": "has worked",
+"o": [
+[
+"has worked",
+"đã làm (đến nay)"
+],
+[
+"worked",
+"đã làm"
+],
+[
+"will work",
+"sẽ làm"
+],
+[
+"works",
+"làm"
+]
+],
+"why": "\"for five years\" kéo dài tới nay: hiện tại hoàn thành \"has worked\".",
+"vi": "Cô Gomez làm kế toán trưởng của chúng tôi được năm năm.",
+"ci": 1
+},
+{
+"s": "So far, more than two hundred people ___ for the training course.",
+"a": "have registered",
+"o": [
+[
+"have registered",
+"đã đăng ký (đến nay)"
+],
+[
+"registered",
+"đã đăng ký"
+],
+[
+"registering",
+"V-ing"
+],
+[
+"to register",
+"để đăng ký"
+]
+],
+"why": "\"So far\" (tính tới giờ): hiện tại hoàn thành \"have registered\".",
+"vi": "Cho tới nay hơn hai trăm người đã đăng ký khóa đào tạo.",
+"ci": 2
+},
+{
+"s": "The maintenance crew ___ the elevator since early this morning, and they are still not finished.",
+"a": "has been repairing",
+"o": [
+[
+"repaired",
+"đã sửa"
+],
+[
+"will repair",
+"sẽ sửa"
+],
+[
+"has been repairing",
+"đang sửa liên tục"
+],
+[
+"repairing",
+"V-ing"
+]
+],
+"why": "\"since early this morning\" và \"still not finished\": việc kéo dài tới giờ, dùng \"has been repairing\".",
+"vi": "Tổ bảo trì sửa thang máy từ sáng sớm tới giờ và vẫn chưa xong.",
+"ci": 3
+},
+{
+"s": "Our website ___ more than ten thousand visitors since the new design went live.",
+"a": "has attracted",
+"o": [
+[
+"has attracted",
+"đã thu hút (đến nay)"
+],
+[
+"attracted",
+"đã thu hút"
+],
+[
+"will attract",
+"sẽ thu hút"
+],
+[
+"attracting",
+"V-ing"
+]
+],
+"why": "Mốc \"since\" nối từ quá khứ tới nay: hiện tại hoàn thành \"has attracted\".",
+"vi": "Trang web đã thu hút hơn mười nghìn lượt truy cập kể từ khi giao diện mới ra mắt.",
+"ci": 0
+},
+{
+"s": "The research team ___ three prototypes so far this year.",
+"a": "has built",
+"o": [
+[
+"built",
+"đã chế tạo"
+],
+[
+"will be built",
+"sẽ được chế tạo"
+],
+[
+"was building",
+"đang chế tạo (lúc đó)"
+],
+[
+"has built",
+"đã chế tạo (đến nay)"
+]
+],
+"why": "\"so far this year\" (tính tới giờ): hiện tại hoàn thành \"has built\".",
+"vi": "Nhóm nghiên cứu đã chế tạo ba mẫu thử từ đầu năm tới nay.",
+"ci": 2
+},
+{
+"s": "We ___ for the shipment since Monday, but it still has not arrived.",
+"a": "have been waiting",
+"o": [
+[
+"waited",
+"đã chờ"
+],
+[
+"will wait",
+"sẽ chờ"
+],
+[
+"have been waiting",
+"đã chờ liên tục"
+],
+[
+"are waited",
+"bị chờ"
+]
+],
+"why": "\"since Monday\" và \"still has not arrived\": việc kéo dài tới giờ, dùng \"have been waiting\".",
+"vi": "Chúng tôi chờ lô hàng từ thứ Hai tới giờ mà nó vẫn chưa đến.",
+"ci": 3
+}
+],
+"dl:qn": [
+{
+"s": "The technician ___ repaired our server is on holiday this week.",
+"a": "who",
+"o": [
+[
+"who",
+"người (chủ ngữ)"
+],
+[
+"whom",
+"người (tân ngữ)"
+],
+[
+"whose",
+"của người"
+],
+[
+"which",
+"vật"
+]
+],
+"why": "\"The technician\" là người và ô trống làm chủ ngữ của \"repaired\": dùng \"who\".",
+"vi": "Kỹ thuật viên sửa máy chủ của chúng tôi tuần này đang nghỉ phép.",
+"ci": 0
+},
+{
+"s": "The manager for ___ she worked in Tokyo has just retired.",
+"a": "whom",
+"o": [
+[
+"whom",
+"người (sau giới từ)"
+],
+[
+"who",
+"người (chủ ngữ)"
+],
+[
+"whose",
+"của người"
+],
+[
+"which",
+"vật"
+]
+],
+"why": "Sau giới từ \"for\" và chỉ người: dùng \"whom\".",
+"vi": "Người quản lý mà cô từng làm cho ở Tokyo vừa nghỉ hưu.",
+"ci": 1
+},
+{
+"s": "Dr. Mehta, ___ leads our research team, will give the opening speech.",
+"a": "who",
+"o": [
+[
+"whom",
+"người (tân ngữ)"
+],
+[
+"whose",
+"của người"
+],
+[
+"who",
+"người (chủ ngữ)"
+],
+[
+"which",
+"vật"
+]
+],
+"why": "Sau dấu phẩy, thêm thông tin về người và đứng trước động từ \"leads\": \"who\".",
+"vi": "Tiến sĩ Mehta, người dẫn dắt nhóm nghiên cứu, sẽ phát biểu khai mạc.",
+"ci": 2
+},
+{
+"s": "I would like you to meet Ms. Lund, ___ will be your trainer this month.",
+"a": "who",
+"o": [
+[
+"whom",
+"người (tân ngữ)"
+],
+[
+"who",
+"người (chủ ngữ)"
+],
+[
+"whose",
+"của người"
+],
+[
+"which",
+"vật"
+]
+],
+"why": "Sau dấu phẩy, ô trống thêm thông tin về người và đứng trước \"will be\": \"who\".",
+"vi": "Tôi muốn giới thiệu cô Lund, người sẽ là người huấn luyện của bạn trong tháng này.",
+"ci": 2
+},
+{
+"s": "The people with ___ you will be working are all from the design team.",
+"a": "whom",
+"o": [
+[
+"who",
+"người (chủ ngữ)"
+],
+[
+"whom",
+"người (sau giới từ)"
+],
+[
+"whose",
+"của người"
+],
+[
+"which",
+"vật"
+]
+],
+"why": "Sau giới từ \"with\" và chỉ người: dùng \"whom\".",
+"vi": "Những người bạn sẽ cùng làm việc đều thuộc nhóm thiết kế.",
+"ci": 1
+},
+{
+"s": "Visitors ___ forget their passes must sign in at the front desk.",
+"a": "who",
+"o": [
+[
+"whom",
+"người (tân ngữ)"
+],
+[
+"whose",
+"của người"
+],
+[
+"which",
+"vật"
+],
+[
+"who",
+"người (chủ ngữ)"
+]
+],
+"why": "\"Visitors\" là người và ô trống đứng trước động từ \"forget\": dùng \"who\".",
+"vi": "Khách quên thẻ ra vào phải ký tên ở quầy lễ tân.",
+"ci": 0
+},
+{
+"s": "Mr. Sato, ___ joined us in March, has already trained five interns.",
+"a": "who",
+"o": [
+[
+"whom",
+"người (tân ngữ)"
+],
+[
+"whose",
+"của người"
+],
+[
+"who",
+"người (chủ ngữ)"
+],
+[
+"which",
+"vật"
+]
+],
+"why": "Sau dấu phẩy, thêm thông tin về người và đứng trước động từ \"joined\": \"who\".",
+"vi": "Ông Sato, người vào công ty hồi tháng Ba, đã huấn luyện năm thực tập sinh.",
+"ci": 2
+}
+],
+"nh:edng": [
+{
+"s": "Several clients were ___ with the late delivery.",
+"a": "disappointed",
+"o": [
+[
+"disappointing",
+"gây thất vọng"
+],
+[
+"disappointment",
+"sự thất vọng"
+],
+[
+"disappoint",
+"làm thất vọng"
+],
+[
+"disappointed",
+"thất vọng"
+]
+],
+"why": "Sau \"were\" là Tính từ. Khách CẢM THẤY thất vọng, nên dùng -ed: disappointed.",
+"vi": "Một số khách hàng thất vọng vì giao hàng trễ.",
+"ci": 0
+},
+{
+"s": "The manager gave an ___ speech that motivated the entire sales team.",
+"a": "inspiring",
+"o": [
+[
+"inspired",
+"được truyền cảm hứng"
+],
+[
+"inspiration",
+"cảm hứng"
+],
+[
+"inspire",
+"truyền cảm hứng"
+],
+[
+"inspiring",
+"truyền cảm hứng"
+]
+],
+"why": "Trước Danh từ \"speech\" là Tính từ. Bài nói GÂY ra cảm giác, nên dùng -ing: inspiring.",
+"vi": "Quản lý có bài phát biểu truyền cảm hứng, thúc đẩy cả nhóm bán hàng.",
+"ci": 1
+},
+{
+"s": "The ___ news about the merger spread quickly through the office.",
+"a": "surprising",
+"o": [
+[
+"surprised",
+"ngạc nhiên"
+],
+[
+"surprise",
+"sự ngạc nhiên"
+],
+[
+"surprisingly",
+"trạng từ"
+],
+[
+"surprising",
+"gây ngạc nhiên"
+]
+],
+"why": "Trước Danh từ \"news\" là Tính từ. Tin tức GÂY ra cảm giác, nên dùng -ing: surprising.",
+"vi": "Tin bất ngờ về vụ sáp nhập lan nhanh khắp văn phòng.",
+"ci": 1
+},
+{
+"s": "Travelers felt ___ after waiting four hours for a delayed flight.",
+"a": "exhausted",
+"o": [
+[
+"exhausting",
+"gây kiệt sức"
+],
+[
+"exhausted",
+"kiệt sức"
+],
+[
+"exhaustion",
+"sự kiệt sức"
+],
+[
+"exhaust",
+"làm kiệt sức"
+]
+],
+"why": "Sau \"felt\" là Tính từ. Hành khách CẢM THẤY mệt, nên dùng -ed: exhausted.",
+"vi": "Hành khách thấy kiệt sức sau bốn giờ chờ chuyến bay bị hoãn.",
+"ci": 0
+},
+{
+"s": "It was a ___ journey, and we reached the hotel after midnight.",
+"a": "tiring",
+"o": [
+[
+"tired",
+"thấy mệt"
+],
+[
+"tiring",
+"mệt mỏi"
+],
+[
+"tire",
+"làm mệt"
+],
+[
+"tiredly",
+"trạng từ"
+]
+],
+"why": "Trước Danh từ \"journey\" là Tính từ. Chuyến đi GÂY ra cảm giác, nên dùng -ing: tiring.",
+"vi": "Đó là một chuyến đi mệt mỏi, và chúng tôi tới khách sạn sau nửa đêm.",
+"ci": 1
+},
+{
+"s": "Ms. Ito was ___ when the committee praised her proposal.",
+"a": "delighted",
+"o": [
+[
+"delighting",
+"gây vui mừng"
+],
+[
+"delight",
+"niềm vui"
+],
+[
+"delightfully",
+"trạng từ"
+],
+[
+"delighted",
+"vui mừng"
+]
+],
+"why": "Sau \"was\" là Tính từ. Cô Ito CẢM THẤY vui, nên dùng -ed: delighted.",
+"vi": "Cô Ito rất vui khi ủy ban khen đề xuất của cô.",
+"ci": 0
+}
+],
+"dl:l1": [
+{
+"s": "___ new employee receives a welcome kit on the first day.",
+"a": "Each",
+"o": [
+[
+"All",
+"tất cả"
+],
+[
+"Each",
+"mỗi"
+],
+[
+"Many",
+"nhiều"
+],
+[
+"Several",
+"vài"
+]
+],
+"why": "Sau ô trống là danh từ số ít \"employee\" và động từ \"receives\": \"Each\".",
+"vi": "Mỗi nhân viên mới nhận một bộ quà chào mừng vào ngày đầu.",
+"ci": 0
+},
+{
+"s": "We interviewed two applicants, but ___ candidate has enough experience, so we will keep searching.",
+"a": "Neither",
+"o": [
+[
+"Both",
+"cả hai"
+],
+[
+"Several",
+"vài"
+],
+[
+"All",
+"tất cả"
+],
+[
+"Neither",
+"không ai trong hai"
+]
+],
+"why": "Câu nói về hai ứng viên, danh từ số ít \"candidate\" và nghĩa phủ định: \"Neither\".",
+"vi": "Không ứng viên nào trong hai người đủ kinh nghiệm, nên chúng tôi sẽ tiếp tục tìm.",
+"ci": 2
+},
+{
+"s": "We check ___ shipment carefully before it leaves the warehouse.",
+"a": "every",
+"o": [
+[
+"every",
+"mỗi"
+],
+[
+"all",
+"tất cả"
+],
+[
+"many",
+"nhiều"
+],
+[
+"few",
+"ít"
+]
+],
+"why": "Sau ô trống là danh từ số ít \"shipment\": cần \"every\".",
+"vi": "Chúng tôi kiểm tra kỹ từng lô hàng trước khi rời kho.",
+"ci": 0
+},
+{
+"s": "Customers may park in ___ lot, because both are free of charge.",
+"a": "either",
+"o": [
+[
+"either",
+"một trong hai"
+],
+[
+"another",
+"thêm một"
+],
+[
+"all",
+"tất cả"
+],
+[
+"some",
+"vài"
+]
+],
+"why": "Có \"both\" (hai bãi) và danh từ số ít \"lot\": \"either\".",
+"vi": "Khách có thể đậu xe ở bãi nào cũng được, vì cả hai đều miễn phí.",
+"ci": 2
+},
+{
+"s": "___ room in the hotel has a safe and a small refrigerator.",
+"a": "Every",
+"o": [
+[
+"Many",
+"nhiều"
+],
+[
+"Several",
+"vài"
+],
+[
+"Every",
+"mỗi"
+],
+[
+"Few",
+"ít"
+]
+],
+"why": "Sau ô trống là danh từ số ít \"room\" và động từ \"has\": \"Every\".",
+"vi": "Mỗi phòng trong khách sạn đều có két sắt và tủ lạnh nhỏ.",
+"ci": 0
+},
+{
+"s": "Mr. Okoye asked for ___ chance to explain the plan before the vote.",
+"a": "another",
+"o": [
+[
+"other",
+"khác"
+],
+[
+"others",
+"những cái khác"
+],
+[
+"many",
+"nhiều"
+],
+[
+"another",
+"thêm một"
+]
+],
+"why": "Sau ô trống là danh từ số ít \"chance\", nghĩa thêm một cơ hội: \"another\".",
+"vi": "Ông Okoye xin thêm một cơ hội để giải thích kế hoạch trước khi bỏ phiếu.",
+"ci": 1
+}
+],
+"dl:lk": [
+{
+"s": "How ___ luggage is each passenger allowed to take?",
+"a": "much",
+"o": [
+[
+"many",
+"nhiều (đếm được)"
+],
+[
+"much",
+"nhiều"
+],
+[
+"few",
+"ít (đếm được)"
+],
+[
+"several",
+"vài"
+]
+],
+"why": "\"luggage\" là danh từ không đếm được: \"much\".",
+"vi": "Mỗi hành khách được mang bao nhiêu hành lý?",
+"ci": 0
+},
+{
+"s": "There is very ___ furniture in the new office, so we need to place an order.",
+"a": "little",
+"o": [
+[
+"few",
+"ít (đếm được)"
+],
+[
+"many",
+"nhiều"
+],
+[
+"little",
+"rất ít"
+],
+[
+"several",
+"vài"
+]
+],
+"why": "\"furniture\" không đếm được và nghĩa rất ít: \"little\".",
+"vi": "Văn phòng mới có rất ít đồ nội thất, nên chúng ta cần đặt hàng.",
+"ci": 1
+},
+{
+"s": "Mr. Jones needs a ___ advice before making the final decision.",
+"a": "little",
+"o": [
+[
+"few",
+"một vài"
+],
+[
+"little",
+"một chút"
+],
+[
+"many",
+"nhiều"
+],
+[
+"several",
+"vài"
+]
+],
+"why": "\"advice\" không đếm được, nghĩa một chút và đủ dùng: \"a little\".",
+"vi": "Ông Jones cần một chút lời khuyên trước khi quyết định cuối cùng.",
+"ci": 2
+},
+{
+"s": "We should use ___ paper this year to reduce office costs.",
+"a": "less",
+"o": [
+[
+"fewer",
+"ít hơn (đếm được)"
+],
+[
+"many",
+"nhiều"
+],
+[
+"less",
+"ít hơn"
+],
+[
+"several",
+"vài"
+]
+],
+"why": "\"paper\" không đếm được, nghĩa ít hơn trước: \"less\".",
+"vi": "Năm nay chúng ta nên dùng ít giấy hơn để giảm chi phí văn phòng.",
+"ci": 3
+},
+{
+"s": "___ of the equipment in the laboratory is more than ten years old.",
+"a": "A great deal",
+"o": [
+[
+"A few",
+"một vài"
+],
+[
+"A great deal",
+"rất nhiều"
+],
+[
+"Several",
+"vài"
+],
+[
+"Many",
+"nhiều"
+]
+],
+"why": "\"the equipment\" không đếm được, ô trống mở đầu câu và nghĩa nhiều: \"A great deal\".",
+"vi": "Phần lớn thiết bị trong phòng thí nghiệm đã hơn mười năm tuổi.",
+"ci": 4
+},
+{
+"s": "Because of ___ rainfall this season, farmers expect smaller harvests.",
+"a": "little",
+"o": [
+[
+"few",
+"ít (đếm được)"
+],
+[
+"many",
+"nhiều"
+],
+[
+"little",
+"rất ít"
+],
+[
+"several",
+"vài"
+]
+],
+"why": "\"rainfall\" không đếm được và nghĩa rất ít: \"little\".",
+"vi": "Vì mùa này mưa rất ít, nông dân dự kiến thu hoạch kém hơn.",
+"ci": 1
+}
+],
+"cn:md": [
+{
+"s": "The firm sends reminders by text message ___ clients do not miss their appointments.",
+"a": "so that",
+"o": [
+[
+"so that",
+"để"
+],
+[
+"in spite of",
+"mặc dù"
+],
+[
+"unless",
+"trừ khi"
+],
+[
+"therefore",
+"vì vậy"
+]
+],
+"why": "Sau ô trống là mệnh đề \"clients do not miss…\", nêu mục đích gửi nhắc nhở: \"so that\".",
+"vi": "Công ty gửi tin nhắn nhắc để khách không lỡ cuộc hẹn.",
+"ci": 0
+},
+{
+"s": "We are training extra staff ___ the busy holiday season.",
+"a": "in preparation for",
+"o": [
+[
+"so that",
+"để"
+],
+[
+"however",
+"tuy nhiên"
+],
+[
+"in preparation for",
+"để chuẩn bị cho"
+],
+[
+"because",
+"vì"
+]
+],
+"why": "Sau ô trống là cụm danh từ \"the busy holiday season\", nêu mục đích đào tạo: \"in preparation for\".",
+"vi": "Chúng tôi đang đào tạo thêm nhân viên để chuẩn bị cho mùa lễ đông khách.",
+"ci": 1
+},
+{
+"s": "The company wants to improve customer satisfaction. ___, it has opened a 24-hour help line.",
+"a": "To that end",
+"o": [
+[
+"By contrast",
+"ngược lại"
+],
+[
+"Otherwise",
+"nếu không"
+],
+[
+"To that end",
+"để đạt điều đó"
+],
+[
+"Nevertheless",
+"tuy vậy"
+]
+],
+"why": "Ô trống mở đầu câu mới, sau là dấu phẩy; câu trước nêu mục tiêu, câu này nêu biện pháp: \"To that end\".",
+"vi": "Công ty muốn nâng sự hài lòng của khách. Để đạt điều đó, công ty đã mở đường dây hỗ trợ 24 giờ.",
+"ci": 2
+},
+{
+"s": "Please arrive ten minutes early ___ the session can start on time.",
+"a": "in order that",
+"o": [
+[
+"even though",
+"mặc dù"
+],
+[
+"as if",
+"như thể"
+],
+[
+"instead of",
+"thay vì"
+],
+[
+"in order that",
+"để"
+]
+],
+"why": "Sau ô trống là mệnh đề \"the session can start…\", nêu mục đích đến sớm: \"in order that\".",
+"vi": "Xin đến sớm mười phút để buổi học bắt đầu đúng giờ.",
+"ci": 0
+},
+{
+"s": "Mr. Reyes labeled every folder ___ the auditors could find documents easily.",
+"a": "so that",
+"o": [
+[
+"so that",
+"để"
+],
+[
+"because of",
+"bởi vì"
+],
+[
+"whereas",
+"trong khi"
+],
+[
+"as a result",
+"kết quả là"
+]
+],
+"why": "Sau ô trống là mệnh đề \"the auditors could find…\", nêu mục đích dán nhãn: \"so that\".",
+"vi": "Ông Reyes dán nhãn mọi tập hồ sơ để kiểm toán viên dễ tìm tài liệu.",
+"ci": 0
+},
+{
+"s": "The council wants to attract more tourists. ___, it will fund a new visitor center.",
+"a": "For this purpose",
+"o": [
+[
+"For this purpose",
+"vì mục đích đó"
+],
+[
+"Even so",
+"dù vậy"
+],
+[
+"Otherwise",
+"nếu không"
+],
+[
+"Similarly",
+"tương tự"
+]
+],
+"why": "Ô trống mở đầu câu mới, sau là dấu phẩy; câu trước nêu mục tiêu, câu này nêu biện pháp: \"For this purpose\".",
+"vi": "Hội đồng muốn thu hút thêm du khách. Vì mục đích đó, hội đồng sẽ tài trợ một trung tâm du khách mới.",
+"ci": 2
+}
+],
+"dt:to": [
+{
+"s": "The airline hopes ___ its on-time record by the end of the year.",
+"a": "to improve",
+"o": [
+[
+"improving",
+"V-ing"
+],
+[
+"improved",
+"đã cải thiện"
+],
+[
+"improves",
+"cải thiện"
+],
+[
+"to improve",
+"để cải thiện"
+]
+],
+"why": "Sau \"hopes\" dùng to V: \"to improve\".",
+"vi": "Hãng bay hy vọng cải thiện tỷ lệ đúng giờ trước cuối năm.",
+"ci": 0
+},
+{
+"s": "Staff are reminded ___ their ID badges when entering the building.",
+"a": "to wear",
+"o": [
+[
+"wearing",
+"V-ing"
+],
+[
+"wore",
+"đã đeo"
+],
+[
+"wear",
+"đeo"
+],
+[
+"to wear",
+"để đeo"
+]
+],
+"why": "Sau \"are reminded\" (nhắc ai làm gì) dùng to V: \"to wear\".",
+"vi": "Nhân viên được nhắc đeo thẻ khi vào tòa nhà.",
+"ci": 1
+},
+{
+"s": "We use recycled boxes ___ the amount of packaging waste.",
+"a": "to reduce",
+"o": [
+[
+"to reduce",
+"để giảm"
+],
+[
+"reducing",
+"V-ing"
+],
+[
+"reduced",
+"đã giảm"
+],
+[
+"reduces",
+"giảm"
+]
+],
+"why": "Ô trống chỉ MỤC ĐÍCH dùng hộp tái chế: to V, \"to reduce\".",
+"vi": "Chúng tôi dùng hộp tái chế để giảm lượng rác bao bì.",
+"ci": 2
+},
+{
+"s": "Ms. Bui would like ___ the schedule for Thursday's training session.",
+"a": "to confirm",
+"o": [
+[
+"to confirm",
+"xác nhận"
+],
+[
+"confirming",
+"V-ing"
+],
+[
+"confirmed",
+"đã xác nhận"
+],
+[
+"confirm",
+"xác nhận (gốc)"
+]
+],
+"why": "Sau \"would like\" dùng to V: \"to confirm\".",
+"vi": "Cô Bui muốn xác nhận lịch buổi đào tạo thứ Năm.",
+"ci": 0
+},
+{
+"s": "The board expects the new director ___ the budget within two weeks.",
+"a": "to submit",
+"o": [
+[
+"submitting",
+"V-ing"
+],
+[
+"submit",
+"nộp (gốc)"
+],
+[
+"to submit",
+"nộp"
+],
+[
+"submitted",
+"đã nộp"
+]
+],
+"why": "Sau \"expects\" + người dùng to V: \"to submit\".",
+"vi": "Hội đồng quản trị kỳ vọng giám đốc mới nộp ngân sách trong hai tuần.",
+"ci": 1
+}
+],
+"ct:snhat": [
+{
+"s": "Of the four hotels we visited, the Harbor Inn has the ___ rooms.",
+"a": "largest",
+"o": [
+[
+"larger",
+"lớn hơn"
+],
+[
+"large",
+"lớn"
+],
+[
+"most large",
+"sai dạng"
+],
+[
+"largest",
+"lớn nhất"
+]
+],
+"why": "\"Of the four\" và \"the\" báo dạng nhất: \"largest\".",
+"vi": "Trong bốn khách sạn chúng tôi tới, Harbor Inn có các phòng rộng nhất.",
+"ci": 0
+},
+{
+"s": "This is the ___ efficient engine our company has ever built.",
+"a": "most",
+"o": [
+[
+"more",
+"hơn"
+],
+[
+"mostly",
+"phần lớn"
+],
+[
+"much",
+"nhiều"
+],
+[
+"most",
+"nhất"
+]
+],
+"why": "\"the\" và \"ever\" báo dạng nhất; efficient là tính từ dài: \"most\".",
+"vi": "Đây là động cơ hiệu quả nhất mà công ty từng chế tạo.",
+"ci": 2
+},
+{
+"s": "Of all the branches, the Hue branch received the ___ complaints this year.",
+"a": "fewest",
+"o": [
+[
+"fewest",
+"ít nhất"
+],
+[
+"fewer",
+"ít hơn"
+],
+[
+"few",
+"ít"
+],
+[
+"least few",
+"sai dạng"
+]
+],
+"why": "\"Of all\" và \"the\" báo dạng nhất; complaints đếm được: \"fewest\".",
+"vi": "Trong mọi chi nhánh, chi nhánh Huế nhận ít khiếu nại nhất năm nay.",
+"ci": 0
+},
+{
+"s": "Saturday is traditionally the ___ day of the week for our restaurant.",
+"a": "busiest",
+"o": [
+[
+"busiest",
+"bận nhất"
+],
+[
+"busier",
+"bận hơn"
+],
+[
+"busy",
+"bận"
+],
+[
+"most busy",
+"sai dạng"
+]
+],
+"why": "\"the\" và mốc rộng \"of the week\" báo dạng nhất: \"busiest\".",
+"vi": "Thứ Bảy thường là ngày đông khách nhất trong tuần của nhà hàng chúng tôi.",
+"ci": 2
+},
+{
+"s": "Ms. Jung gave the ___ presentation of all the speakers at the conference.",
+"a": "best",
+"o": [
+[
+"best",
+"hay nhất"
+],
+[
+"better",
+"hay hơn"
+],
+[
+"good",
+"tốt"
+],
+[
+"well",
+"tốt (trạng từ)"
+]
+],
+"why": "\"the\" và \"of all\" báo dạng nhất của good: \"best\".",
+"vi": "Cô Jung có bài thuyết trình hay nhất trong mọi diễn giả của hội nghị.",
+"ci": 0
+}
+],
+"ct:sothat": [
+{
+"s": "The new menu was ___ popular that the restaurant had to print more copies.",
+"a": "so",
+"o": [
+[
+"such",
+"quá (+ danh từ)"
+],
+[
+"too",
+"quá (không thể)"
+],
+[
+"enough",
+"đủ"
+],
+[
+"so",
+"quá"
+]
+],
+"why": "Có \"that\" ở vế sau và \"popular\" là tính từ: so + tính từ + that, chọn \"so\".",
+"vi": "Thực đơn mới nổi tiếng đến mức nhà hàng phải in thêm bản.",
+"ci": 0
+},
+{
+"s": "Ms. Lam gave ___ a clear explanation that nobody had any questions.",
+"a": "such",
+"o": [
+[
+"such",
+"quá"
+],
+[
+"so",
+"quá (+ tính từ)"
+],
+[
+"too",
+"quá (không thể)"
+],
+[
+"enough",
+"đủ"
+]
+],
+"why": "Có \"that\" ở vế sau và \"a clear explanation\" là cụm danh từ: such a + danh từ + that, chọn \"such\".",
+"vi": "Cô Lam giải thích rõ đến mức không ai có câu hỏi nào.",
+"ci": 1
+},
+{
+"s": "The fee is ___ expensive for most students to afford.",
+"a": "too",
+"o": [
+[
+"so",
+"quá (có that)"
+],
+[
+"such",
+"quá (+ danh từ)"
+],
+[
+"too",
+"quá"
+],
+[
+"enough",
+"đủ"
+]
+],
+"why": "Có \"to V\" theo sau tính từ, nghĩa quá … không thể: \"too\".",
+"vi": "Mức phí đắt quá, hầu hết sinh viên không đủ khả năng chi trả.",
+"ci": 2
+},
+{
+"s": "Our budget is not large ___ to cover the cost of extra staff.",
+"a": "enough",
+"o": [
+[
+"enough",
+"đủ"
+],
+[
+"too",
+"quá"
+],
+[
+"so",
+"quá"
+],
+[
+"such",
+"quá"
+]
+],
+"why": "Tính từ \"large\" đứng TRƯỚC ô trống, theo sau là to V, nghĩa đủ … để: \"enough\".",
+"vi": "Ngân sách của chúng tôi chưa đủ lớn để trả lương cho nhân viên thêm.",
+"ci": 3
+},
+{
+"s": "There were ___ chairs for everyone, so no one had to stand.",
+"a": "enough",
+"o": [
+[
+"too",
+"quá"
+],
+[
+"so",
+"quá"
+],
+[
+"such",
+"quá"
+],
+[
+"enough",
+"đủ"
+]
+],
+"why": "Ô trống đứng trước danh từ \"chairs\", nghĩa có đủ để làm: \"enough\".",
+"vi": "Có đủ ghế cho mọi người nên không ai phải đứng.",
+"ci": 4
+}
+],
+"ct:dk": [
+{
+"s": "___ the client request a refund, the accounting office will process it within five days.",
+"a": "Should",
+"o": [
+[
+"Had",
+"giá như đã"
+],
+[
+"Were",
+"giá như"
+],
+[
+"Unless",
+"trừ khi"
+],
+[
+"Should",
+"nếu như"
+]
+],
+"why": "Vế sau là \"will\" (chuyện có thể xảy ra), đầu câu không có if: \"Should\" đảo thay If … should.",
+"vi": "Nếu khách yêu cầu hoàn tiền, phòng kế toán sẽ xử lý trong năm ngày.",
+"ci": 0
+},
+{
+"s": "___ we known about the road closure, we would have chosen a different route.",
+"a": "Had",
+"o": [
+[
+"Should",
+"nếu như"
+],
+[
+"Were",
+"giá như"
+],
+[
+"Has",
+"đã"
+],
+[
+"Had",
+"giá như đã"
+]
+],
+"why": "\"would have chosen\" là loại 3 (trái quá khứ): đảo \"Had\" lên đầu thay If … had known.",
+"vi": "Giá như chúng tôi biết đường bị đóng, chúng tôi đã chọn tuyến khác.",
+"ci": 1
+},
+{
+"s": "___ the office located closer to the station, more candidates would apply.",
+"a": "Were",
+"o": [
+[
+"Had",
+"giá như đã"
+],
+[
+"Should",
+"nếu như"
+],
+[
+"Was",
+"đã là"
+],
+[
+"Were",
+"giá như"
+]
+],
+"why": "\"would apply\" là loại 2 (không có thật ở hiện tại): đảo \"Were\" lên đầu thay If … were.",
+"vi": "Giá như văn phòng ở gần ga hơn, sẽ có thêm ứng viên nộp đơn.",
+"ci": 2
+},
+{
+"s": "___ any problems occur during installation, call our technician immediately.",
+"a": "Should",
+"o": [
+[
+"Should",
+"nếu như"
+],
+[
+"Had",
+"giá như đã"
+],
+[
+"Were",
+"giá như"
+],
+[
+"Unless",
+"trừ khi"
+]
+],
+"why": "\"call\" là lời dặn cho tương lai: \"Should\" đầu câu = If any problems should occur.",
+"vi": "Nếu có sự cố khi lắp đặt, hãy gọi ngay kỹ thuật viên của chúng tôi.",
+"ci": 0
+},
+{
+"s": "___ the weather been better last Saturday, the outdoor fair would have drawn more visitors.",
+"a": "Had",
+"o": [
+[
+"Had",
+"giá như đã"
+],
+[
+"Should",
+"nếu như"
+],
+[
+"Were",
+"giá như"
+],
+[
+"Has",
+"đã"
+]
+],
+"why": "\"would have drawn\" là loại 3 (trái quá khứ): đảo \"Had\" lên đầu thay If … had been.",
+"vi": "Giá như thứ Bảy tuần trước thời tiết tốt hơn, hội chợ ngoài trời đã thu hút nhiều khách hơn.",
+"ci": 1
+}
+],
+"ct:kep": [
+{
+"s": "The more flexible the schedule, the ___ satisfied the employees are.",
+"a": "more",
+"o": [
+[
+"most",
+"nhất"
+],
+[
+"much",
+"nhiều"
+],
+[
+"more",
+"hơn"
+],
+[
+"many",
+"nhiều"
+]
+],
+"why": "\"The more flexible\" mở đầu nên vế sau cũng the + dạng hơn: the \"more\" satisfied.",
+"vi": "Lịch làm việc càng linh hoạt thì nhân viên càng hài lòng.",
+"ci": 0
+},
+{
+"s": "The more products we add to the catalog, the ___ orders we receive.",
+"a": "more",
+"o": [
+[
+"most",
+"nhiều nhất"
+],
+[
+"more",
+"nhiều hơn"
+],
+[
+"much",
+"nhiều (không đếm được)"
+],
+[
+"many",
+"nhiều"
+]
+],
+"why": "\"The more\" mở đầu nên vế sau the + dạng hơn, trước danh từ đếm được \"orders\": the \"more\".",
+"vi": "Chúng tôi thêm càng nhiều sản phẩm vào danh mục thì nhận càng nhiều đơn hàng.",
+"ci": 1
+},
+{
+"s": "The fewer errors we make, the ___ time we spend on corrections.",
+"a": "less",
+"o": [
+[
+"less",
+"ít hơn"
+],
+[
+"least",
+"ít nhất"
+],
+[
+"fewer",
+"ít hơn (đếm được)"
+],
+[
+"little",
+"ít"
+]
+],
+"why": "\"The fewer\" mở đầu nên vế sau the + dạng hơn; \"time\" không đếm được: \"less\".",
+"vi": "Chúng ta mắc càng ít lỗi thì tốn càng ít thời gian sửa.",
+"ci": 2
+},
+{
+"s": "The harder the team works, the ___ the results will be.",
+"a": "better",
+"o": [
+[
+"best",
+"tốt nhất"
+],
+[
+"better",
+"tốt hơn"
+],
+[
+"well",
+"tốt (trạng từ)"
+],
+[
+"good",
+"tốt"
+]
+],
+"why": "\"The harder\" mở đầu nên vế sau the + dạng hơn của good: the \"better\".",
+"vi": "Nhóm làm việc càng chăm chỉ thì kết quả càng tốt.",
+"ci": 0
+},
+{
+"s": "The larger the order, the ___ the shipping fee per item.",
+"a": "lower",
+"o": [
+[
+"lowest",
+"thấp nhất"
+],
+[
+"low",
+"thấp"
+],
+[
+"lowly",
+"hèn mọn"
+],
+[
+"lower",
+"thấp hơn"
+]
+],
+"why": "\"The larger\" mở đầu nên vế sau the + dạng hơn: the \"lower\".",
+"vi": "Đơn hàng càng lớn thì phí vận chuyển trên mỗi món càng thấp.",
+"ci": 0
+}
+],
+"nh:nguoi": [
+{
+"s": "Several ___ have applied for the position of branch manager.",
+"a": "applicants",
+"o": [
+[
+"applications",
+"đơn xin"
+],
+[
+"apply",
+"nộp đơn"
+],
+[
+"applicants",
+"ứng viên"
+],
+[
+"applicable",
+"có thể áp dụng"
+]
+],
+"why": "Sau \"Several\" là Danh từ số nhiều. Người mới nộp đơn được, nên chọn người: applicants.",
+"vi": "Một vài ứng viên đã nộp đơn cho vị trí giám đốc chi nhánh.",
+"ci": 0
+},
+{
+"s": "The company is looking for a qualified ___ to handle its payroll.",
+"a": "accountant",
+"o": [
+[
+"accounting",
+"ngành kế toán"
+],
+[
+"accountant",
+"kế toán viên"
+],
+[
+"accountable",
+"có trách nhiệm"
+],
+[
+"accountability",
+"trách nhiệm giải trình"
+]
+],
+"why": "Sau \"a qualified\" là Danh từ số ít. Người đảm nhiệm bảng lương là người: accountant.",
+"vi": "Công ty đang tìm một kế toán viên đủ trình độ để lo bảng lương.",
+"ci": 1
+},
+{
+"s": "She was hired as an ___ to train staff in the new software.",
+"a": "instructor",
+"o": [
+[
+"instructor",
+"người hướng dẫn"
+],
+[
+"instruction",
+"sự hướng dẫn"
+],
+[
+"instruct",
+"hướng dẫn"
+],
+[
+"instructive",
+"bổ ích"
+]
+],
+"why": "Sau \"hired as an\" là Danh từ chỉ nghề của một người: instructor.",
+"vi": "Cô được thuê làm người hướng dẫn để đào tạo nhân viên dùng phần mềm mới.",
+"ci": 2
+},
+{
+"s": "Many ___ of the magazine have asked for a digital edition.",
+"a": "subscribers",
+"o": [
+[
+"subscribers",
+"người đặt mua"
+],
+[
+"subscriptions",
+"gói đặt mua"
+],
+[
+"subscribe",
+"đặt mua"
+],
+[
+"subscribed",
+"đã đặt mua"
+]
+],
+"why": "Sau \"Many\" là Danh từ số nhiều. Người mới đề nghị được, nên chọn người: subscribers.",
+"vi": "Nhiều người đặt mua tạp chí đã đề nghị có bản điện tử.",
+"ci": 0
+}
+],
+"cn:vt": [
+{
+"s": "Please send the signed agreement ___ registered mail.",
+"a": "by",
+"o": [
+[
+"at",
+"tại"
+],
+[
+"of",
+"của"
+],
+[
+"among",
+"giữa"
+],
+[
+"by",
+"bằng"
+]
+],
+"why": "Sau ô trống là phương tiện gửi \"registered mail\": giới từ chỉ cách thức \"by\".",
+"vi": "Xin gửi bản thỏa thuận đã ký bằng thư bảo đảm.",
+"ci": 0
+},
+{
+"s": "Mr. Ito traveled to Osaka ___ two colleagues from the design team.",
+"a": "with",
+"o": [
+[
+"with",
+"cùng"
+],
+[
+"at",
+"tại"
+],
+[
+"of",
+"của"
+],
+[
+"under",
+"dưới"
+]
+],
+"why": "Sau ô trống là người cùng đi với chủ ngữ: giới từ chỉ người đi cùng \"with\".",
+"vi": "Ông Ito đi Osaka cùng hai đồng nghiệp ở nhóm thiết kế.",
+"ci": 1
+},
+{
+"s": "The new bridge runs ___ the river and links the two districts.",
+"a": "across",
+"o": [
+[
+"at",
+"tại"
+],
+[
+"across",
+"ngang qua"
+],
+[
+"of",
+"của"
+],
+[
+"within",
+"trong"
+]
+],
+"why": "Sau ô trống là \"the river\", cây cầu bắc ngang qua sông: giới từ chỉ đường đi \"across\".",
+"vi": "Cây cầu mới bắc ngang sông và nối hai quận.",
+"ci": 2
+},
+{
+"s": "The restaurant is located ___ 25 Maple Street, next to the post office.",
+"a": "at",
+"o": [
+[
+"at",
+"tại"
+],
+[
+"of",
+"của"
+],
+[
+"by",
+"bởi"
+],
+[
+"with",
+"cùng"
+]
+],
+"why": "Sau ô trống là một địa chỉ cụ thể (25 Maple Street): giới từ chỉ nơi chốn \"at\".",
+"vi": "Nhà hàng nằm ở số 25 đường Maple, cạnh bưu điện.",
+"ci": 4
+}
+],
+"cn:dk": [
+{
+"s": "Employees may work from home ___ they finish their assigned tasks on time.",
+"a": "provided that",
+"o": [
+[
+"unless",
+"trừ khi"
+],
+[
+"without",
+"không có"
+],
+[
+"provided that",
+"miễn là"
+],
+[
+"otherwise",
+"nếu không"
+]
+],
+"why": "Sau ô trống là mệnh đề nêu điều cần có để được làm việc ở nhà: \"provided that\".",
+"vi": "Nhân viên được làm việc ở nhà miễn là họ hoàn thành việc đúng hạn.",
+"ci": 1
+},
+{
+"s": "You cannot enter the data center ___ a valid access card.",
+"a": "without",
+"o": [
+[
+"unless",
+"trừ khi"
+],
+[
+"if",
+"nếu"
+],
+[
+"otherwise",
+"nếu không"
+],
+[
+"without",
+"không có"
+]
+],
+"why": "Sau ô trống là cụm danh từ \"a valid access card\", thứ phải có: giới từ \"without\".",
+"vi": "Bạn không thể vào trung tâm dữ liệu nếu không có thẻ truy cập hợp lệ.",
+"ci": 3
+},
+{
+"s": "Please confirm your booking by Friday. ___, the room will be offered to another guest.",
+"a": "Otherwise",
+"o": [
+[
+"Otherwise",
+"nếu không"
+],
+[
+"Moreover",
+"hơn nữa"
+],
+[
+"Therefore",
+"vì vậy"
+],
+[
+"Likewise",
+"tương tự"
+]
+],
+"why": "Ô trống mở đầu câu mới, sau là dấu phẩy; không xác nhận thì phòng nhường khách khác: \"Otherwise\".",
+"vi": "Xin xác nhận đặt phòng trước thứ Sáu. Nếu không, phòng sẽ dành cho khách khác.",
+"ci": 2
+},
+{
+"s": "___ heavy rain, the company picnic will be moved indoors.",
+"a": "In case of",
+"o": [
+[
+"In case of",
+"trong trường hợp"
+],
+[
+"Unless",
+"trừ khi"
+],
+[
+"Although",
+"mặc dù"
+],
+[
+"Provided that",
+"miễn là"
+]
+],
+"why": "Ô trống mở đầu câu, sau là cụm danh từ \"heavy rain\" (sự cố có thể xảy ra): giới từ \"In case of\".",
+"vi": "Nếu có mưa lớn, buổi dã ngoại của công ty sẽ chuyển vào trong nhà.",
+"ci": 5
+}
+],
+"g:truocA": [
+{
+"s": "The new office chairs are ___ comfortable and easy to adjust.",
+"a": "extremely",
+"o": [
+[
+"extreme",
+"cực đoan"
+],
+[
+"extremely",
+"cực kỳ"
+],
+[
+"extremity",
+"chỗ tận cùng"
+],
+[
+"extremes",
+"những thái cực"
+]
+],
+"why": "Ô trống đứng ngay trước tính từ \"comfortable\": Trạng từ.",
+"vi": "Ghế văn phòng mới cực kỳ thoải mái và dễ điều chỉnh.",
+"ci": 1
+},
+{
+"s": "The report was ___ prepared and contained no errors.",
+"a": "carefully",
+"o": [
+[
+"carefully",
+"cẩn thận"
+],
+[
+"careful",
+"cẩn thận (tính từ)"
+],
+[
+"care",
+"sự chăm sóc"
+],
+[
+"carefulness",
+"tính cẩn thận"
+]
+],
+"why": "Ô trống đứng giữa be và V3 \"prepared\": Trạng từ.",
+"vi": "Báo cáo được soạn cẩn thận và không có lỗi nào.",
+"ci": 0
+}
+],
+"g:thi": [
+{
+"s": "Mr. Alvarez ___ the training sessions every Wednesday afternoon.",
+"a": "conducts",
+"o": [
+[
+"conductive",
+"dẫn điện"
+],
+[
+"conducts",
+"tiến hành"
+],
+[
+"conductor",
+"người chỉ huy"
+],
+[
+"conduction",
+"sự dẫn"
+]
+],
+"why": "Ngay sau chủ ngữ số ít \"Mr. Alvarez\", ô trống là động từ chính có -s: conducts.",
+"vi": "Ông Alvarez tổ chức các buổi đào tạo vào chiều thứ Tư hằng tuần.",
+"ci": 1
+}
+],
+"dt:bd": [
+{
+"s": "Updated price lists ___ to every branch by courier each month.",
+"a": "are delivered",
+"o": [
+[
+"deliver",
+"giao (chủ động)"
+],
+[
+"delivering",
+"V-ing"
+],
+[
+"are delivered",
+"được giao"
+],
+[
+"have delivering",
+"sai dạng"
+]
+],
+"why": "\"Price lists\" không tự giao, chúng được giao (có \"by courier\"): bị động \"are delivered\".",
+"vi": "Bảng giá cập nhật được chuyển tới mọi chi nhánh bằng chuyển phát nhanh mỗi tháng.",
+"ci": 1
+}
+],
+"dt:hd": [
+{
+"s": "The pharmacy on Oak Street ___ at eight o'clock every morning except Sunday.",
+"a": "opens",
+"o": [
+[
+"opens",
+"mở cửa"
+],
+[
+"opened",
+"đã mở"
+],
+[
+"is opening",
+"đang mở"
+],
+[
+"has opened",
+"đã mở rồi"
+]
+],
+"why": "Mốc \"every morning\" nói việc lặp lại đều: hiện tại đơn \"opens\".",
+"vi": "Hiệu thuốc trên phố Oak mở cửa lúc tám giờ mỗi sáng, trừ Chủ nhật.",
+"ci": 0
+},
+{
+"s": "Our bank manager usually ___ new customers a free consultation.",
+"a": "offers",
+"o": [
+[
+"offered",
+"đã đề nghị"
+],
+[
+"offering",
+"V-ing"
+],
+[
+"will have offered",
+"sẽ đã đề nghị"
+],
+[
+"offers",
+"đề nghị"
+]
+],
+"why": "Trạng từ tần suất \"usually\", chủ ngữ số ít: hiện tại đơn \"offers\".",
+"vi": "Quản lý ngân hàng của chúng tôi thường mời khách hàng mới buổi tư vấn miễn phí.",
+"ci": 1
+},
+{
+"s": "The night bus to the convention center ___ at 11:30 p.m. on weekdays.",
+"a": "departs",
+"o": [
+[
+"is departing",
+"đang khởi hành"
+],
+[
+"departed",
+"đã khởi hành"
+],
+[
+"departs",
+"khởi hành"
+],
+[
+"departing",
+"V-ing"
+]
+],
+"why": "Giờ cố định \"at 11:30 p.m. on weekdays\" là lịch xe: hiện tại đơn \"departs\".",
+"vi": "Xe buýt đêm đến trung tâm hội nghị khởi hành lúc 11 giờ 30 tối vào các ngày trong tuần.",
+"ci": 2
+},
+{
+"s": "Ms. Tanaka always ___ her expense reports before the end of the month.",
+"a": "submits",
+"o": [
+[
+"submitted",
+"đã nộp"
+],
+[
+"will submit",
+"sẽ nộp"
+],
+[
+"submits",
+"nộp"
+],
+[
+"to submit",
+"để nộp"
+]
+],
+"why": "Trạng từ \"always\" nói thói quen: hiện tại đơn \"submits\" (chủ ngữ số ít).",
+"vi": "Cô Tanaka luôn nộp báo cáo chi phí trước cuối tháng.",
+"ci": 1
+},
+{
+"s": "The fitness center ___ new yoga classes twice a month.",
+"a": "adds",
+"o": [
+[
+"adding",
+"V-ing"
+],
+[
+"adds",
+"thêm"
+],
+[
+"added",
+"đã thêm"
+],
+[
+"has added",
+"đã thêm rồi"
+]
+],
+"why": "Mốc \"twice a month\" nói việc lặp lại đều: hiện tại đơn \"adds\".",
+"vi": "Trung tâm thể hình thêm các lớp yoga mới hai lần mỗi tháng.",
+"ci": 0
+},
+{
+"s": "Our delivery drivers often ___ their routes with the dispatcher before leaving.",
+"a": "confirm",
+"o": [
+[
+"confirm",
+"xác nhận"
+],
+[
+"confirms",
+"xác nhận (số ít)"
+],
+[
+"confirmed",
+"đã xác nhận"
+],
+[
+"confirming",
+"V-ing"
+]
+],
+"why": "Trạng từ \"often\" nói thói quen, chủ ngữ \"drivers\" số nhiều: \"confirm\" không thêm -s.",
+"vi": "Các tài xế giao hàng của chúng tôi thường xác nhận lộ trình với điều phối viên trước khi đi.",
+"ci": 1
+},
+{
+"s": "The museum gift shop ___ at six o'clock on Fridays.",
+"a": "closes",
+"o": [
+[
+"closed",
+"đã đóng"
+],
+[
+"is closing",
+"đang đóng"
+],
+[
+"has closed",
+"đã đóng rồi"
+],
+[
+"closes",
+"đóng cửa"
+]
+],
+"why": "Lịch cố định \"at six o'clock on Fridays\": hiện tại đơn \"closes\".",
+"vi": "Cửa hàng quà lưu niệm của bảo tàng đóng cửa lúc sáu giờ vào thứ Sáu.",
+"ci": 2
+},
+{
+"s": "Mr. Davis rarely ___ a meeting without a printed agenda.",
+"a": "starts",
+"o": [
+[
+"started",
+"đã bắt đầu"
+],
+[
+"starting",
+"V-ing"
+],
+[
+"will start",
+"sẽ bắt đầu"
+],
+[
+"starts",
+"bắt đầu"
+]
+],
+"why": "Trạng từ tần suất \"rarely\" nói thói quen, chủ ngữ số ít: hiện tại đơn \"starts\".",
+"vi": "Ông Davis hiếm khi bắt đầu cuộc họp mà không có chương trình in sẵn.",
+"ci": 1
+}
+],
+"dt:td": [
+{
+"s": "Please wait outside; the interviewers ___ another candidate at present.",
+"a": "are seeing",
+"o": [
+[
+"see",
+"gặp (đơn)"
+],
+[
+"saw",
+"đã gặp"
+],
+[
+"are seeing",
+"đang gặp"
+],
+[
+"will see",
+"sẽ gặp"
+]
+],
+"why": "Mốc \"at present\" nói việc đang diễn ra: hiện tại tiếp diễn \"are seeing\".",
+"vi": "Xin chờ bên ngoài; hiện các nhà phỏng vấn đang gặp một ứng viên khác.",
+"ci": 0
+},
+{
+"s": "The chef ___ the sauce when the lights went out.",
+"a": "was stirring",
+"o": [
+[
+"is stirring",
+"đang khuấy"
+],
+[
+"was stirring",
+"đang khuấy (quá khứ)"
+],
+[
+"stirs",
+"khuấy"
+],
+[
+"has stirred",
+"đã khuấy xong"
+]
+],
+"why": "Việc đang diễn ra thì có việc khác xen vào (\"when the lights went out\"): quá khứ tiếp diễn \"was stirring\".",
+"vi": "Đầu bếp đang khuấy nước sốt thì đèn tắt.",
+"ci": 1
+},
+{
+"s": "While Mr. Kim ___ the invoices, his assistant answered the phone.",
+"a": "was checking",
+"o": [
+[
+"was checking",
+"đang kiểm tra (quá khứ)"
+],
+[
+"checks",
+"kiểm tra"
+],
+[
+"is checking",
+"đang kiểm tra"
+],
+[
+"has checked",
+"đã kiểm tra"
+]
+],
+"why": "\"While\" nối hai việc song song trong quá khứ: quá khứ tiếp diễn \"was checking\".",
+"vi": "Trong lúc ông Kim đang kiểm tra các hóa đơn, trợ lý của ông trả lời điện thoại.",
+"ci": 2
+},
+{
+"s": "We ___ our website at the moment, so some pages may not load properly.",
+"a": "are redesigning",
+"o": [
+[
+"are redesigning",
+"đang thiết kế lại"
+],
+[
+"redesigned",
+"đã thiết kế lại"
+],
+[
+"redesign",
+"thiết kế lại"
+],
+[
+"have redesigned",
+"đã thiết kế lại rồi"
+]
+],
+"why": "Mốc \"at the moment\" nói việc đang diễn ra: hiện tại tiếp diễn \"are redesigning\".",
+"vi": "Hiện chúng tôi đang thiết kế lại trang web nên một số trang có thể tải không đúng.",
+"ci": 0
+},
+{
+"s": "The guests ___ in the lobby when the manager announced the delay.",
+"a": "were waiting",
+"o": [
+[
+"are waiting",
+"đang chờ"
+],
+[
+"wait",
+"chờ"
+],
+[
+"have waited",
+"đã chờ"
+],
+[
+"were waiting",
+"đang chờ (quá khứ)"
+]
+],
+"why": "Việc đang diễn ra thì có việc xen vào (\"when the manager announced\"): quá khứ tiếp diễn \"were waiting\".",
+"vi": "Các vị khách đang chờ ở sảnh thì quản lý thông báo việc chậm trễ.",
+"ci": 1
+},
+{
+"s": "Currently, our engineers ___ a faster way to scan packages.",
+"a": "are testing",
+"o": [
+[
+"test",
+"thử (đơn)"
+],
+[
+"tested",
+"đã thử"
+],
+[
+"are testing",
+"đang thử"
+],
+[
+"have tested",
+"đã thử rồi"
+]
+],
+"why": "Mốc \"Currently\" nói việc đang diễn ra: hiện tại tiếp diễn \"are testing\".",
+"vi": "Hiện nay các kỹ sư của chúng tôi đang thử một cách quét kiện hàng nhanh hơn.",
+"ci": 0
+},
+{
+"s": "The customers were comparing prices while the sales clerk ___ the shelves.",
+"a": "was restocking",
+"o": [
+[
+"restocks",
+"bổ sung hàng"
+],
+[
+"was restocking",
+"đang bổ sung hàng"
+],
+[
+"is restocking",
+"đang bổ sung"
+],
+[
+"has restocked",
+"đã bổ sung"
+]
+],
+"why": "\"While\" nối hai việc song song trong quá khứ (đã có \"were comparing\"): \"was restocking\".",
+"vi": "Khách hàng đang so sánh giá trong lúc nhân viên bán hàng đang xếp lại hàng lên kệ.",
+"ci": 2
+},
+{
+"s": "Look at the board: the 9:40 flight to Tokyo ___ right now.",
+"a": "is boarding",
+"o": [
+[
+"boarded",
+"đã lên máy bay"
+],
+[
+"is boarding",
+"đang lên máy bay"
+],
+[
+"will board",
+"sẽ lên máy bay"
+],
+[
+"boards",
+"lên máy bay"
+]
+],
+"why": "Mốc \"right now\" nói việc đang diễn ra: hiện tại tiếp diễn \"is boarding\".",
+"vi": "Hãy nhìn bảng: chuyến bay 9 giờ 40 đi Tokyo đang cho hành khách lên máy bay.",
+"ci": 0
+}
+],
+"dt:hth": [
+{
+"s": "By the time the trainer arrived, the participants ___ their seats.",
+"a": "had taken",
+"o": [
+[
+"had taken",
+"đã ngồi trước đó"
+],
+[
+"have taken",
+"đã ngồi (hiện tại)"
+],
+[
+"take",
+"ngồi"
+],
+[
+"were taking",
+"đang ngồi"
+]
+],
+"why": "\"By the time\" + quá khứ: việc ở ô trống xong trước đó: \"had taken\".",
+"vi": "Khi người hướng dẫn đến, những người tham dự đã vào chỗ ngồi.",
+"ci": 0
+},
+{
+"s": "By next Friday, the repair crew ___ the roof of the warehouse.",
+"a": "will have finished",
+"o": [
+[
+"finished",
+"đã xong"
+],
+[
+"has finished",
+"đã xong rồi"
+],
+[
+"finishes",
+"xong"
+],
+[
+"will have finished",
+"sẽ đã xong"
+]
+],
+"why": "\"By next Friday\" là mốc tương lai: \"will have finished\".",
+"vi": "Đến thứ Sáu tới, đội sửa chữa sẽ làm xong mái nhà kho.",
+"ci": 1
+},
+{
+"s": "When the inspector arrived, the staff ___ the kitchen for two hours.",
+"a": "had been cleaning",
+"o": [
+[
+"has been cleaning",
+"đã dọn (đến nay)"
+],
+[
+"will be cleaning",
+"sẽ đang dọn"
+],
+[
+"had been cleaning",
+"đã dọn suốt (trước đó)"
+],
+[
+"cleans",
+"dọn"
+]
+],
+"why": "\"When\" + quá khứ, kèm \"for two hours\" nói việc kéo dài trước đó: \"had been cleaning\".",
+"vi": "Khi thanh tra đến, nhân viên đã dọn bếp được hai tiếng.",
+"ci": 0
+},
+{
+"s": "By the time the new software launches, we ___ every employee.",
+"a": "will have trained",
+"o": [
+[
+"trained",
+"đã huấn luyện"
+],
+[
+"had trained",
+"đã huấn luyện (trước mốc quá khứ)"
+],
+[
+"will have trained",
+"sẽ đã huấn luyện"
+],
+[
+"are training",
+"đang huấn luyện"
+]
+],
+"why": "\"By the time\" + hiện tại đơn nói về tương lai, vế chính là việc xong trước: \"will have trained\".",
+"vi": "Đến lúc phần mềm mới ra mắt, chúng tôi sẽ đã huấn luyện xong mọi nhân viên.",
+"ci": 2
+},
+{
+"s": "By the end of this month, the company ___ over 200 new members.",
+"a": "will have recruited",
+"o": [
+[
+"recruits",
+"tuyển"
+],
+[
+"will have recruited",
+"sẽ đã tuyển"
+],
+[
+"has recruited",
+"đã tuyển rồi"
+],
+[
+"recruited",
+"đã tuyển"
+]
+],
+"why": "\"By the end of this month\" là mốc tương lai: \"will have recruited\".",
+"vi": "Đến cuối tháng này, công ty sẽ đã tuyển hơn 200 thành viên mới.",
+"ci": 1
+},
+{
+"s": "Ms. Ito ___ the report before her manager asked for it.",
+"a": "had finished",
+"o": [
+[
+"had finished",
+"đã xong trước đó"
+],
+[
+"has finished",
+"đã xong (hiện tại)"
+],
+[
+"finishes",
+"xong"
+],
+[
+"will finish",
+"sẽ xong"
+]
+],
+"why": "\"Before\" + quá khứ: việc ở ô trống xảy ra trước đó: \"had finished\".",
+"vi": "Cô Ito đã làm xong báo cáo trước khi quản lý yêu cầu.",
+"ci": 0
+},
+{
+"s": "By the time the doors open on Saturday, the florist ___ every arrangement.",
+"a": "will have delivered",
+"o": [
+[
+"delivered",
+"đã giao"
+],
+[
+"had delivered",
+"đã giao (trước mốc quá khứ)"
+],
+[
+"is delivering",
+"đang giao"
+],
+[
+"will have delivered",
+"sẽ đã giao"
+]
+],
+"why": "\"By the time\" + hiện tại đơn (\"open\") nói về tương lai: \"will have delivered\".",
+"vi": "Đến lúc cửa mở vào thứ Bảy, người bán hoa sẽ đã giao xong mọi bó hoa.",
+"ci": 2
+},
+{
+"s": "Before the storm hit the coast, the airline ___ every flight.",
+"a": "had canceled",
+"o": [
+[
+"cancels",
+"hủy"
+],
+[
+"will cancel",
+"sẽ hủy"
+],
+[
+"is canceling",
+"đang hủy"
+],
+[
+"had canceled",
+"đã hủy trước đó"
+]
+],
+"why": "\"Before\" + quá khứ: việc ở ô trống xảy ra trước đó: \"had canceled\".",
+"vi": "Trước khi bão đổ bộ vào bờ biển, hãng hàng không đã hủy mọi chuyến bay.",
+"ci": 0
+}
+],
+"dl:qs": [
+{
+"s": "The seminar is open to anyone ___ company has fewer than fifty employees.",
+"a": "whose",
+"o": [
+[
+"who",
+"người nào"
+],
+[
+"which",
+"cái nào"
+],
+[
+"whose",
+"của người nào"
+],
+[
+"whom",
+"người (tân ngữ)"
+]
+],
+"why": "Ô trống nối \"anyone\" với danh từ \"company\" ngay sau: chỉ sở hữu \"whose\".",
+"vi": "Hội thảo mở cho bất kỳ ai có công ty dưới năm mươi nhân viên.",
+"ci": 0
+},
+{
+"s": "We thanked the volunteer ___ donation paid for the new library roof.",
+"a": "whose",
+"o": [
+[
+"who",
+"người nào"
+],
+[
+"whose",
+"của người nào"
+],
+[
+"whom",
+"người (tân ngữ)"
+],
+[
+"which",
+"cái nào"
+]
+],
+"why": "Ô trống nối \"volunteer\" với danh từ \"donation\" ngay sau: \"whose\".",
+"vi": "Chúng tôi cảm ơn tình nguyện viên có khoản quyên góp đã trả cho mái thư viện mới.",
+"ci": 0
+},
+{
+"s": "Mr. Ferrer, ___ restaurant won an award last year, will speak at the dinner.",
+"a": "whose",
+"o": [
+[
+"whose",
+"của người nào"
+],
+[
+"who",
+"người nào"
+],
+[
+"which",
+"cái nào"
+],
+[
+"whom",
+"người (tân ngữ)"
+]
+],
+"why": "Ô trống nối \"Mr. Ferrer\" với danh từ \"restaurant\" ngay sau: \"whose\".",
+"vi": "Ông Ferrer, người có nhà hàng đoạt giải năm ngoái, sẽ phát biểu tại bữa tối.",
+"ci": 0
+},
+{
+"s": "The agency represents authors ___ books have sold more than a million copies.",
+"a": "whose",
+"o": [
+[
+"whose",
+"của người nào"
+],
+[
+"whom",
+"người (tân ngữ)"
+],
+[
+"who",
+"người nào"
+],
+[
+"which",
+"cái nào"
+]
+],
+"why": "Ô trống nối \"authors\" với danh từ \"books\" ngay sau: \"whose\".",
+"vi": "Công ty đại diện cho các tác giả có sách đã bán hơn một triệu bản.",
+"ci": 0
+},
+{
+"s": "Our firm recently bought a building ___ roof needs urgent repair.",
+"a": "whose",
+"o": [
+[
+"which",
+"cái nào"
+],
+[
+"who",
+"người nào"
+],
+[
+"whom",
+"người (tân ngữ)"
+],
+[
+"whose",
+"của vật nào"
+]
+],
+"why": "Ô trống nối vật \"building\" với danh từ \"roof\" ngay sau: \"whose\".",
+"vi": "Công ty chúng tôi vừa mua một tòa nhà có mái cần sửa gấp.",
+"ci": 1
+},
+{
+"s": "Please contact the technician ___ van is parked outside the entrance.",
+"a": "whose",
+"o": [
+[
+"who",
+"người nào"
+],
+[
+"whom",
+"người (tân ngữ)"
+],
+[
+"whose",
+"của người nào"
+],
+[
+"which",
+"cái nào"
+]
+],
+"why": "Ô trống nối \"technician\" với danh từ \"van\" ngay sau: \"whose\".",
+"vi": "Xin liên hệ với kỹ thuật viên có xe tải đậu ngoài lối vào.",
+"ci": 0
+},
+{
+"s": "The charity, ___ main goal is to fund school lunches, will hold a fair in May.",
+"a": "whose",
+"o": [
+[
+"which",
+"cái nào"
+],
+[
+"whose",
+"của tổ chức nào"
+],
+[
+"who",
+"người nào"
+],
+[
+"whom",
+"người (tân ngữ)"
+]
+],
+"why": "Ô trống nối tổ chức \"charity\" với danh từ \"goal\" ngay sau: \"whose\".",
+"vi": "Tổ chức từ thiện, có mục tiêu chính là tài trợ bữa trưa cho trường học, sẽ tổ chức hội chợ vào tháng Năm.",
+"ci": 1
+},
+{
+"s": "Applicants ___ résumés lack a phone number will not be contacted.",
+"a": "whose",
+"o": [
+[
+"who",
+"người nào"
+],
+[
+"whose",
+"của người nào"
+],
+[
+"whom",
+"người (tân ngữ)"
+],
+[
+"which",
+"cái nào"
+]
+],
+"why": "Ô trống nối \"Applicants\" với danh từ \"résumés\" ngay sau: \"whose\".",
+"vi": "Những ứng viên có hồ sơ thiếu số điện thoại sẽ không được liên hệ.",
+"ci": 0
+}
+],
+"dl:cn": [
+{
+"s": "Mr. Sato checked the oven again because ___ smelled smoke.",
+"a": "he",
+"o": [
+[
+"he",
+"anh ấy"
+],
+[
+"him",
+"anh ấy (tân ngữ)"
+],
+[
+"his",
+"của anh ấy"
+],
+[
+"himself",
+"chính anh ấy"
+]
+],
+"why": "Sau \"because\" và trước động từ \"smelled\" cần chủ ngữ: \"he\".",
+"vi": "Ông Sato kiểm tra lại lò nướng vì ông ngửi thấy mùi khói.",
+"ci": 2
+},
+{
+"s": "The new interns arrived early, and ___ started training at eight.",
+"a": "they",
+"o": [
+[
+"them",
+"họ (tân ngữ)"
+],
+[
+"their",
+"của họ"
+],
+[
+"themselves",
+"chính họ"
+],
+[
+"they",
+"họ"
+]
+],
+"why": "Sau \"and\" là động từ \"started\", người làm đã nêu (interns): chủ ngữ \"they\".",
+"vi": "Các thực tập sinh mới đến sớm và họ bắt đầu huấn luyện lúc tám giờ.",
+"ci": 0
+},
+{
+"s": "___ at the front desk speaks at least three languages.",
+"a": "Everyone",
+"o": [
+[
+"Every",
+"mỗi"
+],
+[
+"Everything",
+"mọi thứ"
+],
+[
+"Everyone",
+"mọi người"
+],
+[
+"Everywhere",
+"mọi nơi"
+]
+],
+"why": "Ô trống mở đầu câu, ngay sau là \"at the front desk\" rồi động từ \"speaks\", chủ ngữ chỉ người: \"Everyone\".",
+"vi": "Mọi người ở quầy lễ tân đều nói ít nhất ba thứ tiếng.",
+"ci": 1
+},
+{
+"s": "Ms. Wu loves her job, so ___ rarely takes a day off.",
+"a": "she",
+"o": [
+[
+"her",
+"cô ấy (tân ngữ)"
+],
+[
+"hers",
+"của cô ấy"
+],
+[
+"she",
+"cô ấy"
+],
+[
+"herself",
+"chính cô ấy"
+]
+],
+"why": "Sau \"so\" là động từ \"takes\", người làm là Ms. Wu: chủ ngữ \"she\".",
+"vi": "Cô Wu yêu công việc nên hiếm khi nghỉ một ngày.",
+"ci": 0
+},
+{
+"s": "___ called about the lost package, but did not leave a name.",
+"a": "Somebody",
+"o": [
+[
+"Somewhere",
+"ở đâu đó"
+],
+[
+"Somebody",
+"ai đó"
+],
+[
+"Something",
+"cái gì đó"
+],
+[
+"Somehow",
+"bằng cách nào đó"
+]
+],
+"why": "Ô trống mở đầu câu, ngay sau là động từ \"called\", chủ ngữ là người không rõ: \"Somebody\".",
+"vi": "Có người gọi về gói hàng thất lạc nhưng không để lại tên.",
+"ci": 1
+},
+{
+"s": "Mr. Evans apologized because ___ had printed the wrong date on the receipt.",
+"a": "he",
+"o": [
+[
+"he",
+"ông ấy"
+],
+[
+"his",
+"của ông ấy"
+],
+[
+"him",
+"ông ấy (tân ngữ)"
+],
+[
+"himself",
+"chính ông ấy"
+]
+],
+"why": "Sau \"because\" và trước \"had printed\" cần chủ ngữ: \"he\".",
+"vi": "Ông Evans xin lỗi vì ông đã in sai ngày trên biên lai.",
+"ci": 2
+},
+{
+"s": "Our supplier is reliable, but ___ delivers late in winter.",
+"a": "it",
+"o": [
+[
+"its",
+"của nó"
+],
+[
+"itself",
+"chính nó"
+],
+[
+"them",
+"chúng (tân ngữ)"
+],
+[
+"it",
+"nó"
+]
+],
+"why": "Sau \"but\" là động từ \"delivers\", người làm là supplier: chủ ngữ \"it\".",
+"vi": "Nhà cung cấp của chúng tôi đáng tin, nhưng vào mùa đông nó giao hàng trễ.",
+"ci": 2
+}
+],
+"dt:qd": [
+{
+"s": "The CEO ___ the new branch in Osaka last month.",
+"a": "opened",
+"o": [
+[
+"opens",
+"mở"
+],
+[
+"has opened",
+"đã mở rồi"
+],
+[
+"will open",
+"sẽ mở"
+],
+[
+"opened",
+"đã mở"
+]
+],
+"why": "Mốc \"last month\" là quá khứ rõ ràng: quá khứ đơn \"opened\".",
+"vi": "Tổng giám đốc đã khai trương chi nhánh mới ở Osaka vào tháng trước.",
+"ci": 0
+},
+{
+"s": "We ___ the keys to the new tenants yesterday morning.",
+"a": "handed",
+"o": [
+[
+"hand",
+"trao"
+],
+[
+"have handed",
+"đã trao rồi"
+],
+[
+"handed",
+"đã trao"
+],
+[
+"will hand",
+"sẽ trao"
+]
+],
+"why": "Mốc \"yesterday morning\" là quá khứ rõ ràng: \"handed\".",
+"vi": "Sáng hôm qua chúng tôi đã trao chìa khóa cho người thuê mới.",
+"ci": 0
+},
+{
+"s": "The company ___ to its current address in 2017.",
+"a": "moved",
+"o": [
+[
+"moves",
+"chuyển"
+],
+[
+"moved",
+"đã chuyển"
+],
+[
+"is moving",
+"đang chuyển"
+],
+[
+"has moved",
+"đã chuyển rồi"
+]
+],
+"why": "Năm cụ thể đã qua \"in 2017\": quá khứ đơn \"moved\".",
+"vi": "Công ty chuyển đến địa chỉ hiện nay vào năm 2017.",
+"ci": 1
+},
+{
+"s": "Ms. Brooks ___ the training workshop last Tuesday afternoon.",
+"a": "led",
+"o": [
+[
+"led",
+"đã dẫn dắt"
+],
+[
+"leads",
+"dẫn dắt"
+],
+[
+"has led",
+"đã dẫn dắt rồi"
+],
+[
+"leading",
+"V-ing"
+]
+],
+"why": "Mốc \"last Tuesday afternoon\" là quá khứ rõ ràng: \"led\".",
+"vi": "Cô Brooks đã dẫn buổi tập huấn vào chiều thứ Ba tuần trước.",
+"ci": 0
+},
+{
+"s": "Our online store ___ in June 2016 with only fifty products.",
+"a": "launched",
+"o": [
+[
+"launched",
+"đã ra mắt"
+],
+[
+"launches",
+"ra mắt"
+],
+[
+"has launched",
+"đã ra mắt rồi"
+],
+[
+"is launching",
+"đang ra mắt"
+]
+],
+"why": "Tháng và năm cụ thể đã qua \"in June 2016\": quá khứ đơn \"launched\".",
+"vi": "Cửa hàng trực tuyến của chúng tôi ra mắt vào tháng Sáu năm 2016 chỉ với năm mươi sản phẩm.",
+"ci": 1
+},
+{
+"s": "Three days ago, a customer ___ a complaint about the slow checkout line.",
+"a": "filed",
+"o": [
+[
+"files",
+"nộp"
+],
+[
+"has filed",
+"đã nộp rồi"
+],
+[
+"is filing",
+"đang nộp"
+],
+[
+"filed",
+"đã nộp"
+]
+],
+"why": "Mốc \"three days ago\" là quá khứ rõ ràng: \"filed\".",
+"vi": "Ba ngày trước, một khách hàng đã gửi khiếu nại về hàng chờ thanh toán chậm.",
+"ci": 0
+},
+{
+"s": "Mr. Garcia ___ at our firm for twelve years before he retired in 2019.",
+"a": "worked",
+"o": [
+[
+"works",
+"làm việc"
+],
+[
+"has worked",
+"đã làm việc đến nay"
+],
+[
+"worked",
+"đã làm việc"
+],
+[
+"is working",
+"đang làm việc"
+]
+],
+"why": "Có năm đã qua \"in 2019\" và \"retired\": quá khứ đơn \"worked\".",
+"vi": "Ông Garcia đã làm ở công ty chúng tôi mười hai năm trước khi nghỉ hưu năm 2019.",
+"ci": 1
+}
+],
+"dt:dk": [
+{
+"s": "If the client signs the agreement today, we ___ production on Monday.",
+"a": "will start",
+"o": [
+[
+"would start",
+"sẽ bắt đầu (giả định)"
+],
+[
+"will start",
+"sẽ bắt đầu"
+],
+[
+"started",
+"đã bắt đầu"
+],
+[
+"would have started",
+"đã có thể bắt đầu"
+]
+],
+"why": "\"If\" + hiện tại đơn (\"signs\"): vế sau \"will\" + V gốc: \"will start\".",
+"vi": "Nếu khách hàng ký thỏa thuận hôm nay, chúng tôi sẽ bắt đầu sản xuất vào thứ Hai.",
+"ci": 0
+},
+{
+"s": "If our budget were larger, we ___ more advertising on television.",
+"a": "would buy",
+"o": [
+[
+"will buy",
+"sẽ mua"
+],
+[
+"would buy",
+"sẽ mua (giả định)"
+],
+[
+"bought",
+"đã mua"
+],
+[
+"would have bought",
+"đã có thể mua"
+]
+],
+"why": "\"If\" + quá khứ (\"were\"): điều giả định, vế sau \"would\" + V gốc: \"would buy\".",
+"vi": "Nếu ngân sách lớn hơn, chúng tôi sẽ mua thêm quảng cáo trên truyền hình.",
+"ci": 1
+},
+{
+"s": "If the courier had arrived on time, the lawyers ___ the contract yesterday.",
+"a": "would have signed",
+"o": [
+[
+"would have signed",
+"đã ký (trái thực tế)"
+],
+[
+"will sign",
+"sẽ ký"
+],
+[
+"would sign",
+"sẽ ký (giả định)"
+],
+[
+"signed",
+"đã ký"
+]
+],
+"why": "\"If\" + \"had arrived\" (had V3): vế sau \"would have\" + V3: \"would have signed\".",
+"vi": "Nếu người chuyển phát đến đúng giờ thì các luật sư đã ký hợp đồng hôm qua.",
+"ci": 2
+},
+{
+"s": "Unless the printer is repaired this week, the office ___ a new one.",
+"a": "will order",
+"o": [
+[
+"would have ordered",
+"đã có thể đặt"
+],
+[
+"ordered",
+"đã đặt"
+],
+[
+"would order",
+"sẽ đặt (giả định)"
+],
+[
+"will order",
+"sẽ đặt"
+]
+],
+"why": "\"Unless\" + hiện tại đơn nói điều có thể xảy ra: vế sau \"will\" + V gốc: \"will order\".",
+"vi": "Nếu máy in không được sửa trong tuần này, văn phòng sẽ đặt một máy mới.",
+"ci": 3
+},
+{
+"s": "If Mr. Kwon ___ more experience, he would be a stronger candidate.",
+"a": "had",
+"o": [
+[
+"has",
+"có (hiện tại)"
+],
+[
+"will have",
+"sẽ có"
+],
+[
+"had",
+"có (giả định)"
+],
+[
+"would have",
+"sẽ có (giả định)"
+]
+],
+"why": "Vế sau có \"would be\": điều giả định nên vế \"if\" dùng quá khứ \"had\".",
+"vi": "Nếu ông Kwon có thêm kinh nghiệm, ông sẽ là ứng viên mạnh hơn.",
+"ci": 1
+},
+{
+"s": "Should you need extra towels, the housekeeping staff ___ them to your room.",
+"a": "will bring",
+"o": [
+[
+"would have brought",
+"đã mang"
+],
+[
+"brought",
+"đã mang"
+],
+[
+"will bring",
+"sẽ mang"
+],
+[
+"bringing",
+"V-ing"
+]
+],
+"why": "\"Should\" + chủ ngữ nói điều kiện có thể xảy ra: vế sau \"will\" + V gốc: \"will bring\".",
+"vi": "Nếu quý khách cần thêm khăn tắm, nhân viên buồng phòng sẽ mang đến phòng.",
+"ci": 3
+},
+{
+"s": "If we had checked the forecast, we ___ the outdoor event.",
+"a": "would have postponed",
+"o": [
+[
+"will postpone",
+"sẽ hoãn"
+],
+[
+"would have postponed",
+"đã hoãn (trái thực tế)"
+],
+[
+"would postpone",
+"sẽ hoãn (giả định)"
+],
+[
+"postponed",
+"đã hoãn"
+]
+],
+"why": "\"If\" + \"had checked\" (had V3): vế sau \"would have\" + V3: \"would have postponed\".",
+"vi": "Nếu chúng tôi đã xem dự báo thời tiết, chúng tôi đã hoãn sự kiện ngoài trời.",
+"ci": 2
+}
+],
+"dl:ss": [
+{
+"s": "Ms. Park left ___ laptop in the taxi and called the company to find it.",
+"a": "her",
+"o": [
+[
+"her",
+"của cô ấy"
+],
+[
+"she",
+"cô ấy"
+],
+[
+"hers",
+"của cô ấy (đứng một mình)"
+],
+[
+"herself",
+"chính cô ấy"
+]
+],
+"why": "Sau ô trống là danh từ \"laptop\", người sở hữu là Ms. Park: \"her\".",
+"vi": "Cô Park để quên máy tính xách tay trong taxi và gọi cho công ty để tìm lại.",
+"ci": 0
+},
+{
+"s": "The two partners announced that ___ firm will merge with a rival.",
+"a": "their",
+"o": [
+[
+"them",
+"họ (tân ngữ)"
+],
+[
+"they",
+"họ"
+],
+[
+"theirs",
+"của họ (đứng một mình)"
+],
+[
+"their",
+"của họ"
+]
+],
+"why": "Sau ô trống là danh từ \"firm\", người sở hữu là hai người: \"their\".",
+"vi": "Hai đối tác thông báo rằng công ty của họ sẽ sáp nhập với một đối thủ.",
+"ci": 2
+},
+{
+"s": "Our hotel is proud of ___ award-winning restaurant.",
+"a": "its",
+"o": [
+[
+"it's",
+"nó là"
+],
+[
+"it",
+"nó"
+],
+[
+"itself",
+"chính nó"
+],
+[
+"its",
+"của nó"
+]
+],
+"why": "Sau ô trống là cụm danh từ \"award-winning restaurant\", chủ sở hữu là vật (hotel): \"its\".",
+"vi": "Khách sạn chúng tôi tự hào về nhà hàng từng đoạt giải của mình.",
+"ci": 1
+},
+{
+"s": "At Delta Foods, we value ___ customers and listen to their feedback.",
+"a": "our",
+"o": [
+[
+"us",
+"chúng tôi (tân ngữ)"
+],
+[
+"we",
+"chúng tôi"
+],
+[
+"our",
+"của chúng tôi"
+],
+[
+"ours",
+"của chúng tôi (đứng một mình)"
+]
+],
+"why": "Sau ô trống là danh từ \"customers\", người sở hữu là \"we\": \"our\".",
+"vi": "Ở Delta Foods, chúng tôi coi trọng khách hàng của mình và lắng nghe ý kiến của họ.",
+"ci": 0
+},
+{
+"s": "Mr. Ramos asked the assistant to update ___ calendar before lunch.",
+"a": "his",
+"o": [
+[
+"he",
+"ông ấy"
+],
+[
+"his",
+"của ông ấy"
+],
+[
+"him",
+"ông ấy (tân ngữ)"
+],
+[
+"himself",
+"chính ông ấy"
+]
+],
+"why": "Sau ô trống là danh từ \"calendar\", người sở hữu là Mr. Ramos: \"his\".",
+"vi": "Ông Ramos nhờ trợ lý cập nhật lịch của ông trước bữa trưa.",
+"ci": 0
+},
+{
+"s": "Both applicants submitted ___ forms by the deadline.",
+"a": "their",
+"o": [
+[
+"their",
+"của họ"
+],
+[
+"them",
+"họ (tân ngữ)"
+],
+[
+"theirs",
+"của họ (đứng một mình)"
+],
+[
+"they",
+"họ"
+]
+],
+"why": "Sau ô trống là danh từ \"forms\", người sở hữu là hai người: \"their\".",
+"vi": "Cả hai ứng viên đều nộp đơn của mình trước hạn chót.",
+"ci": 2
+}
+],
+"nh:so": [
+{
+"s": "Every ___ in the building must wear an identification badge.",
+"a": "employee",
+"o": [
+[
+"employee",
+"một nhân viên"
+],
+[
+"employees",
+"nhiều nhân viên"
+],
+[
+"employ",
+"thuê"
+],
+[
+"employment",
+"việc làm"
+]
+],
+"why": "Sau \"Every\" cần danh từ đếm được số ít: \"employee\".",
+"vi": "Mọi nhân viên trong tòa nhà phải đeo thẻ nhận dạng.",
+"ci": 0
+},
+{
+"s": "Several ___ have asked about the new parking rules.",
+"a": "residents",
+"o": [
+[
+"resident",
+"một cư dân"
+],
+[
+"residence",
+"nơi cư trú"
+],
+[
+"reside",
+"cư trú"
+],
+[
+"residents",
+"nhiều cư dân"
+]
+],
+"why": "Sau \"Several\" cần danh từ số nhiều: \"residents\".",
+"vi": "Nhiều cư dân đã hỏi về quy định đỗ xe mới.",
+"ci": 1
+},
+{
+"s": "Each ___ at the hotel receives a welcome gift.",
+"a": "guest",
+"o": [
+[
+"guests",
+"nhiều khách"
+],
+[
+"host",
+"chủ nhà"
+],
+[
+"guest",
+"một khách"
+],
+[
+"hospitality",
+"lòng hiếu khách"
+]
+],
+"why": "Sau \"Each\" cần danh từ đếm được số ít: \"guest\".",
+"vi": "Mỗi khách ở khách sạn đều nhận một món quà chào mừng.",
+"ci": 0
+},
+{
+"s": "A number of ___ were found during the safety inspection.",
+"a": "problems",
+"o": [
+[
+"problem",
+"một vấn đề"
+],
+[
+"problems",
+"nhiều vấn đề"
+],
+[
+"problematic",
+"gây vấn đề"
+],
+[
+"problematically",
+"một cách gây vấn đề"
+]
+],
+"why": "Sau \"A number of\" cần danh từ số nhiều: \"problems\".",
+"vi": "Một số vấn đề đã được phát hiện trong đợt kiểm tra an toàn.",
+"ci": 1
+},
+{
+"s": "These ___ should be returned to the supplier by Friday.",
+"a": "boxes",
+"o": [
+[
+"box",
+"một hộp"
+],
+[
+"boxes",
+"nhiều hộp"
+],
+[
+"boxing",
+"quyền anh"
+],
+[
+"boxer",
+"võ sĩ"
+]
+],
+"why": "Sau \"These\" cần danh từ số nhiều: \"boxes\".",
+"vi": "Những chiếc hộp này nên được trả lại cho nhà cung cấp trước thứ Sáu.",
+"ci": 1
+},
+{
+"s": "Every ___ must be approved by the finance director before payment.",
+"a": "invoice",
+"o": [
+[
+"invoice",
+"một hóa đơn"
+],
+[
+"invoices",
+"nhiều hóa đơn"
+],
+[
+"invoicing",
+"việc lập hóa đơn"
+],
+[
+"invoiced",
+"đã lập hóa đơn"
+]
+],
+"why": "Sau \"Every\" cần danh từ đếm được số ít: \"invoice\".",
+"vi": "Mỗi hóa đơn phải được giám đốc tài chính duyệt trước khi thanh toán.",
+"ci": 0
+}
+],
+"dl:pt": [
+{
+"s": "Mr. Cole taught ___ to use the new spreadsheet program by watching online videos.",
+"a": "himself",
+"o": [
+[
+"themselves",
+"chính họ"
+],
+[
+"his",
+"của ông ấy"
+],
+[
+"he",
+"ông ấy"
+],
+[
+"himself",
+"chính ông ấy"
+]
+],
+"why": "Chủ ngữ \"Mr. Cole\" (số ít, nam) tự làm cho chính mình: tân ngữ phản thân \"himself\"; themselves là số nhiều.",
+"vi": "Ông Cole tự học cách dùng chương trình bảng tính mới qua video trên mạng.",
+"ci": 0
+},
+{
+"s": "Ms. Ito painted the entire lobby by ___ last weekend.",
+"a": "herself",
+"o": [
+[
+"her",
+"cô ấy (tân ngữ)"
+],
+[
+"she",
+"cô ấy"
+],
+[
+"herself",
+"chính cô ấy"
+],
+[
+"hers",
+"của cô ấy"
+]
+],
+"why": "Có \"by\" ngay trước ô trống, nghĩa là một mình tự làm: \"herself\".",
+"vi": "Cô Ito tự sơn toàn bộ sảnh vào cuối tuần trước.",
+"ci": 1
+},
+{
+"s": "The guests enjoyed ___ at the hotel's welcome dinner.",
+"a": "themselves",
+"o": [
+[
+"them",
+"họ (tân ngữ)"
+],
+[
+"theirs",
+"của họ"
+],
+[
+"themselves",
+"chính họ"
+],
+[
+"they",
+"họ"
+]
+],
+"why": "Chủ ngữ \"guests\" và tân ngữ của \"enjoyed\" là cùng nhóm người: \"themselves\".",
+"vi": "Các vị khách đã rất vui tại bữa tối chào mừng của khách sạn.",
+"ci": 0
+},
+{
+"s": "Our chef, Mr. Moreau, prepared the whole banquet by ___ in under six hours.",
+"a": "himself",
+"o": [
+[
+"him",
+"ông ấy (tân ngữ)"
+],
+[
+"himself",
+"chính ông ấy"
+],
+[
+"his",
+"của ông ấy"
+],
+[
+"he",
+"ông ấy"
+]
+],
+"why": "Có \"by\" ngay trước ô trống, nghĩa là một mình tự làm: \"himself\".",
+"vi": "Đầu bếp của chúng tôi, ông Moreau, tự chuẩn bị cả bữa tiệc trong chưa đầy sáu giờ.",
+"ci": 1
+},
+{
+"s": "I taught ___ basic accounting by watching online videos.",
+"a": "myself",
+"o": [
+[
+"myself",
+"chính tôi"
+],
+[
+"me",
+"tôi (tân ngữ)"
+],
+[
+"my",
+"của tôi"
+],
+[
+"mine",
+"của tôi (đứng một mình)"
+]
+],
+"why": "Chủ ngữ \"I\" và tân ngữ của \"taught\" là cùng một người: \"myself\".",
+"vi": "Tôi tự học kế toán cơ bản bằng cách xem video trực tuyến.",
+"ci": 0
+},
+{
+"s": "The software updates ___ every night without any action from staff.",
+"a": "itself",
+"o": [
+[
+"it",
+"nó (tân ngữ)"
+],
+[
+"its",
+"của nó"
+],
+[
+"them",
+"chúng"
+],
+[
+"itself",
+"chính nó"
+]
+],
+"why": "Chủ ngữ \"software\" tự cập nhật chính nó, tân ngữ trùng chủ ngữ: \"itself\".",
+"vi": "Phần mềm tự cập nhật mỗi đêm mà nhân viên không cần làm gì.",
+"ci": 2
+}
+],
+"dl:ln": [
+{
+"s": "___ visitors came to the exhibit on the rainy afternoon, so the staff closed early.",
+"a": "Few",
+"o": [
+[
+"Little",
+"ít (không đếm được)"
+],
+[
+"Much",
+"nhiều (không đếm được)"
+],
+[
+"Every",
+"mỗi"
+],
+[
+"Few",
+"ít"
+]
+],
+"why": "Sau ô trống là danh từ đếm được số nhiều \"visitors\": lượng từ \"Few\".",
+"vi": "Chỉ có ít khách đến triển lãm vào buổi chiều mưa nên nhân viên đóng cửa sớm.",
+"ci": 0
+},
+{
+"s": "We received ___ applications this year than last year.",
+"a": "fewer",
+"o": [
+[
+"less",
+"ít hơn (không đếm được)"
+],
+[
+"least",
+"ít nhất"
+],
+[
+"fewer",
+"ít hơn (đếm được)"
+],
+[
+"fewest",
+"ít nhất (đếm được)"
+]
+],
+"why": "Có \"than\" và danh từ đếm được số nhiều \"applications\": \"fewer\".",
+"vi": "Năm nay chúng tôi nhận được ít hồ sơ hơn năm ngoái.",
+"ci": 1
+},
+{
+"s": "The committee reviewed the proposals from the two firms, and ___ proposals met all the requirements.",
+"a": "both",
+"o": [
+[
+"every",
+"mỗi"
+],
+[
+"both",
+"cả hai"
+],
+[
+"much",
+"nhiều"
+],
+[
+"another",
+"một cái khác"
+]
+],
+"why": "Câu nói đủ hai đề xuất (two proposals): lượng từ chỉ cả hai \"both\".",
+"vi": "Ủy ban xem xét hai đề xuất và cả hai đều đáp ứng mọi yêu cầu.",
+"ci": 2
+},
+{
+"s": "Some guests booked online, but ___ guests called the front desk.",
+"a": "other",
+"o": [
+[
+"other",
+"khác"
+],
+[
+"another",
+"một khác"
+],
+[
+"each",
+"mỗi"
+],
+[
+"much",
+"nhiều"
+]
+],
+"why": "Có \"Some … but\" đối lập nhóm vừa nêu, theo sau là danh từ số nhiều: \"other\".",
+"vi": "Một số khách đặt trực tuyến, nhưng những khách khác gọi cho quầy lễ tân.",
+"ci": 3
+},
+{
+"s": "Please send us ___ photos of the damaged goods as soon as possible.",
+"a": "a few",
+"o": [
+[
+"a few",
+"vài"
+],
+[
+"much",
+"nhiều"
+],
+[
+"every",
+"mỗi"
+],
+[
+"a little",
+"một chút"
+]
+],
+"why": "Sau ô trống là danh từ đếm được số nhiều \"photos\": \"a few\".",
+"vi": "Xin gửi cho chúng tôi vài bức ảnh hàng bị hỏng càng sớm càng tốt.",
+"ci": 0
+},
+{
+"s": "We have too ___ boxes in the storage room, so we need to recycle some.",
+"a": "many",
+"o": [
+[
+"much",
+"nhiều (không đếm được)"
+],
+[
+"little",
+"ít"
+],
+[
+"each",
+"mỗi"
+],
+[
+"many",
+"nhiều"
+]
+],
+"why": "Sau ô trống là danh từ đếm được số nhiều \"boxes\": \"many\".",
+"vi": "Trong kho có quá nhiều hộp nên chúng tôi cần tái chế bớt.",
+"ci": 0
+}
+],
+"dl:lo": [
+{
+"s": "___ of the two candidates has worked abroad before.",
+"a": "Neither",
+"o": [
+[
+"None",
+"không ai (từ ba trở lên)"
+],
+[
+"Every",
+"mỗi"
+],
+[
+"Neither",
+"không ai trong hai"
+],
+[
+"Much",
+"nhiều"
+]
+],
+"why": "Câu nói về đúng hai người (\"the two candidates\"), nghĩa là không ai trong hai: \"Neither\".",
+"vi": "Cả hai ứng viên đều chưa từng làm việc ở nước ngoài.",
+"ci": 6
+},
+{
+"s": "Only two of the five managers attended; ___ were on business trips.",
+"a": "the others",
+"o": [
+[
+"others",
+"những người khác"
+],
+[
+"the others",
+"những người còn lại"
+],
+[
+"another",
+"một người khác"
+],
+[
+"other",
+"khác"
+]
+],
+"why": "Nhóm đã nêu số lượng (two of the five), ô trống là phần còn lại có \"the\": \"the others\".",
+"vi": "Chỉ hai trong năm quản lý đến dự; những người còn lại đi công tác.",
+"ci": 3
+},
+{
+"s": "Some staff work on site, while ___ work from home.",
+"a": "others",
+"o": [
+[
+"another",
+"một người khác"
+],
+[
+"others",
+"những người khác"
+],
+[
+"each other",
+"nhau (lẫn nhau)"
+],
+[
+"other",
+"khác"
+]
+],
+"why": "Có \"Some … while …\", ô trống là nhóm khác chung chung, không có \"the\": \"others\".",
+"vi": "Một số nhân viên làm tại chỗ, còn những người khác làm ở nhà.",
+"ci": 4
+},
+{
+"s": "___ of the guests complained about the noise, so the hotel received no negative reviews.",
+"a": "None",
+"o": [
+[
+"None",
+"không ai (trong số)"
+],
+[
+"Much",
+"nhiều"
+],
+[
+"Every",
+"mỗi"
+],
+[
+"Nobody",
+"không ai"
+]
+],
+"why": "Sau ô trống là \"of the guests\", nghĩa là không ai: \"None\".",
+"vi": "Không vị khách nào phàn nàn về tiếng ồn nên khách sạn không nhận đánh giá xấu.",
+"ci": 0
+},
+{
+"s": "___ of the budget was spent on new equipment.",
+"a": "Most",
+"o": [
+[
+"Every",
+"mỗi"
+],
+[
+"Many",
+"nhiều (đếm được)"
+],
+[
+"Few",
+"ít (đếm được)"
+],
+[
+"Most",
+"phần lớn"
+]
+],
+"why": "Sau ô trống là \"of the budget\" (không đếm được), nghĩa phần lớn: \"Most\".",
+"vi": "Phần lớn ngân sách được chi cho thiết bị mới.",
+"ci": 1
+},
+{
+"s": "We ordered two sofas. One arrived on Monday, and ___ is due on Thursday.",
+"a": "the other",
+"o": [
+[
+"others",
+"những cái khác"
+],
+[
+"the others",
+"những cái còn lại"
+],
+[
+"the other",
+"cái còn lại"
+],
+[
+"other",
+"khác"
+]
+],
+"why": "Có \"One\" trong hai cái, còn lại đúng một cái, có \"the\": \"the other\".",
+"vi": "Chúng tôi đặt hai chiếc sofa. Một chiếc đến hôm thứ Hai, chiếc còn lại dự kiến thứ Năm.",
+"ci": 5
+}
+],
+"dt:goc": [
+{
+"s": "The company will ___ a new team leader next month.",
+"a": "appoint",
+"o": [
+[
+"appoints",
+"bổ nhiệm (số ít)"
+],
+[
+"appointed",
+"đã bổ nhiệm"
+],
+[
+"appoint",
+"bổ nhiệm"
+],
+[
+"appointing",
+"V-ing"
+]
+],
+"why": "Sau \"will\" là động từ gốc: \"appoint\".",
+"vi": "Tháng tới công ty sẽ bổ nhiệm một trưởng nhóm mới.",
+"ci": 0
+},
+{
+"s": "The long delay made the customers ___ their orders.",
+"a": "cancel",
+"o": [
+[
+"canceling",
+"V-ing"
+],
+[
+"cancel",
+"hủy"
+],
+[
+"to cancel",
+"để hủy"
+],
+[
+"canceled",
+"đã hủy"
+]
+],
+"why": "Sau \"made\" + người là động từ gốc, không có \"to\": \"cancel\".",
+"vi": "Việc chậm trễ kéo dài khiến khách hàng hủy đơn đặt hàng.",
+"ci": 1
+},
+{
+"s": "Please ___ the door behind you when you leave the studio.",
+"a": "close",
+"o": [
+[
+"close",
+"đóng"
+],
+[
+"closes",
+"đóng (số ít)"
+],
+[
+"closing",
+"V-ing"
+],
+[
+"closed",
+"đã đóng"
+]
+],
+"why": "Câu mệnh lệnh mở đầu bằng \"Please\": động từ gốc \"close\".",
+"vi": "Xin đóng cửa lại khi bạn rời phòng thu.",
+"ci": 2
+},
+{
+"s": "The auditor recommended that the firm ___ its records every quarter.",
+"a": "review",
+"o": [
+[
+"reviews",
+"xem xét (số ít)"
+],
+[
+"reviewed",
+"đã xem xét"
+],
+[
+"reviewing",
+"V-ing"
+],
+[
+"review",
+"xem xét"
+]
+],
+"why": "Sau \"recommended that\" + chủ ngữ: động từ gốc \"review\", không chia theo chủ ngữ.",
+"vi": "Kiểm toán viên đề nghị công ty rà soát hồ sơ mỗi quý.",
+"ci": 3
+},
+{
+"s": "Our new app lets users ___ their appointments in seconds.",
+"a": "reschedule",
+"o": [
+[
+"to reschedule",
+"để đổi lịch"
+],
+[
+"rescheduling",
+"V-ing"
+],
+[
+"rescheduled",
+"đã đổi lịch"
+],
+[
+"reschedule",
+"đổi lịch"
+]
+],
+"why": "Sau \"lets\" + người là động từ gốc, không có \"to\": \"reschedule\".",
+"vi": "Ứng dụng mới của chúng tôi cho phép người dùng đổi lịch hẹn trong vài giây.",
+"ci": 1
+}
+],
+"ct:shon": [
+{
+"s": "The new conference room is ___ than the old one, so more staff can attend.",
+"a": "larger",
+"o": [
+[
+"large",
+"rộng"
+],
+[
+"largest",
+"rộng nhất"
+],
+[
+"larger",
+"rộng hơn"
+],
+[
+"more large",
+"rộng hơn (sai dạng)"
+]
+],
+"why": "Có \"than\", tính từ ngắn \"large\" thêm -r: \"larger\".",
+"vi": "Phòng họp mới rộng hơn phòng cũ nên nhiều nhân viên có thể dự hơn.",
+"ci": 0
+},
+{
+"s": "Ms. Torres explained the schedule ___ clearly than her predecessor did.",
+"a": "more",
+"o": [
+[
+"most",
+"nhất"
+],
+[
+"more",
+"hơn"
+],
+[
+"as",
+"bằng"
+],
+[
+"very",
+"rất"
+]
+],
+"why": "Có \"than\", trạng từ dài \"clearly\": \"more clearly\".",
+"vi": "Cô Torres giải thích lịch trình rõ ràng hơn người tiền nhiệm.",
+"ci": 1
+},
+{
+"s": "Online registration is much ___ than filling in paper forms.",
+"a": "easier",
+"o": [
+[
+"easier",
+"dễ hơn"
+],
+[
+"easiest",
+"dễ nhất"
+],
+[
+"more easy",
+"(sai dạng)"
+],
+[
+"easy",
+"dễ"
+]
+],
+"why": "Có \"than\", tính từ tận cùng -y: đổi y thành i, thêm -er: \"easier\".",
+"vi": "Đăng ký trực tuyến dễ hơn nhiều so với điền mẫu giấy.",
+"ci": 2
+},
+{
+"s": "The new engine produces ___ pollution than the old one.",
+"a": "less",
+"o": [
+[
+"less",
+"ít hơn (không đếm được)"
+],
+[
+"fewer",
+"ít hơn (đếm được)"
+],
+[
+"least",
+"ít nhất"
+],
+[
+"little",
+"ít"
+]
+],
+"why": "Có \"than\", \"pollution\" không đếm được, nghĩa ít hơn: \"less\".",
+"vi": "Động cơ mới thải ít ô nhiễm hơn động cơ cũ.",
+"ci": 3
+},
+{
+"s": "The service at our new location is ___ than it was at the old one.",
+"a": "better",
+"o": [
+[
+"best",
+"tốt nhất"
+],
+[
+"well",
+"tốt (trạng từ)"
+],
+[
+"more good",
+"hơn tốt (sai dạng)"
+],
+[
+"better",
+"tốt hơn"
+]
+],
+"why": "Có \"than\", \"good\" có dạng riêng: \"better\".",
+"vi": "Dịch vụ ở địa điểm mới của chúng tôi tốt hơn ở địa điểm cũ.",
+"ci": 4
+}
+],
+"ct:sbang": [
+{
+"s": "The new software is not as ___ as the old version, so training is quick.",
+"a": "complicated",
+"o": [
+[
+"more complicated",
+"phức tạp hơn"
+],
+[
+"most complicated",
+"phức tạp nhất"
+],
+[
+"complicated",
+"phức tạp"
+],
+[
+"complicatedly",
+"một cách phức tạp"
+]
+],
+"why": "Ô trống nằm giữa hai chữ \"as … as\": tính từ nguyên dạng \"complicated\".",
+"vi": "Phần mềm mới không phức tạp bằng bản cũ nên việc huấn luyện nhanh.",
+"ci": 0
+},
+{
+"s": "The factory uses as ___ electricity as it did before the upgrade.",
+"a": "much",
+"o": [
+[
+"many",
+"nhiều (đếm được)"
+],
+[
+"much",
+"nhiều (không đếm được)"
+],
+[
+"more",
+"nhiều hơn"
+],
+[
+"most",
+"nhiều nhất"
+]
+],
+"why": "Có \"as … as\", \"electricity\" không đếm được: \"much\".",
+"vi": "Nhà máy dùng lượng điện bằng lúc trước khi nâng cấp.",
+"ci": 2
+},
+{
+"s": "The rooms in this hotel are the same size ___ those in the downtown branch.",
+"a": "as",
+"o": [
+[
+"than",
+"hơn"
+],
+[
+"as",
+"như"
+],
+[
+"like",
+"giống"
+],
+[
+"to",
+"đến"
+]
+],
+"why": "Sau \"the same size\", vế sau mở bằng \"as\": \"as\".",
+"vi": "Phòng ở khách sạn này cùng cỡ với phòng ở chi nhánh trung tâm.",
+"ci": 4
+},
+{
+"s": "Ms. Patel replies to e-mails as ___ as she can, usually within an hour.",
+"a": "quickly",
+"o": [
+[
+"quickly",
+"nhanh (trạng từ)"
+],
+[
+"quick",
+"nhanh (tính từ)"
+],
+[
+"quicker",
+"nhanh hơn"
+],
+[
+"quickest",
+"nhanh nhất"
+]
+],
+"why": "Ô trống bổ nghĩa cho động từ \"replies\", nằm trong \"as … as\": trạng từ nguyên dạng \"quickly\".",
+"vi": "Cô Patel trả lời e-mail nhanh hết mức có thể, thường trong vòng một giờ.",
+"ci": 5
+},
+{
+"s": "This year's conference attracted nearly as ___ visitors as last year's.",
+"a": "many",
+"o": [
+[
+"much",
+"nhiều (không đếm được)"
+],
+[
+"more",
+"nhiều hơn"
+],
+[
+"most",
+"nhiều nhất"
+],
+[
+"many",
+"nhiều (đếm được)"
+]
+],
+"why": "Có \"as … as\", \"visitors\" đếm được số nhiều: \"many\".",
+"vi": "Hội nghị năm nay thu hút gần bằng số khách của năm ngoái.",
+"ci": 1
+}
+],
+"ct:cap": [
+{
+"s": "You can pay either by credit card ___ with a bank transfer.",
+"a": "or",
+"o": [
+[
+"and",
+"và"
+],
+[
+"nor",
+"cũng không"
+],
+[
+"or",
+"hoặc"
+],
+[
+"but",
+"nhưng"
+]
+],
+"why": "Cặp \"either … or\": ô trống là \"or\".",
+"vi": "Bạn có thể thanh toán bằng thẻ tín dụng hoặc chuyển khoản ngân hàng.",
+"ci": 2
+},
+{
+"s": "The training covers both customer service ___ time management.",
+"a": "and",
+"o": [
+[
+"or",
+"hoặc"
+],
+[
+"nor",
+"cũng không"
+],
+[
+"and",
+"và"
+],
+[
+"but",
+"nhưng"
+]
+],
+"why": "Cặp \"both … and\": ô trống là \"and\".",
+"vi": "Khóa huấn luyện bao gồm cả dịch vụ khách hàng lẫn quản lý thời gian.",
+"ci": 0
+},
+{
+"s": "The clerk could neither find the receipt ___ remember the purchase.",
+"a": "nor",
+"o": [
+[
+"or",
+"hoặc"
+],
+[
+"nor",
+"cũng không"
+],
+[
+"and",
+"và"
+],
+[
+"but",
+"nhưng"
+]
+],
+"why": "Cặp \"neither … nor\": ô trống là \"nor\".",
+"vi": "Nhân viên không thể tìm thấy biên lai và cũng không nhớ lần mua hàng.",
+"ci": 1
+},
+{
+"s": "The hotel offers not only free parking ___ also free breakfast.",
+"a": "but",
+"o": [
+[
+"but",
+"mà còn"
+],
+[
+"so",
+"nên"
+],
+[
+"or",
+"hoặc"
+],
+[
+"nor",
+"cũng không"
+]
+],
+"why": "Có \"not only\" đứng trước và \"also\" theo sau: cặp \"not only … but also\": \"but\".",
+"vi": "Khách sạn không chỉ cho đỗ xe miễn phí mà còn có bữa sáng miễn phí.",
+"ci": 4
+},
+{
+"s": "Staff will be told whether the office will close on Friday ___ stay open.",
+"a": "or",
+"o": [
+[
+"and",
+"và"
+],
+[
+"nor",
+"cũng không"
+],
+[
+"but",
+"nhưng"
+],
+[
+"or",
+"hay"
+]
+],
+"why": "Cặp \"whether … or\": ô trống là \"or\".",
+"vi": "Nhân viên sẽ được báo văn phòng đóng cửa hay mở cửa vào thứ Sáu.",
+"ci": 2
+}
+],
+"ct:dao": [
+{
+"s": "Rarely ___ our technicians need more than an hour to fix a server.",
+"a": "do",
+"o": [
+[
+"does",
+"(số ít)"
+],
+[
+"are",
+"thì/là"
+],
+[
+"has",
+"có"
+],
+[
+"do",
+"(số nhiều)"
+]
+],
+"why": "Mở đầu bằng \"Rarely\", động từ chính hiện tại: trợ động từ \"do\" (technicians số nhiều) trước chủ ngữ.",
+"vi": "Các kỹ thuật viên của chúng tôi hiếm khi cần hơn một giờ để sửa một máy chủ.",
+"ci": 0
+},
+{
+"s": "Never before ___ so many people visited our website in a single day.",
+"a": "have",
+"o": [
+[
+"did",
+"(quá khứ)"
+],
+[
+"are",
+"thì/là"
+],
+[
+"have",
+"(hoàn thành)"
+],
+[
+"were",
+"đã là"
+]
+],
+"why": "Mở đầu bằng \"Never before\", động từ chính là V3 \"visited\": trợ động từ hoàn thành \"have\" đứng trước chủ ngữ.",
+"vi": "Chưa bao giờ có nhiều người truy cập trang web của chúng tôi như vậy trong một ngày.",
+"ci": 1
+},
+{
+"s": "Only after Ms. Yu had completed the course ___ she receive her certificate.",
+"a": "did",
+"o": [
+[
+"does",
+"(hiện tại)"
+],
+[
+"did",
+"(quá khứ)"
+],
+[
+"has",
+"(hoàn thành)"
+],
+[
+"was",
+"thì/là"
+]
+],
+"why": "\"Only after\" + vế quá khứ: trợ động từ quá khứ \"did\" đứng trước chủ ngữ.",
+"vi": "Chỉ sau khi hoàn thành khóa học, cô Yu mới nhận được chứng chỉ.",
+"ci": 2
+},
+{
+"s": "No sooner had the lights been turned off ___ the guests began to sing.",
+"a": "than",
+"o": [
+[
+"than",
+"thì"
+],
+[
+"when",
+"khi"
+],
+[
+"then",
+"sau đó"
+],
+[
+"that",
+"rằng"
+]
+],
+"why": "\"No sooner had + V3\" đi cặp với \"than\": \"than\".",
+"vi": "Đèn vừa tắt thì các vị khách bắt đầu hát.",
+"ci": 3
+},
+{
+"s": "At no time ___ the cashiers allowed to leave the register unattended.",
+"a": "are",
+"o": [
+[
+"are",
+"thì/là"
+],
+[
+"do",
+"(trợ động từ)"
+],
+[
+"does",
+"(số ít)"
+],
+[
+"have",
+"có"
+]
+],
+"why": "\"At no time\" ở đầu câu, sau chủ ngữ là be + V3 (\"allowed\"): \"are\" đứng trước chủ ngữ.",
+"vi": "Không lúc nào nhân viên thu ngân được phép bỏ quầy thu ngân không người trông.",
+"ci": 4
+}
+],
+"g:modal": [
+{
+"s": "Our team will ___ the new menu to the guests on Friday.",
+"a": "present",
+"o": [
+[
+"presentation",
+"bài thuyết trình"
+],
+[
+"presently",
+"hiện giờ"
+],
+[
+"presentable",
+"gọn gàng"
+],
+[
+"present",
+"giới thiệu"
+]
+],
+"why": "Sau \"will\" là động từ gốc: \"present\".",
+"vi": "Nhóm chúng tôi sẽ giới thiệu thực đơn mới cho khách vào thứ Sáu.",
+"ci": 0
+},
+{
+"s": "We would like to ___ you for your continued support.",
+"a": "thank",
+"o": [
+[
+"thanks",
+"cảm ơn (số ít)"
+],
+[
+"thankful",
+"biết ơn"
+],
+[
+"thank",
+"cảm ơn"
+],
+[
+"thankfully",
+"may mắn thay"
+]
+],
+"why": "Sau \"to\" của \"would like to\" là động từ gốc: \"thank\".",
+"vi": "Chúng tôi xin cảm ơn sự ủng hộ liên tục của quý vị.",
+"ci": 1
+},
+{
+"s": "Please ___ the attached form and return it by Monday.",
+"a": "complete",
+"o": [
+[
+"completion",
+"sự hoàn thành"
+],
+[
+"complete",
+"hoàn thành"
+],
+[
+"completely",
+"hoàn toàn"
+],
+[
+"completed",
+"đã hoàn thành"
+]
+],
+"why": "Câu mệnh lệnh mở đầu bằng \"Please\", chưa có động từ: động từ gốc \"complete\".",
+"vi": "Xin điền hoàn chỉnh mẫu đính kèm và gửi lại trước thứ Hai.",
+"ci": 2
+},
+{
+"s": "All visitors must ___ at the security desk before entering.",
+"a": "register",
+"o": [
+[
+"registration",
+"sự đăng ký"
+],
+[
+"register",
+"đăng ký"
+],
+[
+"registered",
+"đã đăng ký"
+],
+[
+"registrar",
+"nhân viên đăng ký"
+]
+],
+"why": "Sau \"must\" là động từ gốc: \"register\".",
+"vi": "Mọi khách tham quan phải đăng ký tại quầy an ninh trước khi vào.",
+"ci": 0
+}
+],
+"nh:vdang": [
+{
+"s": "The shipment was ___ to the wrong address by mistake.",
+"a": "sent",
+"o": [
+[
+"sent",
+"được gửi"
+],
+[
+"send",
+"gửi"
+],
+[
+"sending",
+"V-ing"
+],
+[
+"sender",
+"người gửi"
+]
+],
+"why": "Sau \"was\", việc ĐƯỢC làm (bị động): V3 \"sent\".",
+"vi": "Lô hàng bị gửi nhầm đến sai địa chỉ.",
+"ci": 1
+},
+{
+"s": "By ___ the schedule early, we avoided a lot of confusion.",
+"a": "posting",
+"o": [
+[
+"post",
+"đăng"
+],
+[
+"posted",
+"đã đăng"
+],
+[
+"poster",
+"áp phích"
+],
+[
+"posting",
+"việc đăng"
+]
+],
+"why": "Sau giới từ \"by\" là V-ing: \"posting\".",
+"vi": "Nhờ đăng lịch sớm, chúng tôi tránh được nhiều nhầm lẫn.",
+"ci": 2
+},
+{
+"s": "Ms. Choi is ___ the quarterly figures for the board meeting.",
+"a": "preparing",
+"o": [
+[
+"prepare",
+"chuẩn bị"
+],
+[
+"prepared",
+"đã chuẩn bị"
+],
+[
+"preparing",
+"đang chuẩn bị"
+],
+[
+"preparation",
+"sự chuẩn bị"
+]
+],
+"why": "Sau \"is\", có tân ngữ \"the quarterly figures\" theo sau: tiếp diễn V-ing \"preparing\".",
+"vi": "Cô Choi đang chuẩn bị số liệu hàng quý cho cuộc họp hội đồng.",
+"ci": 3
+},
+{
+"s": "The committee has ___ three new members this year.",
+"a": "appointed",
+"o": [
+[
+"appoint",
+"bổ nhiệm"
+],
+[
+"appointing",
+"V-ing"
+],
+[
+"appointed",
+"đã bổ nhiệm"
+],
+[
+"appointment",
+"sự bổ nhiệm / cuộc hẹn"
+]
+],
+"why": "Sau \"has\", việc đã xong và có tân ngữ theo sau: V3 \"appointed\".",
+"vi": "Năm nay ủy ban đã bổ nhiệm ba thành viên mới.",
+"ci": 4
+}
+],
+"cn:kq": [
+{
+"s": "The roads were icy this morning. ___, many employees arrived late.",
+"a": "As a result",
+"o": [
+[
+"Instead",
+"thay vào đó"
+],
+[
+"As a result",
+"kết quả là"
+],
+[
+"Besides",
+"ngoài ra"
+],
+[
+"However",
+"tuy nhiên"
+]
+],
+"why": "Ô trống mở đầu câu mới, sau là dấu phẩy; việc đi trễ là hệ quả của đường đóng băng: \"As a result\".",
+"vi": "Sáng nay đường đóng băng. Kết quả là nhiều nhân viên đến trễ.",
+"ci": 0
+},
+{
+"s": "Our supplier raised its fees by 10 percent; ___, we are looking for other vendors.",
+"a": "consequently",
+"o": [
+[
+"consequently",
+"do đó"
+],
+[
+"however",
+"tuy nhiên"
+],
+[
+"otherwise",
+"nếu không"
+],
+[
+"meanwhile",
+"trong lúc đó"
+]
+],
+"why": "Trước ô trống là dấu chấm phẩy, sau là dấu phẩy, vế sau là hệ quả: \"consequently\".",
+"vi": "Nhà cung cấp tăng phí 10 phần trăm; do đó chúng tôi đang tìm nhà cung cấp khác.",
+"ci": 2
+},
+{
+"s": "The conference was fully booked, ___ we added a second session.",
+"a": "so",
+"o": [
+[
+"but",
+"nhưng"
+],
+[
+"yet",
+"vậy mà"
+],
+[
+"or",
+"hoặc"
+],
+[
+"so",
+"nên"
+]
+],
+"why": "Giữa hai mệnh đề đã có dấu phẩy, vế sau là hệ quả của vế trước: \"so\".",
+"vi": "Hội nghị đã kín chỗ nên chúng tôi thêm một buổi thứ hai.",
+"ci": 1
+},
+{
+"s": "Ms. Lim speaks fluent Japanese. ___, she was chosen to lead the Tokyo project.",
+"a": "Therefore",
+"o": [
+[
+"However",
+"tuy nhiên"
+],
+[
+"Instead",
+"thay vào đó"
+],
+[
+"Likewise",
+"tương tự"
+],
+[
+"Therefore",
+"vì vậy"
+]
+],
+"why": "Ô trống mở đầu câu mới, sau là dấu phẩy; được chọn là hệ quả của việc nói giỏi tiếng Nhật: \"Therefore\".",
+"vi": "Cô Lim nói tiếng Nhật trôi chảy. Vì vậy cô được chọn dẫn dắt dự án Tokyo.",
+"ci": 0
+}
+],
+"cn:them": [
+{
+"s": "Our agency handles travel bookings ___ visa applications.",
+"a": "as well as",
+"o": [
+[
+"in addition",
+"ngoài ra"
+],
+[
+"but",
+"nhưng"
+],
+[
+"as well as",
+"cũng như"
+],
+[
+"so",
+"nên"
+]
+],
+"why": "Sau ô trống là cụm danh từ \"visa applications\", thêm một thứ vào thứ đã nêu: \"as well as\".",
+"vi": "Công ty chúng tôi xử lý việc đặt vé du lịch cũng như hồ sơ xin thị thực.",
+"ci": 0
+},
+{
+"s": "The new office has a spacious meeting room. ___, it offers free high-speed Internet.",
+"a": "Furthermore",
+"o": [
+[
+"Otherwise",
+"nếu không"
+],
+[
+"Furthermore",
+"hơn nữa"
+],
+[
+"Although",
+"mặc dù"
+],
+[
+"Despite",
+"mặc dù"
+]
+],
+"why": "Ô trống mở đầu câu mới, sau là dấu phẩy; câu này thêm một ý cùng hướng: \"Furthermore\".",
+"vi": "Văn phòng mới có phòng họp rộng. Hơn nữa còn có Internet tốc độ cao miễn phí.",
+"ci": 1
+},
+{
+"s": "The café offers vegan options. ___, it serves gluten-free desserts.",
+"a": "In addition",
+"o": [
+[
+"In addition",
+"ngoài ra"
+],
+[
+"Even though",
+"mặc dù"
+],
+[
+"Because of",
+"vì"
+],
+[
+"Unless",
+"trừ khi"
+]
+],
+"why": "Ô trống mở đầu câu mới, sau là dấu phẩy; câu này thêm một ý cùng hướng: \"In addition\".",
+"vi": "Quán cà phê có món chay. Ngoài ra còn có món tráng miệng không gluten.",
+"ci": 2
+}
+],
+"g:sauV": [
+{
+"s": "Mr. Evans handled the complaint ___ and kept the customer happy.",
+"a": "professionally",
+"o": [
+[
+"professionally",
+"một cách chuyên nghiệp"
+],
+[
+"professional",
+"chuyên nghiệp (tính từ)"
+],
+[
+"profession",
+"nghề nghiệp"
+],
+[
+"professionalism",
+"tính chuyên nghiệp"
+]
+],
+"why": "Câu đã đủ nghĩa \"handled the complaint\", ô trống nói làm THẾ NÀO: trạng từ \"professionally\".",
+"vi": "Ông Evans xử lý khiếu nại một cách chuyên nghiệp và giữ cho khách hàng hài lòng.",
+"ci": 0
+}
+],
+"dt:ing": [
+{
+"s": "The store increased its profits by ___ prices on selected items.",
+"a": "lowering",
+"o": [
+[
+"lower",
+"hạ"
+],
+[
+"to lower",
+"để hạ"
+],
+[
+"lowered",
+"đã hạ"
+],
+[
+"lowering",
+"việc hạ"
+]
+],
+"why": "Sau giới từ \"by\" là V-ing: \"lowering\".",
+"vi": "Cửa hàng tăng lợi nhuận bằng cách giảm giá một số mặt hàng.",
+"ci": 0
+}
+]
+}
