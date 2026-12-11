@@ -13,3 +13,10 @@ Người sáng lập: "hay nhầm việc sắp xếp các loại từ trong câu
 Khuôn + 5 mẫu (phiên chính) → 3 thợ Sonnet medium soạn 234 câu (máy kiểm `kiem.cjs` đạt) → Sonnet giải mù 239 câu (222 xếp trùng thứ tự gốc; phần lệch chủ yếu đổi chữ cùng loại → đổi cách chấm) → Opus soát 239/239: ĐẠT (lỗi nặng 15/239), đã sửa hết A–G + 4 câu gần trùng; luật 11–16 thêm vào KHUON.md.
 
 Tệp: `KHUON.md`, `mau.json`, `dang.json`, `xep.json`, `kiem.cjs`, `gan-xep.cjs` (dấu 🧩XL, gắn sau kpi-ngay), `thu-xep.cjs`, `thu-vao.cjs`. Chưa kiểm trên iPhone.
+
+## Giai đoạn 2 (Sổ luyện v89, 11/12/2026)
+- 540 câu Part 5 của Đề 9–26 (đã điền đáp án). Mỗi câu 2 bài liền: (1) loại từ từng chữ, 8 nút; (2) vai trò từng cụm, 5 nút (Cụm danh · Cụm động · Cụm giới · Cụm tính/trạng · Từ nối). Sai thì hiện loại đúng + lý do ngắn, đi tiếp. Câu không sai chỗ nào mới tính xong (+1 🎯); câu sai sẽ gặp lại sau các câu khác.
+- "Từ nối" thay cho "Vế câu" đã bàn: cụm phẳng không chứa được cả vế câu; từ nối đánh dấu chỗ mở vế (vẫn phân biệt Because of + cụm danh / Because + vế câu).
+- Mở khi nắm 39/39 dạng giai đoạn 1 (vào từ màn 🧩 → nút 🏷️ Giai đoạn 2).
+- Câu đề + nhãn (xg.json) CHỈ ở Sổ luyện, không vào repo. Repo có: KHUON-GD2.md (luật 1–44), kiem-gd2.cjs, gan-xg.cjs (dấu 🏷️XG), thu-xg.cjs.
+- Quy trình: máy tách chữ → lô thử Đề 9 + 17 (Sonnet) → Opus soát 60/60: KHÔNG ĐẠT lần 1 (1,5% chữ sai, do luật chốt sau) → sửa + luật 15–31 → 4 thợ Sonnet gắn 480 câu → Opus soát (effort high) 4 đề mẫu + mọi chữ gắn lệch: 3/1830 chữ sai, ĐẠT → áp 36 sửa + luật 32–44.

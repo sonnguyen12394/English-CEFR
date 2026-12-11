@@ -48,3 +48,17 @@ Nhãn sai = dạy sai. Câu đề (nhất là Đề 9–16 của ETS) KHÔNG đ�
 30. Giới từ + đại từ quan hệ (after which, in which): [giới từ] cg + [which] nt.
 31. "so" nối hai vế (nên / để) = lien, cụm nt; "so" trước tính từ / trạng từ (so good) = trang.
 Lô thử Đề 9 + 17: Opus soát 60/60 câu, lần 1 KHÔNG ĐẠT (sai 14/917 chữ, đều ở luật 15–18 chốt sau khi gắn); đã áp hết sửa.
+32. Trạng từ SAU động từ chính (có hay không tân ngữ) = ct riêng. Chen giữa trợ động từ / be và phần sau: phủ định, tần suất, thời gian (not, never, often, still, already, now, yet, just, also, usually) nằm trong cdg; trạng từ mức độ bổ nghĩa tính từ (very, quite, completely, highly) vào ct cùng tính từ. Trước động từ chính không có trợ động từ: trong cdg.
+33. front / back / north / south / east / west (-ern), main, top trước danh từ (cả front desk) = tinh; danh từ thật (the front of) = danh.
+34. and / or trong cụm: mỗi vế có lõi danh riêng → tách [cd] [nt] [cd]; nối từ bổ nghĩa CHUNG một lõi → một cd, and = lien; nối hai động từ → cdg nt cdg. between A and B giữ một cg.
+35. in order to / so as to + động từ: in, order (so, as) = lien, cụm nt; to + động từ = cdg.
+36. both trong cặp both … and = lien, nt riêng; both + danh từ (không and) = hd; đứng một mình = dai.
+37. instead of trước cụm giới từ / V-ing: [instead of] cg riêng.
+38. compared with / to: compared = dong (cdg), with + cụm danh = cg. Given + cụm danh = gioi (cg). given that = lien lien (nt).
+39. nearly / almost / about / approximately trước số, all, half, every = hd, chung cd; bổ nghĩa động từ thì = trang.
+40. than + đại từ / cụm danh = gioi (cg); than + vế câu, kể cả rút gọn (than expected) = lien (nt).
+41. Luật 28 giữ nguyên.
+42. one thay danh từ (the one, one of the…) = dai; one chỉ số lượng = so.
+43. just / only / even trước cụm danh hoặc số = trang, nằm trong cd.
+44. left nghĩa "còn lại" = tinh (ct); "bị để lại" = dong.
+Kết quả 16 đề (11/12/2026): 4 thợ Sonnet gắn 480 câu; Opus soát hết 4 đề mẫu (12, 15, 21, 25; 1830 chữ) + mọi chữ gắn lệch nhau giữa các câu: 3/1830 chữ sai, cả 4 lô ĐẠT; đã áp 36 sửa.

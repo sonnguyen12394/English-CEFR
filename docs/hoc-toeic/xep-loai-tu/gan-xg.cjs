@@ -48,10 +48,10 @@ rep('<p class="note">🔒 Giai đoạn 2 (gắn loại từ + cụm cho câu tro
 rep("async function xlHome(){await xlLoad();","async function xlHome(){await xlLoad();setTimeout(()=>{const b=document.getElementById('xg2');if(b)b.onclick=()=>xgList()},0);");
 rep("</style>",`/*🏷️XG*/.xgs{display:flex;flex-wrap:wrap;gap:6px 4px;align-items:flex-end;margin:10px 0;line-height:1.2}
 .xgw{display:inline-flex;flex-direction:column;align-items:center;padding:3px 5px;border-radius:8px;border:1px solid transparent;font-size:17px}.xgw small{font-size:11px;font-weight:600;color:var(--p,var(--mut));min-height:13px}
-.xgw[class*=pc-]{border-color:var(--p);background:color-mix(in srgb,var(--p) 12%,var(--bg))}.xgw.cur{outline:3px solid var(--band);outline-offset:1px;background:var(--bg)}
+.xgw[class*=pc-]{border-color:var(--p);background:color-mix(in srgb,var(--p) 12%,var(--bg))}.xgw.cur{outline:3px solid var(--ok);outline-offset:1px;background:var(--bg)}
 .xgw.bad{box-shadow:inset 0 -3px 0 var(--no)}.xgw.ans b{text-decoration:underline;text-underline-offset:3px}
 .xgc{display:inline-flex;flex-wrap:wrap;gap:3px;align-items:flex-end;padding:4px 4px 2px;border:2px solid var(--line);border-radius:10px;position:relative;margin-bottom:14px}.xgc em{position:absolute;left:6px;bottom:-15px;font:700 11px/1 "Be Vietnam Pro",system-ui,sans-serif;font-style:normal;color:var(--mut);background:var(--card);padding:0 3px}
-.xgc.cur{border-color:var(--band);box-shadow:0 0 0 2px var(--band)}.xgc.bad{border-color:var(--no)}
+.xgc.cur{border-color:var(--ok);box-shadow:0 0 0 2px var(--ok)}.xgc.bad{border-color:var(--no)}
 .xgk{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-top:8px;position:sticky;bottom:0;z-index:2;background:var(--card);padding:8px 0 calc(8px + env(safe-area-inset-bottom,0px));box-shadow:0 -8px 12px -8px rgba(0,0,0,.18)}.xgk:empty{display:none}.xgk.c5{grid-template-columns:repeat(3,1fr)}
 .xgbt{min-height:48px;border-radius:10px;border:1px solid var(--p,var(--line));background:color-mix(in srgb,var(--p,var(--line)) 12%,var(--bg));color:var(--ink);font:600 15px/1.15 "Be Vietnam Pro",system-ui,sans-serif;padding:4px;cursor:pointer}
 body:has(#xgk) #dog{display:none}
