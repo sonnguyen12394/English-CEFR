@@ -1,0 +1,197 @@
+[
+ {
+  "id": "noun:0",
+  "vt": "a / an / the / this / my + ___ : the manager",
+  "y": "Gọi tên một người / vật / việc cụ thể; từ đứng trước cho biết là cái nào, của ai. Dịch: người quản lý."
+ },
+ {
+  "id": "noun:1",
+  "vt": "tính từ + ___ : a new policy",
+  "y": "Danh từ là cái chính, tính từ đứng trước tả nó. Dịch: một chính sách mới."
+ },
+ {
+  "id": "noun:2",
+  "vt": "giới từ + ___ : for approval",
+  "y": "Làm tân ngữ của giới từ: cho biết mục đích, nơi chốn, thời gian… Dịch: để được duyệt."
+ },
+ {
+  "id": "noun:3",
+  "vt": "___ + of : the success of the project",
+  "y": "Danh từ chính đứng trước of, phần sau of nói nó thuộc về cái gì. Dịch: sự thành công của dự án."
+ },
+ {
+  "id": "noun:4",
+  "vt": "chủ ngữ đầu câu: Attendance was high.",
+  "y": "Làm chủ ngữ: là cái mà câu nói tới, đứng trước động từ. Dịch: Số người tham dự đông."
+ },
+ {
+  "id": "verb:0",
+  "vt": "chủ ngữ + ___ : She approved the plan.",
+  "y": "Động từ chính: nói chủ ngữ làm gì, đã chia theo thì. Dịch: Cô ấy đã duyệt kế hoạch."
+ },
+ {
+  "id": "verb:1",
+  "vt": "will / can / must / should + ___ nguyên mẫu : will arrive",
+  "y": "Từ đứng trước thêm ý sẽ / có thể / phải / nên; động từ giữ nguyên mẫu. Dịch: sẽ đến."
+ },
+ {
+  "id": "verb:2",
+  "vt": "to + ___ : plan to expand",
+  "y": "to + V nói mục đích hoặc điều được định, muốn, cần làm. Dịch: dự định mở rộng."
+ },
+ {
+  "id": "verb:3",
+  "vt": "have / has / had + V3 : has completed",
+  "y": "Thì hoàn thành: việc đã xong, còn liên quan tới lúc đang nói (has) hoặc xong trước một mốc quá khứ (had). Dịch: đã hoàn thành."
+ },
+ {
+  "id": "verb:4",
+  "vt": "be + V-ing / V3 : is reviewing, was delayed",
+  "y": "be + V-ing: đang làm. be + V3: bị động, chủ ngữ chịu tác động. Dịch: đang xem xét; đã bị hoãn."
+ },
+ {
+  "id": "adjective:0",
+  "vt": "___ + danh từ : a reliable supplier",
+  "y": "Đứng trước danh từ để tả đặc điểm của nó. Dịch: một nhà cung cấp đáng tin cậy."
+ },
+ {
+  "id": "adjective:1",
+  "vt": "be / seem / become / remain + ___ : The room is available.",
+  "y": "Đứng sau động từ nối để nói chủ ngữ thế nào. Dịch: Phòng còn trống."
+ },
+ {
+  "id": "adjective:2",
+  "vt": "make / keep / find + tân ngữ + ___ : keep customers satisfied",
+  "y": "Tả trạng thái của tân ngữ do hành động tạo ra hoặc giữ nguyên. Dịch: giữ cho khách hàng hài lòng."
+ },
+ {
+  "id": "adjective:3",
+  "vt": "trạng từ + ___ : extremely popular",
+  "y": "Trạng từ đứng trước cho biết mức độ của tính từ. Dịch: cực kỳ được ưa chuộng."
+ },
+ {
+  "id": "adverb:0",
+  "vt": "___ + động từ / động từ + ___ : carefully review, review carefully",
+  "y": "Nói hành động diễn ra thế nào (cách thức). Dịch: xem xét cẩn thận."
+ },
+ {
+  "id": "adverb:1",
+  "vt": "___ + tính từ : highly recommended",
+  "y": "Nói mức độ của tính từ: rất, khá, hơi… Dịch: được giới thiệu nhiệt liệt."
+ },
+ {
+  "id": "adverb:2",
+  "vt": "be + ___ + V3 / V-ing : was recently renovated",
+  "y": "Chen giữa be và V3 / V-ing để nói khi nào, mức nào, cách nào. Dịch: vừa mới được sửa sang."
+ },
+ {
+  "id": "adverb:3",
+  "vt": "đầu câu + dấu phẩy : Unfortunately, the event was canceled.",
+  "y": "Bổ nghĩa cả câu: cho biết thái độ của người nói hoặc nối ý với câu trước. Dịch: Đáng tiếc là sự kiện đã bị hủy."
+ },
+ {
+  "id": "preposition:0",
+  "vt": "___ + danh từ / cụm danh từ : during the meeting",
+  "y": "Nối danh từ phía sau vào câu, cho biết thời gian / nơi chốn / lý do… Dịch: trong suốt cuộc họp."
+ },
+ {
+  "id": "preposition:1",
+  "vt": "___ + V-ing : before signing the form",
+  "y": "Sau giới từ, động từ đổi sang V-ing để làm như một danh từ. Dịch: trước khi ký đơn."
+ },
+ {
+  "id": "preposition:2",
+  "vt": "động từ / tính từ + ___ : responsible for, comply with",
+  "y": "Giới từ đi cố định với từ đứng trước; học theo cụm, không dịch riêng. Dịch: chịu trách nhiệm về; tuân thủ."
+ },
+ {
+  "id": "conjunction:0",
+  "vt": "vế câu + ___ + vế câu : The store closed because sales dropped.",
+  "y": "Nối hai vế, cho biết quan hệ giữa chúng (lý do, đối lập, điều kiện, thời gian). Dịch: Cửa hàng đóng cửa vì doanh số giảm."
+ },
+ {
+  "id": "conjunction:1",
+  "vt": "___ + vế câu, vế câu : Although it rained, the fair continued.",
+  "y": "Vế có liên từ đứng trước làm nền (đối lập, điều kiện…), vế sau là ý chính. Dịch: Dù trời mưa, hội chợ vẫn tiếp tục."
+ },
+ {
+  "id": "conjunction:2",
+  "vt": "both / either / neither … ___ : both A and B",
+  "y": "Cặp đi đôi nối hai thứ ngang nhau: cả hai / một trong hai / không cái nào. Dịch: cả A và B."
+ },
+ {
+  "id": "pronoun:0",
+  "vt": "làm chủ ngữ : They will attend.",
+  "y": "Thay cho danh từ đã nhắc, làm người / vật thực hiện hành động. Dịch: Họ sẽ tham dự."
+ },
+ {
+  "id": "pronoun:1",
+  "vt": "làm tân ngữ : Please contact us.",
+  "y": "Thay cho danh từ, là người / vật chịu hành động, đứng sau động từ hoặc giới từ. Dịch: Vui lòng liên hệ chúng tôi."
+ },
+ {
+  "id": "pronoun:2",
+  "vt": "sở hữu đứng một mình : The idea was hers.",
+  "y": "Thay cho cả cụm 'của ai + danh từ'; sau nó không có danh từ. Dịch: Ý tưởng đó là của cô ấy."
+ },
+ {
+  "id": "pronoun:3",
+  "vt": "phản thân : the manager herself",
+  "y": "Chính người đó: để nhấn mạnh, hoặc khi người làm và người chịu là một. Dịch: chính bà quản lý."
+ },
+ {
+  "id": "determiner:0",
+  "vt": "___ + danh từ : each employee, several options",
+  "y": "Đứng trước danh từ để nói bao nhiêu / cái nào. Dịch: mỗi nhân viên, vài lựa chọn."
+ },
+ {
+  "id": "determiner:1",
+  "vt": "___ + of the + danh từ : some of the files",
+  "y": "Chỉ một phần trong một nhóm đã xác định. Dịch: một vài trong số các tệp."
+ },
+ {
+  "id": "modal verb:0",
+  "vt": "chủ ngữ + ___ + động từ nguyên mẫu : You must sign here.",
+  "y": "Thêm ý bắt buộc / có thể / nên / sẽ cho động từ chính. Dịch: Bạn phải ký ở đây."
+ },
+ {
+  "id": "modal verb:1",
+  "vt": "___ + be + V3 (bị động) : Forms should be submitted.",
+  "y": "Như trên nhưng chủ ngữ chịu tác động. Dịch: Mẫu đơn nên được nộp."
+ },
+ {
+  "id": "modal verb:2",
+  "vt": "___ + have + V3 (quá khứ) : It may have been lost.",
+  "y": "Đoán hoặc nói về việc trong quá khứ. Dịch: Có lẽ nó đã bị mất."
+ },
+ {
+  "id": "phrasal verb:0",
+  "vt": "chủ ngữ + ___ (+ tân ngữ) : They set up the booth.",
+  "y": "Cả cụm làm động từ chính, mang một nghĩa riêng. Dịch: Họ dựng gian hàng."
+ },
+ {
+  "id": "phrasal verb:1",
+  "vt": "tân ngữ ngắn chen giữa : set it up",
+  "y": "Tân ngữ là đại từ (it, them) thì phải chen giữa; nghĩa không đổi. Dịch: dựng nó lên."
+ },
+ {
+  "id": "number:0",
+  "vt": "___ + danh từ : three days",
+  "y": "Số đếm nói số lượng. Dịch: ba ngày."
+ },
+ {
+  "id": "number:1",
+  "vt": "the + số thứ tự + danh từ : the second floor",
+  "y": "Số thứ tự nói vị trí trong dãy. Dịch: tầng hai (Mỹ đếm tầng trệt là tầng một)."
+ },
+ {
+  "id": "exclamation:0",
+  "vt": "đứng riêng đầu câu : Hello, …",
+  "y": "Mở lời, chào hoặc bộc lộ cảm xúc; không làm thành phần câu. Dịch: Xin chào."
+ },
+ {
+  "id": "phrase:0",
+  "vt": "dùng cả cụm như một từ : in charge of the project",
+  "y": "Cả cụm mang một nghĩa, đóng vai như một từ. Dịch: phụ trách dự án."
+ }
+]

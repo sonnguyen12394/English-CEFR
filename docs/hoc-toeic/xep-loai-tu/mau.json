@@ -1,0 +1,183 @@
+{
+ "noun:0": [
+  {
+   "t": [
+    [
+     "The",
+     "hd"
+    ],
+    [
+     "manager",
+     "danh"
+    ],
+    [
+     "signed",
+     "dong"
+    ],
+    [
+     "the",
+     "hd"
+    ],
+    [
+     "contract",
+     "danh"
+    ]
+   ],
+   "e": ".",
+   "tg": [
+    1
+   ],
+   "vi": "Người quản lý đã ký hợp đồng.",
+   "alt": []
+  }
+ ],
+ "adjective:0": [
+  {
+   "t": [
+    [
+     "We",
+     "dai"
+    ],
+    [
+     "need",
+     "dong"
+    ],
+    [
+     "a",
+     "hd"
+    ],
+    [
+     "reliable",
+     "tinh"
+    ],
+    [
+     "supplier",
+     "danh"
+    ]
+   ],
+   "e": ".",
+   "tg": [
+    3
+   ],
+   "vi": "Chúng tôi cần một nhà cung cấp đáng tin cậy.",
+   "alt": []
+  }
+ ],
+ "adverb:0": [
+  {
+   "t": [
+    [
+     "Ms.",
+     "danh",
+     1
+    ],
+    [
+     "Park",
+     "danh",
+     1
+    ],
+    [
+     "carefully",
+     "trang"
+    ],
+    [
+     "reviewed",
+     "dong"
+    ],
+    [
+     "the",
+     "hd"
+    ],
+    [
+     "budget",
+     "danh"
+    ]
+   ],
+   "e": ".",
+   "tg": [
+    2
+   ],
+   "vi": "Cô Park đã xem kỹ ngân sách.",
+   "alt": [
+    "ms. park reviewed the budget carefully"
+   ]
+  }
+ ],
+ "conjunction:1": [
+  {
+   "t": [
+    [
+     "Although",
+     "lien"
+    ],
+    [
+     "it",
+     "dai"
+    ],
+    [
+     "rained,",
+     "dong"
+    ],
+    [
+     "the",
+     "hd"
+    ],
+    [
+     "fair",
+     "danh"
+    ],
+    [
+     "continued",
+     "dong"
+    ]
+   ],
+   "e": ".",
+   "tg": [
+    0
+   ],
+   "vi": "Dù trời mưa, hội chợ vẫn tiếp tục.",
+   "alt": []
+  }
+ ],
+ "modal verb:1": [
+  {
+   "t": [
+    [
+     "All",
+     "hd"
+    ],
+    [
+     "forms",
+     "danh"
+    ],
+    [
+     "should",
+     "kk"
+    ],
+    [
+     "be",
+     "dong"
+    ],
+    [
+     "submitted",
+     "dong"
+    ],
+    [
+     "by",
+     "gioi"
+    ],
+    [
+     "Friday",
+     "danh",
+     1
+    ]
+   ],
+   "e": ".",
+   "tg": [
+    2
+   ],
+   "vi": "Mọi đơn nên được nộp trước thứ Sáu.",
+   "alt": []
+  }
+ ]
+}
