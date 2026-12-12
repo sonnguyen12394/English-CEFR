@@ -17,8 +17,8 @@ const { chromium } = require('playwright'); const fs = require('fs'), R = proces
   const G = x => ({ kk: 'dong', tu: 'dong', so: 'hd', than: 'trang' })[x] || x;
   for (let i = 0; i < it.t.length; i++) await p.click(`#xgk [data-k="${G(it.p[i])}"]`);
   for (let j = 0; j < it.c.length; j++) await p.click(`#xgk [data-k="${it.c[j][2]}"]`);
-  console.log('xong câu:', await p.$eval('#xgh', e => e.textContent.replace(/\s+/g, ' ').slice(0, 90)));
-  await p.click('#bk'); await p.waitForTimeout(500);
+  console.log('xong câu:', await p.$eval('#fb', e => e.textContent.replace(/\s+/g, ' ').slice(0, 90)));
+  await p.click('#fx0'); await p.waitForTimeout(500);
   console.log('về màn đề:', (await buoc())[3], '|', await p.$eval('#v .list > div:nth-child(4) .note', e => e.textContent));
   // Đã làm hết câu của đề → nút cuối về Đề
   await p.evaluate(async () => { const S = __t.S; await __t.xgLoad(); Object.keys(__t.XG).filter(i => i.startsWith('17:')).slice(1).forEach(i => S.xg[i] = '2026-12-12'); delete S.xg[Object.keys(__t.XG).find(i => i.startsWith('17:'))]; await __t.deView() }); await p.waitForTimeout(400);

@@ -17,7 +17,7 @@ const { chromium } = require('playwright'); const fs = require('fs'), R = proces
     for (let i = 0; i < it.t.length; i++) { const k = i === sai[0] ? (G(it.p[i]) === 'danh' ? 'dong' : 'danh') : G(it.p[i]); await p.click(`#xgk [data-k="${k}"]`); if (i === 2 && O && !sai.length) await p.screenshot({ path: O + '/xg-1.png' }) }
     if (sai.length) console.log('  gợi ý sai chữ:', await p.$eval('#xgh', e => e.textContent).catch(() => '')) ;
     for (let j = 0; j < it.c.length; j++) { const l = j === sai[1] ? (it.c[j][2] === 'cd' ? 'cg' : 'cd') : it.c[j][2]; await p.click(`#xgk [data-k="${l}"]`); if (j === 1 && O && !sai.length) await p.screenshot({ path: O + '/xg-2.png' }) }
-    const kq = await p.$eval('#xgh', e => e.textContent.replace(/\s+/g, ' ')); console.log(id, '|', kq.slice(0, 140)); if (O && !sai.length) await p.screenshot({ path: O + '/xg-3.png' });
+    const kq = await p.$eval('#fb', e => e.textContent.replace(/\s+/g, ' ')); console.log(id, '|', kq.slice(0, 140)); if (O && !sai.length) await p.screenshot({ path: O + '/xg-3.png' });
     await p.click('#nx'); await p.waitForTimeout(300) };
   await p.click('[data-xg="17"]'); await p.waitForTimeout(300);
   await lam([]); await lam([1, 2]); await lam([]);
