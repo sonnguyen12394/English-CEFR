@@ -40,3 +40,8 @@ Chạy lại toàn bộ `thu-*.cjs` (sáng + tối): không lỗi JS, không tr�
 - Sửa: tiếng đúng / sai tổng hợp sẵn thành tệp WAV trong máy, phát bằng thẻ <audio> ngay trong lượt chạm. Âm lượng nướng vào mẫu, vì iPhone không cho chỉnh volume của <audio>. Đặt `navigator.audioSession.type='playback'` (iOS 17+). Chạm lần đầu phát 1 tệp câm để chuyển trang sang chế độ phát nhạc.
 - Thanh trên bài học chỉ còn ✕ · tiến độ · 🎯 🔥 · ⚙️. Nút ⚙️ mở bảng "Chữ và âm thanh". Bảng có thêm 2 công tắc: Tiếng đúng / sai, Nhạc nền khi học.
 - `thu-tieng.cjs` đếm cả lần phát <audio>: có ở Ngữ pháp, Luyện, Học từ. Chưa kiểm trên iPhone.
+
+## Giọng đọc không phải chờ (v96, 12/12/2026)
+- Người sáng lập: "bấm vào từ thì phản hồi đọc từ đó bị chậm" (sau v95).
+- Nghi vấn (chưa đo được trên iPhone): v95 đặt chế độ âm thanh "playback" ngay lúc tải trang và phát 1 tệp câm ở lần chạm đầu. iOS phải đổi chế độ âm thanh, nên giọng đọc phải chờ. Thêm nữa, mỗi lần chạm đều đặt lại chế độ âm thanh, và mỗi lần đọc đều gọi cancel() kể cả khi giọng đọc đang rảnh.
+- Sửa: bỏ đặt chế độ lúc tải và bỏ tệp câm; chỉ đặt chế độ khi nó khác "playback"; chỉ gọi cancel() khi đang đọc dở. Trên Chromium, lệnh đọc chạy < 1 ms sau khi chạm. Chưa kiểm trên iPhone.

@@ -60,9 +60,10 @@ T.forEach(([f,t0,du,v,tri])=>{const a=Math.floor(t0*R),n=Math.floor(du*R);for(le
 const g=2.6*vol,b=new DataView(new ArrayBuffer(44+L*2)),w=(o,x)=>[...x].forEach((c,i)=>b.setUint8(o+i,c.charCodeAt(0)));w(0,'RIFF');b.setUint32(4,36+L*2,true);w(8,'WAVEfmt ');b.setUint32(16,16,true);b.setUint16(20,1,true);b.setUint16(22,1,true);b.setUint32(24,R,true);b.setUint32(28,R*2,true);b.setUint16(32,2,true);b.setUint16(34,16,true);w(36,'data');b.setUint32(40,L*2,true);
 for(let i=0;i<L;i++)b.setInt16(44+i*2,Math.max(-1,Math.min(1,d[i]*g))*32767,true);return URL.createObjectURL(new Blob([b],{type:'audio/wav'}))}
 function sfxA(k){try{const v=cdV('vol');if(v<=0)return;const key=k+':'+v;let a=SFXC[key];if(!a){a=SFXC[key]=new Audio(sfxWav(k,v));a.preload='auto'}a.currentTime=0;const p=a.play();if(p&&p.catch)p.catch(()=>{})}catch(e){}}
-try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
-document.addEventListener('pointerdown',()=>{if(window.__sil)return;try{window.__sil=new Audio(sfxWav('no',0));window.__sil.play().catch(()=>{})}catch(e){}},{capture:true,passive:true});
+try{const cc=speechSynthesis.cancel.bind(speechSynthesis);speechSynthesis.cancel=()=>{if(speechSynthesis.speaking||speechSynthesis.pending)cc()}}catch(e){}
 function themView(){`);
+// (v96) giọng đọc bị chậm sau v95: bỏ đặt audioSession lúc tải + tệp câm lúc chạm đầu; ac() chỉ đặt audioSession khi khác 'playback'; không gọi cancel() khi giọng đọc đang rảnh.
+rep("if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}return WA}","if(navigator.audioSession&&navigator.audioSession.type!=='playback')navigator.audioSession.type='playback'}catch(e){}return WA}");
 // 5) Gộp 3 nút (Aa · 🔊 · 🎵) trên thanh bài học thành 1 nút ⚙️; bật / tắt tiếng và nhạc chuyển vào bảng.
 rep("</style>",`/*⚙️CD gộp*/body:has(.fbar) #fx1,body:has(.fbar) #fx2{display:none}body:has(.fbar) #cdg2::before{content:"⚙️";font-size:24px;font-weight:400;color:inherit}
 .cdsw{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;margin:0 0 4px;font-weight:700;cursor:pointer}
