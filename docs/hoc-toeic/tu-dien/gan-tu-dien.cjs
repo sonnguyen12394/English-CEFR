@@ -6,6 +6,8 @@ const rep=(a,b)=>{const n=h.split(a).length-1;if(n!==1)throw new Error((n?'trùn
 // phiên âm
 rep("${x.ipa?`<p>${esc(x.ipa)} <button class=\"btn ghost\" style=\"min-height:44px\" data-tds=\"${esc(x.w)}\">🔊</button></p>`:`<p><button class=\"btn ghost\" style=\"min-height:44px\" data-tds=\"${esc(x.w)}\">🔊 Nghe</button></p>`}",
 "${tdAm(x)}");
+// dòng tóm tắt trong danh sách: lấy từ các nghĩa đầu khi có ng
+rep("<br><span>${esc(x.vi)}</span></span>","<br><span>${esc(x.ng&&x.ng.length?x.ng.slice(0,3).map(n=>n.vi.split(/[,(;]/)[0].trim()).join('; '):x.vi)}</span></span>");
 // nghĩa
 rep("${x.tv?`<p><b>Nghĩa trong TOEIC:</b> ${esc(x.tv)}</p>`:''}${ltH(x,1)}","${x.ng&&x.ng.length?tdNg(x):(x.tv?`<p><b>Nghĩa trong TOEIC:</b> ${esc(x.tv)}</p>`:'')+ltH(x,1)}${tdOn(x)}");
 // mở từ → nhớ vừa tra

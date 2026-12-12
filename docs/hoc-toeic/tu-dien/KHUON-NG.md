@@ -10,3 +10,8 @@ Mỗi từ: {"w", "ng":[{p, nh, t?, vi, ex, exVi}, …]}
 7. 2–6 nghĩa. Không thêm nghĩa hiếm, cổ, lóng. Mọi nghĩa trong `vi` / `lt` / `tv` cũ phải có mặt (trừ nghĩa sai).
 8. Không đổi `w`, `pos`, `ipa`.
 Mẫu đã duyệt: ng-mau.json (charge, cover, party).
+
+## Kết quả (12/12/2026, Sổ luyện v118)
+- 512 từ có `ng` (3 mẫu + ng-1 254 + ng-2 255). Sonnet soạn, máy kiem-ng.cjs 0 lỗi khuôn; Opus soát 32 + 32 từ, sai 2 + 2 (ĐẠT), đã sửa + áp góp ý.
+- venue bỏ khỏi ng (chỉ 1 nghĩa). award / delay / decline thêm loại từ còn thiếu (../nghia/sua6-pos.json).
+- Áp: `node ap-tu-dien.cjs <v2>` (ghép us + ng) sau chuỗi áp của ../nghia; trang: `node gan-tu-dien.cjs <trang>` sau gan-tra.
