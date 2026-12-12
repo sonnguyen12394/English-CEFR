@@ -1,0 +1,16 @@
+[
+{"w":"charge","ng":[
+ {"p":"noun","nh":"PHÍ","t":1,"vi":"phí, tiền phải trả","ex":"There is no charge for delivery.","exVi":"Giao hàng không mất phí."},
+ {"p":"verb","nh":"TÍNH TIỀN","t":1,"vi":"tính phí, lấy tiền","ex":"The hotel charges extra for parking.","exVi":"Khách sạn tính thêm phí đỗ xe."},
+ {"p":"noun","nh":"PHỤ TRÁCH","t":1,"vi":"sự phụ trách (in charge of)","ex":"Ms. Lee is in charge of the sales team.","exVi":"Chị Lee phụ trách nhóm bán hàng."},
+ {"p":"verb","nh":"SẠC","vi":"sạc (pin)","ex":"I need to charge my phone.","exVi":"Tôi cần sạc điện thoại."}]},
+{"w":"cover","ng":[
+ {"p":"verb","nh":"CHI TRẢ","t":1,"vi":"chi trả (bảo hiểm, chi phí)","ex":"The insurance covers the cost of repairs.","exVi":"Bảo hiểm chi trả chi phí sửa chữa."},
+ {"p":"verb","nh":"ĐỀ CẬP","t":1,"vi":"đề cập, bao gồm (nội dung)","ex":"The workshop will cover basic safety rules.","exVi":"Buổi hội thảo sẽ đề cập các quy tắc an toàn cơ bản."},
+ {"p":"verb","nh":"LÀM THAY","t":1,"vi":"làm thay (ca, việc của người khác)","ex":"Can you cover my shift on Saturday?","exVi":"Bạn làm thay ca thứ Bảy cho tôi được không?"},
+ {"p":"verb","nh":"CHE","vi":"che, phủ, đậy","ex":"Cover the pot with a lid.","exVi":"Đậy nồi bằng nắp."}]},
+{"w":"party","ng":[
+ {"p":"noun","nh":"TIỆC","vi":"bữa tiệc","ex":"We had a party to celebrate the new year.","exVi":"Chúng tôi tổ chức một bữa tiệc mừng năm mới."},
+ {"p":"noun","nh":"BÊN","t":1,"vi":"bên (trong hợp đồng, giao dịch)","ex":"Both parties must sign the contract.","exVi":"Cả hai bên phải ký hợp đồng."},
+ {"p":"noun","nh":"NHÓM KHÁCH","t":1,"vi":"nhóm khách (đặt bàn, đặt tour)","ex":"We have a table for a party of six.","exVi":"Chúng tôi có bàn cho một nhóm sáu người."}]}
+]
