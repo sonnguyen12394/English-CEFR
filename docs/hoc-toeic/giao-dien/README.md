@@ -51,3 +51,13 @@ Chạy lại toàn bộ `thu-*.cjs` (sáng + tối): không lỗi JS, không tr�
 - Gốc lỗi (suy luận): trên iPhone, tiếng "ting" phát bằng thẻ <audio> (từ v95) cắt ngang giọng đọc đang nói.
 - Sửa: lúc giọng đọc đang nói thì "ting" đi đường Web Audio, kêu chồng lên được; lúc rảnh thì vẫn dùng <audio> (kêu cả khi gạt im lặng). Một trường hợp còn hạn chế: vừa gạt im lặng vừa bấm nhanh thì "ting" lúc đó có thể không kêu, nhưng giọng đọc vẫn nghe đủ.
 - Đã thử trên Chromium, có giả lập giọng đọc đang nói: bấm nhanh thì "ting" đi đường Web Audio, không có thẻ <audio> nào phát chồng. Chưa kiểm trên iPhone.
+
+## Giọng đọc ổn định hơn + đo thời gian chờ (v98, 12/12/2026)
+- Người sáng lập: "giọng đọc vẫn bị delay khoảng 1s hoặc không nói".
+- Sửa theo các lỗi giọng đọc trên iPhone đã được nhiều người ghi nhận (không đo được ở máy soạn):
+  - iPhone hay bỏ câu đọc gọi ngay sau cancel() → chờ 120 ms rồi mới đọc. Chỉ áp dụng khi vừa phải ngắt câu đang đọc.
+  - Chọn sẵn giọng en-US có trong máy (ưu tiên Samantha), để iPhone không phải tìm giọng mỗi lần.
+  - Giữ tham chiếu tới câu đọc, để câu không bị dọn mất giữa chừng.
+  - Bộ đọc bị treo (paused) thì mở lại.
+  - Hạ nhạc nền còn 25% trong lúc đọc.
+- Bảng ⚙️ → Giọng đọc → ▶ Thử: hiện "Giọng đọc bắt đầu sau X ms", hoặc "chưa phát sau 4 giây". Dùng để lấy số thật trên iPhone.
