@@ -48,7 +48,7 @@ function xcOne(){const st=XCQ;if(!st.Q.length)return xcFin();const q=st.Q[0],{t,
     B.innerHTML=C.map(c=>`<button type="button" class="xc-c${ans.includes(c.k)?' u':''}" data-k="${c.k}" role="listitem" data-say="${esc(c.s)}" ${ans.includes(c.k)?'aria-hidden="true" tabindex="-1"':''}>${esc(c.s)}</button>`).join('')};
   const check=()=>{if(chk||ans.length!==t.length)return;chk=true;const g=ans.map(S0),ok=g.join(' ').toLowerCase()===t.join(' ').toLowerCase(),same=!ans.some(k=>k[0]==='d');
     const fb=document.getElementById('fb'),mau=xcCap(t,end);
-    setTimeout(()=>{try{tvSayQuiet(mau)}catch(_){}},250);const tiep=dung=>{if(dung){st.Q.shift();st.done++}else{st.sai++;st.Q.push(st.Q.shift())}xcOne()};
+    const tiep=dung=>{if(dung){st.Q.shift();st.done++}else{st.sai++;st.Q.push(st.Q.shift())}xcOne()};
     if(ok){sfx('ok');fb.innerHTML=`<div class="box ok"><p><b>✓ Đúng</b></p><p>${esc(mau)}</p></div><div class="row"><button class="btn" id="nx">Tiếp ›</button></div>`;document.getElementById('nx').onclick=()=>tiep(true)}
     else if(same){fb.innerHTML=`<div class="box"><p><b>Câu bạn xếp khác câu mẫu.</b></p><p>Bạn: ${esc(xcCap(g,end))}</p><p>Mẫu: ${esc(mau)}</p><p class="note">Nếu câu của bạn cũng đúng, bấm "Tôi xếp đúng".</p></div><div class="row"><button class="btn" id="xcok">Tôi xếp đúng</button><button class="btn ghost" id="xcre">Xếp lại</button></div>`;
       document.getElementById('xcok').onclick=()=>{sfx('ok');tiep(true)};document.getElementById('xcre').onclick=()=>{ans=[];chk=false;fb.innerHTML='';draw()}}
