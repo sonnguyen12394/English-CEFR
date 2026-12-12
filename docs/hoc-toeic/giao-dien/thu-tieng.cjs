@@ -1,7 +1,7 @@
 // node thu-tieng.cjs <so-luyen/v2> : kiểm tiếng đúng / sai phát NGAY trong lượt chạm (Chromium; iPhone thật mới nghe được)
 const { chromium } = require('playwright'); const fs = require('fs'), R = process.argv[2] + '/';
 (async () => {
-  const b = await chromium.launch(); const p = await (await b.newContext({ viewport: { width: 375, height: 667 } })).newPage(); const er = []; p.on('pageerror', e => er.push(e.message));
+  const b = await chromium.launch(); const p = await (await b.newContext({ viewport: { width: 375, height: 667 } })).newPage(); await p.addInitScript(() => { const pl = HTMLMediaElement.prototype.play; HTMLMediaElement.prototype.play = function () { if (this.src && this.src.startsWith('blob:')) (window.__am = window.__am || []).push('▶audio'); return pl.call(this) } }); const er = []; p.on('pageerror', e => er.push(e.message));
   await p.route('http://sl.test/**', r => { const f = R + new URL(r.request().url()).pathname.slice(1); if (!fs.existsSync(f)) return r.fulfill({ status: 404, body: '' }); let bd = fs.readFileSync(f);
     if (f.endsWith('.html')) bd = bd.toString().replace('function sfx(k){', 'function sfx(k){(window.__am=window.__am||[]).push(k);').replace('revQBu();(async()=>{', 'window.__t={djVoc,djGr,djLu,vtRun,vtLoad,xgRun};revQBu();(async()=>{');
     r.fulfill({ body: bd, contentType: f.endsWith('.json') ? 'application/json' : 'text/html; charset=utf-8' }) });

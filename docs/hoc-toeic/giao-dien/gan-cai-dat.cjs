@@ -26,7 +26,7 @@ function caiDat(){if(document.getElementById('cdp'))return;const s=snd(),z=S.cz|
 const sl=(k,t,mx,thu)=>\`<div class="cdr"><label for="cd-\${k}"><b>\${t}</b><span id="cdv-\${k}">\${pc(cdV(k))}%</span></label><div class="cdl"><input type="range" id="cd-\${k}" data-k="\${k}" min="0" max="\${mx}" step="5" value="\${pc(cdV(k))}"><button type="button" class="btn ghost cdt" data-thu="\${k}">\${thu}</button></div></div>\`;
 document.body.insertAdjacentHTML('beforeend',\`<div id="cdp" role="dialog" aria-modal="true" aria-labelledby="cdh"><div class="cdbg" data-x></div><div class="cds" tabindex="-1"><p class="cdtt" id="cdh">Chữ và âm thanh</p>
 <p class="cdlb">Cỡ chữ</p><div class="cdz" role="radiogroup" aria-label="Cỡ chữ">\${CDZ.map(([v,n])=>\`<button type="button" role="radio" aria-checked="\${v===z}" data-z="\${v}"><span style="font-size:\${Math.round(15*v)}px">Aa</span><small>\${n}</small></button>\`).join('')}</div>
-\${sl('vol','Tiếng đúng / sai',150,'▶ Thử')}\${sl('mv','Nhạc nền',100,'▶ Thử')}\${sl('tv','Giọng đọc',100,'▶ Thử')}
+<label class="cdsw">Tiếng đúng / sai<input type="checkbox" role="switch" data-sw="fx" \${s.fx?'checked':''}></label>\${sl('vol','Âm lượng tiếng đúng / sai',150,'▶ Thử')}<label class="cdsw">Nhạc nền khi học<input type="checkbox" role="switch" data-sw="mu" \${s.mu?'checked':''}></label>\${sl('mv','Âm lượng nhạc nền',100,'▶ Thử')}\${sl('tv','Giọng đọc',100,'▶ Thử')}
 <p class="note">Âm lượng chung vẫn chỉnh bằng nút bên hông iPhone. Không nghe gì thì xem công tắc im lặng và nút 🔊 / 🎵 ở thanh trên bài học.</p>
 <div class="row"><button type="button" class="btn" data-x>Xong</button></div></div></div>\`);
 const P=document.getElementById('cdp'),close=()=>{P.remove();document.removeEventListener('keydown',esc1)},esc1=e=>{if(e.key==='Escape')close()};document.addEventListener('keydown',esc1);P.querySelector('.cds').focus();
@@ -34,7 +34,7 @@ P.querySelectorAll('[data-x]').forEach(b=>b.onclick=close);
 P.querySelectorAll('[data-z]').forEach(b=>b.onclick=()=>{S.cz=+b.dataset.z;save();cdApply();P.querySelectorAll('[data-z]').forEach(x=>x.setAttribute('aria-checked',x===b))});
 P.querySelectorAll('input[type=range]').forEach(r=>r.oninput=()=>{const k=r.dataset.k,v=+r.value/100;s[k]=v;save();document.getElementById('cdv-'+k).textContent=r.value+'%';
 if(k==='vol'&&WA&&WA.__g)WA.__g.gain.setTargetAtTime(v,WA.currentTime,.05);if(k==='mv'&&MU&&WA)MU.out.gain.setTargetAtTime(.5*v,WA.currentTime,.1)});
-P.querySelectorAll('[data-thu]').forEach(b=>b.onclick=()=>{const k=b.dataset.thu;if(k==='vol'){const f=s.fx;s.fx=1;sfx('ok');s.fx=f}else if(k==='mv'){if(MU)return;const m=s.mu;s.mu=1;muStart();s.mu=m;setTimeout(()=>{if(!document.querySelector('.fbar'))muStop()},4000)}else{try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance('Good morning. This is your practice.');u.lang='en-US';speechSynthesis.speak(u)}catch(e){}}})}
+P.querySelectorAll('[data-sw]').forEach(x=>x.onchange=()=>{const k=x.dataset.sw;s[k]=x.checked?1:0;save();if(k==='mu'){if(s.mu&&document.querySelector('.fbar'))muStart();else muStop()}if(k==='fx'&&s.fx)sfx('ok')});P.querySelectorAll('[data-thu]').forEach(b=>b.onclick=()=>{const k=b.dataset.thu;if(k==='vol'){const f=s.fx;s.fx=1;sfx('ok');s.fx=f}else if(k==='mv'){if(MU)return;const m=s.mu;s.mu=1;muStart();s.mu=m;setTimeout(()=>{if(!document.querySelector('.fbar'))muStop()},4000)}else{try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance('Good morning. This is your practice.');u.lang='en-US';speechSynthesis.speak(u)}catch(e){}}})}
 document.addEventListener('click',e=>{if(e.target.closest('[data-cdg]')){e.preventDefault();caiDat()}});
 function themView(){`);
 rep("</style>",`/*⚙️CD*/.cdh{display:flex;align-items:center;justify-content:space-between;gap:8px}.cdh h1{margin:0}
@@ -49,5 +49,26 @@ body:has(.fbar) #cdg2{order:2}body:has(.fbar) #cdg2::before{content:"Aa";font-si
 .cdz button small{font-size:12px;font-weight:600;color:var(--mut)}.cdz button[aria-checked=true]{border-color:var(--band);box-shadow:0 3px 0 var(--band-d,var(--band));background:var(--okbg)}
 .cdr{margin:0 0 14px}.cdr label{display:flex;justify-content:space-between;margin-bottom:4px}.cdl{display:flex;gap:10px;align-items:center}
 .cdl input{flex:1;min-width:0;height:44px;accent-color:var(--band)}.cdt{flex:0 0 auto;min-height:44px;padding:6px 12px}
+</style>`);
+// 4) (v95) Tiếng đúng / sai phát bằng thẻ <audio> (cùng đường với giọng đọc): Safari iPhone tắt Web Audio khi gạt công tắc im lặng, còn <audio> và giọng đọc vẫn kêu.
+//    Âm tổng hợp sẵn thành tệp WAV trong máy (không tải mạng), âm lượng "nướng" vào mẫu (iPhone không cho chỉnh volume của <audio>).
+rep("function sfx(k){if(!snd().fx)return;const c=ac();if(!c)return;if(c.state!=='running'){c.resume().then(()=>sfx2(k,c)).catch(()=>{});return}sfx2(k,c)}",
+"function sfx(k){if(!snd().fx)return;if(k==='ok')STREAK++;else STREAK=0;sfxA(k==='ok'&&STREAK%5===0?'great':k)}");
+rep("function themView(){",`/*⚙️CD am*/const SFXT={ok:[[523.25,0,.35,.12,1],[659.25,.07,.35,.12,1],[783.99,.14,.35,.12,1]],no:[[392,0,.25,.08,1],[330,.14,.35,.07,1]]};SFXT.great=SFXT.ok.concat([1046.5,1318.5,1568,2093].map((f,i)=>[f,.25+i*.06,.4,.08,0]));
+const SFXC={};function sfxWav(k,vol){const R=22050,T=SFXT[k],L=Math.ceil(R*Math.max(...T.map(x=>x[1]+x[2]))+R*.05),d=new Float32Array(L);
+T.forEach(([f,t0,du,v,tri])=>{const a=Math.floor(t0*R),n=Math.floor(du*R);for(let i=0;i<n&&a+i<L;i++){const t=i/R,env=t<.02?v*t/.02:v*Math.exp(Math.log(.0001/v)*(t-.02)/(du-.02)),ph=2*Math.PI*f*t;d[a+i]+=env*(tri?2/Math.PI*Math.asin(Math.sin(ph)):Math.sin(ph))}});
+const g=2.6*vol,b=new DataView(new ArrayBuffer(44+L*2)),w=(o,x)=>[...x].forEach((c,i)=>b.setUint8(o+i,c.charCodeAt(0)));w(0,'RIFF');b.setUint32(4,36+L*2,true);w(8,'WAVEfmt ');b.setUint32(16,16,true);b.setUint16(20,1,true);b.setUint16(22,1,true);b.setUint32(24,R,true);b.setUint32(28,R*2,true);b.setUint16(32,2,true);b.setUint16(34,16,true);w(36,'data');b.setUint32(40,L*2,true);
+for(let i=0;i<L;i++)b.setInt16(44+i*2,Math.max(-1,Math.min(1,d[i]*g))*32767,true);return URL.createObjectURL(new Blob([b],{type:'audio/wav'}))}
+function sfxA(k){try{const v=cdV('vol');if(v<=0)return;const key=k+':'+v;let a=SFXC[key];if(!a){a=SFXC[key]=new Audio(sfxWav(k,v));a.preload='auto'}a.currentTime=0;const p=a.play();if(p&&p.catch)p.catch(()=>{})}catch(e){}}
+try{if(navigator.audioSession)navigator.audioSession.type='playback'}catch(e){}
+document.addEventListener('pointerdown',()=>{if(window.__sil)return;try{window.__sil=new Audio(sfxWav('no',0));window.__sil.play().catch(()=>{})}catch(e){}},{capture:true,passive:true});
+function themView(){`);
+// 5) Gộp 3 nút (Aa · 🔊 · 🎵) trên thanh bài học thành 1 nút ⚙️; bật / tắt tiếng và nhạc chuyển vào bảng.
+rep("</style>",`/*⚙️CD gộp*/body:has(.fbar) #fx1,body:has(.fbar) #fx2{display:none}body:has(.fbar) #cdg2::before{content:"⚙️";font-size:24px;font-weight:400;color:inherit}
+.cdsw{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:48px;margin:0 0 4px;font-weight:700;cursor:pointer}
+.cdsw input{appearance:none;-webkit-appearance:none;flex:0 0 auto;width:52px;height:32px;border-radius:99px;background:var(--line);position:relative;cursor:pointer;margin:0;transition:background .2s}
+.cdsw input::after{content:"";position:absolute;top:3px;left:3px;width:26px;height:26px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.3);transition:transform .2s}
+.cdsw input:checked{background:var(--ok)}.cdsw input:checked::after{transform:translateX(20px)}.cdsw input:focus-visible{outline:3px solid var(--band);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){.cdsw input,.cdsw input::after{transition:none}}
 </style>`);
 fs.writeFileSync(F,h);console.log('ok ⚙️CD');

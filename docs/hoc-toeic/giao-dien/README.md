@@ -33,3 +33,10 @@ Chạy lại toàn bộ `thu-*.cjs` (sáng + tối): không lỗi JS, không tr�
   - Cỡ chữ 5 mức (Nhỏ 90% · Vừa · Lớn 112% · Rất lớn 125% · Lớn nhất 140%), phóng cả trang, lưu S.cz.
   - 3 thanh trượt, mỗi thanh có nút ▶ Thử: tiếng đúng / sai (0–150%), nhạc nền (0–100%), giọng đọc (0–100%). Lưu S.snd.vol / mv / tv.
 - Tệp: `gan-cai-dat.cjs` (dấu ⚙️CD, gắn sau gan-bai-hoc.cjs), `thu-cai-dat.cjs` (giả lập ẩn / hiện trang). Chưa kiểm trên iPhone.
+
+## Gộp nút · tiếng đúng / sai qua thẻ âm thanh thường (v95, 12/12/2026)
+- Người sáng lập: "3 nút đó gộp lại làm 1 cho gọn, nhưng vẫn bị lỗi âm thanh bấm không nghe tiếng khi đúng trong khi chọn từ vẫn phát ra âm thanh đọc từ".
+- Gốc lỗi (suy luận, chưa thử máy thật): tiếng đúng / sai tạo bằng Web Audio. Safari iPhone tắt Web Audio khi gạt công tắc im lặng; giọng đọc (speechSynthesis) và thẻ <audio> thì vẫn kêu.
+- Sửa: tiếng đúng / sai tổng hợp sẵn thành tệp WAV trong máy, phát bằng thẻ <audio> ngay trong lượt chạm. Âm lượng nướng vào mẫu, vì iPhone không cho chỉnh volume của <audio>. Đặt `navigator.audioSession.type='playback'` (iOS 17+). Chạm lần đầu phát 1 tệp câm để chuyển trang sang chế độ phát nhạc.
+- Thanh trên bài học chỉ còn ✕ · tiến độ · 🎯 🔥 · ⚙️. Nút ⚙️ mở bảng "Chữ và âm thanh". Bảng có thêm 2 công tắc: Tiếng đúng / sai, Nhạc nền khi học.
+- `thu-tieng.cjs` đếm cả lần phát <audio>: có ở Ngữ pháp, Luyện, Học từ. Chưa kiểm trên iPhone.
