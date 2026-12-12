@@ -7,7 +7,7 @@ const fs=require('fs'),F=process.argv[2];let h=fs.readFileSync(F,'utf8');
 if(h.includes('/*⚙️CD*/')){console.log('đã gắn sẵn');process.exit(0)}
 if(!h.includes('/*🎓BH tiếng*/'))throw new Error('chưa gắn gan-bai-hoc');
 const rep=(a,b)=>{const n=h.split(a).length-1;if(n!==1)throw new Error((n?'trùng ':'không thấy: ')+a.slice(0,70));h=h.replace(a,()=>b)};
-rep("WA=new(window.AudioContext||window.webkitAudioContext)();","WA=new(window.AudioContext||window.webkitAudioContext)();cdBus(WA);");
+rep("WA=new(window.AudioContext||window.webkitAudioContext)();","WA=new(window.AudioContext||window.webkitAudioContext)();cdBus(WA);tvAlive(WA);");
 rep("out.gain.linearRampToValueAtTime(.5,c.currentTime+2)","out.gain.linearRampToValueAtTime(.5*cdV('mv'),c.currentTime+2)");
 rep("lp.connect(out);out.connect(c.destination);","lp.connect(out);out.connect(c.__dst||c.destination);");
 rep("function shell(inner){try{bdCheck()}catch(e){}","function shell(inner){try{bdCheck()}catch(e){}cdApply();");
@@ -35,7 +35,7 @@ try{if(speechSynthesis.paused)speechSynthesis.resume()}catch(e){}speechSynthesis
 try{const _muS=muStart;muStart=function(){_muS();if(tvOn())tvMu()}}catch(e){}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)return;try{muStop()}catch(e){}const w=WA;WA=null;MU=null;if(w)setTimeout(()=>{try{w.close()}catch(e){}},900)});
 addEventListener('pageshow',e=>{if(e.persisted&&WA){try{WA.close()}catch(_){}WA=null;MU=null}});
-['pointerdown','touchend','keydown'].forEach(ev=>document.addEventListener(ev,()=>{const s=snd();if(!s.fx&&!s.mu)return;if(tvOn())return;try{if(WA&&WA.state==='interrupted'){try{WA.close()}catch(_){}WA=null;MU=null}const c=ac();if(c&&!c.__u){const b=c.createBuffer(1,1,22050),x=c.createBufferSource();x.buffer=b;x.connect(c.destination);x.start(0);c.__u=1}
+['pointerdown','touchend','keydown'].forEach(ev=>document.addEventListener(ev,()=>{const s=snd();if(!s.fx&&!s.mu)return;if(tvOn())return;try{if(WA&&WA.state!=='running'&&WA.state!=='closed'){try{WA.resume()}catch(_){}}const c=ac();if(c&&!c.__u){const b=c.createBuffer(1,1,22050),x=c.createBufferSource();x.buffer=b;x.connect(c.destination);x.start(0);c.__u=1}
 if(c&&!MU&&s.mu&&document.querySelector('.fbar')&&!document.getElementById('pl')&&!document.getElementById('lt'))muStart()}catch(e){}},{capture:true,passive:true}));
 function caiDat(){if(document.getElementById('cdp'))return;const s=snd(),z=S.cz||1,pc=v=>Math.round(v*100);
 const sl=(k,t,mx,thu)=>\`<div class="cdr"><label for="cd-\${k}"><b>\${t}</b><span id="cdv-\${k}">\${pc(cdV(k))}%</span></label><div class="cdl"><input type="range" id="cd-\${k}" data-k="\${k}" min="0" max="\${mx}" step="5" value="\${pc(cdV(k))}"><button type="button" class="btn ghost cdt" data-thu="\${k}">\${thu}</button></div></div>\`;
@@ -77,6 +77,9 @@ T.forEach(([f,t0,du,v,tri])=>{const a=Math.floor(t0*R),n=Math.floor(du*R);for(le
 const g=2.6*vol,b=new DataView(new ArrayBuffer(44+L*2)),w=(o,x)=>[...x].forEach((c,i)=>b.setUint8(o+i,c.charCodeAt(0)));w(0,'RIFF');b.setUint32(4,36+L*2,true);w(8,'WAVEfmt ');b.setUint32(16,16,true);b.setUint16(20,1,true);b.setUint16(22,1,true);b.setUint32(24,R,true);b.setUint32(28,R*2,true);b.setUint16(32,2,true);b.setUint16(34,16,true);w(36,'data');b.setUint32(40,L*2,true);
 for(let i=0;i<L;i++)b.setInt16(44+i*2,Math.max(-1,Math.min(1,d[i]*g))*32767,true);return URL.createObjectURL(new Blob([b],{type:'audio/wav'}))}
 /*⚙️CD v108: nhật ký iPhone — ting phát bằng <audio> ngay trước khi đọc làm giọng kẹt (bắt đầu mà không bao giờ xong, câu sau bị bỏ). Mặc định ting đi Web Audio (không mở thẻ media); S.snd.tm='au' quay về <audio>.*/
+/*⚙️CD v109 (người sáng lập: "nhạc nền với giọng đọc đâu có xung đột, cho ting giống nhạc nền"): nhạc nền = bộ âm chạy LIÊN TỤC nên không mở lại kênh âm thanh của iPhone. Ting trước đây mở kênh từ im lặng ngay lúc giọng bắt đầu → giọng kẹt.
+  Sửa: bộ âm có 1 dòng âm gần như câm (0,0001) chạy suốt như nhạc nền → ting chỉ trộn vào kênh đang mở. Chạm không còn đóng / dựng bộ âm mới khi bị 'interrupted' (chỉ resume).*/
+function tvAlive(c){try{if(!c||c.__alive)return;const o=c.createOscillator(),g=c.createGain();o.frequency.value=440;g.gain.value=.0001;o.connect(g);g.connect(c.__dst||c.destination);o.start();c.__alive=1}catch(e){}}
 function sfxW(k){try{const c=ac();if(!c)return;if(c.state!=='running')c.resume();const t=c.currentTime+.01;SFXT[k].forEach(x=>tone(x[0],t+x[1],x[2],x[3],x[4]?'triangle':'sine'));try{if(typeof kaL==='function')kaL('🔔 ting '+k+' (Web Audio · '+c.state+')')}catch(e){}}catch(e){}}
 function sfxA(k){try{const v=cdV('vol');if(v<=0)return;const key=k+':'+v;let a=SFXC[key];if(!a){a=SFXC[key]=new Audio(sfxWav(k,v));a.preload='auto'}a.currentTime=0;const p=a.play();if(p&&p.catch)p.catch(()=>{})}catch(e){}}
 function themView(){`);

@@ -127,3 +127,9 @@ Sửa:
 - `tvSayQuiet` đặt `__tvU=null` trước cancel để câu cũ bị huỷ không kích đọc lại.
 - Nhật ký: ting ghi trạng thái bộ âm; bỏ cảnh báo 1,5 s cho câu đã kết thúc.
 Thử Chromium giả lập (bỏ câu sau cancel < 100 ms + kẹt câu đầu): đọc được sau ~160 ms. Chưa kiểm trên iPhone.
+
+## v109 (12/12/2026) — ting chạy "như nhạc nền"
+- Người sáng lập: "nhạc nền với giọng đọc đâu có xung đột, cho ting giống nhạc nền". Nhạc = bộ âm chạy liên tục → không mở lại kênh âm thanh iPhone; ting mở kênh từ im lặng đúng lúc giọng bắt đầu → giọng kẹt (suy luận, khớp nhật ký v106–v107).
+- `tvAlive(c)`: bộ âm vừa tạo có 1 dòng âm gần như câm (gain 0,0001) chạy suốt → kênh luôn mở; ting chỉ trộn vào.
+- Chạm không còn đóng / dựng bộ âm mới khi `interrupted` (dựng mới = mở kênh mới), chỉ `resume()`. Rời trang / quay lại vẫn dựng mới như v94.
+- Khung 🩺 hiện "Bộ âm: running, luôn mở". Giữ đọc lại khi bị bỏ / kẹt của v108. Chưa kiểm trên iPhone.
