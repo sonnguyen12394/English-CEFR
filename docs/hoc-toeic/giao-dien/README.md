@@ -45,3 +45,9 @@ Chạy lại toàn bộ `thu-*.cjs` (sáng + tối): không lỗi JS, không tr�
 - Người sáng lập: "bấm vào từ thì phản hồi đọc từ đó bị chậm" (sau v95).
 - Nghi vấn (chưa đo được trên iPhone): v95 đặt chế độ âm thanh "playback" ngay lúc tải trang và phát 1 tệp câm ở lần chạm đầu. iOS phải đổi chế độ âm thanh, nên giọng đọc phải chờ. Thêm nữa, mỗi lần chạm đều đặt lại chế độ âm thanh, và mỗi lần đọc đều gọi cancel() kể cả khi giọng đọc đang rảnh.
 - Sửa: bỏ đặt chế độ lúc tải và bỏ tệp câm; chỉ đặt chế độ khi nó khác "playback"; chỉ gọi cancel() khi đang đọc dở. Trên Chromium, lệnh đọc chạy < 1 ms sau khi chạm. Chưa kiểm trên iPhone.
+
+## "Ting" không cắt giọng đọc khi bấm nhanh (v97, 12/12/2026)
+- Người sáng lập: "khi tôi nhấn nhanh quá ví dụ chọn từ xong bấm chọn loại từ và nghĩa từ liền nên bị lỗi không phát đọc chữ".
+- Gốc lỗi (suy luận): trên iPhone, tiếng "ting" phát bằng thẻ <audio> (từ v95) cắt ngang giọng đọc đang nói.
+- Sửa: lúc giọng đọc đang nói thì "ting" đi đường Web Audio, kêu chồng lên được; lúc rảnh thì vẫn dùng <audio> (kêu cả khi gạt im lặng). Một trường hợp còn hạn chế: vừa gạt im lặng vừa bấm nhanh thì "ting" lúc đó có thể không kêu, nhưng giọng đọc vẫn nghe đủ.
+- Đã thử trên Chromium, có giả lập giọng đọc đang nói: bấm nhanh thì "ting" đi đường Web Audio, không có thẻ <audio> nào phát chồng. Chưa kiểm trên iPhone.

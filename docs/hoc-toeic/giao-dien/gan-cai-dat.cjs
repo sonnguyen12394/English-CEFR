@@ -53,7 +53,8 @@ body:has(.fbar) #cdg2{order:2}body:has(.fbar) #cdg2::before{content:"Aa";font-si
 // 4) (v95) Tiếng đúng / sai phát bằng thẻ <audio> (cùng đường với giọng đọc): Safari iPhone tắt Web Audio khi gạt công tắc im lặng, còn <audio> và giọng đọc vẫn kêu.
 //    Âm tổng hợp sẵn thành tệp WAV trong máy (không tải mạng), âm lượng "nướng" vào mẫu (iPhone không cho chỉnh volume của <audio>).
 rep("function sfx(k){if(!snd().fx)return;const c=ac();if(!c)return;if(c.state!=='running'){c.resume().then(()=>sfx2(k,c)).catch(()=>{});return}sfx2(k,c)}",
-"function sfx(k){if(!snd().fx)return;if(k==='ok')STREAK++;else STREAK=0;sfxA(k==='ok'&&STREAK%5===0?'great':k)}");
+"function sfx(k){if(!snd().fx)return;let sp=false;try{sp=speechSynthesis.speaking||speechSynthesis.pending}catch(e){}if(sp){const c=ac();if(c){if(c.state!=='running')c.resume();sfx2(k,c);return}}if(k==='ok')STREAK++;else STREAK=0;sfxA(k==='ok'&&STREAK%5===0?'great':k)}");
+// (v97) đang đọc từ thì "ting" đi đường Web Audio (trộn được với giọng đọc); thẻ <audio> trên iPhone cắt ngang giọng đọc khi bấm nhanh.
 rep("function themView(){",`/*⚙️CD am*/const SFXT={ok:[[523.25,0,.35,.12,1],[659.25,.07,.35,.12,1],[783.99,.14,.35,.12,1]],no:[[392,0,.25,.08,1],[330,.14,.35,.07,1]]};SFXT.great=SFXT.ok.concat([1046.5,1318.5,1568,2093].map((f,i)=>[f,.25+i*.06,.4,.08,0]));
 const SFXC={};function sfxWav(k,vol){const R=22050,T=SFXT[k],L=Math.ceil(R*Math.max(...T.map(x=>x[1]+x[2]))+R*.05),d=new Float32Array(L);
 T.forEach(([f,t0,du,v,tri])=>{const a=Math.floor(t0*R),n=Math.floor(du*R);for(let i=0;i<n&&a+i<L;i++){const t=i/R,env=t<.02?v*t/.02:v*Math.exp(Math.log(.0001/v)*(t-.02)/(du-.02)),ph=2*Math.PI*f*t;d[a+i]+=env*(tri?2/Math.PI*Math.asin(Math.sin(ph)):Math.sin(ph))}});
