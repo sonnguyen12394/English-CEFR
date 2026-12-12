@@ -78,3 +78,10 @@ Chạy lại toàn bộ `thu-*.cjs` (sáng + tối): không lỗi JS, không tr�
 - Mồi giọng: chạm đầu tiên (hoặc chạm sau ≥ 20 s im) nói 1 dấu "." âm lượng 0 bằng giọng đã chọn; câu mồi không bị huỷ bởi câu thật ngay sau (xếp hàng sau nó).
 - Nạp danh sách giọng ngay khi mở trang + khi `voiceschanged` để lần đầu và lần sau dùng cùng một giọng.
 - Thử Chromium giả lập: mồi 1 lần, từ đầu tiên đọc ngay không bị huỷ. Chưa kiểm trên iPhone.
+
+## v102 (12/12/2026) — giọng đọc ưu tiên, tiếng đúng / sai không chen
+- Người sáng lập: trước khi có tiếng khi chọn đúng (v93) thì giọng đọc không lỗi → nghi tiếng ting + việc đánh thức bộ âm thanh ở mỗi chạm chen vào giọng.
+- Đang đọc thì tiếng đúng / sai xếp hàng, kêu ngay khi đọc xong; chạm từ mới thì bỏ tiếng đang chờ. Không đọc thì kêu ngay như cũ.
+- Gọi đọc thì dừng tiếng ting đang kêu dở.
+- Chạm trong lúc đọc không đánh thức / dựng lại bộ âm thanh (2 bộ nghe chạm 🎓BH và ⚙️CD).
+- Thử Chromium giả lập: apple đọc xong → ting; chạm pear rồi plum → bỏ ting; không đọc → ting liền. Chưa kiểm trên iPhone.
