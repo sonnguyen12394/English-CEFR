@@ -1,0 +1,801 @@
+{
+ "dich": {
+  "renovation": "Sảnh đang được cải tạo.",
+  "vegetarian": "Vui lòng cho chúng tôi biết nếu bạn cần suất ăn chay.",
+  "renovate": "Các chủ nhà dự định cải tạo bếp nhà hàng trước mùa xuân.",
+  "lease": "Chúng tôi đã ký hợp đồng thuê văn phòng ba năm.",
+  "theater": "Nhà hát cộng đồng sẽ dàn dựng một vở hài kịch mới vào tháng sau.",
+  "caterer": "Chúng tôi đã thuê một đơn vị cung cấp tiệc để chuẩn bị đồ ăn cho hai trăm khách.",
+  "informative": "Tờ rơi này nhiều thông tin bổ ích và dễ đọc.",
+  "benefits": "Công việc này có phúc lợi rất tốt, gồm cả bảo hiểm y tế.",
+  "inconvenient": "Nếu giờ này bất tiện, xin đề xuất một giờ khác.",
+  "rehearsal": "Buổi tập dượt cho lễ khai mạc bắt đầu lúc chín giờ sáng mai.",
+  "reimburse": "Chi phí đi lại sẽ được hoàn lại trong vòng hai tuần.",
+  "appliance": "Mỗi thiết bị gia dụng trong bếp ở cửa hàng chúng tôi đều được bảo hành hai năm.",
+  "lineup": "Danh sách diễn giả của hội thảo thứ Sáu vừa được công bố.",
+  "audition": "Các diễn viên quan tâm có thể thử vai cho vở kịch vào tối thứ Năm.",
+  "disembark": "Hành khách có thể xuống máy bay khi máy bay đã vào cổng.",
+  "unforeseen": "Sự kiện bị hoãn vì những hoàn cảnh không lường trước được.",
+  "mileage": "Nhân viên sẽ được hoàn tiền đi lại tính theo dặm khi dùng xe cá nhân.",
+  "responsive": "Khách hàng khen đội hỗ trợ phản hồi nhanh vì đã giải quyết vấn đề rất mau.",
+  "confidential": "Những tài liệu này hoàn toàn bảo mật.",
+  "rack": "Xe đạp nên để trên giá ngoài cửa chính.",
+  "cashier": "Vui lòng thanh toán cho nhân viên thu ngân ở phía trước.",
+  "utilities": "Tiền điện nước đã gồm trong tiền thuê.",
+  "giveaway": "Mỗi khách ghé gian hàng sẽ được tham gia bốc thăm nhận quà tặng.",
+  "insulation": "Vật liệu cách nhiệt tốt hơn sẽ giúp giảm chi phí sưởi của tòa nhà mùa đông này.",
+  "drainage": "Hệ thống thoát nước kém khiến nước đọng lại trong kho ở tầng hầm.",
+  "delightful": "Khách mô tả khu nghỉ ven biển là một nơi lưu trú rất dễ chịu.",
+  "bulky": "Hàng cồng kềnh phải trả thêm phí giao hàng khi thanh toán.",
+  "hectic": "Tuần trước ngày ra mắt sản phẩm, ai cũng bận rộn hối hả.",
+  "onboarding": "Buổi hướng dẫn nhân viên mới bắt đầu lúc chín giờ sáng thứ Hai.",
+  "gratitude": "Chị quản lý bày tỏ lòng biết ơn đến tất cả các tình nguyện viên.",
+  "invaluable": "Kinh nghiệm của cô ấy vô giá đối với nhóm trong đợt sáp nhập.",
+  "reimbursement": "Hãy nộp hóa đơn để nhận hoàn trả chi phí đi lại.",
+  "installment": "Khách có thể mua ghế sofa theo hình thức trả góp sáu tháng.",
+  "amenities": "Các tiện nghi của khách sạn gồm hồ bơi và phòng tập.",
+  "detour": "Đường đang sửa nên chúng tôi phải đi vòng qua trung tâm thành phố.",
+  "pottery": "Bảo tàng tổ chức buổi học làm đồ gốm cho người mới vào thứ Bảy.",
+  "bistro": "Chúng tôi đã đặt bàn ở quán ăn nhỏ mới gần nhà ga.",
+  "nonprofit": "Tổ chức phi lợi nhuận này đào tạo miễn phí cho người thất nghiệp.",
+  "diligently": "Cả nhóm đã làm việc chăm chỉ để kịp hạn thứ Sáu.",
+  "regrettably": "Đáng tiếc là hội thảo đã bị hủy do ít người đăng ký.",
+  "drastically": "Giá nhiên liệu đã tăng mạnh trong năm qua.",
+  "specifically": "Khóa đào tạo này được thiết kế đặc biệt cho nhân viên bán hàng mới.",
+  "precisely": "Hàng sẽ đến đúng mười giờ sáng mai.",
+  "consistently": "Nhà hàng chúng tôi luôn nhận được đánh giá rất tốt từ khách.",
+  "waive": "Ngân hàng sẽ miễn phí hàng tháng cho khách hàng mới.",
+  "redeem": "Khách có thể đổi điểm lấy thẻ quà tặng ở bất kỳ cửa hàng nào.",
+  "farewell": "Nhân viên sẽ tập trung ở căng tin để dự tiệc chia tay ông Reyes.",
+  "refurbish": "Chúng tôi sẽ tân trang sảnh khách sạn vào mùa đông vắng khách.",
+  "walkway": "Lối đi bộ giữa hai tòa nhà sẽ đóng cửa để sửa chữa.",
+  "liaison": "Chị Cho sẽ là người liên lạc giữa văn phòng chúng tôi và khách hàng.",
+  "worksite": "Mọi khách tham quan phải đội mũ bảo hiểm khi vào công trường.",
+  "referral": "Nhân viên được thưởng cho mỗi người giới thiệu thành công đến nhóm tuyển dụng.",
+  "certification": "Vị trí này yêu cầu có chứng chỉ quản lý dự án.",
+  "managerial": "Cô ấy có năm năm kinh nghiệm quản lý trong ngành bán lẻ.",
+  "interpersonal": "Kỹ năng giao tiếp giữa người với người rất cần thiết khi làm chăm sóc khách hàng.",
+  "pallet": "Mỗi pa-lét chứa khoảng bốn mươi thùng đồ hộp.",
+  "sanctuary": "Khu bảo tồn chim thu hút hàng nghìn du khách mỗi mùa xuân.",
+  "considerate": "Nhân viên khách sạn rất chu đáo với những khách đến muộn.",
+  "abundant": "Khu vực này có tài nguyên thiên nhiên dồi dào và lực lượng lao động lành nghề.",
+  "unwanted": "Vui lòng trả lại hàng không mong muốn trong vòng ba mươi ngày.",
+  "layover": "Thời gian quá cảnh của chúng tôi ở Chicago kéo dài khoảng hai giờ.",
+  "sedan": "Chúng tôi đã đặt một chiếc sedan cỡ nhỏ cho chuyến công tác ba ngày.",
+  "publicize": "Công ty sẽ quảng bá lễ khai trương qua các báo địa phương.",
+  "customize": "Bạn có thể tùy chỉnh bảng điều khiển để hiện số liệu doanh thu hằng ngày.",
+  "collaboratively": "Hai phòng ban đã hợp tác với nhau để ra mắt sản phẩm mới.",
+  "commute": "Quãng đường đi làm của tôi mất khoảng bốn mươi phút.",
+  "refreshments": "Đồ ăn nhẹ và nước uống sẽ được phục vụ sau buổi nói chuyện.",
+  "closet": "Văn phòng phẩm dự trữ được cất trong tủ cạnh phòng photocopy.",
+  "cosmetics": "Quầy mỹ phẩm nằm ở tầng một.",
+  "banquet": "Tiệc trao giải bắt đầu lúc bảy giờ.",
+  "recreation": "Thành phố định xây một trung tâm giải trí mới gần bờ sông.",
+  "inexpensive": "Cửa hàng có nhiều món quà rẻ cho mọi dịp.",
+  "musical": "Vé xem vở nhạc kịch mới sẽ được bán tại quầy vé vào thứ Hai.",
+  "drill": "Sẽ có buổi diễn tập phòng cháy lúc mười giờ.",
+  "handout": "Vui lòng đọc tài liệu phát tay trước buổi học.",
+  "hastily": "Báo cáo được viết vội vàng nên có nhiều lỗi.",
+  "trivia": "Sẽ có một cuộc thi đố kiến thức vui sau bữa tối thường niên.",
+  "mingle": "Khách có thể giao lưu bên đồ ăn nhẹ trước khi bài phát biểu chính bắt đầu.",
+  "rehearse": "Dàn nhạc sẽ tập dượt ở hội trường chính mỗi buổi chiều.",
+  "gutter": "Vui lòng dọn máng xối trước khi mùa mưa bắt đầu.",
+  "thermostat": "Nhân viên phụ trách cơ sở vật chất đã lắp bộ điều nhiệt mới ở mọi phòng họp.",
+  "overpriced": "Nhiều khách phàn nàn rằng các bữa ăn của khách sạn đắt quá mức.",
+  "nutritious": "Căng tin nay có các món ăn nhẹ bổ dưỡng cho mọi nhân viên.",
+  "vintage": "Cửa hàng chuyên bán quần áo cổ điển từ những năm 1960.",
+  "lateness": "Chúng tôi xin lỗi vì đơn hàng của bạn bị giao trễ.",
+  "downtime": "Việc nâng cấp máy chủ sẽ khiến hệ thống ngừng hoạt động khoảng hai giờ tối nay.",
+  "preferable": "Với đơn hàng lớn, thanh toán bằng thẻ tín dụng thì tốt hơn tiền mặt.",
+  "billboard": "Công ty đặt một biển quảng cáo lớn dọc đường cao tốc để thu hút tài xế.",
+  "bulletin": "Vui lòng đọc bản tin dán bên ngoài phòng nhân sự.",
+  "mural": "Các nghệ sĩ địa phương đã vẽ một bức tranh tường lớn trên tường thư viện.",
+  "paycheck": "Tiền lương của bạn sẽ được chuyển vào tài khoản vào mỗi thứ Sáu cách tuần.",
+  "legroom": "Hành khách ở khu này có thêm chỗ để chân trên các chuyến bay dài.",
+  "template": "Vui lòng dùng mẫu chuẩn khi viết báo cáo hằng tháng.",
+  "collaborative": "Văn phòng chúng tôi có bầu không khí hợp tác, ý tưởng được chia sẻ thoải mái.",
+  "collaborator": "Tác giả cảm ơn người cộng tác nghiên cứu của cô trong phần mở đầu.",
+  "unlock": "Nhập mật khẩu để mở khóa máy tính bảng của công ty.",
+  "proficiency": "Vị trí kế toán này yêu cầu thành thạo phần mềm bảng tính.",
+  "dealership": "Đại lý bán xe này bảo dưỡng miễn phí trong năm đầu.",
+  "baggage": "Vui lòng nhận hành lý ở băng chuyền số bốn.",
+  "renewal": "Hạn gia hạn tư cách thành viên của bạn là cuối tháng này.",
+  "retailer": "Nhà bán lẻ này có 200 cửa hàng trên toàn quốc.",
+  "overdue": "Hóa đơn này đã quá hạn hai tuần.",
+  "debit": "Chúng tôi nhận cả thẻ tín dụng và thẻ ghi nợ tại quầy.",
+  "promotional": "Chúng tôi sẽ phát tài liệu quảng bá tại hội chợ thương mại.",
+  "diner": "Mỗi thực khách sẽ được tặng một món tráng miệng miễn phí trong đêm khai trương.",
+  "discontinue": "Nhà sản xuất sẽ ngừng sản xuất mẫu này vào cuối năm.",
+  "pastry": "Quán cà phê nổi tiếng với bánh ngọt nướng tươi.",
+  "carrier": "Hãng vận chuyển cam kết giao hàng trong vòng ba ngày làm việc.",
+  "freelance": "Chúng tôi đã thuê một nhà thiết kế làm tự do để chuẩn bị tờ rơi mới.",
+  "in charge of": "Ông Diaz phụ trách đội bán hàng.",
+  "résumé": "Vui lòng đính kèm sơ yếu lý lịch vào e-mail.",
+  "keynote speaker": "Diễn giả chính là một nhà kinh tế nổi tiếng.",
+  "boarding pass": "Vui lòng xuất trình thẻ lên máy bay tại cổng.",
+  "round-trip": "Một vé khứ hồi giá 450 đô la.",
+  "check in": "Bạn có thể làm thủ tục trực tuyến 24 giờ trước chuyến bay.",
+  "out of stock": "Mặt hàng này hiện đã hết hàng.",
+  "merchandise": "Toàn bộ hàng hóa đều giảm giá cuối tuần này.",
+  "revenue": "Doanh thu năm nay tăng 12 phần trăm.",
+  "fiscal year": "Năm tài chính kết thúc vào ngày 30 tháng 6.",
+  "prototype": "Các kỹ sư đang thử nghiệm mẫu thử.",
+  "tracking number": "Hãy dùng mã theo dõi để kiểm tra đơn giao hàng của bạn.",
+  "dispatch": "Đơn hàng được gửi đi ngay trong ngày.",
+  "bulk": "Chúng tôi giảm giá cho đơn hàng số lượng lớn.",
+  "premises": "Không được hút thuốc trong khuôn viên công ty.",
+  "out of order": "Máy bán hàng tự động đang hỏng.",
+  "front desk": "Vui lòng để lại chìa khóa ở quầy lễ tân.",
+  "housekeeping": "Bộ phận buồng phòng dọn phòng mỗi buổi sáng.",
+  "occupancy": "Tỉ lệ phòng có khách của khách sạn rất cao vào tháng Bảy.",
+  "technical support": "Hãy gọi bộ phận hỗ trợ kỹ thuật nếu hệ thống bị treo.",
+  "troubleshoot": "Nhóm IT đang tìm và sửa sự cố.",
+  "log in": "Hãy đăng nhập bằng mã nhân viên của bạn.",
+  "compatible": "Máy in này không tương thích với các laptop đời cũ.",
+  "manufacture": "Nhà máy sản xuất phụ tùng ô tô.",
+  "assembly line": "Công nhân trên dây chuyền lắp ráp đeo găng tay.",
+  "output": "Sản lượng năm nay tăng mười phần trăm.",
+  "quality control": "Mọi sản phẩm đều phải qua khâu kiểm soát chất lượng.",
+  "raw material": "Giá nguyên liệu thô đã tăng.",
+  "capacity": "Nhà máy đang hoạt động hết công suất.",
+  "machinery": "Máy móc mới đã được lắp đặt vào mùa xuân năm ngoái.",
+  "voicemail": "Tôi đã để lại lời nhắn trong hộp thư thoại của bạn.",
+  "attachment": "Vui lòng xem chi tiết trong tệp đính kèm.",
+  "correspondence": "Hãy lưu bản sao của mọi thư từ giao dịch.",
+  "clarify": "Bạn có thể làm rõ ý thứ hai được không?",
+  "emergency exit": "Không được chặn lối thoát hiểm.",
+  "hazard": "Sàn ướt là một mối nguy thường gặp.",
+  "first aid": "Hai nhân viên đã được huấn luyện sơ cứu.",
+  "precaution": "Hãy thận trọng khi nâng các thùng nặng.",
+  "evacuate": "Nhân viên đã được sơ tán khỏi tòa nhà.",
+  "sick leave": "Tuần này cô ấy đang nghỉ ốm.",
+  "interest rate": "Lãi suất lại tăng lên.",
+  "transaction": "Mọi giao dịch đều được ghi lại.",
+  "shareholder": "Các cổ đông sẽ họp vào tháng Sáu.",
+  "real estate agent": "Một người môi giới bất động sản đã dẫn chúng tôi xem ba văn phòng.",
+  "square meter": "Tiền thuê là 30 đô la một mét vuông.",
+  "parking space": "Mỗi người thuê được hai chỗ đỗ xe.",
+  "move in": "Chúng tôi có thể dọn vào ngày 1 tháng 6.",
+  "in stock": "Mẫu màu xanh hiện còn hàng.",
+  "clearance": "Đợt thanh lý hàng tồn kết thúc vào Chủ nhật.",
+  "customer service": "Hãy liên hệ dịch vụ khách hàng để đổi trả hàng.",
+  "opening hours": "Giờ mở cửa của chúng tôi là từ 9 giờ sáng đến 9 giờ tối mỗi ngày.",
+  "bid": "Ba công ty đã nộp hồ sơ dự thầu.",
+  "purchase order": "Mỗi đơn đặt hàng cần có chữ ký của quản lý.",
+  "wholesale": "Chúng tôi mua cà phê theo giá bán buôn.",
+  "specifications": "Các bộ phận phải đáp ứng thông số kỹ thuật của chúng tôi.",
+  "procurement": "Việc mua sắm do nhóm tài chính phụ trách.",
+  "delegate": "Quản lý giỏi biết giao việc cho nhóm của mình.",
+  "objective": "Mục tiêu chính của chúng tôi là giảm chi phí.",
+  "strategy": "Hội đồng đã thông qua chiến lược mới.",
+  "oversee": "Cô ấy giám sát một nhóm mười hai người.",
+  "board of directors": "Hội đồng quản trị họp mỗi quý.",
+  "emissions": "Các xe tải mới có khí thải thấp hơn.",
+  "sustainable": "Chúng tôi dùng bao bì bền vững.",
+  "renewable": "Nhà máy chạy bằng năng lượng tái tạo.",
+  "environmentally friendly": "Những chiếc túi này thân thiện với môi trường.",
+  "solar panel": "Các tấm pin mặt trời đã được lắp trên mái nhà.",
+  "conserve": "Hãy tắt đèn để tiết kiệm điện.",
+  "initiative": "Sáng kiến tái chế được nhân viên hưởng ứng nhiệt tình.",
+  "carbon footprint": "Chúng tôi đang nỗ lực giảm lượng khí carbon thải ra.",
+  "paid leave": "Nhân viên được nghỉ phép có lương 20 ngày.",
+  "health insurance": "Công ty cung cấp bảo hiểm y tế.",
+  "pension": "Một phần tiền lương của bạn được đóng vào quỹ lương hưu.",
+  "retirement party": "Chúng tôi đang lên kế hoạch tiệc nghỉ hưu cho ông Lee.",
+  "incentive": "Nhân viên bán hàng được thưởng khuyến khích khi có khách mới.",
+  "flexible hours": "Công ty cho phép làm việc giờ linh hoạt.",
+  "press release": "Thông cáo báo chí đã được gửi đến các nhà báo.",
+  "publicity": "Sự kiện nhận được rất nhiều sự quảng bá.",
+  "broadcast": "Buổi phỏng vấn sẽ được phát sóng tối nay.",
+  "subscriber": "Tạp chí có 10.000 người đăng ký.",
+  "slogan": "Khẩu hiệu mới rất dễ nhớ.",
+  "inaugural": "Hội nghị khai mạc sẽ được tổ chức tại khách sạn Grand Plaza.",
+  "fund-raiser": "Phòng chúng tôi đang tổ chức một buổi gây quỹ để ủng hộ thư viện địa phương.",
+  "showcase": "Công ty sẽ trưng bày các thiết bị bếp mới nhất tại hội chợ thương mại.",
+  "gathering": "Buổi họp mặt hằng tháng của các thành viên câu lạc bộ diễn ra ở hội trường chính.",
+  "exterior": "Công nhân sẽ sơn lại bên ngoài tòa nhà văn phòng vào cuối tuần này.",
+  "furnace": "Lò sưởi cũ cần được thay trước khi trời lạnh.",
+  "upkeep": "Phí hằng tháng đã gồm chi phí bảo trì khu vườn và bãi đỗ xe chung.",
+  "credential": "Ứng viên nên mang theo mọi chứng chỉ, bằng cấp hỗ trợ cho hồ sơ của mình.",
+  "entry-level": "Công ty đang tuyển một số vị trí cấp mới vào nghề ở phòng bán hàng.",
+  "subsidiary": "Delta Foods là công ty con của tập đoàn Marlow.",
+  "proprietary": "Phần mềm này dùng công nghệ độc quyền do các kỹ sư của chúng tôi phát triển.",
+  "affiliate": "Công ty liên kết ở nước ngoài của chúng tôi sẽ lo mọi lô hàng đến Đông Nam Á.",
+  "stakeholder": "Mỗi bên liên quan sẽ nhận một bản báo cáo thường niên.",
+  "company-wide": "Sẽ có cuộc họp toàn công ty tại hội trường vào thứ Ba.",
+  "departmental": "Ngân sách của từng phòng ban phải nộp cho phòng tài chính trước ngày 1 tháng 3.",
+  "in-house": "Chúng tôi thích tự in nội bộ để tiết kiệm tiền.",
+  "family-owned": "Brewer's Bakery là cơ sở do gia đình sở hữu, mở cửa từ năm 1985.",
+  "longtime": "Ông Tanaka là khách hàng lâu năm của công ty luật chúng tôi.",
+  "endeavor": "Dự án chung này sẽ tạo ra khoảng hai trăm việc làm mới.",
+  "personable": "Nhân viên lễ tân rất dễ mến và kiên nhẫn trả lời mọi câu hỏi.",
+  "satisfactory": "Việc sửa chữa đã được hoàn thành một cách thỏa đáng.",
+  "knowledgeable": "Các nhân viên bán hàng am hiểu mọi sản phẩm trong cửa hàng.",
+  "receptive": "Giám đốc sẵn lòng tiếp nhận ý kiến phản hồi của khách hàng.",
+  "clarification": "Chúng tôi cần làm rõ các khoản phí ghi trên hóa đơn.",
+  "misunderstanding": "Sự hiểu lầm về ngày giao hàng đã được giải quyết nhanh chóng.",
+  "best-selling": "Đây là mẫu máy hút bụi bán chạy nhất của chúng tôi năm nay.",
+  "specialty": "Sô-cô-la làm thủ công là đặc sản của cửa hàng chúng tôi ở trung tâm.",
+  "stationery": "Cửa hàng bán văn phòng phẩm, gồm vở và bút.",
+  "footwear": "Giày dép đang giảm giá ba mươi phần trăm cuối tuần này.",
+  "eyewear": "Cửa hàng có nhiều loại kính mắt thiết kế.",
+  "limited-edition": "Chiếc đồng hồ phiên bản giới hạn đã bán hết sau hai giờ mở bán.",
+  "overstocked": "Kho đang tồn quá nhiều áo khoác mùa đông nên giá đã được giảm.",
+  "eatery": "Quán ăn gia đình này chỉ phục vụ bữa sáng và bữa trưa.",
+  "cuisine": "Nhà hàng nổi tiếng với ẩm thực Thái chính gốc.",
+  "brunch": "Khách sạn phục vụ bữa nửa buổi vào Chủ nhật cho khách lưu trú và khách ghé thăm.",
+  "seafood": "Nhà hàng lấy hải sản tươi từ cảng mỗi sáng.",
+  "lodging": "Phí hội nghị đã bao gồm chỗ ở ba đêm.",
+  "nonstop": "Mỗi ngày có một chuyến bay thẳng từ Seattle đến Tokyo.",
+  "boulevard": "Khách sạn nằm trên một đại lộ rộng gần trung tâm hội nghị.",
+  "deduction": "Khoản khấu trừ tiền đỗ xe sẽ hiện trên bảng lương kỳ tới của bạn.",
+  "itemized": "Vui lòng đính kèm hóa đơn liệt kê chi tiết vào báo cáo chi phí.",
+  "cost-efficient": "Chuyển sang đèn LED là cách tiết kiệm chi phí để giảm tiền điện.",
+  "profitability": "Chiến lược mới đã cải thiện khả năng sinh lời của bộ phận bán lẻ.",
+  "electronically": "Vui lòng nộp đơn bằng phương tiện điện tử qua trang web của chúng tôi.",
+  "glitch": "Một trục trặc phần mềm đã làm chậm việc xử lý đơn hàng trực tuyến.",
+  "functionality": "Bản cập nhật bổ sung thêm tính năng mới cho ứng dụng di động.",
+  "sign-up": "Việc đăng ký trực tuyến cho buổi tập huấn sẽ đóng vào thứ Sáu.",
+  "workstation": "Mỗi trạm làm việc đều có một máy tính và một tai nghe.",
+  "finalize": "Chúng ta cần chốt ngân sách trước cuộc họp hội đồng.",
+  "streamline": "Phần mềm mới sẽ tinh giản quy trình đặt hàng.",
+  "multitask": "Vị trí này đòi hỏi khả năng làm nhiều việc cùng lúc trong văn phòng bận rộn.",
+  "proactive": "Chúng tôi đang tìm một quản lý chủ động, biết lường trước nhu cầu khách hàng.",
+  "spearhead": "Chị Okoye sẽ dẫn đầu việc mở rộng của công ty sang thị trường mới.",
+  "brainstorm": "Chúng ta hãy cùng động não vài ý tưởng cho chiến dịch quảng cáo.",
+  "optimize": "Chúng tôi đã thuê một chuyên gia tư vấn để tối ưu hóa các tuyến giao hàng.",
+  "tentative": "Lịch trình tạm thời của buổi hội thảo đã được dán trên bảng thông báo.",
+  "teamwork": "Thành công của dự án là nhờ tinh thần làm việc nhóm xuất sắc.",
+  "usable": "Chỉ những món còn dùng được mới được quyên tặng cho cửa hàng từ thiện.",
+  "versatile": "Dụng cụ đa năng này dùng được cho cả cắt và khoan.",
+  "satisfactorily": "Máy in đã được sửa và hiện hoạt động tốt, đạt yêu cầu.",
+  "unseasonably": "Thời tiết ấm bất thường so với mùa nên doanh số ngoài trời rất tốt.",
+  "infrequently": "Nhân viên hiếm khi dùng thiết bị cũ này.",
+  "scarcely": "Hầu như không đủ thời gian để xem lại hợp đồng trước hạn chót.",
+  "award-winning": "Đầu bếp từng đoạt giải sẽ dạy một lớp nấu ăn vào thứ Bảy này.",
+  "well-known": "Một tác giả nổi tiếng sẽ ký tặng sách của cô tại cửa hàng.",
+  "acclaimed": "Đạo diễn được ca ngợi sẽ tham dự lễ khai mạc liên hoan phim.",
+  "eye-catching": "Tủ kính cửa hàng trưng bày quần áo mùa hè rất bắt mắt.",
+  "pop-up": "Thương hiệu sẽ mở một cửa hàng tạm thời trong trung tâm mua sắm.",
+  "testimonial": "Trang web của chúng tôi có lời chứng thực của một khách hàng hài lòng.",
+  "commemorative": "Mỗi vị khách trong bữa tối kỷ niệm sẽ được tặng một đồng xu kỷ niệm.",
+  "advertiser": "Mỗi nhà quảng cáo phải nộp tác phẩm thiết kế trước ngày xuất bản hai tuần.",
+  "matinee": "Vé buổi diễn chiều Chủ nhật được giảm một nửa cho sinh viên.",
+  "performer": "Mỗi người biểu diễn sẽ có ba mươi phút trên sân khấu.",
+  "sculptor": "Nhà điêu khắc đã tặng một bức tượng đồng cho công viên thành phố.",
+  "filmmaker": "Nhà làm phim trẻ sẽ nói về bộ phim tài liệu đầu tay của cô.",
+  "antique": "Chiếc bàn cổ ở sảnh được làm từ thế kỷ mười chín.",
+  "receptacle": "Pin đã qua sử dụng nên bỏ vào thùng chứa cạnh cửa chính.",
+  "dispenser": "Mỗi lối vào đều đã được lắp một máy cấp nước rửa tay.",
+  "on-site": "Khách đã đăng ký đều có chỗ đỗ xe tại chỗ.",
+  "off-site": "Các tệp sao lưu được lưu tại một kho lưu trữ bên ngoài địa điểm.",
+  "patio": "Thực khách có thể dùng bữa ngoài sân hiên khi thời tiết ấm.",
+  "porch": "Bưu kiện sẽ được để ở hiên nhà nếu không có ai ra mở cửa.",
+  "amenity": "Phòng tập thể hình là tiện nghi được ưa chuộng nhất của khách sạn.",
+  "fulfillment": "Trung tâm xử lý đơn hàng gửi đi khoảng năm nghìn đơn mỗi ngày.",
+  "mislabeled": "Bưu kiện dán nhãn sai đã bị gửi nhầm địa chỉ.",
+  "compartment": "Hành lý có thể đặt trong ngăn phía trên mỗi ghế.",
+  "hometown": "Tác giả trở về quê nhà để mở một hiệu sách.",
+  "landowner": "Mỗi chủ đất phải chấp thuận kế hoạch trước khi khởi công.",
+  "newcomer": "Câu lạc bộ tổ chức bữa tối chào mừng mỗi người mới đến khu vực.",
+  "nonresident": "Khách không cư trú trả phí vào cổng cao hơn tại công viên.",
+  "revitalization": "Dự án hồi sinh khu trung tâm sẽ tạo ra các cửa hàng và văn phòng mới.",
+  "underserved": "Phòng khám cung cấp dịch vụ y tế cho các cộng đồng ít được phục vụ.",
+  "wilderness": "Khu vực hoang dã mở cửa cho người đi bộ đường dài từ tháng Năm đến tháng Mười.",
+  "outset": "Ngay từ đầu, người quản lý đã giải thích mục tiêu của dự án.",
+  "postponement": "Việc hoãn ngày ra mắt đã được thông báo sáng nay.",
+  "recurring": "Một cuộc họp định kỳ được lên lịch vào mỗi sáng thứ Hai.",
+  "year-round": "Khu nghỉ mở cửa quanh năm và đón khách vào mọi mùa.",
+  "day-long": "Một buổi tập huấn kéo dài cả ngày về chăm sóc khách hàng sẽ diễn ra vào ngày 5 tháng 5.",
+  "fast-paced": "Chúng tôi đang tìm người thích môi trường làm việc nhịp độ nhanh.",
+  "tardiness": "Việc đi trễ nhiều lần có thể ảnh hưởng đến đánh giá hiệu suất của nhân viên.",
+  "indefinite": "Cửa hàng sẽ đóng cửa trong một thời gian vô thời hạn.",
+  "daytime": "Bãi đỗ xe ban ngày tại nhà ga miễn phí cho người đi làm."
+ },
+ "lt": {
+  "tomorrow": [
+   {
+    "p": "adverb",
+    "vi": "vào ngày mai",
+    "ex": "See you tomorrow!",
+    "exVi": "Hẹn gặp bạn ngày mai!"
+   },
+   {
+    "p": "noun",
+    "vi": "ngày mai, tương lai",
+    "ex": "Tomorrow is the last day to submit the report.",
+    "exVi": "Ngày mai là hạn cuối để nộp báo cáo."
+   }
+  ],
+  "slide": [
+   {
+    "p": "noun",
+    "vi": "trang trình chiếu",
+    "ex": "Please read the last slide aloud.",
+    "exVi": "Vui lòng đọc to trang trình chiếu cuối cùng."
+   },
+   {
+    "p": "verb",
+    "vi": "trượt",
+    "ex": "In winter we slide down the hill on the snow.",
+    "exVi": "Mùa đông chúng tôi trượt xuống đồi trên tuyết."
+   }
+  ],
+  "around": [
+   {
+    "p": "preposition",
+    "vi": "xung quanh, vòng quanh",
+    "ex": "We walked around the lake.",
+    "exVi": "Chúng tôi đi dạo quanh hồ."
+   },
+   {
+    "p": "adverb",
+    "vi": "xung quanh, quanh đó",
+    "ex": "Please look around before you decide.",
+    "exVi": "Hãy nhìn quanh một lượt trước khi bạn quyết định."
+   }
+  ],
+  "rain": [
+   {
+    "p": "noun",
+    "vi": "mưa",
+    "ex": "We had heavy rain all day.",
+    "exVi": "Cả ngày hôm đó trời mưa to."
+   },
+   {
+    "p": "verb",
+    "vi": "mưa",
+    "ex": "It often rains in September.",
+    "exVi": "Tháng Chín trời hay mưa."
+   }
+  ],
+  "sound": [
+   {
+    "p": "noun",
+    "vi": "âm thanh",
+    "ex": "I heard a strange sound outside.",
+    "exVi": "Tôi nghe thấy một âm thanh lạ bên ngoài."
+   },
+   {
+    "p": "verb",
+    "vi": "nghe có vẻ",
+    "ex": "That plan sounds good to me.",
+    "exVi": "Kế hoạch đó nghe hay đấy."
+   }
+  ],
+  "claim": [
+   {
+    "p": "verb",
+    "vi": "nhận lại, đòi, khẳng định",
+    "ex": "You can claim your bags at carousel 4.",
+    "exVi": "Bạn có thể nhận lại hành lý ở băng chuyền số 4."
+   },
+   {
+    "p": "noun",
+    "vi": "yêu cầu bồi thường, lời khẳng định",
+    "ex": "Please submit your expense claim by Friday.",
+    "exVi": "Vui lòng nộp yêu cầu thanh toán chi phí trước thứ Sáu."
+   }
+  ],
+  "host": [
+   {
+    "p": "verb",
+    "vi": "tổ chức (sự kiện)",
+    "ex": "Our company will host a job fair next month.",
+    "exVi": "Công ty chúng tôi sẽ tổ chức một hội chợ việc làm vào tháng tới."
+   },
+   {
+    "p": "noun",
+    "vi": "chủ nhà, người dẫn chương trình",
+    "ex": "The host welcomed every guest at the door.",
+    "exVi": "Chủ nhà chào đón từng khách ở cửa."
+   }
+  ],
+  "license": [
+   {
+    "p": "noun",
+    "vi": "giấy phép, bằng lái",
+    "ex": "You need a license to drive a car.",
+    "exVi": "Bạn cần có giấy phép mới được lái ô tô."
+   },
+   {
+    "p": "verb",
+    "vi": "cấp phép",
+    "ex": "The city licenses every taxi driver.",
+    "exVi": "Thành phố cấp phép cho mọi tài xế taxi."
+   }
+  ],
+  "block": [
+   {
+    "p": "noun",
+    "vi": "dãy nhà, khu phố",
+    "ex": "The post office is one block from here.",
+    "exVi": "Bưu điện cách đây một dãy nhà."
+   },
+   {
+    "p": "verb",
+    "vi": "chặn",
+    "ex": "A fallen tree blocked the road.",
+    "exVi": "Một cái cây đổ chắn ngang đường."
+   }
+  ],
+  "sole": [
+   {
+    "p": "noun",
+    "vi": "đế giày",
+    "ex": "The shop can replace worn soles in twenty minutes.",
+    "exVi": "Tiệm có thể thay đế giày mòn trong hai mươi phút."
+   },
+   {
+    "p": "adjective",
+    "vi": "duy nhất",
+    "ex": "She is the sole owner of the shop.",
+    "exVi": "Cô ấy là chủ duy nhất của cửa hàng."
+   }
+  ],
+  "retreat": [
+   {
+    "p": "noun",
+    "vi": "kỳ nghỉ / hội thảo tập thể",
+    "ex": "This year's company retreat will be held at a lakeside resort.",
+    "exVi": "Kỳ nghỉ tập thể của công ty năm nay sẽ tổ chức ở một khu nghỉ ven hồ."
+   },
+   {
+    "p": "verb",
+    "vi": "rút lui",
+    "ex": "The crowd began to retreat from the fire.",
+    "exVi": "Đám đông bắt đầu rút lui khỏi đám cháy."
+   }
+  ],
+  "substitute": [
+   {
+    "p": "verb",
+    "vi": "thay thế (bằng)",
+    "ex": "You can substitute rice for pasta in this dish.",
+    "exVi": "Bạn có thể thay mì Ý bằng cơm trong món này."
+   },
+   {
+    "p": "noun",
+    "vi": "người / vật thay thế",
+    "ex": "Use honey as a substitute for sugar.",
+    "exVi": "Dùng mật ong thay cho đường."
+   }
+  ],
+  "nonprofit": [
+   {
+    "p": "adjective",
+    "vi": "phi lợi nhuận",
+    "ex": "The nonprofit organization provides free training to unemployed workers.",
+    "exVi": "Tổ chức phi lợi nhuận này đào tạo miễn phí cho người thất nghiệp."
+   },
+   {
+    "p": "noun",
+    "vi": "tổ chức phi lợi nhuận",
+    "ex": "She works for a nonprofit that helps students.",
+    "exVi": "Cô ấy làm cho một tổ chức phi lợi nhuận hỗ trợ sinh viên."
+   }
+  ],
+  "farewell": [
+   {
+    "p": "noun",
+    "vi": "lời chia tay, sự tạm biệt",
+    "ex": "He said a warm farewell to his team.",
+    "exVi": "Anh ấy nói lời chia tay ấm áp với nhóm của mình."
+   },
+   {
+    "p": "adjective",
+    "vi": "chia tay",
+    "ex": "Staff will gather in the cafeteria for Mr. Reyes's farewell party.",
+    "exVi": "Nhân viên sẽ tập trung ở căng tin để dự tiệc chia tay ông Reyes."
+   }
+  ],
+  "exercise": [
+   {
+    "p": "noun",
+    "vi": "thể dục, bài tập",
+    "ex": "Doing exercise every day is good for you.",
+    "exVi": "Tập thể dục mỗi ngày tốt cho bạn."
+   },
+   {
+    "p": "verb",
+    "vi": "tập thể dục",
+    "ex": "She exercises at the gym every morning.",
+    "exVi": "Cô ấy tập thể dục ở phòng gym mỗi sáng."
+   }
+  ],
+  "practice": [
+   {
+    "p": "noun",
+    "vi": "sự luyện tập",
+    "ex": "Speaking English needs a lot of practice.",
+    "exVi": "Nói tiếng Anh cần luyện tập nhiều."
+   },
+   {
+    "p": "verb",
+    "vi": "luyện tập",
+    "ex": "We practice the presentation every Friday.",
+    "exVi": "Chúng tôi luyện tập bài thuyết trình mỗi thứ Sáu."
+   }
+  ],
+  "shed": [
+   {
+    "p": "noun",
+    "vi": "nhà kho nhỏ, lán",
+    "ex": "The garden tools are kept in the shed behind the office.",
+    "exVi": "Dụng cụ làm vườn được cất trong nhà kho nhỏ phía sau văn phòng."
+   },
+   {
+    "p": "verb",
+    "vi": "rụng, trút bỏ",
+    "ex": "Trees shed their leaves in autumn.",
+    "exVi": "Cây rụng lá vào mùa thu."
+   }
+  ],
+  "musical": [
+   {
+    "p": "noun",
+    "vi": "vở nhạc kịch",
+    "ex": "Tickets for the new musical go on sale at the box office on Monday.",
+    "exVi": "Vé xem vở nhạc kịch mới sẽ được bán tại quầy vé vào thứ Hai."
+   },
+   {
+    "p": "adjective",
+    "vi": "thuộc âm nhạc",
+    "ex": "She has great musical talent.",
+    "exVi": "Cô ấy có tài năng âm nhạc xuất sắc."
+   }
+  ],
+  "snow": [
+   {
+    "p": "noun",
+    "vi": "tuyết",
+    "ex": "There is snow on the mountains in winter.",
+    "exVi": "Mùa đông trên núi có tuyết."
+   },
+   {
+    "p": "verb",
+    "vi": "có tuyết rơi",
+    "ex": "It may snow in the mountains tonight.",
+    "exVi": "Tối nay trên núi có thể có tuyết rơi."
+   }
+  ],
+  "rank": [
+   {
+    "p": "noun",
+    "vi": "thứ hạng, cấp bậc",
+    "ex": "He has the rank of captain.",
+    "exVi": "Anh ấy mang cấp bậc đại uý."
+   },
+   {
+    "p": "verb",
+    "vi": "xếp hạng",
+    "ex": "Our hotel ranks first in the city.",
+    "exVi": "Khách sạn của chúng tôi xếp hạng nhất thành phố."
+   }
+  ],
+  "cough": [
+   {
+    "p": "noun",
+    "vi": "cơn ho",
+    "ex": "I have a bad cough today.",
+    "exVi": "Hôm nay tôi ho nặng."
+   },
+   {
+    "p": "verb",
+    "vi": "ho",
+    "ex": "He coughed all night and could not sleep.",
+    "exVi": "Anh ấy ho suốt đêm và không ngủ được."
+   }
+  ],
+  "freelance": [
+   {
+    "p": "adjective",
+    "vi": "làm tự do",
+    "ex": "We hired a freelance designer to prepare the new brochure.",
+    "exVi": "Chúng tôi đã thuê một nhà thiết kế làm tự do để chuẩn bị tờ rơi mới."
+   },
+   {
+    "p": "noun",
+    "vi": "người làm tự do",
+    "ex": "She works as a freelance for two newspapers.",
+    "exVi": "Cô ấy làm tự do cho hai tờ báo."
+   }
+  ],
+  "outline": [
+   {
+    "p": "noun",
+    "vi": "dàn ý, phác thảo",
+    "ex": "Write an outline before you start your essay.",
+    "exVi": "Viết dàn ý trước khi bắt đầu bài luận."
+   },
+   {
+    "p": "verb",
+    "vi": "nêu khái quát",
+    "ex": "Ms. Lee will outline the new plan today.",
+    "exVi": "Chị Lee sẽ nêu khái quát kế hoạch mới hôm nay."
+   }
+  ],
+  "manufacture": [
+   {
+    "p": "verb",
+    "vi": "sản xuất",
+    "ex": "The plant manufactures car parts.",
+    "exVi": "Nhà máy sản xuất phụ tùng ô tô."
+   },
+   {
+    "p": "noun",
+    "vi": "việc sản xuất",
+    "ex": "The manufacture of these parts takes two days.",
+    "exVi": "Việc sản xuất các bộ phận này mất hai ngày."
+   }
+  ],
+  "bid": [
+   {
+    "p": "noun",
+    "vi": "hồ sơ dự thầu",
+    "ex": "Three companies submitted bids.",
+    "exVi": "Ba công ty đã nộp hồ sơ dự thầu."
+   },
+   {
+    "p": "verb",
+    "vi": "bỏ thầu, đấu giá",
+    "ex": "Three firms will bid for the contract.",
+    "exVi": "Ba công ty sẽ bỏ thầu hợp đồng này."
+   }
+  ],
+  "wholesale": [
+   {
+    "p": "adjective",
+    "vi": "bán buôn",
+    "ex": "We buy coffee at wholesale prices.",
+    "exVi": "Chúng tôi mua cà phê theo giá bán buôn."
+   },
+   {
+    "p": "noun",
+    "vi": "việc bán buôn",
+    "ex": "Most of our income comes from wholesale, not retail.",
+    "exVi": "Phần lớn thu nhập của chúng tôi đến từ bán buôn, không phải bán lẻ."
+   }
+  ],
+  "delegate": [
+   {
+    "p": "verb",
+    "vi": "giao (việc)",
+    "ex": "Good managers delegate tasks to their team.",
+    "exVi": "Quản lý giỏi biết giao việc cho nhóm của mình."
+   },
+   {
+    "p": "noun",
+    "vi": "đại biểu",
+    "ex": "Each delegate received a name badge.",
+    "exVi": "Mỗi đại biểu nhận một thẻ tên."
+   }
+  ],
+  "broadcast": [
+   {
+    "p": "verb",
+    "vi": "phát sóng",
+    "ex": "The interview will be broadcast tonight.",
+    "exVi": "Buổi phỏng vấn sẽ được phát sóng tối nay."
+   },
+   {
+    "p": "noun",
+    "vi": "chương trình phát sóng",
+    "ex": "The evening broadcast starts at eight.",
+    "exVi": "Chương trình phát sóng buổi tối bắt đầu lúc tám giờ."
+   }
+  ],
+  "showcase": [
+   {
+    "p": "verb",
+    "vi": "trưng bày",
+    "ex": "The company will showcase its newest kitchen appliances at the trade fair.",
+    "exVi": "Công ty sẽ trưng bày các thiết bị bếp mới nhất tại hội chợ thương mại."
+   },
+   {
+    "p": "noun",
+    "vi": "buổi giới thiệu",
+    "ex": "The fair is a showcase for new products.",
+    "exVi": "Hội chợ là buổi giới thiệu các sản phẩm mới."
+   }
+  ],
+  "exterior": [
+   {
+    "p": "noun",
+    "vi": "bên ngoài, mặt ngoài",
+    "ex": "Workers will repaint the exterior of the office building this weekend.",
+    "exVi": "Công nhân sẽ sơn lại bên ngoài tòa nhà văn phòng vào cuối tuần này."
+   },
+   {
+    "p": "adjective",
+    "vi": "ở bên ngoài",
+    "ex": "The exterior walls need new paint.",
+    "exVi": "Các bức tường bên ngoài cần sơn mới."
+   }
+  ],
+  "in-house": [
+   {
+    "p": "adjective",
+    "vi": "nội bộ, trong công ty",
+    "ex": "We have an in-house design team.",
+    "exVi": "Chúng tôi có một nhóm thiết kế nội bộ."
+   },
+   {
+    "p": "adverb",
+    "vi": "nội bộ, ngay trong công ty",
+    "ex": "We prefer to handle our printing in-house to save money.",
+    "exVi": "Chúng tôi thích tự in nội bộ để tiết kiệm tiền."
+   }
+  ],
+  "nonstop": [
+   {
+    "p": "adjective",
+    "vi": "bay thẳng, không dừng",
+    "ex": "There is a daily nonstop flight from Seattle to Tokyo.",
+    "exVi": "Mỗi ngày có một chuyến bay thẳng từ Seattle đến Tokyo."
+   },
+   {
+    "p": "adverb",
+    "vi": "liên tục, không nghỉ",
+    "ex": "The staff worked nonstop to finish the order.",
+    "exVi": "Nhân viên làm việc không nghỉ để hoàn thành đơn hàng."
+   }
+  ],
+  "antique": [
+   {
+    "p": "noun",
+    "vi": "đồ cổ",
+    "ex": "This chair is a valuable antique.",
+    "exVi": "Chiếc ghế này là một món đồ cổ giá trị."
+   },
+   {
+    "p": "adjective",
+    "vi": "cổ, thuộc đồ cổ",
+    "ex": "The antique desk in the lobby was made in the nineteenth century.",
+    "exVi": "Chiếc bàn cổ ở sảnh được làm từ thế kỷ mười chín."
+   }
+  ],
+  "on-site": [
+   {
+    "p": "adjective",
+    "vi": "tại chỗ",
+    "ex": "On-site parking is available for all registered guests.",
+    "exVi": "Có bãi đỗ xe ngay tại khu vực cho mọi khách đã đăng ký."
+   },
+   {
+    "p": "adverb",
+    "vi": "ngay tại chỗ",
+    "ex": "Our engineers work on-site every Monday.",
+    "exVi": "Các kỹ sư của chúng tôi làm việc trực tiếp tại công trình vào mỗi thứ Hai."
+   }
+  ],
+  "off-site": [
+   {
+    "p": "adjective",
+    "vi": "bên ngoài công ty, ngoài trụ sở",
+    "ex": "Backup files are stored at an off-site storage facility.",
+    "exVi": "Các tệp sao lưu được cất ở một kho lưu trữ bên ngoài công ty."
+   },
+   {
+    "p": "adverb",
+    "vi": "ở ngoài văn phòng, ngoài trụ sở",
+    "ex": "The team will meet off-site next week.",
+    "exVi": "Tuần sau cả nhóm sẽ họp ở ngoài văn phòng."
+   }
+  ],
+  "year-round": [
+   {
+    "p": "adverb",
+    "vi": "quanh năm",
+    "ex": "The resort is open year-round and welcomes guests in every season.",
+    "exVi": "Khu nghỉ mở cửa quanh năm và đón khách vào mọi mùa."
+   },
+   {
+    "p": "adjective",
+    "vi": "quanh năm",
+    "ex": "The hotel offers year-round discounts to members.",
+    "exVi": "Khách sạn có ưu đãi quanh năm cho hội viên."
+   }
+  ]
+ }
+}

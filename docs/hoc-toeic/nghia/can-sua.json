@@ -1,0 +1,2004 @@
+{
+"dich": [
+{
+"w": "renovation",
+"pos": "noun",
+"vi": "sự cải tạo",
+"ex": "The lobby is under renovation."
+},
+{
+"w": "vegetarian",
+"pos": "adjective / noun",
+"vi": "ăn chay; người ăn chay",
+"ex": "Please let us know if you need a vegetarian meal."
+},
+{
+"w": "renovate",
+"pos": "verb",
+"vi": "cải tạo, tu sửa",
+"ex": "The owners plan to renovate the restaurant kitchen before the spring."
+},
+{
+"w": "lease",
+"pos": "noun",
+"vi": "hợp đồng thuê; cho thuê",
+"ex": "We signed a three-year lease for the office."
+},
+{
+"w": "theater",
+"pos": "noun",
+"vi": "nhà hát, rạp hát",
+"ex": "The community theater will stage a new comedy next month."
+},
+{
+"w": "caterer",
+"pos": "noun",
+"vi": "người cung cấp tiệc",
+"ex": "We hired a caterer to prepare food for two hundred guests."
+},
+{
+"w": "informative",
+"pos": "adjective",
+"vi": "nhiều thông tin bổ ích",
+"ex": "The brochure is informative and easy to read."
+},
+{
+"w": "benefits",
+"pos": "noun",
+"vi": "phúc lợi",
+"ex": "The job offers excellent benefits, including health insurance."
+},
+{
+"w": "inconvenient",
+"pos": "adjective",
+"vi": "bất tiện",
+"ex": "If this time is inconvenient, please suggest another one."
+},
+{
+"w": "rehearsal",
+"pos": "noun",
+"vi": "buổi tập dượt (trước buổi diễn, sự kiện)",
+"ex": "The rehearsal for the opening ceremony begins at nine o'clock tomorrow."
+},
+{
+"w": "reimburse",
+"pos": "verb",
+"vi": "hoàn tiền (chi phí)",
+"ex": "Travel expenses will be reimbursed within two weeks."
+},
+{
+"w": "appliance",
+"pos": "noun",
+"vi": "thiết bị gia dụng",
+"ex": "Each kitchen appliance in our store comes with a two-year warranty."
+},
+{
+"w": "lineup",
+"pos": "noun",
+"vi": "danh sách diễn giả, chương trình",
+"ex": "The lineup of speakers for Friday's seminar has just been announced."
+},
+{
+"w": "audition",
+"pos": "noun",
+"vi": "buổi thử vai, thử giọng",
+"ex": "Interested actors may audition for the play on Thursday evening."
+},
+{
+"w": "disembark",
+"pos": "verb",
+"vi": "xuống (tàu, máy bay)",
+"ex": "Passengers may disembark once the plane reaches the gate."
+},
+{
+"w": "unforeseen",
+"pos": "adjective",
+"vi": "không lường trước được",
+"ex": "The event was postponed because of unforeseen circumstances."
+},
+{
+"w": "mileage",
+"pos": "noun",
+"vi": "số dặm đã đi; tiền đi lại tính theo dặm",
+"ex": "Employees will be reimbursed for mileage when using personal vehicles."
+},
+{
+"w": "responsive",
+"pos": "adjective",
+"vi": "phản hồi nhanh",
+"ex": "Customers praised the responsive support team for solving problems quickly."
+},
+{
+"w": "confidential",
+"pos": "adjective",
+"vi": "bảo mật",
+"ex": "These documents are strictly confidential."
+},
+{
+"w": "rack",
+"pos": "noun",
+"vi": "giá, kệ",
+"ex": "Bicycles should be left on the rack outside the main entrance."
+},
+{
+"w": "cashier",
+"pos": "noun",
+"vi": "nhân viên thu ngân",
+"ex": "Please pay the cashier at the front."
+},
+{
+"w": "utilities",
+"pos": "noun",
+"vi": "điện, nước, ga (phí tiện ích)",
+"ex": "Utilities are included in the rent."
+},
+{
+"w": "giveaway",
+"pos": "noun",
+"vi": "quà tặng miễn phí",
+"ex": "Every visitor to the booth will enter a prize giveaway."
+},
+{
+"w": "insulation",
+"pos": "noun",
+"vi": "vật liệu cách nhiệt",
+"ex": "Better insulation should lower the building's heating costs this winter."
+},
+{
+"w": "drainage",
+"pos": "noun",
+"vi": "hệ thống thoát nước",
+"ex": "Poor drainage caused water to collect in the basement storage room."
+},
+{
+"w": "delightful",
+"pos": "adjective",
+"vi": "thú vị, dễ chịu",
+"ex": "Guests described the seaside resort as a delightful place to stay."
+},
+{
+"w": "bulky",
+"pos": "adjective",
+"vi": "cồng kềnh",
+"ex": "Bulky items require an extra delivery fee at checkout."
+},
+{
+"w": "hectic",
+"pos": "adjective",
+"vi": "bận rộn, hối hả",
+"ex": "The week before the product launch was hectic for everyone."
+},
+{
+"w": "onboarding",
+"pos": "noun",
+"vi": "quá trình hướng dẫn nhân viên mới",
+"ex": "The onboarding session for new employees starts at nine on Monday."
+},
+{
+"w": "gratitude",
+"pos": "noun",
+"vi": "lòng biết ơn",
+"ex": "The manager expressed her gratitude to all the volunteers."
+},
+{
+"w": "invaluable",
+"pos": "adjective",
+"vi": "vô giá, vô cùng quý báu",
+"ex": "Her experience was invaluable to the team during the merger."
+},
+{
+"w": "reimbursement",
+"pos": "noun",
+"vi": "sự hoàn trả chi phí",
+"ex": "Submit your receipts to receive reimbursement for travel expenses."
+},
+{
+"w": "installment",
+"pos": "noun",
+"vi": "đợt trả góp",
+"ex": "Customers can pay for the sofa through a six-month installment plan."
+},
+{
+"w": "amenities",
+"pos": "noun",
+"vi": "các tiện nghi (số nhiều)",
+"ex": "The hotel's amenities include a pool and a gym."
+},
+{
+"w": "detour",
+"pos": "noun",
+"vi": "đường vòng",
+"ex": "Road work forced us to take a detour through the city center."
+},
+{
+"w": "pottery",
+"pos": "noun",
+"vi": "đồ gốm; nghề làm gốm",
+"ex": "The museum is holding a pottery workshop for beginners on Saturday."
+},
+{
+"w": "bistro",
+"pos": "noun",
+"vi": "quán ăn nhỏ kiểu Pháp",
+"ex": "We booked a table at the new bistro near the station."
+},
+{
+"w": "nonprofit",
+"pos": "adjective / noun",
+"vi": "phi lợi nhuận",
+"ex": "The nonprofit organization provides free training to unemployed workers."
+},
+{
+"w": "diligently",
+"pos": "adverb",
+"vi": "một cách chăm chỉ",
+"ex": "The team worked diligently to meet the Friday deadline."
+},
+{
+"w": "regrettably",
+"pos": "adverb",
+"vi": "đáng tiếc là",
+"ex": "Regrettably, the seminar has been canceled due to low enrollment."
+},
+{
+"w": "drastically",
+"pos": "adverb",
+"vi": "một cách mạnh mẽ, đáng kể",
+"ex": "Fuel prices have risen drastically over the past year."
+},
+{
+"w": "specifically",
+"pos": "adverb",
+"vi": "một cách cụ thể; đặc biệt",
+"ex": "This training is designed specifically for new sales staff."
+},
+{
+"w": "precisely",
+"pos": "adverb",
+"vi": "một cách chính xác",
+"ex": "The delivery will arrive at precisely ten o'clock tomorrow."
+},
+{
+"w": "consistently",
+"pos": "adverb",
+"vi": "một cách nhất quán",
+"ex": "Our restaurant has consistently received excellent customer reviews."
+},
+{
+"w": "waive",
+"pos": "verb",
+"vi": "miễn (phí)",
+"ex": "The bank will waive the monthly fee for new customers."
+},
+{
+"w": "redeem",
+"pos": "verb",
+"vi": "đổi (điểm, phiếu)",
+"ex": "Customers can redeem their points for gift cards at any store."
+},
+{
+"w": "farewell",
+"pos": "noun / adjective",
+"vi": "chia tay; tạm biệt",
+"ex": "Staff will gather in the cafeteria for Mr. Reyes's farewell party."
+},
+{
+"w": "refurbish",
+"pos": "verb",
+"vi": "tân trang, sửa sang lại",
+"ex": "We will refurbish the hotel lobby during the slow winter season."
+},
+{
+"w": "walkway",
+"pos": "noun",
+"vi": "lối đi bộ",
+"ex": "The walkway between the two buildings will be closed for repairs."
+},
+{
+"w": "liaison",
+"pos": "noun",
+"vi": "người liên lạc; sự liên lạc",
+"ex": "Ms. Cho will serve as the liaison between our office and the client."
+},
+{
+"w": "worksite",
+"pos": "noun",
+"vi": "công trường",
+"ex": "All visitors must wear helmets when entering the worksite."
+},
+{
+"w": "referral",
+"pos": "noun",
+"vi": "sự giới thiệu; người được giới thiệu",
+"ex": "Employees receive a bonus for every successful referral to our hiring team."
+},
+{
+"w": "certification",
+"pos": "noun",
+"vi": "chứng nhận; chứng chỉ",
+"ex": "The position requires a certification in project management."
+},
+{
+"w": "managerial",
+"pos": "adjective",
+"vi": "thuộc quản lý",
+"ex": "She has five years of managerial experience in the retail industry."
+},
+{
+"w": "interpersonal",
+"pos": "adjective",
+"vi": "giữa người với người",
+"ex": "Strong interpersonal skills are essential for working in customer service."
+},
+{
+"w": "pallet",
+"pos": "noun",
+"vi": "pa-lét (tấm kê hàng)",
+"ex": "Each pallet holds about forty boxes of canned goods."
+},
+{
+"w": "sanctuary",
+"pos": "noun",
+"vi": "khu bảo tồn; nơi trú ẩn",
+"ex": "The bird sanctuary attracts thousands of visitors each spring."
+},
+{
+"w": "considerate",
+"pos": "adjective",
+"vi": "ân cần, chu đáo",
+"ex": "The hotel staff were considerate of guests who arrived late."
+},
+{
+"w": "abundant",
+"pos": "adjective",
+"vi": "dồi dào",
+"ex": "The region has abundant natural resources and a skilled workforce."
+},
+{
+"w": "unwanted",
+"pos": "adjective",
+"vi": "không mong muốn",
+"ex": "Please return any unwanted merchandise within thirty days."
+},
+{
+"w": "layover",
+"pos": "noun",
+"vi": "thời gian dừng quá cảnh",
+"ex": "Our layover in Chicago lasted about two hours."
+},
+{
+"w": "sedan",
+"pos": "noun",
+"vi": "xe ô tô con (sedan)",
+"ex": "We reserved a compact sedan for the three-day business trip."
+},
+{
+"w": "publicize",
+"pos": "verb",
+"vi": "công khai, quảng bá",
+"ex": "The firm will publicize the grand opening through local newspapers."
+},
+{
+"w": "customize",
+"pos": "verb",
+"vi": "tùy chỉnh",
+"ex": "You can customize the dashboard to show your daily sales figures."
+},
+{
+"w": "collaboratively",
+"pos": "adverb",
+"vi": "một cách hợp tác",
+"ex": "The two departments worked collaboratively to launch the new product."
+},
+{
+"w": "commute",
+"pos": "noun / verb",
+"vi": "quãng đường đi làm; đi làm hằng ngày",
+"ex": "My commute takes about forty minutes."
+},
+{
+"w": "refreshments",
+"pos": "noun",
+"vi": "đồ ăn nhẹ, nước uống",
+"ex": "Refreshments will be served after the talk."
+},
+{
+"w": "closet",
+"pos": "noun",
+"vi": "tủ âm tường; kho nhỏ",
+"ex": "Extra supplies are kept in the closet next to the copy room."
+},
+{
+"w": "cosmetics",
+"pos": "noun",
+"vi": "mỹ phẩm",
+"ex": "The cosmetics department is located on the first floor."
+},
+{
+"w": "banquet",
+"pos": "noun",
+"vi": "tiệc lớn, yến tiệc",
+"ex": "The awards banquet starts at seven."
+},
+{
+"w": "recreation",
+"pos": "noun",
+"vi": "giải trí, thể thao thư giãn",
+"ex": "The city plans to build a new recreation center near the river."
+},
+{
+"w": "inexpensive",
+"pos": "adjective",
+"vi": "rẻ, không đắt",
+"ex": "The shop offers inexpensive gifts for every occasion."
+},
+{
+"w": "musical",
+"pos": "noun / adjective",
+"vi": "vở nhạc kịch; thuộc âm nhạc",
+"ex": "Tickets for the new musical go on sale at the box office on Monday."
+},
+{
+"w": "drill",
+"pos": "noun",
+"vi": "buổi diễn tập (phòng cháy, sơ tán)",
+"ex": "There will be a fire drill at ten o'clock."
+},
+{
+"w": "handout",
+"pos": "noun",
+"vi": "tài liệu phát tay",
+"ex": "Please read the handout before the class."
+},
+{
+"w": "hastily",
+"pos": "adverb",
+"vi": "một cách vội vàng",
+"ex": "The report was written hastily and contained several errors."
+},
+{
+"w": "trivia",
+"pos": "noun",
+"vi": "câu đố kiến thức vui",
+"ex": "A trivia contest will be held after the annual dinner."
+},
+{
+"w": "mingle",
+"pos": "verb",
+"vi": "giao lưu, làm quen",
+"ex": "Guests can mingle over refreshments before the keynote address begins."
+},
+{
+"w": "rehearse",
+"pos": "verb",
+"vi": "diễn tập",
+"ex": "The orchestra will rehearse in the main hall every afternoon."
+},
+{
+"w": "gutter",
+"pos": "noun",
+"vi": "máng xối",
+"ex": "Please clean the gutter before the rainy season starts."
+},
+{
+"w": "thermostat",
+"pos": "noun",
+"vi": "bộ điều nhiệt",
+"ex": "Facilities staff installed a new thermostat in every meeting room."
+},
+{
+"w": "overpriced",
+"pos": "adjective",
+"vi": "đắt quá mức",
+"ex": "Several guests complained that the hotel's meals were overpriced."
+},
+{
+"w": "nutritious",
+"pos": "adjective",
+"vi": "bổ dưỡng",
+"ex": "The cafeteria now offers nutritious snacks for all employees."
+},
+{
+"w": "vintage",
+"pos": "adjective",
+"vi": "cổ điển, đồ cũ có giá trị",
+"ex": "The shop specializes in vintage clothing from the 1960s."
+},
+{
+"w": "lateness",
+"pos": "noun",
+"vi": "sự muộn, trễ",
+"ex": "We apologize for the lateness of your order."
+},
+{
+"w": "downtime",
+"pos": "noun",
+"vi": "thời gian ngừng hoạt động",
+"ex": "The server upgrade will cause about two hours of downtime tonight."
+},
+{
+"w": "preferable",
+"pos": "adjective",
+"vi": "đáng ưa chuộng hơn",
+"ex": "Payment by credit card is preferable to cash for large orders."
+},
+{
+"w": "billboard",
+"pos": "noun",
+"vi": "biển quảng cáo lớn",
+"ex": "The company placed a billboard along the highway to attract drivers."
+},
+{
+"w": "bulletin",
+"pos": "noun",
+"vi": "bản tin; bảng thông báo",
+"ex": "Please read the bulletin posted outside the human resources office."
+},
+{
+"w": "mural",
+"pos": "noun",
+"vi": "tranh tường",
+"ex": "Local artists painted a large mural on the library wall."
+},
+{
+"w": "paycheck",
+"pos": "noun",
+"vi": "tiền lương; phiếu lương",
+"ex": "Your paycheck will be deposited into your account every second Friday."
+},
+{
+"w": "legroom",
+"pos": "noun",
+"vi": "chỗ để chân",
+"ex": "Passengers in this section enjoy extra legroom on long flights."
+},
+{
+"w": "template",
+"pos": "noun",
+"vi": "mẫu, biểu mẫu",
+"ex": "Please use the standard template when writing your monthly report."
+},
+{
+"w": "collaborative",
+"pos": "adjective",
+"vi": "mang tính hợp tác",
+"ex": "Our office has a collaborative atmosphere where ideas are shared freely."
+},
+{
+"w": "collaborator",
+"pos": "noun",
+"vi": "người cộng tác",
+"ex": "The author thanked her research collaborator in the introduction."
+},
+{
+"w": "unlock",
+"pos": "verb",
+"vi": "mở khóa",
+"ex": "Enter your password to unlock the company tablet."
+},
+{
+"w": "proficiency",
+"pos": "noun",
+"vi": "trình độ thành thạo",
+"ex": "Proficiency in spreadsheet software is required for this accounting position."
+},
+{
+"w": "dealership",
+"pos": "noun",
+"vi": "đại lý bán xe",
+"ex": "The car dealership offers free servicing for the first year."
+},
+{
+"w": "baggage",
+"pos": "noun",
+"vi": "hành lý",
+"ex": "Please collect your baggage at carousel number four."
+},
+{
+"w": "renewal",
+"pos": "noun",
+"vi": "sự gia hạn; sự đổi mới",
+"ex": "The renewal of your membership is due at the end of this month."
+},
+{
+"w": "retailer",
+"pos": "noun",
+"vi": "nhà bán lẻ",
+"ex": "The retailer has 200 stores nationwide."
+},
+{
+"w": "overdue",
+"pos": "adjective",
+"vi": "quá hạn",
+"ex": "This bill is two weeks overdue."
+},
+{
+"w": "debit",
+"pos": "noun",
+"vi": "ghi nợ; thẻ ghi nợ",
+"ex": "We accept both credit cards and debit cards at the counter."
+},
+{
+"w": "promotional",
+"pos": "adjective",
+"vi": "mang tính quảng bá",
+"ex": "We will distribute promotional materials at the trade show."
+},
+{
+"w": "diner",
+"pos": "noun",
+"vi": "thực khách; quán ăn bình dân",
+"ex": "Each diner will receive a free dessert on opening night."
+},
+{
+"w": "discontinue",
+"pos": "verb",
+"vi": "ngừng sản xuất",
+"ex": "The manufacturer will discontinue this model at the end of the year."
+},
+{
+"w": "pastry",
+"pos": "noun",
+"vi": "bánh ngọt",
+"ex": "The café is famous for its freshly baked pastry."
+},
+{
+"w": "carrier",
+"pos": "noun",
+"vi": "hãng vận chuyển",
+"ex": "The carrier guarantees delivery within three business days."
+},
+{
+"w": "freelance",
+"pos": "adjective / noun",
+"vi": "làm tự do",
+"ex": "We hired a freelance designer to prepare the new brochure."
+},
+{
+"w": "in charge of",
+"pos": "phrase",
+"vi": "phụ trách",
+"ex": "Mr. Diaz is in charge of the sales team."
+},
+{
+"w": "résumé",
+"pos": "noun",
+"vi": "sơ yếu lý lịch",
+"ex": "Please attach your résumé to the e-mail."
+},
+{
+"w": "keynote speaker",
+"pos": "phrase",
+"vi": "diễn giả chính",
+"ex": "The keynote speaker is a famous economist."
+},
+{
+"w": "boarding pass",
+"pos": "noun",
+"vi": "thẻ lên máy bay",
+"ex": "Please show your boarding pass at the gate."
+},
+{
+"w": "round-trip",
+"pos": "adjective",
+"vi": "khứ hồi",
+"ex": "A round-trip ticket costs $450."
+},
+{
+"w": "check in",
+"pos": "phrasal verb",
+"vi": "làm thủ tục nhận phòng / lên máy bay",
+"ex": "You can check in online 24 hours before your flight."
+},
+{
+"w": "out of stock",
+"pos": "phrase",
+"vi": "hết hàng",
+"ex": "This item is currently out of stock."
+},
+{
+"w": "merchandise",
+"pos": "noun",
+"vi": "hàng hoá",
+"ex": "All merchandise is on sale this weekend."
+},
+{
+"w": "revenue",
+"pos": "noun",
+"vi": "doanh thu",
+"ex": "Revenue increased by 12 percent this year."
+},
+{
+"w": "fiscal year",
+"pos": "phrase",
+"vi": "năm tài chính",
+"ex": "The fiscal year ends on June 30."
+},
+{
+"w": "prototype",
+"pos": "noun",
+"vi": "mẫu thử",
+"ex": "Engineers are testing the prototype."
+},
+{
+"w": "tracking number",
+"pos": "phrase",
+"vi": "mã theo dõi đơn",
+"ex": "Use the tracking number to check your delivery."
+},
+{
+"w": "dispatch",
+"pos": "verb",
+"vi": "gửi đi",
+"ex": "Orders are dispatched the same day."
+},
+{
+"w": "bulk",
+"pos": "noun",
+"vi": "số lượng lớn",
+"ex": "We offer discounts on bulk orders."
+},
+{
+"w": "premises",
+"pos": "noun",
+"vi": "khuôn viên (công ty)",
+"ex": "Smoking is not allowed on the premises."
+},
+{
+"w": "out of order",
+"pos": "adjective",
+"vi": "hỏng, không hoạt động",
+"ex": "The vending machine is out of order."
+},
+{
+"w": "front desk",
+"pos": "phrase",
+"vi": "quầy lễ tân",
+"ex": "Please leave your key at the front desk."
+},
+{
+"w": "housekeeping",
+"pos": "noun",
+"vi": "bộ phận buồng phòng",
+"ex": "Housekeeping cleans the rooms every morning."
+},
+{
+"w": "occupancy",
+"pos": "noun",
+"vi": "tỉ lệ phòng có khách",
+"ex": "Hotel occupancy was high in July."
+},
+{
+"w": "technical support",
+"pos": "phrase",
+"vi": "bộ phận hỗ trợ kỹ thuật",
+"ex": "Call technical support if the system crashes."
+},
+{
+"w": "troubleshoot",
+"pos": "verb",
+"vi": "tìm và sửa sự cố",
+"ex": "The IT team is troubleshooting the problem."
+},
+{
+"w": "log in",
+"pos": "phrase",
+"vi": "đăng nhập",
+"ex": "Log in with your employee number."
+},
+{
+"w": "compatible",
+"pos": "adjective",
+"vi": "tương thích",
+"ex": "This printer is not compatible with older laptops."
+},
+{
+"w": "manufacture",
+"pos": "verb / noun",
+"vi": "sản xuất",
+"ex": "The plant manufactures car parts."
+},
+{
+"w": "assembly line",
+"pos": "phrase",
+"vi": "dây chuyền lắp ráp",
+"ex": "Workers on the assembly line wear gloves."
+},
+{
+"w": "output",
+"pos": "noun",
+"vi": "sản lượng",
+"ex": "Output rose by ten percent this year."
+},
+{
+"w": "quality control",
+"pos": "phrase",
+"vi": "kiểm soát chất lượng",
+"ex": "Every product passes through quality control."
+},
+{
+"w": "raw material",
+"pos": "phrase",
+"vi": "nguyên liệu thô",
+"ex": "The price of raw materials has increased."
+},
+{
+"w": "capacity",
+"pos": "noun",
+"vi": "sức chứa; công suất",
+"ex": "The factory is working at full capacity."
+},
+{
+"w": "machinery",
+"pos": "noun",
+"vi": "máy móc",
+"ex": "New machinery was installed last spring."
+},
+{
+"w": "voicemail",
+"pos": "noun",
+"vi": "hộp thư thoại",
+"ex": "I left a message on your voicemail."
+},
+{
+"w": "attachment",
+"pos": "noun",
+"vi": "tệp đính kèm",
+"ex": "Please see the attachment for details."
+},
+{
+"w": "correspondence",
+"pos": "noun",
+"vi": "thư từ giao dịch",
+"ex": "Keep copies of all correspondence."
+},
+{
+"w": "clarify",
+"pos": "verb",
+"vi": "làm rõ",
+"ex": "Could you clarify the second point?"
+},
+{
+"w": "emergency exit",
+"pos": "phrase",
+"vi": "lối thoát hiểm",
+"ex": "Do not block the emergency exit."
+},
+{
+"w": "hazard",
+"pos": "noun",
+"vi": "mối nguy",
+"ex": "Wet floors are a common hazard."
+},
+{
+"w": "first aid",
+"pos": "phrase",
+"vi": "sơ cứu",
+"ex": "Two staff members are trained in first aid."
+},
+{
+"w": "precaution",
+"pos": "noun",
+"vi": "biện pháp phòng ngừa",
+"ex": "Take precautions when lifting heavy boxes."
+},
+{
+"w": "evacuate",
+"pos": "verb",
+"vi": "sơ tán",
+"ex": "Staff were evacuated from the building."
+},
+{
+"w": "sick leave",
+"pos": "phrase",
+"vi": "nghỉ ốm",
+"ex": "She is on sick leave this week."
+},
+{
+"w": "interest rate",
+"pos": "phrase",
+"vi": "lãi suất",
+"ex": "Interest rates have gone up again."
+},
+{
+"w": "transaction",
+"pos": "noun",
+"vi": "giao dịch",
+"ex": "Every transaction is recorded."
+},
+{
+"w": "shareholder",
+"pos": "noun",
+"vi": "cổ đông",
+"ex": "Shareholders will meet in June."
+},
+{
+"w": "real estate agent",
+"pos": "phrase",
+"vi": "người môi giới bất động sản",
+"ex": "A real estate agent showed us three offices."
+},
+{
+"w": "square meter",
+"pos": "phrase",
+"vi": "mét vuông",
+"ex": "The rent is 30 dollars per square meter."
+},
+{
+"w": "parking space",
+"pos": "phrase",
+"vi": "chỗ đỗ xe",
+"ex": "Each tenant gets two parking spaces."
+},
+{
+"w": "move in",
+"pos": "phrase",
+"vi": "dọn vào",
+"ex": "We can move in on June 1."
+},
+{
+"w": "in stock",
+"pos": "phrase",
+"vi": "còn hàng",
+"ex": "The blue model is in stock."
+},
+{
+"w": "clearance",
+"pos": "noun",
+"vi": "thanh lý hàng tồn",
+"ex": "The clearance sale ends on Sunday."
+},
+{
+"w": "customer service",
+"pos": "phrase",
+"vi": "dịch vụ khách hàng",
+"ex": "Contact customer service for returns."
+},
+{
+"w": "opening hours",
+"pos": "phrase",
+"vi": "giờ mở cửa",
+"ex": "Our opening hours are 9 to 9 daily."
+},
+{
+"w": "bid",
+"pos": "noun / verb",
+"vi": "hồ sơ dự thầu; bỏ thầu",
+"ex": "Three companies submitted bids."
+},
+{
+"w": "purchase order",
+"pos": "phrase",
+"vi": "đơn đặt hàng",
+"ex": "Each purchase order needs a manager's signature."
+},
+{
+"w": "wholesale",
+"pos": "adjective / noun",
+"vi": "bán buôn",
+"ex": "We buy coffee at wholesale prices."
+},
+{
+"w": "specifications",
+"pos": "noun",
+"vi": "thông số kỹ thuật",
+"ex": "The parts must meet our specifications."
+},
+{
+"w": "procurement",
+"pos": "noun",
+"vi": "việc mua sắm (cho công ty)",
+"ex": "Procurement is handled by the finance team."
+},
+{
+"w": "delegate",
+"pos": "verb / noun",
+"vi": "giao (việc); đại biểu",
+"ex": "Good managers delegate tasks to their team."
+},
+{
+"w": "objective",
+"pos": "noun",
+"vi": "mục tiêu",
+"ex": "Our main objective is to reduce costs."
+},
+{
+"w": "strategy",
+"pos": "noun",
+"vi": "chiến lược",
+"ex": "The board approved the new strategy."
+},
+{
+"w": "oversee",
+"pos": "verb",
+"vi": "giám sát",
+"ex": "She oversees a team of twelve."
+},
+{
+"w": "board of directors",
+"pos": "phrase",
+"vi": "hội đồng quản trị",
+"ex": "The board of directors meets every quarter."
+},
+{
+"w": "emissions",
+"pos": "noun",
+"vi": "khí thải",
+"ex": "The new trucks have lower emissions."
+},
+{
+"w": "sustainable",
+"pos": "adjective",
+"vi": "bền vững",
+"ex": "We use sustainable packaging."
+},
+{
+"w": "renewable",
+"pos": "adjective",
+"vi": "tái tạo được",
+"ex": "The factory runs on renewable energy."
+},
+{
+"w": "environmentally friendly",
+"pos": "phrase",
+"vi": "thân thiện với môi trường",
+"ex": "These bags are environmentally friendly."
+},
+{
+"w": "solar panel",
+"pos": "phrase",
+"vi": "tấm pin mặt trời",
+"ex": "Solar panels were installed on the roof."
+},
+{
+"w": "conserve",
+"pos": "verb",
+"vi": "tiết kiệm, bảo tồn",
+"ex": "Turn off lights to conserve energy."
+},
+{
+"w": "initiative",
+"pos": "noun",
+"vi": "sáng kiến",
+"ex": "The recycling initiative was popular with staff."
+},
+{
+"w": "carbon footprint",
+"pos": "phrase",
+"vi": "lượng khí carbon thải ra",
+"ex": "We are working to cut our carbon footprint."
+},
+{
+"w": "paid leave",
+"pos": "phrase",
+"vi": "nghỉ phép có lương",
+"ex": "Employees get 20 days of paid leave."
+},
+{
+"w": "health insurance",
+"pos": "phrase",
+"vi": "bảo hiểm y tế",
+"ex": "The company provides health insurance."
+},
+{
+"w": "pension",
+"pos": "noun",
+"vi": "lương hưu",
+"ex": "Part of your salary goes into a pension."
+},
+{
+"w": "retirement party",
+"pos": "phrase",
+"vi": "tiệc chia tay nghỉ hưu",
+"ex": "We're planning a retirement party for Mr. Lee."
+},
+{
+"w": "incentive",
+"pos": "noun",
+"vi": "khoản khuyến khích",
+"ex": "Sales staff get incentives for new customers."
+},
+{
+"w": "flexible hours",
+"pos": "phrase",
+"vi": "giờ làm linh hoạt",
+"ex": "The company offers flexible hours."
+},
+{
+"w": "press release",
+"pos": "phrase",
+"vi": "thông cáo báo chí",
+"ex": "The press release was sent to journalists."
+},
+{
+"w": "publicity",
+"pos": "noun",
+"vi": "sự quảng bá, tiếng tăm",
+"ex": "The event got a lot of publicity."
+},
+{
+"w": "broadcast",
+"pos": "verb / noun",
+"vi": "phát sóng",
+"ex": "The interview will be broadcast tonight."
+},
+{
+"w": "subscriber",
+"pos": "noun",
+"vi": "người đăng ký (dài hạn)",
+"ex": "The magazine has 10,000 subscribers."
+},
+{
+"w": "slogan",
+"pos": "noun",
+"vi": "khẩu hiệu",
+"ex": "The new slogan is easy to remember."
+},
+{
+"w": "inaugural",
+"pos": "adjective",
+"vi": "khai mạc; đầu tiên",
+"ex": "The inaugural conference will be held at the Grand Plaza Hotel."
+},
+{
+"w": "fund-raiser",
+"pos": "noun",
+"vi": "buổi gây quỹ",
+"ex": "Our department is organizing a fund-raiser to support the local library."
+},
+{
+"w": "showcase",
+"pos": "verb / noun",
+"vi": "trưng bày; buổi giới thiệu",
+"ex": "The company will showcase its newest kitchen appliances at the trade fair."
+},
+{
+"w": "gathering",
+"pos": "noun",
+"vi": "buổi họp mặt",
+"ex": "The monthly gathering of club members takes place in the main hall."
+},
+{
+"w": "exterior",
+"pos": "noun / adjective",
+"vi": "bên ngoài; mặt ngoài",
+"ex": "Workers will repaint the exterior of the office building this weekend."
+},
+{
+"w": "furnace",
+"pos": "noun",
+"vi": "lò sưởi",
+"ex": "The old furnace needs replacing before the cold weather arrives."
+},
+{
+"w": "upkeep",
+"pos": "noun",
+"vi": "việc bảo trì; chi phí bảo dưỡng",
+"ex": "The monthly fee covers the upkeep of the shared garden and parking area."
+},
+{
+"w": "credential",
+"pos": "noun",
+"vi": "chứng chỉ; bằng cấp",
+"ex": "Candidates should bring every credential that supports their application."
+},
+{
+"w": "entry-level",
+"pos": "adjective",
+"vi": "cấp độ mới vào nghề",
+"ex": "The company is hiring for several entry-level positions in the sales department."
+},
+{
+"w": "subsidiary",
+"pos": "noun",
+"vi": "công ty con",
+"ex": "Delta Foods is a subsidiary of the Marlow Group."
+},
+{
+"w": "proprietary",
+"pos": "adjective",
+"vi": "độc quyền; thuộc sở hữu riêng",
+"ex": "The software uses proprietary technology developed by our engineers."
+},
+{
+"w": "affiliate",
+"pos": "noun",
+"vi": "công ty liên kết, chi nhánh",
+"ex": "Our overseas affiliate will handle all shipments to Southeast Asia."
+},
+{
+"w": "stakeholder",
+"pos": "noun",
+"vi": "bên liên quan",
+"ex": "Every stakeholder will receive a copy of the annual report."
+},
+{
+"w": "company-wide",
+"pos": "adjective",
+"vi": "toàn công ty",
+"ex": "A company-wide meeting will take place in the auditorium on Tuesday."
+},
+{
+"w": "departmental",
+"pos": "adjective",
+"vi": "thuộc phòng ban",
+"ex": "Departmental budgets must be submitted to the finance office by March 1."
+},
+{
+"w": "in-house",
+"pos": "adjective / adverb",
+"vi": "nội bộ, trong công ty",
+"ex": "We prefer to handle our printing in-house to save money."
+},
+{
+"w": "family-owned",
+"pos": "adjective",
+"vi": "do gia đình sở hữu",
+"ex": "Brewer's Bakery is a family-owned business that opened in 1985."
+},
+{
+"w": "longtime",
+"pos": "adjective",
+"vi": "lâu năm",
+"ex": "Mr. Tanaka is a longtime client of our law firm."
+},
+{
+"w": "endeavor",
+"pos": "noun",
+"vi": "nỗ lực; dự án",
+"ex": "This joint endeavor will create about two hundred new jobs."
+},
+{
+"w": "personable",
+"pos": "adjective",
+"vi": "dễ mến, hoà nhã",
+"ex": "The receptionist was personable and answered every question patiently."
+},
+{
+"w": "satisfactory",
+"pos": "adjective",
+"vi": "thỏa đáng, đạt yêu cầu",
+"ex": "The repair work was completed in a satisfactory manner."
+},
+{
+"w": "knowledgeable",
+"pos": "adjective",
+"vi": "am hiểu",
+"ex": "The sales associates are knowledgeable about every product in the store."
+},
+{
+"w": "receptive",
+"pos": "adjective",
+"vi": "sẵn lòng tiếp nhận (ý kiến)",
+"ex": "The director was receptive to feedback from customers."
+},
+{
+"w": "clarification",
+"pos": "noun",
+"vi": "sự làm rõ",
+"ex": "We need clarification about the charges listed on the invoice."
+},
+{
+"w": "misunderstanding",
+"pos": "noun",
+"vi": "sự hiểu lầm",
+"ex": "The misunderstanding about the delivery date was quickly resolved."
+},
+{
+"w": "best-selling",
+"pos": "adjective",
+"vi": "bán chạy nhất",
+"ex": "This is our best-selling model of vacuum cleaner this year."
+},
+{
+"w": "specialty",
+"pos": "noun",
+"vi": "đặc sản; mặt hàng chuyên biệt",
+"ex": "Handmade chocolate is the specialty of our downtown shop."
+},
+{
+"w": "stationery",
+"pos": "noun",
+"vi": "văn phòng phẩm",
+"ex": "The store sells stationery, including notebooks and pens."
+},
+{
+"w": "footwear",
+"pos": "noun",
+"vi": "giày dép",
+"ex": "Footwear is on sale at thirty percent off this weekend."
+},
+{
+"w": "eyewear",
+"pos": "noun",
+"vi": "kính mắt",
+"ex": "The boutique offers a wide range of designer eyewear."
+},
+{
+"w": "limited-edition",
+"pos": "adjective",
+"vi": "phiên bản giới hạn",
+"ex": "The limited-edition watch sold out within two hours of its release."
+},
+{
+"w": "overstocked",
+"pos": "adjective",
+"vi": "tồn kho quá nhiều",
+"ex": "The warehouse is overstocked with winter coats, so prices were reduced."
+},
+{
+"w": "eatery",
+"pos": "noun",
+"vi": "quán ăn",
+"ex": "The family-run eatery serves breakfast and lunch only."
+},
+{
+"w": "cuisine",
+"pos": "noun",
+"vi": "ẩm thực",
+"ex": "The restaurant is known for its authentic Thai cuisine."
+},
+{
+"w": "brunch",
+"pos": "noun",
+"vi": "bữa nửa buổi",
+"ex": "The hotel offers a Sunday brunch for guests and visitors."
+},
+{
+"w": "seafood",
+"pos": "noun",
+"vi": "hải sản",
+"ex": "The restaurant gets its seafood fresh from the harbor every morning."
+},
+{
+"w": "lodging",
+"pos": "noun",
+"vi": "chỗ ở",
+"ex": "The conference fee includes lodging for three nights."
+},
+{
+"w": "nonstop",
+"pos": "adjective / adverb",
+"vi": "bay thẳng; không dừng",
+"ex": "There is a daily nonstop flight from Seattle to Tokyo."
+},
+{
+"w": "boulevard",
+"pos": "noun",
+"vi": "đại lộ",
+"ex": "The hotel is located on a wide boulevard near the convention center."
+},
+{
+"w": "deduction",
+"pos": "noun",
+"vi": "khoản khấu trừ",
+"ex": "The deduction for parking will appear on your next pay statement."
+},
+{
+"w": "itemized",
+"pos": "adjective",
+"vi": "liệt kê chi tiết",
+"ex": "Please attach an itemized receipt to your expense report."
+},
+{
+"w": "cost-efficient",
+"pos": "adjective",
+"vi": "tiết kiệm chi phí",
+"ex": "Switching to LED lights was a cost-efficient way to cut energy bills."
+},
+{
+"w": "profitability",
+"pos": "noun",
+"vi": "khả năng sinh lời",
+"ex": "The new strategy improved the profitability of our retail division."
+},
+{
+"w": "electronically",
+"pos": "adverb",
+"vi": "bằng phương tiện điện tử",
+"ex": "Please submit your application electronically through our Web site."
+},
+{
+"w": "glitch",
+"pos": "noun",
+"vi": "trục trặc nhỏ",
+"ex": "A software glitch delayed the processing of online orders."
+},
+{
+"w": "functionality",
+"pos": "noun",
+"vi": "chức năng, tính năng",
+"ex": "The update adds new functionality to the mobile app."
+},
+{
+"w": "sign-up",
+"pos": "noun",
+"vi": "việc đăng ký",
+"ex": "Online sign-up for the training workshop closes on Friday."
+},
+{
+"w": "workstation",
+"pos": "noun",
+"vi": "trạm làm việc",
+"ex": "Each workstation is equipped with a computer and a headset."
+},
+{
+"w": "finalize",
+"pos": "verb",
+"vi": "hoàn tất, chốt",
+"ex": "We need to finalize the budget before the board meeting."
+},
+{
+"w": "streamline",
+"pos": "verb",
+"vi": "tinh giản, hợp lý hóa",
+"ex": "The new software will streamline the ordering process."
+},
+{
+"w": "multitask",
+"pos": "verb",
+"vi": "làm nhiều việc cùng lúc",
+"ex": "The position requires the ability to multitask in a busy office."
+},
+{
+"w": "proactive",
+"pos": "adjective",
+"vi": "chủ động",
+"ex": "We are looking for a proactive manager who anticipates customer needs."
+},
+{
+"w": "spearhead",
+"pos": "verb",
+"vi": "dẫn đầu, chủ trì",
+"ex": "Ms. Okoye will spearhead the company's expansion into new markets."
+},
+{
+"w": "brainstorm",
+"pos": "verb",
+"vi": "động não, thảo luận ý tưởng",
+"ex": "Let's brainstorm a few ideas for the advertising campaign."
+},
+{
+"w": "optimize",
+"pos": "verb",
+"vi": "tối ưu hóa",
+"ex": "We hired a consultant to optimize our delivery routes."
+},
+{
+"w": "tentative",
+"pos": "adjective",
+"vi": "tạm thời; chưa chắc chắn",
+"ex": "The tentative schedule for the workshop is posted on the notice board."
+},
+{
+"w": "teamwork",
+"pos": "noun",
+"vi": "tinh thần làm việc nhóm",
+"ex": "The project's success was the result of excellent teamwork."
+},
+{
+"w": "usable",
+"pos": "adjective",
+"vi": "dùng được",
+"ex": "Only usable items may be donated to the charity shop."
+},
+{
+"w": "versatile",
+"pos": "adjective",
+"vi": "đa năng, linh hoạt",
+"ex": "This versatile tool can be used for both cutting and drilling."
+},
+{
+"w": "satisfactorily",
+"pos": "adverb",
+"vi": "một cách thỏa đáng",
+"ex": "The printer was repaired and now works satisfactorily."
+},
+{
+"w": "unseasonably",
+"pos": "adverb",
+"vi": "bất thường so với mùa",
+"ex": "The weather has been unseasonably warm, so outdoor sales are strong."
+},
+{
+"w": "infrequently",
+"pos": "adverb",
+"vi": "hiếm khi",
+"ex": "The old equipment is used only infrequently by the staff."
+},
+{
+"w": "scarcely",
+"pos": "adverb",
+"vi": "hầu như không",
+"ex": "There was scarcely enough time to review the contract before the deadline."
+},
+{
+"w": "award-winning",
+"pos": "adjective",
+"vi": "từng đoạt giải",
+"ex": "The award-winning chef will teach a cooking class this Saturday."
+},
+{
+"w": "well-known",
+"pos": "adjective",
+"vi": "nổi tiếng",
+"ex": "A well-known author will sign copies of her book at the store."
+},
+{
+"w": "acclaimed",
+"pos": "adjective",
+"vi": "được hoan nghênh, được ca ngợi",
+"ex": "The acclaimed director will attend the film festival opening."
+},
+{
+"w": "eye-catching",
+"pos": "adjective",
+"vi": "bắt mắt",
+"ex": "The store window features an eye-catching display of summer clothing."
+},
+{
+"w": "pop-up",
+"pos": "adjective",
+"vi": "(cửa hàng) mở tạm thời",
+"ex": "The brand will open a pop-up store in the shopping mall."
+},
+{
+"w": "testimonial",
+"pos": "noun",
+"vi": "lời chứng thực của khách hàng",
+"ex": "Our Web site includes a testimonial from a satisfied customer."
+},
+{
+"w": "commemorative",
+"pos": "adjective",
+"vi": "để kỷ niệm",
+"ex": "A commemorative coin will be given to every guest at the anniversary dinner."
+},
+{
+"w": "advertiser",
+"pos": "noun",
+"vi": "nhà quảng cáo",
+"ex": "Each advertiser must submit its artwork two weeks before publication."
+},
+{
+"w": "matinee",
+"pos": "noun",
+"vi": "buổi diễn chiều",
+"ex": "Tickets for the Sunday matinee are half price for students."
+},
+{
+"w": "performer",
+"pos": "noun",
+"vi": "người biểu diễn",
+"ex": "Each performer will have thirty minutes on stage."
+},
+{
+"w": "sculptor",
+"pos": "noun",
+"vi": "nhà điêu khắc",
+"ex": "The sculptor donated a bronze statue to the city park."
+},
+{
+"w": "filmmaker",
+"pos": "noun",
+"vi": "nhà làm phim",
+"ex": "The young filmmaker will speak about her first documentary."
+},
+{
+"w": "antique",
+"pos": "noun / adjective",
+"vi": "đồ cổ",
+"ex": "The antique desk in the lobby was made in the nineteenth century."
+},
+{
+"w": "receptacle",
+"pos": "noun",
+"vi": "thùng chứa, đồ đựng",
+"ex": "Used batteries should be placed in the receptacle by the front door."
+},
+{
+"w": "dispenser",
+"pos": "noun",
+"vi": "hộp / máy cấp (xà phòng, nước…)",
+"ex": "A hand-sanitizer dispenser has been installed near each entrance."
+},
+{
+"w": "on-site",
+"pos": "adjective / adverb",
+"vi": "tại chỗ",
+"ex": "On-site parking is available for all registered guests."
+},
+{
+"w": "off-site",
+"pos": "adjective / adverb",
+"vi": "ở bên ngoài địa điểm",
+"ex": "Backup files are stored at an off-site storage facility."
+},
+{
+"w": "patio",
+"pos": "noun",
+"vi": "sân hiên",
+"ex": "Diners may enjoy their meals on the patio when the weather is warm."
+},
+{
+"w": "porch",
+"pos": "noun",
+"vi": "hiên nhà",
+"ex": "Packages will be left on the porch if no one answers the door."
+},
+{
+"w": "amenity",
+"pos": "noun",
+"vi": "tiện nghi",
+"ex": "The fitness center is the hotel's most popular amenity."
+},
+{
+"w": "fulfillment",
+"pos": "noun",
+"vi": "việc xử lý đơn hàng; sự hoàn thành",
+"ex": "The fulfillment center ships about five thousand orders each day."
+},
+{
+"w": "mislabeled",
+"pos": "adjective",
+"vi": "dán nhãn sai",
+"ex": "The mislabeled package was sent to the wrong address."
+},
+{
+"w": "compartment",
+"pos": "noun",
+"vi": "ngăn, khoang",
+"ex": "Luggage can be placed in the compartment above each seat."
+},
+{
+"w": "hometown",
+"pos": "noun",
+"vi": "quê nhà",
+"ex": "The author returned to her hometown to open a bookstore."
+},
+{
+"w": "landowner",
+"pos": "noun",
+"vi": "chủ đất",
+"ex": "Each landowner must approve the plan before construction begins."
+},
+{
+"w": "newcomer",
+"pos": "noun",
+"vi": "người mới đến",
+"ex": "The club hosts a welcome dinner for each newcomer to the area."
+},
+{
+"w": "nonresident",
+"pos": "noun",
+"vi": "người không cư trú",
+"ex": "Nonresident visitors pay a higher entrance fee at the park."
+},
+{
+"w": "revitalization",
+"pos": "noun",
+"vi": "sự hồi sinh, phục hưng",
+"ex": "The downtown revitalization project will create new shops and offices."
+},
+{
+"w": "underserved",
+"pos": "adjective",
+"vi": "thiếu dịch vụ, ít được phục vụ",
+"ex": "The clinic provides health care to underserved communities."
+},
+{
+"w": "wilderness",
+"pos": "noun",
+"vi": "vùng hoang dã",
+"ex": "The wilderness area is open to hikers from May to October."
+},
+{
+"w": "outset",
+"pos": "noun",
+"vi": "lúc bắt đầu",
+"ex": "The manager explained the goals of the project at the outset."
+},
+{
+"w": "postponement",
+"pos": "noun",
+"vi": "sự hoãn lại",
+"ex": "The postponement of the launch was announced this morning."
+},
+{
+"w": "recurring",
+"pos": "adjective",
+"vi": "lặp lại, định kỳ",
+"ex": "A recurring meeting is scheduled for every Monday morning."
+},
+{
+"w": "year-round",
+"pos": "adverb / adjective",
+"vi": "quanh năm",
+"ex": "The resort is open year-round and welcomes guests in every season."
+},
+{
+"w": "day-long",
+"pos": "adjective",
+"vi": "kéo dài cả ngày",
+"ex": "A day-long workshop on customer service will take place on May 5."
+},
+{
+"w": "fast-paced",
+"pos": "adjective",
+"vi": "nhịp độ nhanh",
+"ex": "We are seeking someone who enjoys a fast-paced work environment."
+},
+{
+"w": "tardiness",
+"pos": "noun",
+"vi": "sự đi trễ",
+"ex": "Repeated tardiness may affect an employee's performance review."
+},
+{
+"w": "indefinite",
+"pos": "adjective",
+"vi": "vô thời hạn; không xác định",
+"ex": "The store will remain closed for an indefinite period."
+},
+{
+"w": "daytime",
+"pos": "noun",
+"vi": "ban ngày",
+"ex": "Daytime parking at the station is free for commuters."
+}
+],
+"lt": [
+{
+"w": "tomorrow",
+"pos": "adverb / noun",
+"vi": "ngày mai",
+"ex": "See you tomorrow!",
+"exVi": "Hẹn gặp bạn ngày mai!"
+},
+{
+"w": "slide",
+"pos": "noun / verb",
+"vi": "trang trình chiếu; trượt",
+"ex": "In winter we slide down the hill on the snow.",
+"exVi": "Mùa đông chúng tôi trượt xuống đồi trên tuyết."
+},
+{
+"w": "around",
+"pos": "preposition / adverb",
+"vi": "xung quanh, vòng quanh",
+"ex": "We walked around the lake.",
+"exVi": "Chúng tôi đi dạo quanh hồ."
+},
+{
+"w": "rain",
+"pos": "noun / verb",
+"vi": "mưa",
+"ex": "It often rains in September.",
+"exVi": "Tháng Chín trời hay mưa."
+},
+{
+"w": "sound",
+"pos": "noun / verb",
+"vi": "âm thanh",
+"ex": "I heard a strange sound outside.",
+"exVi": "Tôi nghe thấy một âm thanh lạ bên ngoài."
+},
+{
+"w": "claim",
+"pos": "verb / noun",
+"vi": "nhận lại, đòi (đồ, quyền lợi); khẳng định",
+"ex": "You can claim your bags at carousel 4.",
+"exVi": "Bạn có thể nhận lại hành lý ở băng chuyền số 4."
+},
+{
+"w": "host",
+"pos": "verb / noun",
+"vi": "tổ chức (sự kiện); chủ nhà, người dẫn chương trình",
+"ex": "Our company will host a job fair next month.",
+"exVi": "Công ty chúng tôi sẽ tổ chức một hội chợ việc làm vào tháng tới."
+},
+{
+"w": "license",
+"pos": "noun / verb",
+"vi": "giấy phép (driver's license: bằng lái xe); cấp phép",
+"ex": "You need a license to drive a car.",
+"exVi": "Bạn cần có giấy phép mới được lái ô tô."
+},
+{
+"w": "block",
+"pos": "noun / verb",
+"vi": "dãy nhà, khu phố; chặn",
+"ex": "A fallen tree blocked the road.",
+"exVi": "Một cái cây đổ chắn ngang đường."
+},
+{
+"w": "sole",
+"pos": "noun / adjective",
+"vi": "đế giày; duy nhất",
+"ex": "The shop can replace worn soles in twenty minutes.",
+"exVi": "Tiệm có thể thay đế giày mòn trong hai mươi phút."
+},
+{
+"w": "retreat",
+"pos": "noun / verb",
+"vi": "kỳ nghỉ / hội thảo tập thể (của công ty); rút lui",
+"ex": "This year's company retreat will be held at a lakeside resort.",
+"exVi": "Kỳ nghỉ tập thể của công ty năm nay sẽ tổ chức ở một khu nghỉ ven hồ."
+},
+{
+"w": "substitute",
+"pos": "verb / noun",
+"vi": "thay thế (bằng); người/vật thay thế",
+"ex": "Use honey as a substitute for sugar.",
+"exVi": "Dùng mật ong thay cho đường."
+},
+{
+"w": "nonprofit",
+"pos": "adjective / noun",
+"vi": "phi lợi nhuận",
+"ex": "The nonprofit organization provides free training to unemployed workers.",
+"exVi": ""
+},
+{
+"w": "farewell",
+"pos": "noun / adjective",
+"vi": "chia tay; tạm biệt",
+"ex": "Staff will gather in the cafeteria for Mr. Reyes's farewell party.",
+"exVi": ""
+},
+{
+"w": "exercise",
+"pos": "noun / verb",
+"vi": "thể dục; bài tập",
+"ex": "Doing exercise every day is good for you.",
+"exVi": "Tập thể dục mỗi ngày tốt cho bạn."
+},
+{
+"w": "practice",
+"pos": "noun / verb",
+"vi": "sự luyện tập",
+"ex": "Speaking English needs a lot of practice.",
+"exVi": "Nói tiếng Anh cần luyện tập nhiều."
+},
+{
+"w": "shed",
+"pos": "noun / verb",
+"vi": "nhà kho nhỏ, lán; rụng, trút",
+"ex": "The garden tools are kept in the shed behind the office.",
+"exVi": "Dụng cụ làm vườn được cất trong nhà kho nhỏ phía sau văn phòng."
+},
+{
+"w": "musical",
+"pos": "noun / adjective",
+"vi": "vở nhạc kịch; thuộc âm nhạc",
+"ex": "Tickets for the new musical go on sale at the box office on Monday.",
+"exVi": ""
+},
+{
+"w": "snow",
+"pos": "noun / verb",
+"vi": "tuyết",
+"ex": "There is snow on the mountains in winter.",
+"exVi": "Mùa đông trên núi có tuyết."
+},
+{
+"w": "rank",
+"pos": "noun / verb",
+"vi": "thứ hạng, cấp bậc; xếp hạng",
+"ex": "He has the rank of captain.",
+"exVi": "Anh ấy mang cấp bậc đại uý."
+},
+{
+"w": "cough",
+"pos": "noun / verb",
+"vi": "ho; cơn ho",
+"ex": "I have a bad cough today.",
+"exVi": "Hôm nay tôi ho nặng."
+},
+{
+"w": "freelance",
+"pos": "adjective / noun",
+"vi": "làm tự do",
+"ex": "We hired a freelance designer to prepare the new brochure.",
+"exVi": ""
+},
+{
+"w": "outline",
+"pos": "noun / verb",
+"vi": "dàn ý, phác thảo; nêu khái quát",
+"ex": "Write an outline before you start your essay.",
+"exVi": "Viết dàn ý trước khi bắt đầu bài luận."
+},
+{
+"w": "manufacture",
+"pos": "verb / noun",
+"vi": "sản xuất",
+"ex": "The plant manufactures car parts.",
+"exVi": ""
+},
+{
+"w": "bid",
+"pos": "noun / verb",
+"vi": "hồ sơ dự thầu; bỏ thầu",
+"ex": "Three companies submitted bids.",
+"exVi": ""
+},
+{
+"w": "wholesale",
+"pos": "adjective / noun",
+"vi": "bán buôn",
+"ex": "We buy coffee at wholesale prices.",
+"exVi": ""
+},
+{
+"w": "delegate",
+"pos": "verb / noun",
+"vi": "giao (việc); đại biểu",
+"ex": "Good managers delegate tasks to their team.",
+"exVi": ""
+},
+{
+"w": "broadcast",
+"pos": "verb / noun",
+"vi": "phát sóng",
+"ex": "The interview will be broadcast tonight.",
+"exVi": ""
+},
+{
+"w": "showcase",
+"pos": "verb / noun",
+"vi": "trưng bày; buổi giới thiệu",
+"ex": "The company will showcase its newest kitchen appliances at the trade fair.",
+"exVi": ""
+},
+{
+"w": "exterior",
+"pos": "noun / adjective",
+"vi": "bên ngoài; mặt ngoài",
+"ex": "Workers will repaint the exterior of the office building this weekend.",
+"exVi": ""
+},
+{
+"w": "in-house",
+"pos": "adjective / adverb",
+"vi": "nội bộ, trong công ty",
+"ex": "We prefer to handle our printing in-house to save money.",
+"exVi": ""
+},
+{
+"w": "nonstop",
+"pos": "adjective / adverb",
+"vi": "bay thẳng; không dừng",
+"ex": "There is a daily nonstop flight from Seattle to Tokyo.",
+"exVi": ""
+},
+{
+"w": "antique",
+"pos": "noun / adjective",
+"vi": "đồ cổ",
+"ex": "The antique desk in the lobby was made in the nineteenth century.",
+"exVi": ""
+},
+{
+"w": "on-site",
+"pos": "adjective / adverb",
+"vi": "tại chỗ",
+"ex": "On-site parking is available for all registered guests.",
+"exVi": ""
+},
+{
+"w": "off-site",
+"pos": "adjective / adverb",
+"vi": "ở bên ngoài địa điểm",
+"ex": "Backup files are stored at an off-site storage facility.",
+"exVi": ""
+},
+{
+"w": "year-round",
+"pos": "adverb / adjective",
+"vi": "quanh năm",
+"ex": "The resort is open year-round and welcomes guests in every season.",
+"exVi": ""
+}
+]
+}
