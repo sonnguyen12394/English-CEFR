@@ -105,3 +105,8 @@ Người sáng lập: "không muốn có gì cản lại khi phát âm thanh". R
 - Nhật ký 14 dòng mới nhất: gọi đọc / dừng giọng cũ / bắt đầu sau X ms / xong / lỗi (mã iPhone) / 1,5 s chưa bắt đầu; ting kêu hay bị chặn; nhạc bật / tắt. Ghi cả khi chạm từ thật.
 - 📋 Sao chép: kèm loại máy, công tắc, âm lượng để gửi Claude. Bỏ khung: dựng lại từ `so-luyen-toeic.truoc-ka.html`.
 - Thử Chromium 375 px sáng / tối: không tràn, nút cao 44 px, không lỗi JS. Chưa kiểm trên iPhone.
+
+## v106 (12/12/2026) — nhật ký 🩺 ghi cả chạm / bấm
+- Ảnh iPhone v105: sau tiếng ting, bấm hello "không nhận", và nhật ký KHÔNG có dòng "gọi đọc" nào, kể cả lần đọc được → chưa biết do chạm không thành bấm hay do lớp ghi giọng không gắn được trên iPhone.
+- Thêm: 👇 chạm (pointerdown) và 👆 nhận bấm (click) cho nút 🩺 và các ô từ / loại từ / nghĩa; ↪ ghi ngay trong hàm đọc từ (không phụ thuộc lớp bọc speak); dòng "Bộ ghi giọng: gắn được / KHÔNG"; nhật ký 30 dòng.
+- Đọc nhật ký: có 👇 mà không có 👆 → chạm không thành bấm; có 👆 ↪ mà không ▶ → iPhone không đọc.
