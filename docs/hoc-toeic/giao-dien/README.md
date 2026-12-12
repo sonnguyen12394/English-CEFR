@@ -90,3 +90,12 @@ Chạy lại toàn bộ `thu-*.cjs` (sáng + tối): không lỗi JS, không tr�
 - Người sáng lập: không cần dừng cái này để phát cái kia, cho kêu đè. Bỏ hàng chờ và bỏ dừng ting của v102; ting luôn kêu ngay bằng `<audio>`, giọng vẫn đọc tiếp.
 - Nhạc nền khi đọc giảm còn 30% (không im hẳn như v100).
 - Giữ: chạm trong lúc đọc không đánh thức bộ âm thanh. Có kêu đè được hay không do iPhone quyết; chưa kiểm trên iPhone.
+
+## v104 (12/12/2026) — rà âm thanh, bỏ mọi lớp chặn giọng đọc
+Người sáng lập: "không muốn có gì cản lại khi phát âm thanh". Rà các lớp đã thêm v98–v103 quanh `speechSynthesis`; bỏ các lớp có thể làm chậm / mất giọng:
+- Bỏ "chỉ huỷ khi iPhone báo đang nói" (iPhone báo sai → câu cũ không bị huỷ, câu mới phải xếp hàng chờ). `cancel()` gốc chạy luôn.
+- Bỏ đọc lại sau 0,35 s (nếu iPhone báo `start` trễ thì lại tự huỷ câu đang sắp nói).
+- Bỏ câu mồi câm "." (câu thật phải xếp hàng sau nó).
+- Bỏ ép giọng Samantha (giọng khác mặc định có thể phải nạp → trễ lần đầu).
+- Giữ: âm lượng giọng, giữ tham chiếu câu, đo ms trong ⚙️, nhạc hạ 30% lúc đọc, tiếng ting kêu đè (v103), chạm lúc đang đọc không dựng lại bộ âm thanh.
+- Chưa kiểm trên iPhone.
