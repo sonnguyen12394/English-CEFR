@@ -72,3 +72,9 @@ Chạy lại toàn bộ `thu-*.cjs` (sáng + tối): không lỗi JS, không tr�
 - Trong lúc đọc: nhạc nền im hẳn (trước chỉ giảm còn 25%), kể cả nhạc vừa bật lại do chạm; tiếng ting đi WebAudio, không mở `<audio>` (dễ cắt giọng trên iPhone).
 - Chó / rung / hình động không phát âm thanh → không liên quan.
 - Thử Chromium giả lập: nhạc 0 trong lúc đọc, ting không mở `<audio>`. Chưa kiểm trên iPhone.
+
+## v101 (12/12/2026) — bỏ trễ ~1 s ở lần đọc đầu
+- Nguyên nhân (suy luận): iPhone nạp bộ đọc / giọng ở lần nói đầu; lần sau đã nạp nên nhanh.
+- Mồi giọng: chạm đầu tiên (hoặc chạm sau ≥ 20 s im) nói 1 dấu "." âm lượng 0 bằng giọng đã chọn; câu mồi không bị huỷ bởi câu thật ngay sau (xếp hàng sau nó).
+- Nạp danh sách giọng ngay khi mở trang + khi `voiceschanged` để lần đầu và lần sau dùng cùng một giọng.
+- Thử Chromium giả lập: mồi 1 lần, từ đầu tiên đọc ngay không bị huỷ. Chưa kiểm trên iPhone.
