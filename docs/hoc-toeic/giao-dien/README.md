@@ -133,3 +133,10 @@ Thử Chromium giả lập (bỏ câu sau cancel < 100 ms + kẹt câu đầu): 
 - `tvAlive(c)`: bộ âm vừa tạo có 1 dòng âm gần như câm (gain 0,0001) chạy suốt → kênh luôn mở; ting chỉ trộn vào.
 - Chạm không còn đóng / dựng bộ âm mới khi `interrupted` (dựng mới = mở kênh mới), chỉ `resume()`. Rời trang / quay lại vẫn dựng mới như v94.
 - Khung 🩺 hiện "Bộ âm: running, luôn mở". Giữ đọc lại khi bị bỏ / kẹt của v108. Chưa kiểm trên iPhone.
+
+## v110 (12/12/2026) — 🔊 giọng đọc sẵn kiểu Duolingo (gan-giong.cjs, lam-giong.py, dấu 🔊VA)
+- Duolingo (tra 12/12/2026): giọng tạo sẵn thành tệp bằng Amazon Polly + giọng nhân vật riêng (Microsoft), lưu sẵn và phát như âm thanh thường; không dùng giọng máy của điện thoại.
+- Làm: `lam-giong.py` tạo mp3 cho ~5.350 từ / cụm (tuvung.json W + pre, col.json cụm, 2 từ thử) bằng Kokoro af_heart, cắt im lặng đầu, gói base64 ~2,5 MB / tệp `va0.json…` + chỉ mục `va.json` (khoá clipKey → số gói). Tệp âm thanh ở scratchpad / artifact, không commit.
+- Trang: `vaPlay(t)` phát bằng Web Audio, CHUNG bộ âm với ting + nhạc (không giành kênh iPhone); chạm từ mới thì dừng từ cũ; nhạc hạ khi đọc. Màn đổi → tải gói chứa các từ trên màn và giải mã sẵn → chạm là kêu. Chưa có tệp → giọng máy như cũ (tvSpeak có đọc lại).
+- Áp cho: hàm đọc từ (`tvSayQuiet`: màn nối loại từ, cụm, 🔊 trong ô giải thích), `tvSay` (màn học từ); `hush()` dừng cả tệp.
+- Dựng: … gan-cai-dat → gan-kiem-am (tạm) → gan-giong. Thử Chromium: "will" phát từ tệp 6 ms sau chạm, không gọi giọng máy. Chưa kiểm trên iPhone.
