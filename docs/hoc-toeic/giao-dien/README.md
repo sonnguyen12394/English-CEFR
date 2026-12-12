@@ -110,3 +110,10 @@ Người sáng lập: "không muốn có gì cản lại khi phát âm thanh". R
 - Ảnh iPhone v105: sau tiếng ting, bấm hello "không nhận", và nhật ký KHÔNG có dòng "gọi đọc" nào, kể cả lần đọc được → chưa biết do chạm không thành bấm hay do lớp ghi giọng không gắn được trên iPhone.
 - Thêm: 👇 chạm (pointerdown) và 👆 nhận bấm (click) cho nút 🩺 và các ô từ / loại từ / nghĩa; ↪ ghi ngay trong hàm đọc từ (không phụ thuộc lớp bọc speak); dòng "Bộ ghi giọng: gắn được / KHÔNG"; nhật ký 30 dòng.
 - Đọc nhật ký: có 👇 mà không có 👆 → chạm không thành bấm; có 👆 ↪ mà không ▶ → iPhone không đọc.
+
+## v107 (12/12/2026) — đọc lại NGAY khi iPhone bỏ câu (từ nhật ký 🩺 thật)
+Nhật ký iPhone người sáng lập gửi:
+- "Bộ ghi giọng: KHÔNG gắn được" → iPhone không cho bọc `speechSynthesis.speak`: mọi lớp bọc v98–v104 (âm lượng giọng, hạ nhạc, đo ms) KHÔNG chạy trên iPhone.
+- Câu hello trước có "bắt đầu" nhưng không bao giờ "xong" (iPhone kẹt trạng thái đang nói). Bấm hello lần sau: `cancel()` → câu cũ "lỗi: canceled" → câu mới "xong (0 ms)" không hề bắt đầu → 1,5 s vẫn im. Đây là lỗi "không nhận, bấm nhiều lần mới nhận".
+Sửa: hàm `tvSpeak(u)` gọi thẳng trong hàm đọc từ (không cần bọc): âm lượng giọng, hạ nhạc; câu kết thúc < 250 ms mà chưa bắt đầu → đọc lại ngay trong sự kiện kết thúc (máy đã rảnh), tối đa 2 lần. Nút ▶ Thử giọng trong ⚙️ cũng đi qua tvSpeak. Nhật ký ghi "🔁 iPhone bỏ câu, đọc lại".
+Thử Chromium giả lập lỗi bỏ câu: đọc lại sau ~10 ms. Chưa kiểm trên iPhone.

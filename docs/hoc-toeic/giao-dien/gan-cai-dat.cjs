@@ -20,6 +20,16 @@ function cdBus(c){try{const real=c.destination,g=c.createGain();g.gain.value=cdV
 let TVON=0;const tvOn=()=>performance.now()<TVON;const tvMu=()=>{try{if(MU&&WA){const g=MU.out.gain,t=WA.currentTime;g.cancelScheduledValues(t);g.setValueAtTime(g.value,t);g.setTargetAtTime(.5*cdV('mv')*(tvOn()?.3:1),t,tvOn()?.03:.3)}}catch(e){}};
 /*⚙️CD giọng đọc (v104): KHÔNG chặn gì — không đổi giọng, không chờ, không đọc lại, không mồi câu câm; cancel() gốc giữ nguyên. Chỉ: âm lượng giọng, giữ tham chiếu câu (tránh mất sự kiện), đo ms, hạ nhạc 30% lúc đọc.*/
 try{const sp=speechSynthesis.speak.bind(speechSynthesis);speechSynthesis.speak=u=>{try{u.volume=Math.min(1,cdV('tv'));window.__tvU=u;const t0=performance.now();u.addEventListener('start',()=>{window.__tvLat=Math.round(performance.now()-t0)});TVON=t0+1500+80*String(u.text||'').length;tvMu();const fin=()=>{if(window.__tvU===u){TVON=0;tvMu()}};u.addEventListener('end',fin);u.addEventListener('error',fin);setTimeout(tvMu,TVON-t0+50)}catch(e){}try{if(speechSynthesis.paused)speechSynthesis.resume()}catch(e){}sp(u)}}catch(e){}
+/*⚙️CD tvSpeak (v107): iPhone KHÔNG cho bọc speechSynthesis.speak (nhật ký 🩺: "Bộ ghi giọng: KHÔNG gắn được") → làm việc ngay trong hàm đọc từ.
+  Nhật ký iPhone: chạm hello → cancel() câu cũ → câu mới "xong (0 ms)" không hề bắt đầu = iPhone BỎ câu nói ngay sau cancel().
+  Sửa không chờ: thấy câu kết thúc < 250 ms mà chưa bắt đầu → đọc lại NGAY trong sự kiện kết thúc (máy đọc đã rảnh), tối đa 2 lần.*/
+function tvSpeak(u,n){n=n||0;try{u.volume=Math.min(1,cdV('tv'))}catch(e){}window.__tvU=u;const t0=performance.now();let st=0;
+u.addEventListener('start',()=>{st=1;window.__tvLat=Math.round(performance.now()-t0)});
+TVON=t0+1500+80*String(u.text||'').length;tvMu();setTimeout(tvMu,TVON-t0+50);
+const bo=()=>{if(st||window.__tvU!==u)return false;if(n<2&&performance.now()-t0<250){const r=new SpeechSynthesisUtterance(u.text);r.lang=u.lang;r.rate=u.rate;r.pitch=u.pitch;try{if(typeof kaL==='function'){kaL('🔁 iPhone bỏ câu, đọc lại "'+String(u.text).slice(0,24)+'"');kaU(r)}}catch(e){}tvSpeak(r,n+1);return true}return false};
+u.addEventListener('end',()=>{if(bo())return;if(window.__tvU===u){TVON=0;tvMu()}});
+u.addEventListener('error',e=>{if(bo())return;if(window.__tvU===u){TVON=0;tvMu()}});
+try{if(speechSynthesis.paused)speechSynthesis.resume()}catch(e){}speechSynthesis.speak(u)}
 try{const _muS=muStart;muStart=function(){_muS();if(tvOn())tvMu()}}catch(e){}
 document.addEventListener('visibilitychange',()=>{if(!document.hidden)return;try{muStop()}catch(e){}const w=WA;WA=null;MU=null;if(w)setTimeout(()=>{try{w.close()}catch(e){}},900)});
 addEventListener('pageshow',e=>{if(e.persisted&&WA){try{WA.close()}catch(_){}WA=null;MU=null}});
@@ -37,7 +47,7 @@ P.querySelectorAll('[data-x]').forEach(b=>b.onclick=close);
 P.querySelectorAll('[data-z]').forEach(b=>b.onclick=()=>{S.cz=+b.dataset.z;save();cdApply();P.querySelectorAll('[data-z]').forEach(x=>x.setAttribute('aria-checked',x===b))});
 P.querySelectorAll('input[type=range]').forEach(r=>r.oninput=()=>{const k=r.dataset.k,v=+r.value/100;s[k]=v;save();document.getElementById('cdv-'+k).textContent=r.value+'%';
 if(k==='vol'&&WA&&WA.__g)WA.__g.gain.setTargetAtTime(v,WA.currentTime,.05);if(k==='mv'&&MU&&WA)MU.out.gain.setTargetAtTime(.5*v,WA.currentTime,.1)});
-P.querySelectorAll('[data-sw]').forEach(x=>x.onchange=()=>{const k=x.dataset.sw;s[k]=x.checked?1:0;save();if(k==='mu'){if(s.mu&&document.querySelector('.fbar'))muStart();else muStop()}if(k==='fx'&&s.fx)sfx('ok')});P.querySelectorAll('[data-thu]').forEach(b=>b.onclick=()=>{const k=b.dataset.thu;if(k==='vol'){const f=s.fx;s.fx=1;sfx('ok');s.fx=f}else if(k==='mv'){if(MU)return;const m=s.mu;s.mu=1;muStart();s.mu=m;setTimeout(()=>{if(!document.querySelector('.fbar'))muStop()},4000)}else{try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance('Good morning. This is your practice.');u.lang='en-US';window.__tvLat=null;speechSynthesis.speak(u);const st=performance.now(),iv=setInterval(()=>{const el=document.getElementById('cdtvk');if(!el){clearInterval(iv);return}if(window.__tvLat!=null){el.textContent='Giọng đọc bắt đầu sau '+window.__tvLat+' ms';clearInterval(iv)}else if(performance.now()-st>4000){el.textContent='Giọng đọc chưa phát sau 4 giây';clearInterval(iv)}},100)}catch(e){}}})}
+P.querySelectorAll('[data-sw]').forEach(x=>x.onchange=()=>{const k=x.dataset.sw;s[k]=x.checked?1:0;save();if(k==='mu'){if(s.mu&&document.querySelector('.fbar'))muStart();else muStop()}if(k==='fx'&&s.fx)sfx('ok')});P.querySelectorAll('[data-thu]').forEach(b=>b.onclick=()=>{const k=b.dataset.thu;if(k==='vol'){const f=s.fx;s.fx=1;sfx('ok');s.fx=f}else if(k==='mv'){if(MU)return;const m=s.mu;s.mu=1;muStart();s.mu=m;setTimeout(()=>{if(!document.querySelector('.fbar'))muStop()},4000)}else{try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance('Good morning. This is your practice.');u.lang='en-US';window.__tvLat=null;tvSpeak(u);const st=performance.now(),iv=setInterval(()=>{const el=document.getElementById('cdtvk');if(!el){clearInterval(iv);return}if(window.__tvLat!=null){el.textContent='Giọng đọc bắt đầu sau '+window.__tvLat+' ms';clearInterval(iv)}else if(performance.now()-st>4000){el.textContent='Giọng đọc chưa phát sau 4 giây';clearInterval(iv)}},100)}catch(e){}}})}
 document.addEventListener('click',e=>{if(e.target.closest('[data-cdg]')){e.preventDefault();caiDat()}});
 function themView(){`);
 rep("</style>",`/*⚙️CD*/.cdh{display:flex;align-items:center;justify-content:space-between;gap:8px}.cdh h1{margin:0}
@@ -78,4 +88,6 @@ rep("</style>",`/*⚙️CD gộp*/body:has(.fbar) #fx1,body:has(.fbar) #fx2{disp
 </style>`);
 // (v102) Giọng đọc ưu tiên: lúc đang đọc, tiếng đúng / sai chờ đọc xong mới kêu (không chen); chạm không đánh thức bộ âm thanh khi đang đọc.
 rep("/*🎓BH tiếng*/['pointerdown','touchend','keydown'].forEach(ev=>document.addEventListener(ev,()=>{const s=snd();if(!s.fx&&!s.mu)return;","/*🎓BH tiếng*/['pointerdown','touchend','keydown'].forEach(ev=>document.addEventListener(ev,()=>{const s=snd();if(!s.fx&&!s.mu)return;if(tvOn())return;");
+// (v107) Đọc từ đi qua tvSpeak (âm lượng giọng, hạ nhạc, đọc lại khi iPhone bỏ câu).
+rep("function tvSayQuiet(w){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(w);u.lang='en-US';u.rate=.95;speechSynthesis.speak(u)}","function tvSayQuiet(w){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(w);u.lang='en-US';u.rate=.95;tvSpeak(u)}");
 fs.writeFileSync(F,h);console.log('ok ⚙️CD');
