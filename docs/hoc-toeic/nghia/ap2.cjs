@@ -2,7 +2,7 @@
 const fs=require('fs'),V=process.argv[2],S=JSON.parse(fs.readFileSync(process.argv[3]||__dirname+'/sua2.json','utf8'));
 const f=V+'/tuvung.json',T=JSON.parse(fs.readFileSync(f,'utf8'));const M=new Map(T.W.map(x=>[x.w,x]));let n=0,miss=[];
 for(const s of S){const x=M.get(s.w);if(!x){miss.push(s.w);continue}
- for(const [k,v] of Object.entries(s)){if(k==='w')continue;
+ for(const [k,v] of Object.entries(s)){if(k==='w'||k==='muc'||k==='loi')continue;
   if(k.startsWith('lt.')){x.lt[+k.slice(3)]=v}
   else if(k==='lt'&&v==='dao'){}
   else if(v===null)delete x[k];else x[k]=v}
