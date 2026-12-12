@@ -85,3 +85,8 @@ Chạy lại toàn bộ `thu-*.cjs` (sáng + tối): không lỗi JS, không tr�
 - Gọi đọc thì dừng tiếng ting đang kêu dở.
 - Chạm trong lúc đọc không đánh thức / dựng lại bộ âm thanh (2 bộ nghe chạm 🎓BH và ⚙️CD).
 - Thử Chromium giả lập: apple đọc xong → ting; chạm pear rồi plum → bỏ ting; không đọc → ting liền. Chưa kiểm trên iPhone.
+
+## v103 (12/12/2026) — tiếng đúng / sai kêu ĐÈ lên giọng đọc
+- Người sáng lập: không cần dừng cái này để phát cái kia, cho kêu đè. Bỏ hàng chờ và bỏ dừng ting của v102; ting luôn kêu ngay bằng `<audio>`, giọng vẫn đọc tiếp.
+- Nhạc nền khi đọc giảm còn 30% (không im hẳn như v100).
+- Giữ: chạm trong lúc đọc không đánh thức bộ âm thanh. Có kêu đè được hay không do iPhone quyết; chưa kiểm trên iPhone.
