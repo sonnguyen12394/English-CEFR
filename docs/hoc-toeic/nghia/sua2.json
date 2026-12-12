@@ -1,0 +1,354 @@
+[
+{
+"w": "bound",
+"pos": "adjective",
+"vi": "chắc chắn sẽ; bị ràng buộc; đi đến (bound for)",
+"lt": null,
+"ex": "This train is bound for Chicago.",
+"exVi": "Chuyến tàu này đi Chicago."
+},
+{
+"w": "raisin",
+"ex": "The cafeteria serves oatmeal with raisins and honey."
+},
+{
+"w": "level",
+"ex": "What level of English are you at?"
+},
+{
+"w": "faint",
+"lt.1": {
+"p": "verb",
+"vi": "ngất xỉu",
+"ex": "One visitor fainted in the hot hall.",
+"exVi": "Một khách bị ngất trong sảnh nóng."
+}
+},
+{
+"w": "audition",
+"pos": "noun / verb",
+"vi": "buổi thử vai; thử vai",
+"lt": [
+{
+"p": "noun",
+"vi": "buổi thử vai, thử giọng",
+"ex": "Auditions for the play will be held on Thursday evening.",
+"exVi": "Buổi thử vai cho vở kịch sẽ diễn ra vào tối thứ Năm."
+},
+{
+"p": "verb",
+"vi": "thử vai, thử giọng",
+"ex": "Interested actors may audition for the play on Thursday evening.",
+"exVi": "Các diễn viên quan tâm có thể thử vai cho vở kịch vào tối thứ Năm."
+}
+]
+},
+{
+"w": "graduate",
+"ipa": "/ˈɡrædʒueɪt/ (v), /ˈɡrædʒuət/ (n)",
+"vi": "tốt nghiệp; người tốt nghiệp",
+"lt": [
+{
+"p": "verb",
+"vi": "tốt nghiệp",
+"ex": "He will graduate in June.",
+"exVi": "Anh ấy sẽ tốt nghiệp vào tháng Sáu."
+},
+{
+"p": "noun",
+"vi": "người tốt nghiệp",
+"ex": "The firm hires a graduate every summer.",
+"exVi": "Công ty tuyển một sinh viên mới tốt nghiệp mỗi mùa hè."
+}
+]
+},
+{
+"w": "capital",
+"vi": "thủ đô; vốn (đầu tư)",
+"tv": "vốn (đầu tư); thủ đô"
+},
+{
+"w": "slip",
+"pos": "verb / noun",
+"vi": "trượt chân; phiếu, tờ giấy nhỏ (deposit slip)",
+"lt": [
+{
+"p": "verb",
+"vi": "trượt chân",
+"ex": "She slipped on the ice.",
+"exVi": "Cô ấy trượt chân trên băng."
+},
+{
+"p": "noun",
+"vi": "phiếu, tờ giấy nhỏ",
+"ex": "Please fill out a deposit slip at the counter.",
+"exVi": "Vui lòng điền phiếu gửi tiền tại quầy."
+}
+]
+},
+{
+"w": "render",
+"vi": "bản dựng (đồ họa); khiến cho, cung cấp (dịch vụ)",
+"lt.1": {
+"p": "verb",
+"vi": "khiến cho; cung cấp (dịch vụ)",
+"ex": "The fire rendered the old building unsafe for visitors.",
+"exVi": "Vụ cháy khiến tòa nhà cũ không an toàn cho khách."
+}
+},
+{
+"w": "lodge",
+"vi": "nhà nghỉ trên núi; nộp (khiếu nại)"
+},
+{
+"w": "concern",
+"pos": "noun / verb",
+"vi": "mối lo ngại; liên quan đến, làm lo lắng",
+"lt": [
+{
+"p": "noun",
+"vi": "mối lo ngại",
+"ex": "Pollution is a major concern.",
+"exVi": "Ô nhiễm là mối lo ngại lớn."
+},
+{
+"p": "verb",
+"vi": "liên quan đến; làm lo lắng",
+"ex": "This memo concerns the new parking rules.",
+"exVi": "Bản ghi nhớ này liên quan đến quy định đỗ xe mới."
+}
+]
+},
+{
+"w": "scrap",
+"pos": "noun / verb",
+"vi": "mẩu thừa, phế liệu; hủy bỏ (kế hoạch)",
+"lt": [
+{
+"p": "noun",
+"vi": "mẩu thừa, phế liệu",
+"ex": "Leftover scraps from the kitchen are used as compost.",
+"exVi": "Thức ăn thừa từ nhà bếp được dùng làm phân ủ."
+},
+{
+"p": "verb",
+"vi": "hủy bỏ, loại bỏ (kế hoạch)",
+"ex": "The company scrapped its plan to open a new store.",
+"exVi": "Công ty đã hủy kế hoạch mở cửa hàng mới."
+}
+]
+},
+{
+"w": "waste",
+"pos": "noun / verb",
+"lt": [
+{
+"p": "noun",
+"vi": "sự lãng phí; rác thải",
+"ex": "It's a waste of time.",
+"exVi": "Thật lãng phí thời gian."
+},
+{
+"p": "verb",
+"vi": "lãng phí",
+"ex": "Don't waste paper when you print.",
+"exVi": "Đừng lãng phí giấy khi in."
+}
+]
+},
+{
+"w": "redundant",
+"vi": "thừa, dư thừa; bị cho thôi việc (Anh)"
+},
+{
+"w": "hunt",
+"vi": "săn bắt; tìm kiếm (hunt for a job)"
+},
+{
+"w": "afraid",
+"vi": "sợ; e rằng, rất tiếc (I'm afraid…)"
+},
+{
+"w": "while",
+"vi": "trong khi; mặc dù (đối lập)"
+},
+{
+"w": "saving",
+"vi": "khoản tiết kiệm (chi phí); tiền tiết kiệm (savings)"
+},
+{
+"w": "quarter",
+"ex": "Sales rose in the third quarter.",
+"exVi": "Doanh số tăng trong quý ba."
+},
+{
+"w": "escort",
+"ipa": "/ˈeskɔːt/ (n), /ɪˈskɔːt/ (v)",
+"vi": "người hộ tống; hộ tống, dẫn đi"
+},
+{
+"w": "blast",
+"vi": "luồng mạnh; vụ nổ; phát ầm ĩ"
+},
+{
+"w": "jet",
+"vi": "máy bay phản lực; tia nước; bay đi"
+},
+{
+"w": "console",
+"ipa": "/ˈkɒnsəʊl/ (n), /kənˈsəʊl/ (v)",
+"vi": "bảng điều khiển; an ủi"
+},
+{
+"w": "mate",
+"vi": "bạn bè; giao phối",
+"lt.0": {
+"p": "noun",
+"vi": "bạn, đồng đội",
+"ex": "My flatmate works at the airport.",
+"exVi": "Bạn cùng nhà của tôi làm ở sân bay."
+}
+},
+{
+"w": "left",
+"pos": "noun / adjective / adverb",
+"lt": [
+{
+"p": "noun",
+"vi": "bên trái",
+"ex": "The restroom is on the left.",
+"exVi": "Nhà vệ sinh ở bên trái."
+},
+{
+"p": "adjective",
+"vi": "bên trái",
+"ex": "Use the left door to enter the building.",
+"exVi": "Hãy dùng cửa bên trái để vào tòa nhà."
+},
+{
+"p": "adverb",
+"vi": "sang trái",
+"ex": "Turn left at the traffic lights.",
+"exVi": "Rẽ trái ở đèn giao thông."
+}
+]
+},
+{
+"w": "delight",
+"lt": "dao"
+},
+{
+"w": "tow",
+"lt": "dao"
+},
+{
+"w": "rooftop",
+"lt.0": {
+"p": "adjective",
+"vi": "trên mái nhà",
+"ex": "We had lunch at a rooftop restaurant.",
+"exVi": "Chúng tôi ăn trưa ở một nhà hàng trên sân thượng."
+}
+},
+{
+"w": "neighborhood",
+"tv": null
+},
+{
+"w": "favorable",
+"tv": null
+},
+{
+"w": "mislabeled",
+"tv": null
+},
+{
+"w": "gallon",
+"ex": "The car gets thirty miles to the gallon.",
+"exVi": "Chiếc xe đi được ba mươi dặm với mỗi ga-lông."
+},
+{
+"w": "expiration",
+"ex": "Check the expiration date of your passport before you book the trip."
+},
+{
+"w": "plug",
+"ex": "Pull out the plug before cleaning the machine.",
+"exVi": "Rút phích cắm trước khi lau chùi máy."
+},
+{
+"w": "delicacy",
+"ex": "The restaurant is known for its seasonal delicacies.",
+"exVi": "Nhà hàng nổi tiếng với các món ngon theo mùa."
+},
+{
+"w": "poetry",
+"ex": "She reads poetry at the library every other Sunday.",
+"exVi": "Cô ấy đọc thơ ở thư viện cách tuần vào Chủ nhật."
+},
+{
+"w": "overstocked",
+"ex": "The warehouse is overstocked with winter coats, so prices have been reduced."
+},
+{
+"w": "go",
+"ex": "We go to the office by bus every day.",
+"exVi": "Chúng tôi đi đến văn phòng bằng xe buýt mỗi ngày."
+},
+{
+"w": "suite",
+"exVi": "Chúng tôi ở một phòng hạng sang (suite) nhìn ra biển."
+},
+{
+"w": "immediate",
+"exVi": "Luật mới sẽ tác động ngay lập tức."
+},
+{
+"w": "ownership",
+"exVi": "Tòa nhà đã đổi chủ vào năm ngoái."
+},
+{
+"w": "sadden",
+"exVi": "Tin đóng cửa làm toàn thể nhân viên buồn."
+},
+{
+"w": "curate",
+"exVi": "Bảo tàng tổ chức một triển lãm nhiếp ảnh địa phương."
+},
+{
+"w": "preview",
+"vi": "sự xem trước; buổi chiếu trước, đoạn giới thiệu",
+"exVi": "Chúng tôi xem buổi chiếu trước của bộ phim mới."
+},
+{
+"w": "lamb",
+"exVi": "Nhà hàng nổi tiếng với món cừu non hầm tỏi."
+},
+{
+"w": "proper",
+"vi": "đúng đắn, phù hợp, đúng cách"
+},
+{
+"w": "off-site",
+"vi": "bên ngoài trụ sở"
+},
+{
+"w": "judge",
+"pos": "noun / verb",
+"vi": "giám khảo; thẩm phán; chấm điểm, đánh giá",
+"lt": [
+{
+"p": "noun",
+"vi": "giám khảo; thẩm phán",
+"ex": "The judges chose the winner after a long discussion.",
+"exVi": "Các giám khảo chọn người thắng sau một hồi bàn bạc."
+},
+{
+"p": "verb",
+"vi": "chấm điểm, đánh giá",
+"ex": "Three chefs will judge the cooking contest.",
+"exVi": "Ba đầu bếp sẽ chấm cuộc thi nấu ăn."
+}
+]
+}
+]
