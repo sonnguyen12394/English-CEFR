@@ -61,3 +61,8 @@ Chạy lại toàn bộ `thu-*.cjs` (sáng + tối): không lỗi JS, không tr�
   - Bộ đọc bị treo (paused) thì mở lại.
   - Hạ nhạc nền còn 25% trong lúc đọc.
 - Bảng ⚙️ → Giọng đọc → ▶ Thử: hiện "Giọng đọc bắt đầu sau X ms", hoặc "chưa phát sau 4 giây". Dùng để lấy số thật trên iPhone.
+
+## v99 (12/12/2026) — đọc từ NGAY khi chạm
+- Bỏ chờ 0,12 s của v98: chạm từ mới → cắt từ cũ, đọc từ mới liền.
+- Chống iPhone "nuốt" câu: nếu sau 0,35 s giọng chưa bắt đầu (không có sự kiện `start`) và vẫn là câu mới nhất → cắt và đọc lại 1 lần (`window.__tvRetry` đếm số lần).
+- Thử: dòng thời gian giả lập (Chromium) — 3 chạm liền đều gọi đọc ở ~1 ms; câu bị nuốt đọc lại ở 351 ms. Chưa kiểm trên iPhone.
