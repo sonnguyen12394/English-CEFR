@@ -1,0 +1,38 @@
+// node gan-kiem-am.cjs <so-luyen-toeic.html> : 🩺 Kiểm âm thanh TẠM ở màn "chạm từ → loại từ → nghĩa" (người sáng lập 12/12/2026:
+// "tạo các nút chức năng để tôi bấm xem nó đang lỗi chỗ nào: 2 nút 2 từ test, 3 nút 3 kiểu âm thanh"). Gắn sau gan-cai-dat.cjs. Dấu 🩺KA.
+// Nút: 🗣 hello · 🗣 information (đi đúng đường đọc từ thật: tvSayQuiet) · ✓ Ting đúng · ✗ Ting sai · 🎵 Nhạc bật/tắt (bỏ qua công tắc trong ⚙️).
+// Nhật ký: ghi MỌI lần gọi đọc / dừng / bắt đầu (ms) / xong / lỗi, ting kêu hay bị chặn, nhạc bật / tắt — cả khi chạm từ thật trong bài.
+// Bỏ tính năng: dựng lại từ bản trước (không chạy script này).
+const fs=require('fs'),F=process.argv[2];let h=fs.readFileSync(F,'utf8');
+if(h.includes('/*🩺KA*/')){console.log('đã gắn sẵn');process.exit(0)}
+if(!h.includes('/*⚙️CD*/'))throw new Error('chưa gắn gan-cai-dat');
+const rep=(a,b)=>{const n=h.split(a).length-1;if(n!==1)throw new Error((n?'trùng ':'không thấy: ')+a.slice(0,70));h=h.replace(a,()=>b)};
+rep('id="hint" style="font-size:17px">Chọn một từ ở cột trái.</p><div id="tvi" style="margin-top:12px"></div>',
+'id="hint" style="font-size:17px">Chọn một từ ở cột trái.</p><div id="tvi" style="margin-top:12px"></div>${kaBox()}');
+rep("a.currentTime=0;const p=a.play();if(p&&p.catch)p.catch(()=>{})}catch(e){}}",
+"a.currentTime=0;const p=a.play();if(p&&p.then)p.then(()=>kaL('🔔 ting '+k+' kêu'+(tvOn()?' (đè lên giọng)':'')),er=>kaL('⚠ ting '+k+' bị chặn: '+(er&&er.name)))}catch(e){kaL('⚠ ting lỗi: '+e.message)}}");
+rep("function themView(){",`/*🩺KA*/const KA=[];
+function kaL(t){try{const d=new Date();KA.unshift(String(d.getSeconds()).padStart(2,'0')+'.'+String(d.getMilliseconds()).padStart(3,'0')+'  '+t);if(KA.length>14)KA.length=14;const e=document.getElementById('kalog');if(e)e.textContent=KA.join('\\n')}catch(e){}}
+function kaBox(){return '<section class="ka" aria-label="Kiểm âm thanh"><p class="ka-h">🩺 Kiểm âm thanh <span>(tạm)</span></p><div class="ka-r ka-2"><button type="button" class="btn ghost" data-ka="w:hello">🗣 hello</button><button type="button" class="btn ghost" data-ka="w:information">🗣 information</button></div><div class="ka-r ka-3"><button type="button" class="btn ghost" data-ka="ok">🔔 Đúng</button><button type="button" class="btn ghost" data-ka="no">🔕 Sai</button><button type="button" class="btn ghost" data-ka="mu" aria-pressed="'+!!MU+'">🎵 Nhạc</button></div><pre id="kalog" class="ka-log">'+(KA.length?esc(KA.join('\\n')):'Bấm nút hoặc chạm từ, nhật ký hiện ở đây.')+'</pre><div class="ka-r ka-2"><button type="button" class="btn ghost" data-ka="cp">📋 Sao chép</button><button type="button" class="btn ghost" data-ka="x">🧹 Xoá</button></div></section>'}
+try{const sp0=speechSynthesis.speak.bind(speechSynthesis),cc0=speechSynthesis.cancel.bind(speechSynthesis);
+speechSynthesis.cancel=()=>{try{if(speechSynthesis.speaking||speechSynthesis.pending)kaL('⏹ dừng giọng cũ')}catch(e){}cc0()};
+speechSynthesis.speak=u=>{const t0=performance.now(),w=String(u.text||'').slice(0,24);let st=0;try{kaL('🗣 gọi đọc "'+w+'"'+(speechSynthesis.speaking?' · máy báo đang nói':'')+(speechSynthesis.pending?' · còn hàng chờ':''));
+u.addEventListener('start',()=>{st=1;kaL('▶ "'+w+'" bắt đầu sau '+Math.round(performance.now()-t0)+' ms')});
+u.addEventListener('end',()=>kaL('■ "'+w+'" xong ('+Math.round(performance.now()-t0)+' ms)'));
+u.addEventListener('error',e=>kaL('⚠ "'+w+'" lỗi: '+(e&&e.error)));
+setTimeout(()=>{if(!st)kaL('⚠ "'+w+'" sau 1,5 s chưa bắt đầu')},1500)}catch(e){}sp0(u)}}catch(e){}
+try{const m1=muStart,m0=muStop;muStart=function(){const a=!!MU;m1();if(!a&&MU)kaL('🎵 nhạc bật · bộ âm: '+(WA?WA.state:'chưa có'))};muStop=function(){const a=!!MU;m0();if(a)kaL('🎵 nhạc tắt')}}catch(e){}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-ka]');if(!b)return;const k=b.dataset.ka;
+if(k.startsWith('w:'))tvSayQuiet(k.slice(2));
+else if(k==='ok'||k==='no'){if(cdV('vol')<=0)kaL('⚠ âm lượng tiếng đúng / sai đang 0');sfxA(k)}
+else if(k==='mu'){if(MU)muStop();else{const s=snd(),m=s.mu;s.mu=1;muStart();s.mu=m}b.setAttribute('aria-pressed',!!MU)}
+else if(k==='cp'){const s=snd(),t='Sổ luyện · '+navigator.userAgent+'\\nhiệu ứng '+(s.fx?'bật':'tắt')+' · nhạc '+(s.mu?'bật':'tắt')+' · âm lượng '+cdV('vol')+'/'+cdV('mv')+'/'+cdV('tv')+'\\n'+KA.join('\\n');try{navigator.clipboard.writeText(t).then(()=>kaL('📋 đã chép, dán gửi Claude'),()=>kaL('⚠ không chép được'))}catch(_){kaL('⚠ không chép được')}}
+else if(k==='x'){KA.length=0;const l=document.getElementById('kalog');if(l)l.textContent=''}});
+function themView(){`);
+rep("</style>",`/*🩺KA*/.ka{margin-top:16px;padding:12px;border:2px dashed var(--edge);border-radius:16px}
+.ka-h{margin:0 0 8px;font-weight:800}.ka-h span{font-weight:400;color:var(--mut)}
+.ka-r{display:grid;gap:8px;margin:8px 0}.ka-2{grid-template-columns:1fr 1fr}.ka-3{grid-template-columns:1fr 1fr 1fr}
+.ka-r .btn{min-height:44px;padding:8px 4px;font-size:15px;margin:0}
+.ka-log{margin:8px 0 0;min-height:88px;max-height:260px;overflow:auto;white-space:pre-wrap;word-break:break-word;font-size:14px;line-height:1.45;font-family:inherit;background:var(--bg);border-radius:12px;padding:8px}
+</style>`);
+fs.writeFileSync(F,h);console.log('ok 🩺KA');
