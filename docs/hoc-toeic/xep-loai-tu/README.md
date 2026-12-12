@@ -26,3 +26,11 @@ Tệp: `KHUON.md`, `mau.json`, `dang.json`, `xep.json`, `kiem.cjs`, `gan-xep.cjs
 - Trong đề KHÔNG đòi nắm 39 dạng giai đoạn 1 (để không chặn đề); lối vào cũ từ 🧩 vẫn giữ khoá 39 dạng.
 - Đề đã luyện / thi trước khi có bước này: đánh dấu `st.xgCu`, bước tính qua, làm thêm lúc nào cũng được (giống bước Cụm).
 - Tệp: `gan-xg-de.cjs` (dấu 🏷️XGDE, gắn sau gan-xg.cjs), `thu-xg-de.cjs`. Chưa kiểm trên iPhone.
+
+## 🧩 Loại từ trong Từ điển — thay giai đoạn 1 cũ (Sổ luyện v91, 12/12/2026)
+- Người sáng lập: "đầu tiên tôi muốn bỏ vào từ điển chức năng này. Thứ 2 là chỉ làm về loại từ đó thôi, ví dụ chọn mục trạng từ thì sẽ có các chỗ đứng khác nhau và mỗi chỗ đứng ý nghĩa ra sao". Chốt: cả 2 bài; thay hẳn bản xếp cả câu.
+- 📖 Từ điển › mục "Loại từ": 13 loại, 39 chỗ đứng. Chọn 1 loại → xem các chỗ đứng (mẫu, ví dụ, ý nghĩa) → luyện chỉ loại đó, xen kẽ các chỗ đứng.
+- Mỗi câu: bài 1 chạm khe ＋ đặt từ đích (chấm theo `s`, hiện "Cũng đúng" nếu có nhiều khe); bài 2 chọn từ đích đang ở chỗ đứng nào (chấm theo `d`). Đúng cả 2 bài ở 3 câu khác nhau liền = nắm chỗ đứng (S.vtv). Loại có 1 chỗ đứng chỉ có bài 1.
+- Nắm 39/39 → mở giai đoạn 2 (vẫn vào từ màn Loại từ). Bước giai đoạn 2 trong màn Đề không đòi điều kiện này. Huy hiệu 🧩 đếm S.vtv. Lối vào cũ (➕ Thêm) đã bỏ; nút trong ô "Xem thêm" dẫn tới chỗ đứng của loại đó.
+- Dữ liệu `vt.json` (244 mục, khuôn KHUON-VT.md, máy kiểm kiem-vt.cjs): Sonnet gắn → Opus soát 244/244: 0 lỗi nặng, ĐẠT; áp 4 sửa + luật 11–14.
+- Tệp: `gan-vt.cjs` (dấu 🧩VT, gắn sau gan-xg-de.cjs), `thu-vt.cjs`. Chuỗi dựng: … gan-xg.cjs → gan-xg-de.cjs → gan-vt.cjs. Chưa kiểm trên iPhone.

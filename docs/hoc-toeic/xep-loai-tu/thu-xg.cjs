@@ -3,12 +3,12 @@ const { chromium } = require('playwright'); const fs = require('fs'), R = proces
 (async () => {
   const b = await chromium.launch(); const p = await (await b.newContext({ viewport: { width: 375, height: 667 }, colorScheme: process.env.TOI ? 'dark' : 'light' })).newPage(); const er = []; p.on('pageerror', e => er.push(e.message));
   await p.route('http://sl.test/**', r => { const f = R + new URL(r.request().url()).pathname.slice(1); if (!fs.existsSync(f)) return r.fulfill({ status: 404, body: '' }); let bd = fs.readFileSync(f);
-    if (f.endsWith('.html')) bd = bd.toString().replace('revQBu();(async()=>{', 'window.__t={xlHome,xgList,xgRun,xlLoad,xgLoad,xlIds,get XG(){return XG},get S(){return S},save,dkN};revQBu();(async()=>{');
+    if (f.endsWith('.html')) bd = bd.toString().replace('revQBu();(async()=>{', 'window.__t={xlHome,xgList,xgRun,xlLoad,xgLoad,xlIds,vtLoad,vtIds,get XG(){return XG},get S(){return S},save,dkN};revQBu();(async()=>{');
     r.fulfill({ body: bd, contentType: f.endsWith('.json') ? 'application/json' : 'text/html; charset=utf-8' }) });
   await p.goto('http://sl.test/so-luyen-toeic.html'); await p.waitForTimeout(1200);
-  await p.evaluate(async () => { await __t.xlLoad(); __t.S.xlv = {}; __t.S.xg = {}; await __t.xlHome() }); await p.waitForTimeout(300);
+  await p.evaluate(async () => { await __t.xlLoad(); __t.S.vtv = {}; __t.S.xg = {}; await __t.xlHome() }); await p.waitForTimeout(300);
   console.log('khoá:', await p.$eval('#xg2', e => e.textContent)); await p.click('#xg2'); await p.waitForTimeout(300); console.log('nút đề bị khoá:', await p.$eval('[data-xg]', e => e.disabled));
-  await p.evaluate(async () => { const S = __t.S; S.xlv = {}; __t.xlIds().forEach(i => S.xlv[i] = '2026-12-11'); await __t.xgList() }); await p.waitForTimeout(300);
+  await p.evaluate(async () => { const S = __t.S; await __t.vtLoad(); S.vtv = {}; __t.vtIds().forEach(i => S.vtv[i] = '2026-12-11'); await __t.xgList() }); await p.waitForTimeout(300);
   console.log('danh sách:', await p.$eval('#v .list', e => e.textContent.replace(/\s+/g, ' ')));
   const lam = async (sai) => { // sai: [vị trí chữ sai, vị trí cụm sai]
     const id = await p.evaluate(() => document.querySelector('#v .mode').textContent);

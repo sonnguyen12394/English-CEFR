@@ -11,7 +11,7 @@ rep("function themView(){",`/*🧩VT*/let VT=null;async function vtLoad(){await 
 let VTCUR=null;const VTK=3,VTP=['noun','verb','adjective','adverb','preposition','conjunction','pronoun','determiner','modal verb','phrasal verb','number','exclamation','phrase'];
 const vtV=id=>!!(S.vtv||{})[id],vtM=id=>(VT||[]).filter(m=>m.id===id&&!m.bo&&XL[id]&&XL[id][m.i]);
 const vtAll=p=>((POS_MORE[p]||{}).vt||[]).map((_,i)=>p+':'+i),vtD=p=>vtAll(p).filter(id=>vtM(id).length);
-const vtPat=id=>{const [p,i]=id.split(':'),v=POS_MORE[p].vt[+i],a=v[0].split(' : ');return{pat:a[0].replace(/<[^>]+>/g,''),ex:a[1]||'',y:v[1].split(' Dịch:')[0]}};
+const vtPat=id=>{const [p,i]=id.split(':'),v=POS_MORE[p].vt[+i],a=v[0].split(' : ');return{pat:a[0].replace(/<[^>]+>/g,''),ex:a[1]||'',y:VTY[id]||v[1].split(' Dịch:')[0]}};const VTY={'adverb:0':'Nói hành động diễn ra thế nào, bao lâu một lần (cách thức, tần suất).'};
 const vtTen=p=>{const t=POS_TEN[p]||p;return t[0].toUpperCase()+t.slice(1)};
 const vtIds=()=>VTP.flatMap(vtD);
 async function vtView(){shell('<div class="card"><p>Đang tải…</p></div>');await vtLoad();const L=vtIds(),k=L.filter(vtV).length;

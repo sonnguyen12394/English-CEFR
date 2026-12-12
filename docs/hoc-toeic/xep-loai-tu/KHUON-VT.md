@@ -27,3 +27,9 @@ Người sáng lập: "chọn mục trạng từ thì sẽ có các chỗ đứn
 - adverb:0 #0 "Ms. Park [carefully] reviewed the budget." → `"w":[2,2],"s":[2,5],"d":["adverb:0"]` (R = Ms. Park reviewed the budget; khe 2 = trước reviewed, khe 5 = cuối câu: "reviewed the budget carefully").
 - phrasal verb:1 #0 "Ms. Kim called them back." → `"w":[4,4],"s":[4],"d":["phrasal verb:1"]` (R = Ms. Kim called them; chỉ khe 4 cuối câu; "called back them" sai).
 - modal verb:2 #1 "She must have left early." → `"w":[1,1],"s":[1],"d":["modal verb:2"]`.
+
+## Luật thêm sau soát Opus (12/12/2026: 244/244 mục, 0 lỗi nặng, ĐẠT)
+11. (thêm cho luật 8) Chỉ trạng từ cách thức (carefully, quickly…) giữa be và V3 mới ghi thêm adverb:0. already / still / recently / just giữa be và V3 chỉ ghi adverb:2.
+12. Dạng con loại trừ dạng mẹ: modal verb:1 (modal + be + V3) và modal verb:2 (modal + have + V3) không ghi thêm modal verb:0.
+13. (thêm cho luật 4) already / yet cuối câu là khe tự nhiên; ghi nhất quán (had left already, were paid already).
+14. Ý nghĩa adverb:0 trong bài hiện rộng hơn ô Xem thêm: "cách thức, tần suất" (vì có câu always / usually).
