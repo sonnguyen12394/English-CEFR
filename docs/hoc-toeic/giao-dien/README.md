@@ -19,3 +19,9 @@ Lấy tinh thần app học ngôn ngữ dạng bài ngắn, KHÔNG chép hình /
 
 ## Kiểm
 Chạy lại toàn bộ `thu-*.cjs` (sáng + tối): không lỗi JS, không tràn ngang. Sửa 3 bài thử bấm `#bk` (nay ẩn) sang `#fx0`. Ảnh: `chup-man-hoc.cjs <thư mục> <html> <thư mục ảnh>`. Chưa kiểm trên iPhone.
+
+## Tiếng ngay khi chọn (v93, 12/12/2026)
+- Người sáng lập: "khi tôi chọn đúng thì tôi muốn có âm thanh chứ không chỉ khi qua câu mới".
+- Gốc lỗi: tiếng đúng / sai của mọi nút đáp án (.opt) được gọi trong setTimeout, tức là ngoài lượt chạm. Safari iPhone treo âm thanh đó tới lần chạm sau, nên tiếng chỉ kêu khi bấm Tiếp.
+- Sửa (phần 4 của `gan-bai-hoc.cjs`): gọi tiếng ngay trong lượt chạm; mở khoá âm thanh ở mỗi lần chạm (pointerdown / touchend); nếu âm thanh đang tạm dừng thì chờ mở lại rồi mới phát, không xếp hàng tiếng cũ.
+- `thu-tieng.cjs`: bản cũ 0 tiếng trong lượt chạm; bản mới có tiếng ngay. Chưa kiểm trên iPhone.

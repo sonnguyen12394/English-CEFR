@@ -64,4 +64,12 @@ body:has(.fbar) .pbar .dbuoc{display:none}
 body:has(.fbar) :is(#vtm,#xgm){font-size:20px;line-height:1.4;font-weight:800;color:var(--ink);text-transform:none;letter-spacing:0}
 @media (prefers-reduced-motion:reduce){body:has(.fbar) :is(.opt,.vto,.btn,.xgbt){transition:none}body:has(.fbar) :is(.opt,.vto,.btn,.xgbt):active{transform:none}}
 </style>`);
+// 4) Tiếng khi chọn đúng / sai phát NGAY trong lượt chạm (người sáng lập 12/12/2026: "khi tôi chọn đúng thì tôi muốn có âm thanh chứ không chỉ khi qua câu mới").
+// Gốc lỗi: tiếng được gọi trong setTimeout (ngoài lượt chạm); Safari iPhone giữ âm thanh bị treo tới lần chạm sau → chỉ kêu khi bấm Tiếp.
+rep("addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b)return;setTimeout(()=>{if(b.classList.contains('ok')){sfx('ok');if(!b.dataset.dk){b.dataset.dk=1;dkHit()}}else if(b.classList.contains('no')){sfx('no');if(!b.dataset.dk){b.dataset.dk=1;CB=0}}},0)},true);",
+"addEventListener('click',e=>{const b=e.target.closest('.opt');if(!b)return;if(b.classList.contains('ok')){sfx('ok');if(!b.dataset.dk){b.dataset.dk=1;dkHit()}}else if(b.classList.contains('no')){sfx('no');if(!b.dataset.dk){b.dataset.dk=1;CB=0}}});");
+rep("function sfx(k){if(!snd().fx)return;const c=ac();if(!c)return;const t=c.currentTime;",
+"function sfx(k){if(!snd().fx)return;const c=ac();if(!c)return;if(c.state!=='running'){c.resume().then(()=>sfx2(k,c)).catch(()=>{});return}sfx2(k,c)}\nfunction sfx2(k,c){const t=c.currentTime+.01;");
+rep("function themView(){",`/*🎓BH tiếng*/['pointerdown','touchend','keydown'].forEach(ev=>document.addEventListener(ev,()=>{const s=snd();if(!s.fx&&!s.mu)return;try{const c=ac();if(c&&!c.__u){const b=c.createBuffer(1,1,22050),x=c.createBufferSource();x.buffer=b;x.connect(c.destination);x.start(0);c.__u=1}}catch(e){}},{capture:true,passive:true}));
+function themView(){`);
 fs.writeFileSync(F,h);console.log('ok 🎓BH');
