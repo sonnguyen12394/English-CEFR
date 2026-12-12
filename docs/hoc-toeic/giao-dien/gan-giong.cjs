@@ -28,7 +28,7 @@ function vaPlay(t){try{const k=clipKey(t),w=++VAW;if(VAB[k])return vaGo(k,t);
   if(VAI&&VAI[k]!=null){vaGoi(VAI[k]);vaLog('↪ gói giọng đang tải, tạm dùng giọng máy')}else if(!VAI)vaIdx();
   return false}catch(e){return false}}
 /* Tải trước: mỗi khi màn đổi, lấy chữ của nút từ (data-l), nút đọc (data-say) → tải gói chứa chúng, giải mã sẵn. */
-function vaPre(){try{const T=[...document.querySelectorAll('[data-say]')].map(b=>b.dataset.say).concat([...document.querySelectorAll('.opt[data-l]')].map(b=>b.textContent.trim()));if(!T.length)return;
+function vaPre(){try{const T=[...document.querySelectorAll('[data-say]')].map(b=>b.dataset.say).concat([...document.querySelectorAll('.opt[data-l]')].map(b=>b.textContent.trim())).concat([...document.querySelectorAll('[data-ka^="w:"]')].map(b=>b.dataset.ka.slice(2)));if(!T.length)return;
   vaIdx().then(I=>{if(!I)return;const ks=T.map(clipKey).filter(k=>I[k]!=null),gs=[...new Set(ks.map(k=>I[k]))];
     gs.forEach(n=>vaGoi(n).then(()=>{if(WA)ks.forEach(k=>{if(VAR[k])vaDec(k)})}))})}catch(e){}}
 let VAT=0;new MutationObserver(()=>{clearTimeout(VAT);VAT=setTimeout(vaPre,60)}).observe(document.getElementById('app')||document.body,{childList:true,subtree:true});

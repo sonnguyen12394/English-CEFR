@@ -140,3 +140,4 @@ Thử Chromium giả lập (bỏ câu sau cancel < 100 ms + kẹt câu đầu): 
 - Trang: `vaPlay(t)` phát bằng Web Audio, CHUNG bộ âm với ting + nhạc (không giành kênh iPhone); chạm từ mới thì dừng từ cũ; nhạc hạ khi đọc. Màn đổi → tải gói chứa các từ trên màn và giải mã sẵn → chạm là kêu. Chưa có tệp → giọng máy như cũ (tvSpeak có đọc lại).
 - Áp cho: hàm đọc từ (`tvSayQuiet`: màn nối loại từ, cụm, 🔊 trong ô giải thích), `tvSay` (màn học từ); `hush()` dừng cả tệp.
 - Dựng: … gan-cai-dat → gan-kiem-am (tạm) → gan-giong. Thử Chromium: "will" phát từ tệp 6 ms sau chạm, không gọi giọng máy. Chưa kiểm trên iPhone.
+- Phát hành v110 (bản 110 của Sổ luyện): 5.350 tệp (4.544 Kokoro af_heart + 806 lấy lại từ `a/` của repo, giọng af_bella, đã cắt im đầu), 12 gói ~2,5 MB (~28 MB tổng). Khung 🩺 tải sẵn cả 2 từ thử. Thử Chromium: will / hello phát từ tệp, 0 lần gọi giọng máy.
