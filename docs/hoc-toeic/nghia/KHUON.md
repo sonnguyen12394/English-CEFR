@@ -36,5 +36,5 @@ Người sáng lập: "nghĩa từ khi đưa ra ví dụ tiếng Anh thì chưa 
 - Luật máy trong ap2.cjs: lt theo thứ tự pos; bỏ tv = vi + "(Anh–Mỹ)". Đảo 31 từ.
 - Rà có đích 557 từ (ra-1/2.json: mọi từ có lt + 157 từ thông dụng nghĩa TOEIC riêng), Opus high: 208 từ lỗi → sua4-ra1.json, sua4-ra2.json.
 - Bù 350 IPA (sua3-ipa.json; Sonnet, kiem-ipa.py so CMUdict, Opus soát 45 đạt). 10 từ n/v hay gặp chỉ ghi 1 loại (sua5-nv.json).
-- Thứ tự áp lại khi dựng từ đầu: ap.cjs → ap2.cjs sua2 → sua3-ipa → sua4-ra1 → sua4-ra2 → sua5-nv.
-- Còn lại: từ 1 loại mà thật ra có n/v hay gặp ngoài 557 từ đã rà (chưa dò hết).
+- Thứ tự áp lại khi dựng từ đầu: ap.cjs → ap2.cjs sua2 → sua3-ipa → sua4-ra1 → sua4-ra2 → sua5-nv → sua6-pos → sua7-them-loai → ../tu-dien/ap-tu-dien.cjs.
+- Dò 3.540 từ một loại (do-1loai-*.json, Opus high): 114 từ thiếu loại hay gặp → sua7-them-loai.json (Sonnet soạn, Opus soát 17 mục đạt). v119.
