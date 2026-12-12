@@ -25,3 +25,11 @@ Chạy lại toàn bộ `thu-*.cjs` (sáng + tối): không lỗi JS, không tr�
 - Gốc lỗi: tiếng đúng / sai của mọi nút đáp án (.opt) được gọi trong setTimeout, tức là ngoài lượt chạm. Safari iPhone treo âm thanh đó tới lần chạm sau, nên tiếng chỉ kêu khi bấm Tiếp.
 - Sửa (phần 4 của `gan-bai-hoc.cjs`): gọi tiếng ngay trong lượt chạm; mở khoá âm thanh ở mỗi lần chạm (pointerdown / touchend); nếu âm thanh đang tạm dừng thì chờ mở lại rồi mới phát, không xếp hàng tiếng cũ.
 - `thu-tieng.cjs`: bản cũ 0 tiếng trong lượt chạm; bản mới có tiếng ngay. Chưa kiểm trên iPhone.
+
+## Chữ và âm thanh · giữ tiếng khi quay lại (v94, 12/12/2026)
+- Người sáng lập: "khi tôi thoát ra trang khác mở lại thì bị mất âm thanh, đồng thời tôi muốn chỉnh được âm lượng và cỡ chữ".
+- Mất tiếng: iPhone ngắt bộ âm thanh khi trang bị ẩn; quay lại thì bộ cũ không chạy nữa. Sửa: ẩn trang → tắt nhạc, đóng bộ cũ; lần chạm kế tiếp tạo bộ mới, mở khoá, bật lại nhạc nếu đang trong bài học. Bộ âm thanh bị ngắt (vd. có cuộc gọi) cũng được làm mới.
+- Nút **Aa · 🔊** (đầu trang chính) và **Aa** (thanh trên bài học) mở bảng "Chữ và âm thanh":
+  - Cỡ chữ 5 mức (Nhỏ 90% · Vừa · Lớn 112% · Rất lớn 125% · Lớn nhất 140%), phóng cả trang, lưu S.cz.
+  - 3 thanh trượt, mỗi thanh có nút ▶ Thử: tiếng đúng / sai (0–150%), nhạc nền (0–100%), giọng đọc (0–100%). Lưu S.snd.vol / mv / tv.
+- Tệp: `gan-cai-dat.cjs` (dấu ⚙️CD, gắn sau gan-bai-hoc.cjs), `thu-cai-dat.cjs` (giả lập ẩn / hiện trang). Chưa kiểm trên iPhone.

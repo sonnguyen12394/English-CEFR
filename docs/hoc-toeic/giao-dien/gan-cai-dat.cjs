@@ -1,0 +1,53 @@
+// node gan-cai-dat.cjs <so-luyen-toeic.html> : ⚙️ Chữ và âm thanh (người sáng lập 12/12/2026: "khi tôi thoát ra trang khác mở lại thì bị mất âm thanh,
+// đồng thời tôi muốn chỉnh được âm lượng và cỡ chữ"). Gắn sau gan-bai-hoc.cjs. Dấu ⚙️CD.
+// 1) Mất tiếng: iPhone treo / ngắt bộ âm thanh khi trang bị ẩn; mở lại thì bộ cũ không chạy nữa. Sửa: ẩn trang → tắt nhạc, đóng bộ cũ;
+//    lần chạm kế tiếp tạo bộ mới, mở khoá, bật lại nhạc nếu đang ở bài học. Bộ bị "interrupted" (cuộc gọi…) cũng làm mới.
+// 2) Âm lượng: 3 thanh trượt (tiếng đúng / sai · nhạc nền · giọng đọc), lưu S.snd.vol / mv / tv. 3) Cỡ chữ: 5 mức, phóng cả trang (zoom), lưu S.cz.
+const fs=require('fs'),F=process.argv[2];let h=fs.readFileSync(F,'utf8');
+if(h.includes('/*⚙️CD*/')){console.log('đã gắn sẵn');process.exit(0)}
+if(!h.includes('/*🎓BH tiếng*/'))throw new Error('chưa gắn gan-bai-hoc');
+const rep=(a,b)=>{const n=h.split(a).length-1;if(n!==1)throw new Error((n?'trùng ':'không thấy: ')+a.slice(0,70));h=h.replace(a,()=>b)};
+rep("WA=new(window.AudioContext||window.webkitAudioContext)();","WA=new(window.AudioContext||window.webkitAudioContext)();cdBus(WA);");
+rep("out.gain.linearRampToValueAtTime(.5,c.currentTime+2)","out.gain.linearRampToValueAtTime(.5*cdV('mv'),c.currentTime+2)");
+rep("lp.connect(out);out.connect(c.destination);","lp.connect(out);out.connect(c.__dst||c.destination);");
+rep("function shell(inner){try{bdCheck()}catch(e){}","function shell(inner){try{bdCheck()}catch(e){}cdApply();");
+rep('<div class="band pad"><div class="wrap"><h1>Sổ luyện TOEIC</h1>${dkBar()}','<div class="band pad"><div class="wrap"><div class="cdh"><h1>Sổ luyện TOEIC</h1><button type="button" class="cdg" data-cdg aria-label="Chỉnh cỡ chữ và âm lượng">Aa · 🔊</button></div>${dkBar()}');
+rep('<button id="fx1"','<button id="cdg2" data-cdg aria-label="Chỉnh cỡ chữ và âm lượng">Aa</button><button id="fx1"');
+rep("function themView(){",`/*⚙️CD*/const CDZ=[[.9,'Nhỏ'],[1,'Vừa'],[1.12,'Lớn'],[1.25,'Rất lớn'],[1.4,'Lớn nhất']];
+function cdV(k){const s=snd(),v=s[k];return typeof v==='number'?v:1}
+function cdApply(){try{document.body.style.zoom=S.cz&&S.cz!==1?S.cz:''}catch(e){}}
+function cdBus(c){try{const real=c.destination,g=c.createGain();g.gain.value=cdV('vol');g.connect(real);c.__dst=real;c.__g=g;Object.defineProperty(c,'destination',{value:g,configurable:true})}catch(e){}}
+try{const sp=speechSynthesis.speak.bind(speechSynthesis);speechSynthesis.speak=u=>{try{u.volume=Math.min(1,cdV('tv'))}catch(e){}return sp(u)}}catch(e){}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)return;try{muStop()}catch(e){}const w=WA;WA=null;MU=null;if(w)setTimeout(()=>{try{w.close()}catch(e){}},900)});
+addEventListener('pageshow',e=>{if(e.persisted&&WA){try{WA.close()}catch(_){}WA=null;MU=null}});
+['pointerdown','touchend','keydown'].forEach(ev=>document.addEventListener(ev,()=>{const s=snd();if(!s.fx&&!s.mu)return;try{if(WA&&WA.state==='interrupted'){try{WA.close()}catch(_){}WA=null;MU=null}const c=ac();if(c&&!c.__u){const b=c.createBuffer(1,1,22050),x=c.createBufferSource();x.buffer=b;x.connect(c.destination);x.start(0);c.__u=1}
+if(c&&!MU&&s.mu&&document.querySelector('.fbar')&&!document.getElementById('pl')&&!document.getElementById('lt'))muStart()}catch(e){}},{capture:true,passive:true}));
+function caiDat(){if(document.getElementById('cdp'))return;const s=snd(),z=S.cz||1,pc=v=>Math.round(v*100);
+const sl=(k,t,mx,thu)=>\`<div class="cdr"><label for="cd-\${k}"><b>\${t}</b><span id="cdv-\${k}">\${pc(cdV(k))}%</span></label><div class="cdl"><input type="range" id="cd-\${k}" data-k="\${k}" min="0" max="\${mx}" step="5" value="\${pc(cdV(k))}"><button type="button" class="btn ghost cdt" data-thu="\${k}">\${thu}</button></div></div>\`;
+document.body.insertAdjacentHTML('beforeend',\`<div id="cdp" role="dialog" aria-modal="true" aria-labelledby="cdh"><div class="cdbg" data-x></div><div class="cds" tabindex="-1"><p class="cdtt" id="cdh">Chữ và âm thanh</p>
+<p class="cdlb">Cỡ chữ</p><div class="cdz" role="radiogroup" aria-label="Cỡ chữ">\${CDZ.map(([v,n])=>\`<button type="button" role="radio" aria-checked="\${v===z}" data-z="\${v}"><span style="font-size:\${Math.round(15*v)}px">Aa</span><small>\${n}</small></button>\`).join('')}</div>
+\${sl('vol','Tiếng đúng / sai',150,'▶ Thử')}\${sl('mv','Nhạc nền',100,'▶ Thử')}\${sl('tv','Giọng đọc',100,'▶ Thử')}
+<p class="note">Âm lượng chung vẫn chỉnh bằng nút bên hông iPhone. Không nghe gì thì xem công tắc im lặng và nút 🔊 / 🎵 ở thanh trên bài học.</p>
+<div class="row"><button type="button" class="btn" data-x>Xong</button></div></div></div>\`);
+const P=document.getElementById('cdp'),close=()=>{P.remove();document.removeEventListener('keydown',esc1)},esc1=e=>{if(e.key==='Escape')close()};document.addEventListener('keydown',esc1);P.querySelector('.cds').focus();
+P.querySelectorAll('[data-x]').forEach(b=>b.onclick=close);
+P.querySelectorAll('[data-z]').forEach(b=>b.onclick=()=>{S.cz=+b.dataset.z;save();cdApply();P.querySelectorAll('[data-z]').forEach(x=>x.setAttribute('aria-checked',x===b))});
+P.querySelectorAll('input[type=range]').forEach(r=>r.oninput=()=>{const k=r.dataset.k,v=+r.value/100;s[k]=v;save();document.getElementById('cdv-'+k).textContent=r.value+'%';
+if(k==='vol'&&WA&&WA.__g)WA.__g.gain.setTargetAtTime(v,WA.currentTime,.05);if(k==='mv'&&MU&&WA)MU.out.gain.setTargetAtTime(.5*v,WA.currentTime,.1)});
+P.querySelectorAll('[data-thu]').forEach(b=>b.onclick=()=>{const k=b.dataset.thu;if(k==='vol'){const f=s.fx;s.fx=1;sfx('ok');s.fx=f}else if(k==='mv'){if(MU)return;const m=s.mu;s.mu=1;muStart();s.mu=m;setTimeout(()=>{if(!document.querySelector('.fbar'))muStop()},4000)}else{try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance('Good morning. This is your practice.');u.lang='en-US';speechSynthesis.speak(u)}catch(e){}}})}
+document.addEventListener('click',e=>{if(e.target.closest('[data-cdg]')){e.preventDefault();caiDat()}});
+function themView(){`);
+rep("</style>",`/*⚙️CD*/.cdh{display:flex;align-items:center;justify-content:space-between;gap:8px}.cdh h1{margin:0}
+.cdg{min-height:44px;min-width:44px;padding:6px 12px;border-radius:12px;border:1px solid rgba(255,255,255,.55);background:transparent;color:#fff;font:700 16px/1 "Be Vietnam Pro",system-ui,sans-serif;white-space:nowrap;cursor:pointer}
+body:has(.fbar) #cdg2{order:2}body:has(.fbar) #cdg2::before{content:"Aa";font-size:19px;font-weight:800;color:var(--mut)}
+#cdp{position:fixed;inset:0;z-index:200;display:flex;align-items:flex-end;justify-content:center}.cdbg{position:absolute;inset:0;background:rgba(0,0,0,.45)}
+.cds{position:relative;width:100%;max-width:640px;max-height:88vh;overflow:auto;background:var(--bg);color:var(--ink);border-radius:20px 20px 0 0;padding:18px 16px calc(16px + env(safe-area-inset-bottom,0px));box-shadow:0 -8px 24px rgba(0,0,0,.2);animation:cdUp .25s ease-out}
+@keyframes cdUp{from{transform:translateY(40px);opacity:0}}@media (prefers-reduced-motion:reduce){.cds{animation:none}}
+.cdtt{font-size:22px;font-weight:800;margin:0 0 12px}.cdlb{font-weight:700;margin:0 0 6px}
+.cdz{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:6px;margin-bottom:16px}
+.cdz button{min-height:64px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;border:2px solid var(--line);border-radius:14px;background:var(--card);color:var(--ink);font-weight:800;cursor:pointer;box-shadow:0 3px 0 var(--edge,var(--line))}
+.cdz button small{font-size:12px;font-weight:600;color:var(--mut)}.cdz button[aria-checked=true]{border-color:var(--band);box-shadow:0 3px 0 var(--band-d,var(--band));background:var(--okbg)}
+.cdr{margin:0 0 14px}.cdr label{display:flex;justify-content:space-between;margin-bottom:4px}.cdl{display:flex;gap:10px;align-items:center}
+.cdl input{flex:1;min-width:0;height:44px;accent-color:var(--band)}.cdt{flex:0 0 auto;min-height:44px;padding:6px 12px}
+</style>`);
+fs.writeFileSync(F,h);console.log('ok ⚙️CD');
