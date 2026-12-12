@@ -20,3 +20,9 @@ Tệp: `KHUON.md`, `mau.json`, `dang.json`, `xep.json`, `kiem.cjs`, `gan-xep.cjs
 - Mở khi nắm 39/39 dạng giai đoạn 1 (vào từ màn 🧩 → nút 🏷️ Giai đoạn 2).
 - Câu đề + nhãn (xg.json) CHỈ ở Sổ luyện, không vào repo. Repo có: KHUON-GD2.md (luật 1–44), kiem-gd2.cjs, gan-xg.cjs (dấu 🏷️XG), thu-xg.cjs.
 - Quy trình: máy tách chữ → lô thử Đề 9 + 17 (Sonnet) → Opus soát 60/60: KHÔNG ĐẠT lần 1 (1,5% chữ sai, do luật chốt sau) → sửa + luật 15–31 → 4 thợ Sonnet gắn 480 câu → Opus soát (effort high) 4 đề mẫu + mọi chữ gắn lệch: 3/1830 chữ sai, ĐẠT → áp 36 sửa + luật 32–44.
+
+## Giai đoạn 2 trong màn Đề (Sổ luyện v90, 12/12/2026)
+- Người sáng lập: "Gd2 tôi muốn bỏ thêm vào đề sau phần ngữ pháp". Màn 🗺 Chinh phục đề có thêm bước 4 "Xếp loại từ câu Part 5" (sau Học ngữ pháp, trước Luyện 100 câu). Bước xong khi mọi câu Part 5 của đề (~30 câu) đúng cả 2 bài; nút quay về là "‹ Đề N".
+- Trong đề KHÔNG đòi nắm 39 dạng giai đoạn 1 (để không chặn đề); lối vào cũ từ 🧩 vẫn giữ khoá 39 dạng.
+- Đề đã luyện / thi trước khi có bước này: đánh dấu `st.xgCu`, bước tính qua, làm thêm lúc nào cũng được (giống bước Cụm).
+- Tệp: `gan-xg-de.cjs` (dấu 🏷️XGDE, gắn sau gan-xg.cjs), `thu-xg-de.cjs`. Chưa kiểm trên iPhone.
