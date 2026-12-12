@@ -26,6 +26,7 @@ def texts():
     tv = json.load(open(os.path.join(V, 'tuvung.json'), encoding='utf-8'))
     col = json.load(open(os.path.join(V, 'col.json'), encoding='utf-8'))
     seq = [x['w'] for x in tv['W']] + [p['p'] for g in col['G'] for p in g['C']] + list(tv.get('pre', [])) + ['hello', 'information']   # 2 từ thử của khung 🩺
+    if os.environ.get('THEM'): seq += json.load(open(os.environ['THEM'], encoding='utf-8'))   # vd. mảnh chữ ✍️ Cách dùng (xc-manh.json)
     seen, out = set(), []
     for t in seq:
         k = key(t)
