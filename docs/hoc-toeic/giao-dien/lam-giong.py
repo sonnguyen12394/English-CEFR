@@ -40,7 +40,8 @@ def work(batch):
     for k, t in batch:
         f = os.path.join(OUT, k + '.mp3')
         if os.path.exists(f): continue
-        s, sr = K.create(t, voice=VOICE, speed=1.0, lang='en-us')
+        try: s, sr = K.create(t, voice=VOICE, speed=1.0, lang='en-us')
+        except ValueError: print('bỏ qua (không đọc được):', t); continue
         w = tempfile.mktemp(suffix='.wav'); sf.write(w, s, sr)
         subprocess.run(['ffmpeg', '-loglevel', 'error', '-y', '-i', w, '-af', 'silenceremove=start_periods=1:start_threshold=-45dB,apad=pad_dur=0.05',
                         '-ac', '1', '-ar', '24000', '-b:a', '32k', f], check=True); os.unlink(w); n += 1
