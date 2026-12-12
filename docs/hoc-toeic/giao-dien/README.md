@@ -66,3 +66,9 @@ Chạy lại toàn bộ `thu-*.cjs` (sáng + tối): không lỗi JS, không tr�
 - Bỏ chờ 0,12 s của v98: chạm từ mới → cắt từ cũ, đọc từ mới liền.
 - Chống iPhone "nuốt" câu: nếu sau 0,35 s giọng chưa bắt đầu (không có sự kiện `start`) và vẫn là câu mới nhất → cắt và đọc lại 1 lần (`window.__tvRetry` đếm số lần).
 - Thử: dòng thời gian giả lập (Chromium) — 3 chạm liền đều gọi đọc ở ~1 ms; câu bị nuốt đọc lại ở 351 ms. Chưa kiểm trên iPhone.
+
+## v100 (12/12/2026) — các âm khác nhường giọng đọc
+- Cờ riêng `TVON` (không tin `speechSynthesis.speaking` của iPhone): bật khi gọi đọc, tắt khi `end` / `error` / hết thời gian ước (1,5 s + 80 ms/ký tự).
+- Trong lúc đọc: nhạc nền im hẳn (trước chỉ giảm còn 25%), kể cả nhạc vừa bật lại do chạm; tiếng ting đi WebAudio, không mở `<audio>` (dễ cắt giọng trên iPhone).
+- Chó / rung / hình động không phát âm thanh → không liên quan.
+- Thử Chromium giả lập: nhạc 0 trong lúc đọc, ting không mở `<audio>`. Chưa kiểm trên iPhone.
