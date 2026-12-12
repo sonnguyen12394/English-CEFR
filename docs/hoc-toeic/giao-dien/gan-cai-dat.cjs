@@ -26,7 +26,9 @@ try{const sp=speechSynthesis.speak.bind(speechSynthesis);speechSynthesis.speak=u
 function tvSpeak(u,n){n=n||0;try{u.volume=Math.min(1,cdV('tv'))}catch(e){}window.__tvU=u;const t0=performance.now();let st=0;
 u.addEventListener('start',()=>{st=1;window.__tvLat=Math.round(performance.now()-t0)});
 TVON=t0+1500+80*String(u.text||'').length;tvMu();setTimeout(tvMu,TVON-t0+50);
-const bo=()=>{if(st||window.__tvU!==u)return false;if(n<2&&performance.now()-t0<250){const r=new SpeechSynthesisUtterance(u.text);r.lang=u.lang;r.rate=u.rate;r.pitch=u.pitch;try{if(typeof kaL==='function'){kaL('🔁 iPhone bỏ câu, đọc lại "'+String(u.text).slice(0,24)+'"');kaU(r)}}catch(e){}tvSpeak(r,n+1);return true}return false};
+let en=0;const lai=(why,ms)=>{const r=new SpeechSynthesisUtterance(u.text);r.lang=u.lang;r.rate=u.rate;r.pitch=u.pitch;try{if(typeof kaL==='function')kaL('🔁 '+why+', đọc lại "'+String(u.text).slice(0,24)+'"'+(ms?' sau '+ms+' ms':''))}catch(e){}const go=()=>{try{if(typeof kaU==='function')kaU(r)}catch(e){}tvSpeak(r,n+1)};if(ms)setTimeout(()=>{if(window.__tvU===u)go()},ms);else go()};
+const bo=()=>{en=1;if(st||window.__tvU!==u)return false;if(n<3&&performance.now()-t0<250){lai('iPhone bỏ câu',n?150*n:0);return true}return false};
+setTimeout(()=>{if(st||en||window.__tvU!==u||n>=3)return;window.__tvU=null;try{speechSynthesis.cancel()}catch(e){}window.__tvU=u;lai('giọng kẹt',200)},700);
 u.addEventListener('end',()=>{if(bo())return;if(window.__tvU===u){TVON=0;tvMu()}});
 u.addEventListener('error',e=>{if(bo())return;if(window.__tvU===u){TVON=0;tvMu()}});
 try{if(speechSynthesis.paused)speechSynthesis.resume()}catch(e){}speechSynthesis.speak(u)}
@@ -66,7 +68,7 @@ body:has(.fbar) #cdg2{order:2}body:has(.fbar) #cdg2::before{content:"Aa";font-si
 // 4) (v95) Tiếng đúng / sai phát bằng thẻ <audio> (cùng đường với giọng đọc): Safari iPhone tắt Web Audio khi gạt công tắc im lặng, còn <audio> và giọng đọc vẫn kêu.
 //    Âm tổng hợp sẵn thành tệp WAV trong máy (không tải mạng), âm lượng "nướng" vào mẫu (iPhone không cho chỉnh volume của <audio>).
 rep("function sfx(k){if(!snd().fx)return;const c=ac();if(!c)return;if(c.state!=='running'){c.resume().then(()=>sfx2(k,c)).catch(()=>{});return}sfx2(k,c)}",
-"function sfx(k){if(!snd().fx)return;if(k==='ok')STREAK++;else STREAK=0;sfxA(k==='ok'&&STREAK%5===0?'great':k)}");
+"function sfx(k){if(!snd().fx)return;if(k==='ok')STREAK++;else STREAK=0;const kk=k==='ok'&&STREAK%5===0?'great':k;if((snd().tm||'wa')==='wa')sfxW(kk);else sfxA(kk)}");
 // (v98) giọng đọc: chọn sẵn giọng en-US có trong máy, giữ tham chiếu câu đọc, chờ 120 ms sau cancel() (iPhone bỏ câu đọc gọi ngay sau cancel), mở lại nếu bị treo, hạ nhạc khi đọc, đo ms trong bảng.
 // (v97) đang đọc từ thì "ting" đi đường Web Audio (trộn được với giọng đọc); thẻ <audio> trên iPhone cắt ngang giọng đọc khi bấm nhanh.
 rep("function themView(){",`/*⚙️CD am*/const SFXT={ok:[[523.25,0,.35,.12,1],[659.25,.07,.35,.12,1],[783.99,.14,.35,.12,1]],no:[[392,0,.25,.08,1],[330,.14,.35,.07,1]]};SFXT.great=SFXT.ok.concat([1046.5,1318.5,1568,2093].map((f,i)=>[f,.25+i*.06,.4,.08,0]));
@@ -74,6 +76,8 @@ const SFXC={};function sfxWav(k,vol){const R=22050,T=SFXT[k],L=Math.ceil(R*Math.
 T.forEach(([f,t0,du,v,tri])=>{const a=Math.floor(t0*R),n=Math.floor(du*R);for(let i=0;i<n&&a+i<L;i++){const t=i/R,env=t<.02?v*t/.02:v*Math.exp(Math.log(.0001/v)*(t-.02)/(du-.02)),ph=2*Math.PI*f*t;d[a+i]+=env*(tri?2/Math.PI*Math.asin(Math.sin(ph)):Math.sin(ph))}});
 const g=2.6*vol,b=new DataView(new ArrayBuffer(44+L*2)),w=(o,x)=>[...x].forEach((c,i)=>b.setUint8(o+i,c.charCodeAt(0)));w(0,'RIFF');b.setUint32(4,36+L*2,true);w(8,'WAVEfmt ');b.setUint32(16,16,true);b.setUint16(20,1,true);b.setUint16(22,1,true);b.setUint32(24,R,true);b.setUint32(28,R*2,true);b.setUint16(32,2,true);b.setUint16(34,16,true);w(36,'data');b.setUint32(40,L*2,true);
 for(let i=0;i<L;i++)b.setInt16(44+i*2,Math.max(-1,Math.min(1,d[i]*g))*32767,true);return URL.createObjectURL(new Blob([b],{type:'audio/wav'}))}
+/*⚙️CD v108: nhật ký iPhone — ting phát bằng <audio> ngay trước khi đọc làm giọng kẹt (bắt đầu mà không bao giờ xong, câu sau bị bỏ). Mặc định ting đi Web Audio (không mở thẻ media); S.snd.tm='au' quay về <audio>.*/
+function sfxW(k){try{const c=ac();if(!c)return;if(c.state!=='running')c.resume();const t=c.currentTime+.01;SFXT[k].forEach(x=>tone(x[0],t+x[1],x[2],x[3],x[4]?'triangle':'sine'));try{if(typeof kaL==='function')kaL('🔔 ting '+k+' (Web Audio · '+c.state+')')}catch(e){}}catch(e){}}
 function sfxA(k){try{const v=cdV('vol');if(v<=0)return;const key=k+':'+v;let a=SFXC[key];if(!a){a=SFXC[key]=new Audio(sfxWav(k,v));a.preload='auto'}a.currentTime=0;const p=a.play();if(p&&p.catch)p.catch(()=>{})}catch(e){}}
 function themView(){`);
 // (v96) giọng đọc bị chậm sau v95: bỏ đặt audioSession lúc tải + tệp câm lúc chạm đầu; ac() chỉ đặt audioSession khi khác 'playback'; không gọi cancel() khi giọng đọc đang rảnh.
@@ -89,5 +93,5 @@ rep("</style>",`/*⚙️CD gộp*/body:has(.fbar) #fx1,body:has(.fbar) #fx2{disp
 // (v102) Giọng đọc ưu tiên: lúc đang đọc, tiếng đúng / sai chờ đọc xong mới kêu (không chen); chạm không đánh thức bộ âm thanh khi đang đọc.
 rep("/*🎓BH tiếng*/['pointerdown','touchend','keydown'].forEach(ev=>document.addEventListener(ev,()=>{const s=snd();if(!s.fx&&!s.mu)return;","/*🎓BH tiếng*/['pointerdown','touchend','keydown'].forEach(ev=>document.addEventListener(ev,()=>{const s=snd();if(!s.fx&&!s.mu)return;if(tvOn())return;");
 // (v107) Đọc từ đi qua tvSpeak (âm lượng giọng, hạ nhạc, đọc lại khi iPhone bỏ câu).
-rep("function tvSayQuiet(w){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(w);u.lang='en-US';u.rate=.95;speechSynthesis.speak(u)}","function tvSayQuiet(w){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(w);u.lang='en-US';u.rate=.95;tvSpeak(u)}");
+rep("function tvSayQuiet(w){try{speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(w);u.lang='en-US';u.rate=.95;speechSynthesis.speak(u)}","function tvSayQuiet(w){try{window.__tvU=null;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(w);u.lang='en-US';u.rate=.95;tvSpeak(u)}");
 fs.writeFileSync(F,h);console.log('ok ⚙️CD');

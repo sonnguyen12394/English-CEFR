@@ -117,3 +117,13 @@ Nhật ký iPhone người sáng lập gửi:
 - Câu hello trước có "bắt đầu" nhưng không bao giờ "xong" (iPhone kẹt trạng thái đang nói). Bấm hello lần sau: `cancel()` → câu cũ "lỗi: canceled" → câu mới "xong (0 ms)" không hề bắt đầu → 1,5 s vẫn im. Đây là lỗi "không nhận, bấm nhiều lần mới nhận".
 Sửa: hàm `tvSpeak(u)` gọi thẳng trong hàm đọc từ (không cần bọc): âm lượng giọng, hạ nhạc; câu kết thúc < 250 ms mà chưa bắt đầu → đọc lại ngay trong sự kiện kết thúc (máy đã rảnh), tối đa 2 lần. Nút ▶ Thử giọng trong ⚙️ cũng đi qua tvSpeak. Nhật ký ghi "🔁 iPhone bỏ câu, đọc lại".
 Thử Chromium giả lập lỗi bỏ câu: đọc lại sau ~10 ms. Chưa kiểm trên iPhone.
+
+## v108 (12/12/2026) — ting đi Web Audio + chữa giọng kẹt (nhật ký 🩺 lần 2)
+Nhật ký iPhone (Chrome iOS, iOS 27.3): hello KHÔNG có ting trước → bắt đầu, xong sau ~1,6 s (bình thường). Hello bấm ~150 ms sau ting `<audio>` → bắt đầu nhưng KHÔNG BAO GIỜ xong (giọng kẹt); lần bấm sau: câu cũ bị huỷ, câu mới "xong 0 ms", đọc lại ngay cũng bị bỏ.
+→ Kết luận (từ dữ liệu 2 lần, cùng mẫu): ting phát bằng thẻ `<audio>` đè lúc giọng bắt đầu làm bộ đọc iPhone kẹt.
+Sửa:
+- Ting mặc định đi Web Audio (không mở thẻ media), vẫn kêu đè. Khung 🩺 có 2 nút đổi "Ting: Web Audio / thẻ audio" (`S.snd.tm`) để so.
+- Đọc lại khi bị bỏ: lần 1 ngay, lần 2 sau 150 ms, lần 3 sau 300 ms. Câu im 0,7 s không bắt đầu cũng không kết thúc → coi là kẹt: huỷ, đọc lại sau 200 ms.
+- `tvSayQuiet` đặt `__tvU=null` trước cancel để câu cũ bị huỷ không kích đọc lại.
+- Nhật ký: ting ghi trạng thái bộ âm; bỏ cảnh báo 1,5 s cho câu đã kết thúc.
+Thử Chromium giả lập (bỏ câu sau cancel < 100 ms + kẹt câu đầu): đọc được sau ~160 ms. Chưa kiểm trên iPhone.
