@@ -1,0 +1,1059 @@
+{
+ "reduction": {
+  "nh": [],
+  "ex": "There has been a reduction in energy costs this year.",
+  "exVi": "Năm nay chi phí năng lượng đã giảm."
+ },
+ "logistics": {
+  "nh": []
+ },
+ "solve": {
+  "nh": [],
+  "ex": "The technician solved the problem with the printer.",
+  "exVi": "Kỹ thuật viên đã giải quyết sự cố máy in."
+ },
+ "relation": {
+  "nh": [],
+  "ex": "She works in the public relations department.",
+  "exVi": "Cô ấy làm ở phòng quan hệ công chúng."
+ },
+ "compare": {
+  "nh": [],
+  "ex": "Compare prices before you buy a new laptop.",
+  "exVi": "Hãy so sánh giá trước khi mua laptop mới."
+ },
+ "value": {
+  "nh": []
+ },
+ "collection": {
+  "nh": [],
+  "ex": "The museum's collection includes over 500 paintings.",
+  "exVi": "Bộ sưu tập của bảo tàng có hơn 500 bức tranh."
+ },
+ "combine": {
+  "nh": [],
+  "ex": "We combined the two reports into one.",
+  "exVi": "Chúng tôi gộp hai báo cáo thành một."
+ },
+ "notebook": {
+  "nh": [],
+  "ex": "Each trainee will receive a notebook and a pen.",
+  "exVi": "Mỗi học viên sẽ nhận một cuốn sổ tay và một cây bút."
+ },
+ "condition": {
+  "nh": []
+ },
+ "glad": {
+  "nh": []
+ },
+ "immediate": {
+  "nh": []
+ },
+ "speed": {
+  "nh": []
+ },
+ "duty": {
+  "nh": [],
+  "ex": "Your duties will include ordering office supplies.",
+  "exVi": "Nhiệm vụ của bạn gồm đặt mua văn phòng phẩm."
+ },
+ "buffet": {
+  "nh": []
+ },
+ "tea": {
+  "nh": [],
+  "ex": "Coffee and tea will be served during the break.",
+  "exVi": "Cà phê và trà sẽ được phục vụ trong giờ giải lao."
+ },
+ "qualify": {
+  "nh": []
+ },
+ "container": {
+  "nh": [],
+  "ex": "Please put food waste in the green container.",
+  "exVi": "Vui lòng bỏ rác thực phẩm vào thùng màu xanh lá."
+ },
+ "portion": {
+  "nh": []
+ },
+ "generous": {
+  "nh": [],
+  "ex": "Thank you for your generous donation.",
+  "exVi": "Cảm ơn khoản quyên góp hào phóng của bạn."
+ },
+ "gesture": {
+  "nh": [],
+  "ex": "The gift was a kind gesture from our clients.",
+  "exVi": "Món quà là một cử chỉ tử tế từ khách hàng."
+ },
+ "seem": {
+  "nh": [],
+  "ex": "The new manager seems very friendly.",
+  "exVi": "Quản lý mới có vẻ rất thân thiện."
+ },
+ "warn": {
+  "nh": [],
+  "ex": "The sign warns drivers about the road work.",
+  "exVi": "Biển báo cảnh báo tài xế về đoạn đường đang sửa."
+ },
+ "mill": {
+  "nh": []
+ },
+ "upcoming": {
+  "nh": [],
+  "ex": "Our upcoming sale starts on Friday.",
+  "exVi": "Đợt giảm giá sắp tới của chúng tôi bắt đầu thứ Sáu."
+ },
+ "quietly": {
+  "nh": [
+   [
+    "quite",
+    "chữ",
+    "quite = khá (quite busy); quiet = yên tĩnh (a quiet room); quietly = khẽ (speak quietly)"
+   ]
+  ],
+  "ex": "Please speak quietly in the library.",
+  "exVi": "Vui lòng nói khẽ trong thư viện."
+ },
+ "locate": {
+  "nh": []
+ },
+ "organized": {
+  "nh": []
+ },
+ "hospitality": {
+  "nh": []
+ },
+ "reject": {
+  "nh": []
+ },
+ "square": {
+  "nh": [],
+  "ex": "Our hotel faces the main square of the old town.",
+  "exVi": "Khách sạn chúng tôi nhìn ra quảng trường chính của phố cổ."
+ },
+ "recruit": {
+  "nh": []
+ },
+ "maintain": {
+  "nh": [],
+  "ex": "The building staff maintain the elevators every month.",
+  "exVi": "Nhân viên tòa nhà bảo trì thang máy hằng tháng."
+ },
+ "suitable": {
+  "nh": [],
+  "ex": "Is this jacket suitable for formal events?",
+  "exVi": "Chiếc áo khoác này có phù hợp cho sự kiện trang trọng không?"
+ },
+ "career": {
+  "nh": [
+   [
+    "carrier",
+    "chữ",
+    "carrier = hãng vận chuyển (an air carrier); career = sự nghiệp (a career in sales)"
+   ]
+  ]
+ },
+ "stall": {
+  "nh": []
+ },
+ "entire": {
+  "nh": [],
+  "ex": "The entire building will be repainted in May.",
+  "exVi": "Toàn bộ tòa nhà sẽ được sơn lại vào tháng Năm."
+ },
+ "bistro": {
+  "nh": []
+ },
+ "officer": {
+  "nh": [
+   [
+    "office",
+    "nghĩa",
+    "office = văn phòng (the main office); officer = cán bộ, sĩ quan (a police officer)"
+   ]
+  ],
+  "ex": "A security officer will check your ID at the gate.",
+  "exVi": "Nhân viên an ninh sẽ kiểm tra giấy tờ của bạn ở cổng."
+ },
+ "quit": {
+  "nh": [
+   [
+    "quite",
+    "chữ",
+    "quite = khá (quite busy); quit = nghỉ, bỏ (quit her job)"
+   ]
+  ]
+ },
+ "trust": {
+  "nh": [],
+  "ex": "Customers trust our brand because of its quality.",
+  "exVi": "Khách hàng tin tưởng thương hiệu của chúng tôi vì chất lượng."
+ },
+ "bar": {
+  "nh": []
+ },
+ "wrap": {
+  "nh": [],
+  "ex": "The store will wrap gifts for free.",
+  "exVi": "Cửa hàng gói quà miễn phí."
+ },
+ "forget": {
+  "nh": [],
+  "ex": "Don't forget to sign the visitor log.",
+  "exVi": "Đừng quên ký sổ khách."
+ },
+ "spacious": {
+  "nh": []
+ },
+ "surprising": {
+  "nh": [
+   [
+    "surprised",
+    "ngữ pháp",
+    "surprised = người thấy ngạc nhiên (I was surprised); surprising = gây ngạc nhiên (surprising results)"
+   ]
+  ],
+  "ex": "It is surprising that the store closed so early.",
+  "exVi": "Thật đáng ngạc nhiên khi cửa hàng đóng cửa sớm vậy."
+ },
+ "persuade": {
+  "nh": [],
+  "ex": "We could not persuade the landlord to lower the rent.",
+  "exVi": "Chúng tôi không thuyết phục được chủ nhà giảm tiền thuê."
+ },
+ "growth": {
+  "nh": []
+ },
+ "ideal": {
+  "nh": [],
+  "ex": "This hall is ideal for large conferences.",
+  "exVi": "Hội trường này lý tưởng cho các hội nghị lớn."
+ },
+ "history": {
+  "nh": [],
+  "ex": "The tour covers the history of the old town.",
+  "exVi": "Chuyến tham quan giới thiệu lịch sử phố cổ."
+ },
+ "negotiation": {
+  "nh": []
+ },
+ "dietary": {
+  "nh": []
+ },
+ "land": {
+  "nh": []
+ },
+ "ink": {
+  "nh": []
+ },
+ "importance": {
+  "nh": [],
+  "ex": "This training shows the importance of good customer service.",
+  "exVi": "Buổi đào tạo này cho thấy tầm quan trọng của dịch vụ khách hàng tốt."
+ },
+ "choice": {
+  "nh": []
+ },
+ "passionate": {
+  "nh": [],
+  "ex": "We are looking for staff who are passionate about food.",
+  "exVi": "Chúng tôi tìm nhân viên đam mê ẩm thực."
+ },
+ "intern": {
+  "nh": []
+ },
+ "convincing": {
+  "nh": [
+   [
+    "convinced",
+    "ngữ pháp",
+    "convinced = người tin chắc (I'm convinced); convincing = có sức thuyết phục (a convincing proposal)"
+   ]
+  ]
+ },
+ "stunning": {
+  "nh": []
+ },
+ "soil": {
+  "nh": [],
+  "ex": "The garden shop sells bags of soil and seeds.",
+  "exVi": "Cửa hàng làm vườn bán túi đất và hạt giống."
+ },
+ "finding": {
+  "nh": []
+ },
+ "overseas": {
+  "nh": []
+ },
+ "reminder": {
+  "nh": [],
+  "ex": "We will send you a reminder before your appointment.",
+  "exVi": "Chúng tôi sẽ gửi lời nhắc trước buổi hẹn của bạn."
+ },
+ "widen": {
+  "nh": []
+ },
+ "self": {
+  "nh": [],
+  "ex": "The café is self-service, so please order at the counter.",
+  "exVi": "Quán cà phê tự phục vụ, vui lòng gọi món ở quầy."
+ },
+ "hollow": {
+  "nh": [],
+  "ex": "The door is hollow, so it is very light.",
+  "exVi": "Cánh cửa rỗng nên rất nhẹ."
+ },
+ "timing": {
+  "nh": []
+ },
+ "teeth": {
+  "nh": [],
+  "ex": "The dentist will check your teeth on Monday.",
+  "exVi": "Nha sĩ sẽ kiểm tra răng của bạn vào thứ Hai."
+ },
+ "reflect": {
+  "nh": []
+ },
+ "trash": {
+  "nh": []
+ },
+ "except": {
+  "nh": [
+   [
+    "accept",
+    "âm",
+    "Part 2: except /ɪkˈsept/ (ngoại trừ) và accept /əkˈsept/ (chấp nhận) nghe gần"
+   ]
+  ],
+  "ex": "The office is open every day except Sunday.",
+  "exVi": "Văn phòng mở cửa mọi ngày trừ Chủ nhật."
+ },
+ "mile": {
+  "nh": []
+ },
+ "exact": {
+  "nh": [],
+  "ex": "Please tell us the exact number of guests.",
+  "exVi": "Vui lòng cho chúng tôi biết chính xác số khách."
+ },
+ "weight": {
+  "nh": [
+   [
+    "wait",
+    "âm",
+    "Part 2: weight /weɪt/ (cân nặng) và wait (chờ) cùng âm; nghe cả câu"
+   ]
+  ],
+  "ex": "The maximum weight for checked bags is 23 kilograms.",
+  "exVi": "Trọng lượng tối đa của hành lý ký gửi là 23 ki-lô-gam."
+ },
+ "sugar": {
+  "nh": []
+ },
+ "stain": {
+  "nh": []
+ },
+ "pizza": {
+  "nh": [],
+  "ex": "We ordered pizza for the team lunch.",
+  "exVi": "Chúng tôi đặt pizza cho bữa trưa của nhóm."
+ },
+ "concern": {
+  "nh": []
+ },
+ "blanket": {
+  "nh": []
+ },
+ "protect": {
+  "nh": [],
+  "ex": "These gloves protect your hands from heat.",
+  "exVi": "Găng tay này bảo vệ tay bạn khỏi nhiệt."
+ },
+ "normal": {
+  "nh": [],
+  "ex": "Delivery times are longer than normal this week.",
+  "exVi": "Tuần này thời gian giao hàng lâu hơn bình thường."
+ },
+ "workout": {
+  "nh": [],
+  "ex": "The hotel gym is open for workouts 24 hours a day.",
+  "exVi": "Phòng tập của khách sạn mở cửa cho khách tập 24 giờ mỗi ngày."
+ },
+ "locker": {
+  "nh": []
+ },
+ "novel": {
+  "nh": []
+ },
+ "rope": {
+  "nh": [],
+  "ex": "The area is closed off with a rope.",
+  "exVi": "Khu vực được chắn bằng dây thừng."
+ },
+ "pause": {
+  "nh": []
+ },
+ "separate": {
+  "nh": [],
+  "ex": "Please put paper and plastic in separate bins.",
+  "exVi": "Vui lòng bỏ giấy và nhựa vào các thùng riêng."
+ },
+ "method": {
+  "nh": [],
+  "ex": "Credit card is the most common payment method.",
+  "exVi": "Thẻ tín dụng là phương thức thanh toán phổ biến nhất."
+ },
+ "restore": {
+  "nh": []
+ },
+ "wooden": {
+  "nh": [],
+  "ex": "The lobby has a large wooden reception desk.",
+  "exVi": "Sảnh có một quầy lễ tân lớn bằng gỗ."
+ },
+ "blocked": {
+  "nh": []
+ },
+ "vary": {
+  "nh": [
+   [
+    "very",
+    "âm",
+    "Part 2: vary /ˈveri/ (thay đổi) và very (rất) nghe gần như nhau; nghe cả câu"
+   ]
+  ]
+ },
+ "employment": {
+  "nh": []
+ },
+ "landlord": {
+  "nh": []
+ },
+ "soft": {
+  "nh": []
+ },
+ "incorrect": {
+  "nh": [],
+  "ex": "I was charged an incorrect amount for my meal.",
+  "exVi": "Tôi bị tính sai số tiền cho bữa ăn."
+ },
+ "wonder": {
+  "nh": [],
+  "ex": "I wonder if the store is open on Sunday.",
+  "exVi": "Tôi tự hỏi cửa hàng có mở cửa Chủ nhật không."
+ },
+ "transit": {
+  "nh": []
+ },
+ "flow": {
+  "nh": [],
+  "ex": "Traffic is flowing smoothly on the highway this morning.",
+  "exVi": "Sáng nay xe cộ chạy thông suốt trên đường cao tốc."
+ },
+ "seal": {
+  "nh": []
+ },
+ "screening": {
+  "nh": []
+ },
+ "nonprofit": {
+  "nh": []
+ },
+ "variety": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "range",
+    "selection"
+   ],
+   "g": "The store offers a wide variety of office furniture.",
+   "d": "The store offers a wide range of office furniture.",
+   "vi": "Cửa hàng có rất nhiều loại đồ nội thất văn phòng."
+  }
+ },
+ "consultant": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "adviser",
+    "expert"
+   ],
+   "g": "The company hired an outside consultant to review its budget.",
+   "d": "The company hired an outside adviser to review its budget.",
+   "vi": "Công ty thuê một chuyên viên tư vấn bên ngoài để xem lại ngân sách."
+  }
+ },
+ "reader": {
+  "nh": []
+ },
+ "cartridge": {
+  "nh": []
+ },
+ "role": {
+  "nh": [
+   [
+    "roll",
+    "âm",
+    "Part 2: role (vai trò) và roll (cuộn, ổ bánh mì) cùng âm /roʊl/"
+   ]
+  ],
+  "dn": {
+   "s": [
+    "position",
+    "job"
+   ],
+   "g": "Ms. Diaz will take on a new role in the sales department.",
+   "d": "Ms. Diaz will take on a new position in the sales department.",
+   "vi": "Cô Diaz sẽ nhận một vai trò mới ở phòng kinh doanh."
+  }
+ },
+ "apron": {
+  "nh": []
+ },
+ "kilogram": {
+  "nh": []
+ },
+ "dissatisfy": {
+  "nh": []
+ },
+ "dock": {
+  "nh": []
+ },
+ "entree": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "main course",
+    "main dish"
+   ],
+   "g": "I ordered the grilled fish as my entree.",
+   "d": "I ordered the grilled fish as my main course.",
+   "vi": "Tôi gọi cá nướng làm món chính."
+  }
+ },
+ "inch": {
+  "nh": []
+ },
+ "eastern": {
+  "nh": []
+ },
+ "southern": {
+  "nh": []
+ },
+ "platter": {
+  "nh": []
+ },
+ "finalist": {
+  "nh": []
+ },
+ "restrict": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "limit"
+   ],
+   "g": "The new rules restrict parking in front of the building.",
+   "d": "The new rules limit parking in front of the building.",
+   "vi": "Quy định mới hạn chế đỗ xe trước tòa nhà."
+  }
+ },
+ "enable": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "allow",
+    "permit"
+   ],
+   "g": "The app enables customers to track their orders.",
+   "d": "The app allows customers to track their orders.",
+   "vi": "Ứng dụng giúp khách hàng theo dõi đơn hàng của mình."
+  }
+ },
+ "float": {
+  "nh": [],
+  "ex": "Several boats are floating in the harbor.",
+  "exVi": "Vài chiếc thuyền đang nổi trên bến cảng."
+ },
+ "plate": {
+  "nh": [],
+  "ex": "Please return your plates to the counter after lunch.",
+  "exVi": "Vui lòng trả đĩa về quầy sau bữa trưa."
+ },
+ "photocopier": {
+  "nh": []
+ },
+ "pocket": {
+  "nh": [],
+  "ex": "The jacket has two inside pockets.",
+  "exVi": "Chiếc áo khoác có hai túi trong."
+ },
+ "strawberry": {
+  "nh": [],
+  "ex": "The café is famous for its strawberry cake.",
+  "exVi": "Quán cà phê nổi tiếng với bánh dâu tây."
+ },
+ "excited": {
+  "nh": [
+   [
+    "exciting",
+    "ngữ pháp",
+    "excited = người thấy háo hức (we are excited); exciting = gây hứng thú (an exciting offer)"
+   ]
+  ],
+  "ex": "Staff are excited about the new office.",
+  "exVi": "Nhân viên háo hức về văn phòng mới."
+ },
+ "reporting": {
+  "nh": []
+ },
+ "honest": {
+  "nh": [],
+  "ex": "Please give us your honest opinion of our service.",
+  "exVi": "Vui lòng cho chúng tôi ý kiến trung thực về dịch vụ."
+ },
+ "technical": {
+  "nh": []
+ },
+ "direction": {
+  "nh": []
+ },
+ "weak": {
+  "nh": [
+   [
+    "week",
+    "âm",
+    "Part 2: weak (yếu) và week (tuần) cùng âm /wiːk/ (a weak signal / next week)"
+   ]
+  ],
+  "ex": "The phone signal is weak in the basement.",
+  "exVi": "Tín hiệu điện thoại yếu ở tầng hầm."
+ },
+ "convenience": {
+  "nh": []
+ },
+ "accountant": {
+  "nh": []
+ },
+ "database": {
+  "nh": []
+ },
+ "smooth": {
+  "nh": [],
+  "ex": "We hope you have a smooth flight.",
+  "exVi": "Chúc bạn có một chuyến bay êm."
+ },
+ "accident": {
+  "nh": []
+ },
+ "task": {
+  "nh": []
+ },
+ "nomination": {
+  "nh": []
+ },
+ "winner": {
+  "nh": []
+ },
+ "sponsor": {
+  "nh": []
+ },
+ "net": {
+  "nh": []
+ },
+ "wind": {
+  "nh": []
+ },
+ "round": {
+  "nh": []
+ },
+ "judge": {
+  "nh": []
+ },
+ "recognition": {
+  "nh": []
+ },
+ "founder": {
+  "nh": []
+ },
+ "issue": {
+  "nh": []
+ },
+ "February": {
+  "nh": []
+ },
+ "sky": {
+  "nh": []
+ },
+ "profession": {
+  "nh": []
+ },
+ "achieve": {
+  "nh": [],
+  "ex": "How can we achieve better results with a smaller budget?",
+  "exVi": "Làm sao để đạt kết quả tốt hơn với ngân sách nhỏ hơn?"
+ },
+ "instruction": {
+  "nh": []
+ },
+ "comply": {
+  "nh": []
+ },
+ "obey": {
+  "nh": [],
+  "ex": "All drivers must obey the speed limit.",
+  "exVi": "Mọi tài xế phải tuân theo giới hạn tốc độ."
+ },
+ "consume": {
+  "nh": []
+ },
+ "consumer": {
+  "nh": []
+ },
+ "consumption": {
+  "nh": []
+ },
+ "regardless": {
+  "nh": [
+   [
+    "regarding",
+    "nghĩa",
+    "regarding = về (questions regarding the bill); regardless of = bất kể (regardless of the weather)"
+   ]
+  ]
+ },
+ "enthusiastic": {
+  "nh": [],
+  "ex": "The new interns are enthusiastic and eager to learn.",
+  "exVi": "Các thực tập sinh mới rất nhiệt tình và ham học."
+ },
+ "enthusiasm": {
+  "nh": []
+ },
+ "successfully": {
+  "nh": [],
+  "ex": "The software was successfully installed.",
+  "exVi": "Phần mềm đã được cài đặt thành công."
+ },
+ "prove": {
+  "nh": [],
+  "ex": "Please bring documents that prove your address.",
+  "exVi": "Vui lòng mang giấy tờ chứng minh địa chỉ của bạn."
+ },
+ "participation": {
+  "nh": []
+ },
+ "competitive": {
+  "nh": [],
+  "ex": "We offer competitive prices on all products.",
+  "exVi": "Chúng tôi đưa ra giá cạnh tranh cho mọi sản phẩm."
+ },
+ "consideration": {
+  "nh": []
+ },
+ "nobody": {
+  "nh": [],
+  "ex": "Nobody answered the phone at the front desk.",
+  "exVi": "Không ai trả lời điện thoại ở quầy lễ tân."
+ },
+ "retain": {
+  "nh": []
+ },
+ "occur": {
+  "nh": []
+ },
+ "recover": {
+  "nh": [],
+  "ex": "Sales have recovered since last year.",
+  "exVi": "Doanh số đã phục hồi từ năm ngoái."
+ },
+ "breakdown": {
+  "nh": []
+ },
+ "entitle": {
+  "nh": []
+ },
+ "strongly": {
+  "nh": []
+ },
+ "abruptly": {
+  "nh": [],
+  "ex": "The bus stopped abruptly to avoid a bicycle.",
+  "exVi": "Xe buýt dừng đột ngột để tránh một chiếc xe đạp."
+ },
+ "gradually": {
+  "nh": [],
+  "ex": "Prices will rise gradually over the next year.",
+  "exVi": "Giá sẽ tăng dần trong năm tới."
+ },
+ "diligently": {
+  "nh": []
+ },
+ "regrettably": {
+  "nh": []
+ },
+ "drastically": {
+  "nh": []
+ },
+ "specifically": {
+  "nh": []
+ },
+ "precisely": {
+  "nh": []
+ },
+ "consistently": {
+  "nh": []
+ },
+ "reluctant": {
+  "nh": [],
+  "ex": "Some staff were reluctant to use the new system.",
+  "exVi": "Vài nhân viên ngại dùng hệ thống mới."
+ },
+ "narrow": {
+  "nh": []
+ },
+ "clerk": {
+  "nh": []
+ },
+ "severe": {
+  "nh": []
+ },
+ "typical": {
+  "nh": []
+ },
+ "above": {
+  "nh": []
+ },
+ "waive": {
+  "nh": [
+   [
+    "wave",
+    "âm",
+    "Part 2: waive (miễn phí) và wave (vẫy tay) cùng âm /weɪv/"
+   ]
+  ],
+  "ex": "We will waive the delivery fee for orders over $50.",
+  "exVi": "Chúng tôi sẽ miễn phí giao hàng cho đơn trên 50 đô la."
+ },
+ "repeat": {
+  "nh": [],
+  "ex": "Could you repeat your order number, please?",
+  "exVi": "Bạn vui lòng nhắc lại mã đơn hàng được không?"
+ },
+ "resign": {
+  "nh": []
+ },
+ "redeem": {
+  "nh": []
+ },
+ "housing": {
+  "nh": []
+ },
+ "farewell": {
+  "nh": []
+ },
+ "refurbish": {
+  "nh": []
+ },
+ "walkway": {
+  "nh": []
+ },
+ "poor": {
+  "nh": []
+ },
+ "liaison": {
+  "nh": []
+ },
+ "worksite": {
+  "nh": []
+ },
+ "referral": {
+  "nh": []
+ },
+ "certification": {
+  "nh": []
+ },
+ "supervise": {
+  "nh": [],
+  "ex": "Ms. Park supervises the night shift.",
+  "exVi": "Cô Park giám sát ca đêm."
+ },
+ "managerial": {
+  "nh": []
+ },
+ "interpersonal": {
+  "nh": []
+ },
+ "forklift": {
+  "nh": []
+ },
+ "pallet": {
+  "nh": []
+ },
+ "recruiter": {
+  "nh": []
+ },
+ "sanctuary": {
+  "nh": []
+ },
+ "considerate": {
+  "nh": []
+ },
+ "abundant": {
+  "nh": []
+ },
+ "unwanted": {
+  "nh": []
+ },
+ "layover": {
+  "nh": []
+ },
+ "sedan": {
+  "nh": []
+ },
+ "publicize": {
+  "nh": []
+ },
+ "implementation": {
+  "nh": []
+ },
+ "customize": {
+  "nh": []
+ },
+ "contribute": {
+  "nh": [],
+  "ex": "Everyone contributed ideas to the project.",
+  "exVi": "Mọi người đều đóng góp ý tưởng cho dự án."
+ },
+ "collaboratively": {
+  "nh": []
+ },
+ "coordinate": {
+  "nh": []
+ },
+ "illness": {
+  "nh": [],
+  "ex": "Staff who miss work due to illness should call their manager.",
+  "exVi": "Nhân viên nghỉ làm vì ốm nên gọi cho quản lý."
+ },
+ "laboratory": {
+  "nh": []
+ },
+ "prior": {
+  "nh": []
+ },
+ "commute": {
+  "nh": []
+ },
+ "cooperate": {
+  "nh": [],
+  "ex": "Please cooperate with the security staff.",
+  "exVi": "Vui lòng hợp tác với nhân viên an ninh."
+ },
+ "preference": {
+  "nh": []
+ },
+ "summit": {
+  "nh": []
+ },
+ "indoor": {
+  "nh": []
+ },
+ "freely": {
+  "nh": []
+ },
+ "freedom": {
+  "nh": [],
+  "ex": "Employees have the freedom to choose their working hours.",
+  "exVi": "Nhân viên được tự do chọn giờ làm."
+ },
+ "assessment": {
+  "nh": [],
+  "ex": "Every employee receives a yearly performance assessment.",
+  "exVi": "Mỗi nhân viên được đánh giá kết quả làm việc hằng năm."
+ },
+ "extensive": {
+  "nh": [
+   [
+    "expensive",
+    "chữ",
+    "expensive = đắt (an expensive hotel); extensive = rộng, bao quát (extensive experience)"
+   ]
+  ]
+ },
+ "workforce": {
+  "nh": []
+ },
+ "twist": {
+  "nh": [],
+  "ex": "The cable was twisted behind the desk.",
+  "exVi": "Sợi cáp bị xoắn phía sau bàn."
+ },
+ "insert": {
+  "nh": []
+ },
+ "impression": {
+  "nh": []
+ },
+ "exercise": {
+  "nh": []
+ },
+ "intensity": {
+  "nh": []
+ },
+ "voluntary": {
+  "nh": []
+ },
+ "injury": {
+  "nh": [],
+  "ex": "Report any injury at work to your supervisor.",
+  "exVi": "Hãy báo mọi chấn thương khi làm việc cho người giám sát."
+ },
+ "yourself": {
+  "nh": [],
+  "ex": "Please introduce yourself to the group.",
+  "exVi": "Vui lòng tự giới thiệu với cả nhóm."
+ },
+ "instance": {
+  "nh": []
+ },
+ "comment": {
+  "nh": [],
+  "ex": "Please send your comments on the draft by Friday.",
+  "exVi": "Vui lòng gửi nhận xét về bản nháp trước thứ Sáu."
+ },
+ "uncomfortable": {
+  "nh": []
+ },
+ "arrival": {
+  "nh": []
+ },
+ "against": {
+  "nh": [],
+  "ex": "A ladder is leaning against the wall.",
+  "exVi": "Một cái thang đang dựa vào tường."
+ },
+ "administrative": {
+  "nh": []
+ },
+ "investment": {
+  "nh": []
+ },
+ "disappointment": {
+  "nh": []
+ },
+ "relative": {
+  "nh": [],
+  "ex": "Many staff visit relatives during the holiday.",
+  "exVi": "Nhiều nhân viên về thăm họ hàng trong kỳ nghỉ."
+ },
+ "negotiate": {
+  "nh": []
+ },
+ "length": {
+  "nh": []
+ },
+ "microwave": {
+  "nh": []
+ }
+}
