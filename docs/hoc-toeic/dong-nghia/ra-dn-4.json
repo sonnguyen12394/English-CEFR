@@ -50,7 +50,14 @@
   "d": "The instructor will run a safety class for new employees.",
   "vi": "Huấn luyện viên sẽ dẫn một buổi học an toàn cho nhân viên mới."
  },
- "north": null,
+ "north": {
+  "s": [
+   "northern"
+  ],
+  "g": "The hotel is on the north side of the lake.",
+  "d": "The hotel is located on the lake's northern side.",
+  "vi": "Khách sạn nằm ở phía bắc hồ."
+ },
  "festival": {
   "s": [
    "celebration",
@@ -160,7 +167,15 @@
   "d": "Sales usually decline during the winter months.",
   "vi": "Doanh số thường giảm vào những tháng mùa đông."
  },
- "remember": null,
+ "remember": {
+  "s": [
+   "don't forget",
+   "make sure"
+  ],
+  "g": "Please remember to turn off the lights when you leave.",
+  "d": "Please don't forget to switch off the lights when you leave.",
+  "vi": "Xin nhớ tắt đèn khi ra về."
+ },
  "heavy": {
   "s": [
    "hefty"
@@ -324,7 +339,15 @@
   "d": "Please leave your jacket at the restaurant's entrance.",
   "vi": "Vui lòng để áo khoác của bạn ở lối vào nhà hàng."
  },
- "ground": null,
+ "ground": {
+  "s": [
+   "first floor",
+   "lobby level"
+  ],
+  "g": "The café is on the ground floor of the building.",
+  "d": "The café is located on the building's first floor.",
+  "vi": "Quán cà phê nằm ở tầng trệt của tòa nhà."
+ },
  "afraid": {
   "s": [
    "sorry to say"
@@ -391,7 +414,14 @@
   "d": "Please never let your baggage out of your sight.",
   "vi": "Vui lòng giữ hành lý bên mình mọi lúc."
  },
- "retirement": null,
+ "retirement": {
+  "s": [
+   "departure"
+  ],
+  "g": "Mr. Lee announced his retirement after thirty years with the firm.",
+  "d": "Mr. Lee announced he will stop working after thirty years with the firm.",
+  "vi": "Ông Lee thông báo nghỉ hưu sau ba mươi năm làm việc ở công ty."
+ },
  "past": {
   "s": [
    "previous",
@@ -484,8 +514,7 @@
  },
  "participate": {
   "s": [
-   "take part",
-   "join in"
+   "take part"
   ],
   "g": "All employees are encouraged to participate in the survey.",
   "d": "Every staff member is urged to take part in the survey.",
@@ -608,11 +637,12 @@
  },
  "cater": {
   "s": [
-   "provide food"
+   "provide food for",
+   "serve food at"
   ],
-  "g": "The restaurant can cater events for up to two hundred guests.",
-  "d": "The restaurant can supply meals for gatherings of as many as two hundred people.",
-  "vi": "Nhà hàng có thể phục vụ tiệc cho các sự kiện lên đến hai trăm khách."
+  "g": "The restaurant can cater for events of up to two hundred guests.",
+  "d": "The restaurant can provide food for events with as many as two hundred guests.",
+  "vi": "Nhà hàng có thể phục vụ ăn uống cho sự kiện đến hai trăm khách."
  },
  "memo": {
   "s": [
@@ -649,18 +679,19 @@
  },
  "map": {
   "s": [
-   "plan"
+   "floor plan",
+   "layout"
   ],
-  "g": "A map of the city is available at the front desk.",
-  "d": "A plan of the town can be obtained at reception.",
-  "vi": "Bản đồ thành phố có sẵn tại quầy lễ tân."
+  "g": "A map of the building is posted next to the elevator.",
+  "d": "A floor plan of the building is posted beside the elevator.",
+  "vi": "Sơ đồ tòa nhà được dán cạnh thang máy."
  },
  "trial": {
   "s": [
-   "test period"
+   "evaluation period"
   ],
   "g": "The software is available for a thirty-day free trial.",
-  "d": "You can test the program at no cost for a month.",
+  "d": "You can try the software for thirty days at no cost.",
   "vi": "Phần mềm có thể dùng thử miễn phí ba mươi ngày."
  },
  "mountain": {
@@ -877,7 +908,14 @@
   "d": "The parcel should arrive within three days.",
   "vi": "Gói hàng sẽ đến chỗ bạn trong vòng ba ngày."
  },
- "extension": null,
+ "extension": {
+  "s": [
+   "postponement"
+  ],
+  "g": "The client requested an extension of the payment deadline.",
+  "d": "The client asked to push back the payment deadline.",
+  "vi": "Khách hàng xin gia hạn hạn thanh toán."
+ },
  "concert": {
   "s": [
    "musical performance",
@@ -957,10 +995,10 @@
  },
  "bay": {
   "s": [
-   "inlet"
+   "water"
   ],
   "g": "The hotel has a beautiful view of the bay.",
-  "d": "The hotel offers a lovely view of the inlet.",
+  "d": "The hotel offers a lovely view of the water.",
   "vi": "Khách sạn có tầm nhìn đẹp ra vịnh."
  },
  "standard": {
@@ -972,7 +1010,14 @@
   "d": "The goods have to satisfy global benchmarks for safety.",
   "vi": "Sản phẩm phải đáp ứng các tiêu chuẩn an toàn quốc tế."
  },
- "anniversary": null,
+ "anniversary": {
+  "s": [
+   "years in business"
+  ],
+  "g": "The store is celebrating its tenth anniversary with a big sale.",
+  "d": "The store is celebrating ten years in business with a big sale.",
+  "vi": "Cửa hàng kỷ niệm mười năm thành lập bằng một đợt giảm giá lớn."
+ },
  "special": {
   "s": [
    "exclusive"
@@ -991,7 +1036,7 @@
  },
  "recently": {
   "s": [
-   "lately",
+   "just",
    "not long ago"
   ],
   "g": "The company recently opened a branch in Vietnam.",
@@ -1025,7 +1070,15 @@
   "d": "The supplier brings fresh fruit to the café every morning.",
   "vi": "Người bán hàng giao trái cây tươi đến quán cà phê mỗi sáng."
  },
- "fund": null,
+ "fund": {
+  "s": [
+   "foundation",
+   "pool of money"
+  ],
+  "g": "The company set up a fund to support local artists.",
+  "d": "The company set aside money to support local artists.",
+  "vi": "Công ty lập một quỹ để hỗ trợ nghệ sĩ địa phương."
+ },
  "ad": {
   "s": [
    "advertisement",
@@ -1044,7 +1097,15 @@
   "d": "This program will meet the requirements of a small workplace.",
   "vi": "Phần mềm này sẽ phù hợp với nhu cầu của một văn phòng nhỏ."
  },
- "court": null,
+ "court": {
+  "s": [
+   "dining area",
+   "eating area"
+  ],
+  "g": "The mall's food court is on the third floor.",
+  "d": "The mall's dining area is on the third floor.",
+  "vi": "Khu ẩm thực của trung tâm thương mại ở tầng ba."
+ },
  "bake": {
   "s": [
    "make"
@@ -1053,7 +1114,14 @@
   "d": "The café will make fresh loaves every morning.",
   "vi": "Quán cà phê sẽ nướng bánh mì tươi mỗi sáng."
  },
- "terminal": null,
+ "terminal": {
+  "s": [
+   "airport"
+  ],
+  "g": "Passengers should arrive at the terminal two hours before departure.",
+  "d": "Passengers should get to the airport two hours before their flight.",
+  "vi": "Hành khách nên đến nhà ga trước giờ khởi hành hai tiếng."
+ },
  "fuel": {
   "s": [
    "gas",
@@ -1074,7 +1142,7 @@
  },
  "activity": {
   "s": [
-   "pastime"
+   "recreational options"
   ],
   "g": "The hotel offers many outdoor activities for guests.",
   "d": "The hotel gives guests plenty of ways to spend time outside.",
@@ -1184,7 +1252,14 @@
   "d": "Workers are given an incentive for outstanding results.",
   "vi": "Nhân viên nhận phần thưởng khi làm việc xuất sắc."
  },
- "lane": null,
+ "lane": {
+  "s": [
+   "side of the road"
+  ],
+  "g": "Drivers should use the right lane to exit the highway.",
+  "d": "Drivers should keep to the right to leave the highway.",
+  "vi": "Tài xế nên đi làn phải để ra khỏi đường cao tốc."
+ },
  "upper": {
   "s": [
    "higher",
@@ -1260,8 +1335,7 @@
  },
  "option": {
   "s": [
-   "choice",
-   "alternative"
+   "choice"
   ],
   "g": "Customers have the option of paying in installments.",
   "d": "Shoppers may choose to settle the bill in several parts.",
@@ -1287,7 +1361,6 @@
  },
  "eligible": {
   "s": [
-   "entitled",
    "qualified"
   ],
   "g": "Only full-time employees are eligible for this bonus.",
@@ -1383,10 +1456,11 @@
  },
  "brand": {
   "s": [
-   "label"
+   "labels",
+   "makers"
   ],
-  "g": "The store carries several well-known brands of shoes.",
-  "d": "The shop sells a number of famous labels of footwear.",
+  "g": "The store carries several well-known shoe brands.",
+  "d": "The shop sells shoes from several well-known makers.",
   "vi": "Cửa hàng bán nhiều nhãn hiệu giày nổi tiếng."
  },
  "sheet": {
@@ -1406,7 +1480,14 @@
   "d": "The firm's bulletin is distributed at the start of each month.",
   "vi": "Bản tin của công ty được gửi vào ngày đầu mỗi tháng."
  },
- "row": null,
+ "row": {
+  "s": [
+   "lines"
+  ],
+  "g": "The chairs have been arranged in rows.",
+  "d": "The chairs have been set out in lines.",
+  "vi": "Ghế được xếp thành hàng."
+ },
  "rid": {
   "s": [
    "dispose of",

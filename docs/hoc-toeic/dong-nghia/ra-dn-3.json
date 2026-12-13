@@ -268,7 +268,15 @@
   "d": "Please send your reply to the invitation by the end of the week.",
   "vi": "Vui lòng phản hồi lời mời trước cuối tuần."
  },
- "credit": null,
+ "credit": {
+  "s": [
+   "refund",
+   "reimbursement"
+  ],
+  "g": "A credit of twenty dollars has been added to your account.",
+  "d": "Twenty dollars has been returned to your account.",
+  "vi": "Khoản hoàn hai mươi đô-la đã được ghi vào tài khoản của quý khách."
+ },
  "drop": {
   "s": [
    "fall",
@@ -544,7 +552,15 @@
   "d": "The company ought to manage its assets more carefully.",
   "vi": "Công ty nên sử dụng nguồn lực của mình khôn ngoan hơn."
  },
- "security": null,
+ "security": {
+  "s": [
+   "protection",
+   "safety measures"
+  ],
+  "g": "The company has increased security at all of its warehouses.",
+  "d": "The company has stepped up safety measures at every warehouse.",
+  "vi": "Công ty đã tăng cường an ninh tại tất cả các kho hàng."
+ },
  "policy": {
   "s": [
    "rule"
@@ -562,15 +578,21 @@
   "d": "The new bakery is on the boulevard opposite the bank.",
   "vi": "Tiệm bánh mới nằm trên đại lộ, đối diện ngân hàng."
  },
- "printing": null,
+ "printing": {
+  "s": [
+   "production"
+  ],
+  "g": "The printing of the brochures will take two days.",
+  "d": "Producing the brochures will take two days.",
+  "vi": "Việc in tờ quảng cáo sẽ mất hai ngày."
+ },
  "possible": {
   "s": [
-   "feasible",
-   "achievable"
+   "feasible"
   ],
   "g": "It may be possible to finish the report by Monday.",
-  "d": "Completing the report by Monday may be feasible.",
-  "vi": "Có thể hoàn thành báo cáo trước thứ Hai."
+  "d": "Finishing the report by Monday may be feasible.",
+  "vi": "Có lẽ có thể hoàn thành báo cáo trước thứ Hai."
  },
  "expire": {
   "s": [
@@ -712,10 +734,10 @@
  },
  "addition": {
   "s": [
-   "extra"
+   "improvement"
   ],
   "g": "The new café is a welcome addition to our building.",
-  "d": "The new coffee shop is a pleasant extra for our building.",
+  "d": "The new coffee shop is a welcome improvement to our building.",
   "vi": "Quán cà phê mới là một bổ sung đáng hoan nghênh cho tòa nhà của chúng tôi."
  },
  "remove": {
@@ -779,7 +801,15 @@
   "d": "Please submit your application to the personnel office.",
   "vi": "Vui lòng gửi đơn ứng tuyển đến phòng nhân sự."
  },
- "noise": null,
+ "noise": {
+  "s": [
+   "loud sounds",
+   "disturbance"
+  ],
+  "g": "Guests complained about the noise from the construction site.",
+  "d": "Guests complained about the loud sounds from the construction site.",
+  "vi": "Khách phàn nàn về tiếng ồn từ công trường."
+ },
  "campaign": {
   "s": [
    "promotion",
@@ -916,7 +946,15 @@
   "d": "The two items have comparable features, though they are priced differently.",
   "vi": "Hai sản phẩm có tính năng tương tự nhưng giá khác nhau."
  },
- "farm": null,
+ "farm": {
+  "s": [
+   "grower",
+   "producer"
+  ],
+  "g": "The restaurant buys its vegetables from a local farm.",
+  "d": "The restaurant gets its vegetables from a nearby grower.",
+  "vi": "Nhà hàng mua rau từ một trang trại địa phương."
+ },
  "almost": {
   "s": [
    "nearly",
@@ -938,10 +976,11 @@
  "January": null,
  "construction": {
   "s": [
-   "building work"
+   "building work",
+   "work"
   ],
-  "g": "Construction of the new bridge will begin next spring.",
-  "d": "Work on putting up the new bridge will start next spring.",
+  "g": "Construction on the new bridge will begin next spring.",
+  "d": "Work on the new bridge will start next spring.",
   "vi": "Việc xây dựng cây cầu mới sẽ bắt đầu vào mùa xuân năm sau."
  },
  "therefore": {
@@ -950,7 +989,7 @@
    "consequently"
   ],
   "g": "The shipment was late; therefore, we offered a refund.",
-  "d": "The delivery arrived behind schedule, so we gave money back.",
+  "d": "The delivery arrived late; as a result, we offered a refund.",
   "vi": "Lô hàng đến trễ, vì vậy chúng tôi đã đề nghị hoàn tiền."
  },
  "prepared": {
@@ -1191,8 +1230,7 @@
  },
  "complain": {
   "s": [
-   "express dissatisfaction",
-   "protest"
+   "express dissatisfaction"
   ],
   "g": "Several customers complained about the long waiting time.",
   "d": "A number of shoppers said they were unhappy about waiting so long.",
@@ -1285,11 +1323,11 @@
  },
  "leader": {
   "s": [
-   "head",
-   "manager"
+   "manager",
+   "supervisor"
   ],
   "g": "The team leader will report the results on Friday.",
-  "d": "The team head will present the results on Friday.",
+  "d": "The team manager will present the results on Friday.",
   "vi": "Trưởng nhóm sẽ báo cáo kết quả vào thứ Sáu."
  },
  "patience": {

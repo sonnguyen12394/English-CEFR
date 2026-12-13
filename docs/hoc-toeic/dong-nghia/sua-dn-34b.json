@@ -1,0 +1,401 @@
+[
+ {
+  "w": "therefore",
+  "loi": "d đổi offered thành gave",
+  "sua": {
+   "s": [
+    "as a result",
+    "consequently"
+   ],
+   "g": "The shipment was late; therefore, we offered a refund.",
+   "d": "The delivery arrived late; as a result, we offered a refund.",
+   "vi": "Lô hàng đến trễ, vì vậy chúng tôi đã đề nghị hoàn tiền."
+  }
+ },
+ {
+  "w": "possible",
+  "loi": "achievable gượng; vi mất 'may'",
+  "sua": {
+   "s": [
+    "feasible"
+   ],
+   "g": "It may be possible to finish the report by Monday.",
+   "d": "Finishing the report by Monday may be feasible.",
+   "vi": "Có lẽ có thể hoàn thành báo cáo trước thứ Hai."
+  }
+ },
+ {
+  "w": "recently",
+  "loi": "lately + quá khứ đơn sai",
+  "sua": {
+   "s": [
+    "just",
+    "not long ago"
+   ],
+   "g": "The company recently opened a branch in Vietnam.",
+   "d": "The company opened a branch in Vietnam not long ago.",
+   "vi": "Công ty mới mở một chi nhánh ở Việt Nam."
+  }
+ },
+ {
+  "w": "cater",
+  "loi": "provide food events thiếu giới từ",
+  "sua": {
+   "s": [
+    "provide food for",
+    "serve food at"
+   ],
+   "g": "The restaurant can cater for events of up to two hundred guests.",
+   "d": "The restaurant can provide food for events with as many as two hundred guests.",
+   "vi": "Nhà hàng có thể phục vụ ăn uống cho sự kiện đến hai trăm khách."
+  }
+ },
+ {
+  "w": "leader",
+  "loi": "team head không tự nhiên",
+  "sua": {
+   "s": [
+    "manager",
+    "supervisor"
+   ],
+   "g": "The team leader will report the results on Friday.",
+   "d": "The team manager will present the results on Friday.",
+   "vi": "Trưởng nhóm sẽ báo cáo kết quả vào thứ Sáu."
+  }
+ },
+ {
+  "w": "bay",
+  "loi": "inlet hẹp, khác nghĩa",
+  "sua": {
+   "s": [
+    "water"
+   ],
+   "g": "The hotel has a beautiful view of the bay.",
+   "d": "The hotel offers a lovely view of the water.",
+   "vi": "Khách sạn có tầm nhìn đẹp ra vịnh."
+  }
+ },
+ {
+  "w": "participate",
+  "loi": "join in in the survey",
+  "sua": {
+   "s": [
+    "take part"
+   ],
+   "g": "All employees are encouraged to participate in the survey.",
+   "d": "Every staff member is urged to take part in the survey.",
+   "vi": "Mọi nhân viên được khuyến khích tham gia khảo sát."
+  }
+ },
+ {
+  "w": "complain",
+  "loi": "protest mạnh hơn",
+  "sua": {
+   "s": [
+    "express dissatisfaction"
+   ],
+   "g": "Several customers complained about the long waiting time.",
+   "d": "A number of shoppers said they were unhappy about waiting so long.",
+   "vi": "Một số khách hàng đã phàn nàn về thời gian chờ quá lâu."
+  }
+ },
+ {
+  "w": "construction",
+  "loi": "building work of sai giới từ",
+  "sua": {
+   "s": [
+    "building work",
+    "work"
+   ],
+   "g": "Construction on the new bridge will begin next spring.",
+   "d": "Work on the new bridge will start next spring.",
+   "vi": "Việc xây dựng cây cầu mới sẽ bắt đầu vào mùa xuân năm sau."
+  }
+ },
+ {
+  "w": "eligible",
+  "loi": "entitled for sai giới từ",
+  "sua": {
+   "s": [
+    "qualified"
+   ],
+   "g": "Only full-time employees are eligible for this bonus.",
+   "d": "Only full-time employees qualify for this bonus.",
+   "vi": "Chỉ nhân viên toàn thời gian mới đủ điều kiện nhận khoản thưởng này."
+  }
+ },
+ {
+  "w": "addition",
+  "loi": "a welcome extra gượng",
+  "sua": {
+   "s": [
+    "improvement"
+   ],
+   "g": "The new café is a welcome addition to our building.",
+   "d": "The new coffee shop is a welcome improvement to our building.",
+   "vi": "Quán cà phê mới là một bổ sung đáng hoan nghênh cho tòa nhà của chúng tôi."
+  }
+ },
+ {
+  "w": "option",
+  "loi": "(nhẹ) the alternative of paying gượng",
+  "sua": {
+   "s": [
+    "choice"
+   ],
+   "g": "Customers have the option of paying in installments.",
+   "d": "Shoppers may choose to settle the bill in several parts.",
+   "vi": "Khách hàng có lựa chọn trả góp."
+  }
+ },
+ {
+  "w": "map",
+  "loi": "a plan of the city không tự nhiên",
+  "sua": {
+   "s": [
+    "floor plan",
+    "layout"
+   ],
+   "g": "A map of the building is posted next to the elevator.",
+   "d": "A floor plan of the building is posted beside the elevator.",
+   "vi": "Sơ đồ tòa nhà được dán cạnh thang máy."
+  }
+ },
+ {
+  "w": "activity",
+  "loi": "outdoor pastimes for guests gượng",
+  "sua": {
+   "s": [
+    "recreational options"
+   ],
+   "g": "The hotel offers many outdoor activities for guests.",
+   "d": "The hotel gives guests plenty of ways to spend time outside.",
+   "vi": "Khách sạn có nhiều hoạt động ngoài trời cho du khách."
+  }
+ },
+ {
+  "w": "brand",
+  "loi": "labels of shoes gượng",
+  "sua": {
+   "s": [
+    "labels",
+    "makers"
+   ],
+   "g": "The store carries several well-known shoe brands.",
+   "d": "The shop sells shoes from several well-known makers.",
+   "vi": "Cửa hàng bán nhiều nhãn hiệu giày nổi tiếng."
+  }
+ },
+ {
+  "w": "trial",
+  "loi": "free test period gượng; d đổi 30 ngày thành a month",
+  "sua": {
+   "s": [
+    "evaluation period"
+   ],
+   "g": "The software is available for a thirty-day free trial.",
+   "d": "You can try the software for thirty days at no cost.",
+   "vi": "Phần mềm có thể dùng thử miễn phí ba mươi ngày."
+  }
+ },
+ {
+  "w": "security",
+  "loi": "null sai luật 10",
+  "sua": {
+   "s": [
+    "protection",
+    "safety measures"
+   ],
+   "g": "The company has increased security at all of its warehouses.",
+   "d": "The company has stepped up safety measures at every warehouse.",
+   "vi": "Công ty đã tăng cường an ninh tại tất cả các kho hàng."
+  }
+ },
+ {
+  "w": "noise",
+  "loi": "null sai luật 10",
+  "sua": {
+   "s": [
+    "loud sounds",
+    "disturbance"
+   ],
+   "g": "Guests complained about the noise from the construction site.",
+   "d": "Guests complained about the loud sounds from the construction site.",
+   "vi": "Khách phàn nàn về tiếng ồn từ công trường."
+  }
+ },
+ {
+  "w": "remember",
+  "loi": "null sai (động từ có từ thay)",
+  "sua": {
+   "s": [
+    "don't forget",
+    "make sure"
+   ],
+   "g": "Please remember to turn off the lights when you leave.",
+   "d": "Please don't forget to switch off the lights when you leave.",
+   "vi": "Xin nhớ tắt đèn khi ra về."
+  }
+ },
+ {
+  "w": "ground",
+  "loi": "null sai luật 10",
+  "sua": {
+   "s": [
+    "first floor",
+    "lobby level"
+   ],
+   "g": "The café is on the ground floor of the building.",
+   "d": "The café is located on the building's first floor.",
+   "vi": "Quán cà phê nằm ở tầng trệt của tòa nhà."
+  }
+ },
+ {
+  "w": "retirement",
+  "loi": "null sai luật 10",
+  "sua": {
+   "s": [
+    "departure"
+   ],
+   "g": "Mr. Lee announced his retirement after thirty years with the firm.",
+   "d": "Mr. Lee announced he will stop working after thirty years with the firm.",
+   "vi": "Ông Lee thông báo nghỉ hưu sau ba mươi năm làm việc ở công ty."
+  }
+ },
+ {
+  "w": "extension",
+  "loi": "null sai; chọn nghĩa gia hạn (luật 7)",
+  "sua": {
+   "s": [
+    "postponement"
+   ],
+   "g": "The client requested an extension of the payment deadline.",
+   "d": "The client asked to push back the payment deadline.",
+   "vi": "Khách hàng xin gia hạn hạn thanh toán."
+  }
+ },
+ {
+  "w": "fund",
+  "loi": "null sai luật 10",
+  "sua": {
+   "s": [
+    "foundation",
+    "pool of money"
+   ],
+   "g": "The company set up a fund to support local artists.",
+   "d": "The company set aside money to support local artists.",
+   "vi": "Công ty lập một quỹ để hỗ trợ nghệ sĩ địa phương."
+  }
+ },
+ {
+  "w": "terminal",
+  "loi": "null sai (chỗ)",
+  "sua": {
+   "s": [
+    "airport"
+   ],
+   "g": "Passengers should arrive at the terminal two hours before departure.",
+   "d": "Passengers should get to the airport two hours before their flight.",
+   "vi": "Hành khách nên đến nhà ga trước giờ khởi hành hai tiếng."
+  }
+ },
+ {
+  "w": "lane",
+  "loi": "null sai (chỗ)",
+  "sua": {
+   "s": [
+    "side of the road"
+   ],
+   "g": "Drivers should use the right lane to exit the highway.",
+   "d": "Drivers should keep to the right to leave the highway.",
+   "vi": "Tài xế nên đi làn phải để ra khỏi đường cao tốc."
+  }
+ },
+ {
+  "w": "row",
+  "loi": "null sai (Part 1)",
+  "sua": {
+   "s": [
+    "lines"
+   ],
+   "g": "The chairs have been arranged in rows.",
+   "d": "The chairs have been set out in lines.",
+   "vi": "Ghế được xếp thành hàng."
+  }
+ },
+ {
+  "w": "north",
+  "loi": "null sai; có northern",
+  "sua": {
+   "s": [
+    "northern"
+   ],
+   "g": "The hotel is on the north side of the lake.",
+   "d": "The hotel is located on the lake's northern side.",
+   "vi": "Khách sạn nằm ở phía bắc hồ."
+  }
+ },
+ {
+  "w": "credit",
+  "loi": "null sai; chọn nghĩa tiền hoàn (luật 7)",
+  "sua": {
+   "s": [
+    "refund",
+    "reimbursement"
+   ],
+   "g": "A credit of twenty dollars has been added to your account.",
+   "d": "Twenty dollars has been returned to your account.",
+   "vi": "Khoản hoàn hai mươi đô-la đã được ghi vào tài khoản của quý khách."
+  }
+ },
+ {
+  "w": "farm",
+  "loi": "null sai (chỗ)",
+  "sua": {
+   "s": [
+    "grower",
+    "producer"
+   ],
+   "g": "The restaurant buys its vegetables from a local farm.",
+   "d": "The restaurant gets its vegetables from a nearby grower.",
+   "vi": "Nhà hàng mua rau từ một trang trại địa phương."
+  }
+ },
+ {
+  "w": "anniversary",
+  "loi": "null sai (thời gian)",
+  "sua": {
+   "s": [
+    "years in business"
+   ],
+   "g": "The store is celebrating its tenth anniversary with a big sale.",
+   "d": "The store is celebrating ten years in business with a big sale.",
+   "vi": "Cửa hàng kỷ niệm mười năm thành lập bằng một đợt giảm giá lớn."
+  }
+ },
+ {
+  "w": "printing",
+  "loi": "null sai",
+  "sua": {
+   "s": [
+    "production"
+   ],
+   "g": "The printing of the brochures will take two days.",
+   "d": "Producing the brochures will take two days.",
+   "vi": "Việc in tờ quảng cáo sẽ mất hai ngày."
+  }
+ },
+ {
+  "w": "court",
+  "loi": "null sai (chỗ); s thay cả cụm food court",
+  "sua": {
+   "s": [
+    "dining area",
+    "eating area"
+   ],
+   "g": "The mall's food court is on the third floor.",
+   "d": "The mall's dining area is on the third floor.",
+   "vi": "Khu ẩm thực của trung tâm thương mại ở tầng ba."
+  }
+ }
+]
