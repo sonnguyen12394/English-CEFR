@@ -1,0 +1,124 @@
+{
+ "unclear": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "confusing"
+   ],
+   "g": "Some of the assembly instructions were unclear.",
+   "d": "Some of the assembly instructions were confusing.",
+   "vi": "Một số hướng dẫn lắp ráp không rõ ràng."
+  }
+ },
+ "unemployment": {
+  "nh": []
+ },
+ "unite": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "merge",
+    "combine"
+   ],
+   "g": "The two companies will unite to form one large firm.",
+   "d": "The two companies will merge to form one large firm.",
+   "vi": "Hai công ty sẽ hợp nhất thành một công ty lớn."
+  }
+ },
+ "universal": {
+  "nh": []
+ },
+ "unlikely": {
+  "nh": [
+   [
+    "unlike",
+    "nghĩa",
+    "unlikely (adj) = khó xảy ra (rain is unlikely); unlike (prep) = không giống (unlike last year)"
+   ]
+  ],
+  "dn": {
+   "s": [
+    "improbable"
+   ],
+   "g": "It is unlikely that prices will fall this year.",
+   "d": "It is improbable that prices will fall this year.",
+   "vi": "Giá khó có thể giảm trong năm nay."
+  }
+ },
+ "wake": {
+  "nh": []
+ },
+ "weakness": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "drawback",
+    "weak point"
+   ],
+   "g": "The main weakness of this plan is its high cost.",
+   "d": "The main drawback of this plan is its high cost.",
+   "vi": "Điểm yếu chính của kế hoạch này là chi phí cao."
+  }
+ },
+ "wealth": {
+  "nh": []
+ },
+ "weekly": {
+  "nh": []
+ },
+ "wherever": {
+  "nh": []
+ },
+ "whisper": {
+  "nh": []
+ },
+ "widely": {
+  "nh": [
+   [
+    "wide",
+    "ngữ pháp",
+    "widely = rộng rãi, phổ biến (widely used); wide (adv) = hết cỡ (the door was wide open)"
+   ]
+  ],
+  "dn": {
+   "s": [
+    "commonly"
+   ],
+   "g": "Credit cards are widely accepted in this country.",
+   "d": "Credit cards are commonly accepted in this country.",
+   "vi": "Thẻ tín dụng được chấp nhận rộng rãi ở nước này."
+  }
+ },
+ "wine": {
+  "nh": []
+ },
+ "wise": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "sensible",
+    "smart"
+   ],
+   "g": "It would be wise to back up your files every day.",
+   "d": "It would be sensible to back up your files every day.",
+   "vi": "Sao lưu tệp mỗi ngày là việc khôn ngoan."
+  }
+ },
+ "witness": {
+  "nh": []
+ },
+ "yard": {
+  "nh": []
+ },
+ "zone": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "area"
+   ],
+   "g": "Please do not park in the delivery zone.",
+   "d": "Please do not park in the delivery area.",
+   "vi": "Vui lòng không đỗ xe ở khu vực giao hàng."
+  }
+ }
+}

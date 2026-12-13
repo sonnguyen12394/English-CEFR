@@ -25,3 +25,11 @@ Khung: Nation (2013), *Learning Vocabulary in Another Language*, 2nd ed. Biết 
 - Chưa có người thật (giáo viên) kiểm; AI soạn.
 - Họ từ: ~1.600 từ để rỗng; khi rỗng giao diện vẫn hiện "Cùng gốc có trong từ điển" tự tìm. Mẫu rỗng soát thấy ~15% lẽ ra có họ (đã sửa các từ thấy).
 - Chưa kiểm trên iPhone.
+
+## Đo lại v128 (13/12/2026, sau đợt "khung đủ 6 điều" cho cả kho)
+| Mã | v123 | v128 |
+|---|---|---|
+| N2 nghĩa + ví dụ công sở | ví dụ đời thường còn nhiều | viết lại 860 câu ví dụ sang bối cảnh công sở / dịch vụ / du lịch |
+| N4 đồng nghĩa | 1.360 | 2.462 (thêm 1.102, Opus soạn, phiên chính đọc ~10–15 mục mỗi lô: đạt) |
+| N7 dễ nhầm (`nh`, mục mới) | 0 | 573 từ (Part 2 âm giống, Part 5 chọn từ); bỏ ~20 cặp xa khi soát |
+Ghi chú: phần lớn từ không có cặp dễ nhầm thật → để trống, không hiện (luật khung).
