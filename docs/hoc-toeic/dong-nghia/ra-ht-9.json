@@ -11,13 +11,7 @@
    "sự xác minh"
   ]
  ],
- "lavish": [
-  [
-   "lavishly",
-   "adverb",
-   "xa hoa"
-  ]
- ],
+ "lavish": [],
  "dramatize": [
   [
    "dramatic",
@@ -25,79 +19,57 @@
    "kịch tính"
   ],
   [
-   "dramatization",
-   "noun",
-   "sự kịch tính hóa"
-  ],
-  [
    "dramatically",
    "adverb",
    "một cách đáng kể"
+  ],
+  [
+   "drama",
+   "noun",
+   "vở kịch"
+  ],
+  [
+   "dramatization",
+   "noun",
+   "sự kịch tính hóa"
   ]
  ],
  "dramatization": [
-  [
-   "dramatic",
-   "adjective",
-   "kịch tính"
-  ],
   [
    "dramatize",
    "verb",
    "kịch tính hóa"
   ],
   [
-   "dramatically",
-   "adverb",
-   "một cách đáng kể"
+   "dramatic",
+   "adjective",
+   "kịch tính"
+  ],
+  [
+   "drama",
+   "noun",
+   "vở kịch"
   ]
  ],
  "dramatically": [
   [
    "dramatic",
    "adjective",
-   "kịch tính"
+   "kịch tính, đáng kể"
+  ],
+  [
+   "drama",
+   "noun",
+   "vở kịch"
   ],
   [
    "dramatize",
    "verb",
    "kịch tính hóa"
-  ],
-  [
-   "dramatization",
-   "noun",
-   "sự kịch tính hóa"
-  ],
-  [
-   "drama",
-   "noun",
-   "phim truyền hình"
   ]
  ],
- "tedious": [
-  [
-   "tediously",
-   "adverb",
-   "nhàm chán"
-  ],
-  [
-   "tedium",
-   "noun",
-   "sự tẻ nhạt"
-  ]
- ],
- "impose": [
-  [
-   "imposition",
-   "noun",
-   "sự áp đặt"
-  ],
-  [
-   "imposing",
-   "adjective",
-   "oai vệ"
-  ]
- ],
+ "tedious": [],
+ "impose": [],
  "inhabit": [
   [
    "inhabitant",
@@ -105,9 +77,9 @@
    "cư dân"
   ],
   [
-   "habitat",
-   "noun",
-   "môi trường sống"
+   "uninhabited",
+   "adjective",
+   "không có người ở"
   ]
  ],
  "proportion": [
@@ -117,9 +89,9 @@
    "tỉ lệ thuận"
   ],
   [
-   "proportionate",
-   "adjective",
-   "cân xứng"
+   "proportionally",
+   "adverb",
+   "theo tỉ lệ"
   ]
  ],
  "confess": [
@@ -134,14 +106,14 @@
    "envy",
    "noun",
    "sự ghen tị"
+  ],
+  [
+   "enviable",
+   "adjective",
+   "đáng thèm muốn"
   ]
  ],
  "apprehensive": [
-  [
-   "apprehend",
-   "verb",
-   "bắt giữ"
-  ],
   [
    "apprehension",
    "noun",
@@ -186,16 +158,36 @@
  ],
  "dependably": [
   [
+   "dependable",
+   "adjective",
+   "đáng tin cậy"
+  ],
+  [
    "dependability",
    "noun",
    "độ tin cậy"
+  ],
+  [
+   "depend",
+   "verb",
+   "phụ thuộc, tin cậy"
   ]
  ],
  "dependability": [
   [
+   "dependable",
+   "adjective",
+   "đáng tin cậy"
+  ],
+  [
    "dependably",
    "adverb",
-   "đáng tin cậy"
+   "một cách đáng tin cậy"
+  ],
+  [
+   "depend",
+   "verb",
+   "phụ thuộc, tin cậy"
   ]
  ],
  "terminate": [
@@ -203,11 +195,6 @@
    "termination",
    "noun",
    "sự chấm dứt"
-  ],
-  [
-   "terminal",
-   "noun",
-   "nhà ga"
   ]
  ],
  "motivate": [
@@ -234,18 +221,7 @@
    "tiềm năng"
   ]
  ],
- "majestic": [
-  [
-   "majesty",
-   "noun",
-   "vẻ uy nghi"
-  ],
-  [
-   "majestically",
-   "adverb",
-   "uy nghi"
-  ]
- ],
+ "majestic": [],
  "drastic": [
   [
    "drastically",
@@ -301,13 +277,7 @@
    "vệ sinh"
   ]
  ],
- "remedy": [
-  [
-   "remedial",
-   "adjective",
-   "khắc phục"
-  ]
- ],
+ "remedy": [],
  "keypad": [],
  "wealthy": [
   [
@@ -317,11 +287,6 @@
   ]
  ],
  "humble": [
-  [
-   "humbly",
-   "adverb",
-   "khiêm tốn"
-  ],
   [
    "humility",
    "noun",
@@ -357,27 +322,17 @@
    "ambitious",
    "adjective",
    "đầy tham vọng"
-  ],
-  [
-   "ambitiously",
-   "adverb",
-   "đầy tham vọng"
   ]
  ],
- "rider": [],
- "tally": [],
- "deluded": [
+ "rider": [
   [
-   "delude",
+   "ride",
    "verb",
-   "đánh lừa"
-  ],
-  [
-   "delusion",
-   "noun",
-   "ảo tưởng"
+   "đi (xe)"
   ]
  ],
+ "tally": [],
+ "deluded": [],
  "complication": [
   [
    "complicate",
@@ -404,13 +359,7 @@
   ]
  ],
  "sprain": [],
- "bandage": [
-  [
-   "bandaged",
-   "adjective",
-   "được băng bó"
-  ]
- ],
+ "bandage": [],
  "splint": [],
  "defibrillator": [],
  "wool": [],
@@ -421,39 +370,17 @@
    "pack",
    "verb",
    "đóng gói"
-  ],
-  [
-   "packaging",
-   "noun",
-   "bao bì"
-  ],
-  [
-   "package",
-   "noun",
-   "gói hàng"
   ]
  ],
  "flash": [],
  "phase": [],
- "carpool": [
-  [
-   "pool",
-   "noun",
-   "bể bơi"
-  ]
- ],
+ "carpool": [],
  "zipper": [],
  "buckle": [],
  "turnaround": [],
  "dull": [],
  "stairway": [],
- "odor": [
-  [
-   "odorless",
-   "adjective",
-   "không mùi"
-  ]
- ],
+ "odor": [],
  "hallway": [],
  "dark": [
   [
@@ -499,13 +426,7 @@
    "giấy gói"
   ]
  ],
- "retime": [
-  [
-   "time",
-   "verb",
-   "chọn thời điểm"
-  ]
- ],
+ "retime": [],
  "patrol": [],
  "camp": [
   [
@@ -538,14 +459,9 @@
  ],
  "formal": [
   [
-   "form",
-   "noun",
-   "biểu mẫu"
-  ],
-  [
    "formally",
    "adverb",
-   "trang trọng"
+   "một cách trang trọng"
   ],
   [
    "informal",
@@ -563,11 +479,6 @@
    "object",
    "verb",
    "phản đối"
-  ],
-  [
-   "objective",
-   "noun",
-   "mục tiêu"
   ]
  ],
  "huddle": [],
@@ -576,32 +487,15 @@
    "modification",
    "noun",
    "sự sửa đổi"
-  ]
- ],
- "obstacle": [
-  [
-   "obstruct",
-   "verb",
-   "cản trở"
   ],
   [
-   "obstruction",
-   "noun",
-   "sự cản trở"
+   "modified",
+   "adjective",
+   "đã được sửa đổi"
   ]
  ],
- "makeup": [
-  [
-   "make",
-   "verb",
-   "làm"
-  ],
-  [
-   "maker",
-   "noun",
-   "nhà sản xuất"
-  ]
- ],
+ "obstacle": [],
+ "makeup": [],
  "panelist": [
   [
    "panel",
@@ -638,19 +532,20 @@
  "sunset": [],
  "breakwater": [],
  "silo": [],
- "aboard": [],
+ "aboard": [
+  [
+   "board",
+   "verb",
+   "lên (tàu, máy bay)"
+  ]
+ ],
  "deckhand": [],
  "chip": [],
  "sightseeing": [
   [
    "sight",
    "noun",
-   "cảnh"
-  ],
-  [
-   "sightseer",
-   "noun",
-   "khách tham quan"
+   "cảnh, thắng cảnh"
   ]
  ],
  "lace": [
@@ -707,6 +602,11 @@
    "divide",
    "verb",
    "chia"
+  ],
+  [
+   "division",
+   "noun",
+   "sự phân chia"
   ]
  ],
  "suppress": [
@@ -719,11 +619,6 @@
  "supplant": [],
  "vital": [
   [
-   "vitally",
-   "adverb",
-   "cực kỳ"
-  ],
-  [
    "vitality",
    "noun",
    "sức sống"
@@ -731,13 +626,7 @@
  ],
  "breakup": [],
  "breakout": [],
- "vest": [
-  [
-   "vested",
-   "adjective",
-   "được trao quyền"
-  ]
- ],
+ "vest": [],
  "escort": [],
  "converse": [
   [
@@ -810,11 +699,6 @@
    "lodging",
    "noun",
    "chỗ ở"
-  ],
-  [
-   "lodger",
-   "noun",
-   "người ở trọ"
   ]
  ],
  "overstate": [
@@ -917,11 +801,6 @@
  ],
  "assortment": [
   [
-   "assort",
-   "verb",
-   "phân loại"
-  ],
-  [
    "assorted",
    "adjective",
    "đa dạng"
@@ -973,11 +852,6 @@
    "enrich",
    "verb",
    "làm giàu"
-  ],
-  [
-   "enriching",
-   "adjective",
-   "bổ ích"
   ]
  ],
  "endorsement": [
@@ -1010,12 +884,7 @@
   [
    "delicate",
    "adjective",
-   "mỏng manh"
-  ],
-  [
-   "delicately",
-   "adverb",
-   "tinh tế"
+   "mỏng manh, tinh tế"
   ]
  ],
  "dashboard": [],
@@ -1082,13 +951,7 @@
  ],
  "goggles": [],
  "corridor": [],
- "splash": [
-  [
-   "splatter",
-   "verb",
-   "bắn tung tóe"
-  ]
- ],
+ "splash": [],
  "offense": [
   [
    "offend",
@@ -1183,14 +1046,15 @@
    "sew",
    "verb",
    "may"
-  ],
-  [
-   "sewer",
-   "noun",
-   "cống thoát nước"
   ]
  ],
- "gold": [],
+ "gold": [
+  [
+   "golden",
+   "adjective",
+   "bằng vàng, vàng óng"
+  ]
+ ],
  "stitch": [
   [
    "stitching",
@@ -1252,19 +1116,13 @@
    "sự chấp thuận"
   ],
   [
-   "approvingly",
-   "adverb",
-   "tán thành"
+   "approved",
+   "adjective",
+   "đã được duyệt"
   ]
  ],
  "podium": [],
- "conceal": [
-  [
-   "concealment",
-   "noun",
-   "sự che giấu"
-  ]
- ],
+ "conceal": [],
  "church": [],
  "string": [],
  "pedal": [],
@@ -1299,13 +1157,7 @@
    "làm ẩm"
   ]
  ],
- "upright": [
-  [
-   "right",
-   "adjective",
-   "đúng"
-  ]
- ],
+ "upright": [],
  "anytime": [],
  "tighten": [
   [
@@ -1319,7 +1171,18 @@
    "chặt"
   ]
  ],
- "untuned": [],
+ "untuned": [
+  [
+   "tune",
+   "verb",
+   "chỉnh âm"
+  ],
+  [
+   "tuning",
+   "noun",
+   "việc chỉnh âm"
+  ]
+ ],
  "shelving": [
   [
    "shelf",
@@ -1398,14 +1261,19 @@
  ],
  "sensitive": [
   [
+   "sensitivity",
+   "noun",
+   "độ nhạy cảm"
+  ],
+  [
+   "insensitive",
+   "adjective",
+   "thiếu nhạy cảm"
+  ],
+  [
    "sense",
    "noun",
    "giác quan"
-  ],
-  [
-   "sensor",
-   "noun",
-   "cảm biến"
   ]
  ],
  "lieu": [],
@@ -1421,12 +1289,28 @@
    "bất ngờ"
   ],
   [
+   "unexpectedly",
+   "adverb",
+   "một cách bất ngờ"
+  ],
+  [
    "expectation",
    "noun",
    "kỳ vọng"
   ]
  ],
- "unexpecting": [],
+ "unexpecting": [
+  [
+   "expect",
+   "verb",
+   "mong đợi"
+  ],
+  [
+   "unexpected",
+   "adjective",
+   "bất ngờ"
+  ]
+ ],
  "invention": [
   [
    "invent",
@@ -1490,25 +1374,14 @@
    "thiếu kiên nhẫn"
   ],
   [
-   "patient",
-   "adjective",
-   "kiên nhẫn"
+   "impatiently",
+   "adverb",
+   "một cách thiếu kiên nhẫn"
   ]
  ],
  "ballot": [],
  "premise": [],
- "rigid": [
-  [
-   "rigidly",
-   "adverb",
-   "cứng nhắc"
-  ],
-  [
-   "rigidity",
-   "noun",
-   "sự cứng nhắc"
-  ]
- ],
+ "rigid": [],
  "meager": [],
  "resignation": [
   [
@@ -1529,18 +1402,7 @@
    "một cách độc lập"
   ]
  ],
- "outdated": [
-  [
-   "date",
-   "verb",
-   "ghi ngày"
-  ],
-  [
-   "update",
-   "verb",
-   "cập nhật"
-  ]
- ],
+ "outdated": [],
  "strategic": [
   [
    "strategy",
@@ -1565,14 +1427,14 @@
    "chấp thuận"
   ],
   [
-   "unapproved",
-   "adjective",
-   "chưa được duyệt"
-  ],
-  [
    "approval",
    "noun",
    "sự chấp thuận"
+  ],
+  [
+   "disapprove",
+   "verb",
+   "không tán thành"
   ]
  ],
  "attain": [
@@ -1589,9 +1451,9 @@
  ],
  "convey": [
   [
-   "conveyance",
+   "conveyor",
    "noun",
-   "phương tiện chuyên chở"
+   "băng chuyền"
   ]
  ],
  "ordain": [],
@@ -1633,24 +1495,13 @@
    "thù địch"
   ]
  ],
- "fluorescent": [
-  [
-   "fluoresce",
-   "verb",
-   "phát huỳnh quang"
-  ]
- ],
+ "fluorescent": [],
  "bulb": [],
  "courthouse": [
   [
    "court",
    "noun",
    "tòa án"
-  ],
-  [
-   "courtyard",
-   "noun",
-   "sân trong"
   ]
  ],
  "disregard": [
@@ -1662,14 +1513,14 @@
  ],
  "bookkeeping": [
   [
-   "keep",
-   "verb",
-   "giữ"
-  ],
-  [
    "bookkeeper",
    "noun",
    "kế toán sổ sách"
+  ],
+  [
+   "keep",
+   "verb",
+   "giữ"
   ]
  ],
  "syllabus": [],
@@ -1710,13 +1561,7 @@
   ]
  ],
  "cardboard": [],
- "rattle": [
-  [
-   "rattling",
-   "adjective",
-   "lách cách"
-  ]
- ],
+ "rattle": [],
  "shook": [
   [
    "shake",
@@ -1781,11 +1626,6 @@
    "fabrication",
    "noun",
    "sự chế tạo"
-  ],
-  [
-   "fabric",
-   "noun",
-   "vải"
   ]
  ],
  "interpreter": [
@@ -1902,11 +1742,6 @@
    "hunger",
    "noun",
    "cơn đói"
-  ],
-  [
-   "hungrily",
-   "adverb",
-   "thèm khát"
   ]
  ],
  "midmorning": [],
@@ -1984,7 +1819,23 @@
    "lời khuyên"
   ]
  ],
- "advisably": [],
+ "advisably": [
+  [
+   "advisable",
+   "adjective",
+   "nên làm"
+  ],
+  [
+   "advise",
+   "verb",
+   "khuyên"
+  ],
+  [
+   "advice",
+   "noun",
+   "lời khuyên"
+  ]
+ ],
  "consultative": [
   [
    "consult",
@@ -2009,19 +1860,8 @@
    "giàn giáo"
   ]
  ],
- "dismantle": [
-  [
-   "dismantling",
-   "noun",
-   "việc tháo dỡ"
-  ]
- ],
+ "dismantle": [],
  "vigilant": [
-  [
-   "vigil",
-   "noun",
-   "sự canh thức"
-  ],
   [
    "vigilance",
    "noun",
@@ -2041,11 +1881,6 @@
   ]
  ],
  "originate": [
-  [
-   "origination",
-   "noun",
-   "sự khởi nguồn"
-  ],
   [
    "origin",
    "noun",
@@ -2076,11 +1911,6 @@
   [
    "original",
    "adjective",
-   "ban đầu"
-  ],
-  [
-   "originally",
-   "adverb",
    "ban đầu"
   ]
  ],
@@ -2114,13 +1944,7 @@
   ]
  ],
  "forgo": [],
- "abstract": [
-  [
-   "abstraction",
-   "noun",
-   "sự trừu tượng"
-  ]
- ],
+ "abstract": [],
  "affluent": [
   [
    "affluence",
@@ -2141,14 +1965,14 @@
    "thay đổi"
   ],
   [
-   "variably",
-   "adverb",
-   "một cách thay đổi"
-  ],
-  [
    "variety",
    "noun",
    "sự đa dạng"
+  ],
+  [
+   "various",
+   "adjective",
+   "khác nhau"
   ]
  ],
  "variably": [
@@ -2197,13 +2021,7 @@
    "dứt khoát"
   ]
  ],
- "dormant": [
-  [
-   "dormancy",
-   "noun",
-   "trạng thái ngủ"
-  ]
- ],
+ "dormant": [],
  "keynote": [],
  "strand": [
   [
@@ -2224,13 +2042,7 @@
    "vội vã"
   ]
  ],
- "neglect": [
-  [
-   "neglectful",
-   "adjective",
-   "cẩu thả"
-  ]
- ],
+ "neglect": [],
  "negate": [
   [
    "negation",
@@ -2260,11 +2072,6 @@
    "weakness",
    "noun",
    "điểm yếu"
-  ],
-  [
-   "weakly",
-   "adverb",
-   "yếu ớt"
   ]
  ],
  "indicative": [
@@ -2286,11 +2093,6 @@
  ],
  "dislocate": [
   [
-   "locate",
-   "verb",
-   "định vị"
-  ],
-  [
    "dislocation",
    "noun",
    "sự trật khớp"
@@ -2308,20 +2110,8 @@
    "trang web"
   ]
  ],
- "waver": [
-  [
-   "wavering",
-   "adjective",
-   "dao động"
-  ]
- ],
- "wane": [
-  [
-   "waning",
-   "adjective",
-   "suy giảm"
-  ]
- ],
+ "waver": [],
+ "wane": [],
  "seniority": [
   [
    "senior",
@@ -2334,11 +2124,6 @@
    "rotate",
    "verb",
    "xoay"
-  ],
-  [
-   "rotator",
-   "noun",
-   "bộ phận xoay"
   ]
  ],
  "rotator": [
@@ -2365,13 +2150,7 @@
    "bờ sông"
   ]
  ],
- "hone": [
-  [
-   "honed",
-   "adjective",
-   "được mài giũa"
-  ]
- ],
+ "hone": [],
  "generator": [
   [
    "generate",
@@ -2413,27 +2192,10 @@
    "được hoàn tiền"
   ]
  ],
- "podcast": [
-  [
-   "cast",
-   "verb",
-   "phát sóng"
-  ]
- ],
- "trim": [
-  [
-   "trimming",
-   "noun",
-   "phần cắt tỉa"
-  ]
- ],
+ "podcast": [],
+ "trim": [],
  "hum": [],
  "recreational": [
-  [
-   "recreate",
-   "verb",
-   "tái tạo"
-  ],
   [
    "recreation",
    "noun",
@@ -2452,18 +2214,7 @@
    "kiềm chế"
   ]
  ],
- "solvent": [
-  [
-   "solve",
-   "verb",
-   "giải quyết"
-  ],
-  [
-   "solution",
-   "noun",
-   "giải pháp"
-  ]
- ],
+ "solvent": [],
  "corrosive": [
   [
    "corrode",
@@ -2498,11 +2249,6 @@
    "cleanliness",
    "noun",
    "sự sạch sẽ"
-  ],
-  [
-   "cleanly",
-   "adverb",
-   "sạch sẽ"
   ]
  ],
  "rebuilt": [
@@ -2522,20 +2268,8 @@
    "xây lại"
   ]
  ],
- "script": [
-  [
-   "scripted",
-   "adjective",
-   "có kịch bản"
-  ]
- ],
- "faint": [
-  [
-   "faintly",
-   "adverb",
-   "mờ nhạt"
-  ]
- ],
+ "script": [],
+ "faint": [],
  "rewritten": [
   [
    "write",
@@ -2663,20 +2397,9 @@
    "compile",
    "verb",
    "biên soạn"
-  ],
-  [
-   "compiler",
-   "noun",
-   "người biên soạn"
   ]
  ],
- "abide": [
-  [
-   "abiding",
-   "adjective",
-   "bền vững"
-  ]
- ],
+ "abide": [],
  "accent": [
   [
    "accentuate",
@@ -2746,14 +2469,14 @@
  ],
  "alternatively": [
   [
-   "alternate",
-   "verb",
-   "luân phiên"
-  ],
-  [
    "alternative",
    "adjective",
    "thay thế"
+  ],
+  [
+   "alternate",
+   "adjective",
+   "luân phiên"
   ]
  ],
  "ambassador": [
@@ -2813,28 +2536,12 @@
  ],
  "annually": [
   [
-   "year",
-   "noun",
-   "năm"
-  ],
-  [
    "annual",
    "adjective",
    "hằng năm"
-  ],
-  [
-   "yearly",
-   "adjective",
-   "hằng năm"
   ]
  ],
- "anyhow": [
-  [
-   "how",
-   "adverb",
-   "thế nào"
-  ]
- ],
+ "anyhow": [],
  "appetizer": [
   [
    "appetite",
@@ -2864,11 +2571,6 @@
  "arc": [],
  "architectural": [
   [
-   "arch",
-   "noun",
-   "vòm"
-  ],
-  [
    "architect",
    "noun",
    "kiến trúc sư"
@@ -2889,20 +2591,9 @@
    "sleepy",
    "adjective",
    "buồn ngủ"
-  ],
-  [
-   "sleeper",
-   "noun",
-   "người ngủ"
   ]
  ],
- "attorney": [
-  [
-   "attorney-at-law",
-   "noun",
-   "luật sư"
-  ]
- ],
+ "attorney": [],
  "await": [
   [
    "wait",
@@ -2917,20 +2608,8 @@
    "do vi khuẩn"
   ]
  ],
- "balloon": [
-  [
-   "ballroom",
-   "noun",
-   "phòng khiêu vũ"
-  ]
- ],
- "ballroom": [
-  [
-   "balloon",
-   "noun",
-   "bong bóng"
-  ]
- ],
+ "balloon": [],
+ "ballroom": [],
  "banker": [
   [
    "bank",
@@ -2971,30 +2650,8 @@
    "thuộc sinh học"
   ]
  ],
- "blueprint": [
-  [
-   "print",
-   "verb",
-   "in"
-  ],
-  [
-   "printer",
-   "noun",
-   "máy in"
-  ],
-  [
-   "printing",
-   "noun",
-   "việc in ấn"
-  ]
- ],
- "briefcase": [
-  [
-   "case",
-   "noun",
-   "vụ việc"
-  ]
- ],
+ "blueprint": [],
+ "briefcase": [],
  "broaden": [
   [
    "broad",
@@ -3072,13 +2729,7 @@
    "cẩn thận"
   ]
  ],
- "cellphone": [
-  [
-   "cell",
-   "noun",
-   "tế bào"
-  ]
- ],
+ "cellphone": [],
  "charitable": [
   [
    "charity",
@@ -3119,21 +2770,9 @@
    "thuộc điện ảnh"
   ]
  ],
- "circuit": [
-  [
-   "circuitry",
-   "noun",
-   "hệ thống mạch"
-  ]
- ],
+ "circuit": [],
  "circus": [],
- "clap": [
-  [
-   "clapping",
-   "noun",
-   "tiếng vỗ tay"
-  ]
- ],
+ "clap": [],
  "classify": [
   [
    "classification",
@@ -3144,28 +2783,18 @@
    "classified",
    "adjective",
    "mật"
-  ],
-  [
-   "class",
-   "noun",
-   "lớp"
   ]
  ],
  "cleanliness": [
   [
    "clean",
-   "verb",
-   "làm sạch"
+   "adjective",
+   "sạch"
   ],
   [
    "cleaner",
    "noun",
    "chất tẩy rửa"
-  ],
-  [
-   "cleanly",
-   "adverb",
-   "sạch sẽ"
   ]
  ],
  "clip": [],
@@ -3208,11 +2837,6 @@
    "condition",
    "noun",
    "điều kiện"
-  ],
-  [
-   "conditional",
-   "adjective",
-   "có điều kiện"
   ],
   [
    "conditioning",
@@ -3267,11 +2891,6 @@
    "consign",
    "verb",
    "gửi bán"
-  ],
-  [
-   "consignee",
-   "noun",
-   "người nhận hàng"
   ]
  ],
  "contestant": [
@@ -3292,12 +2911,7 @@
   [
    "contract",
    "verb",
-   "thu hẹp"
-  ],
-  [
-   "contractor",
-   "noun",
-   "nhà thầu"
+   "co lại, thu hẹp"
   ]
  ],
  "contradict": [
@@ -3358,16 +2972,6 @@
    "copy",
    "noun",
    "bản sao"
-  ],
-  [
-   "copier",
-   "noun",
-   "máy photocopy"
-  ],
-  [
-   "photocopy",
-   "noun",
-   "bản photo"
   ]
  ],
  "cord": [
@@ -3409,12 +3013,28 @@
   ]
  ],
  "crane": [],
- "cumulative": [],
+ "cumulative": [
+  [
+   "accumulate",
+   "verb",
+   "tích lũy"
+  ],
+  [
+   "accumulation",
+   "noun",
+   "sự tích lũy"
+  ]
+ ],
  "deluxe": [
   [
    "luxury",
    "noun",
    "sự sang trọng"
+  ],
+  [
+   "luxurious",
+   "adjective",
+   "sang trọng"
   ]
  ],
  "descriptive": [
@@ -3460,22 +3080,10 @@
    "tàn khốc"
   ]
  ],
- "diagram": [
-  [
-   "diagrammatic",
-   "adjective",
-   "dạng sơ đồ"
-  ]
- ],
+ "diagram": [],
  "dial": [],
  "diamond": [],
- "diploma": [
-  [
-   "diplomat",
-   "noun",
-   "nhà ngoại giao"
-  ]
- ],
+ "diploma": [],
  "disable": [
   [
    "able",
@@ -3564,23 +3172,7 @@
    "sự sao chép"
   ]
  ],
- "duration": [
-  [
-   "last",
-   "verb",
-   "kéo dài"
-  ],
-  [
-   "durable",
-   "adjective",
-   "bền"
-  ],
-  [
-   "durability",
-   "noun",
-   "độ bền"
-  ]
- ],
+ "duration": [],
  "earthquake": [],
  "e-book": [],
  "economical": [
@@ -3724,11 +3316,6 @@
    "energy",
    "noun",
    "năng lượng"
-  ],
-  [
-   "energetically",
-   "adverb",
-   "năng động"
   ]
  ],
  "engagement": [
@@ -3779,18 +3366,7 @@
    "cục tẩy"
   ]
  ],
- "escalator": [
-  [
-   "escalate",
-   "verb",
-   "leo thang"
-  ],
-  [
-   "escalation",
-   "noun",
-   "sự leo thang"
-  ]
- ],
+ "escalator": [],
  "ethics": [
   [
    "ethic",
@@ -3892,11 +3468,6 @@
  "fiscal": [],
  "flextime": [
   [
-   "flex",
-   "verb",
-   "uốn"
-  ],
-  [
    "flexible",
    "adjective",
    "linh hoạt"
@@ -3937,11 +3508,6 @@
  "foreman": [],
  "fork": [],
  "formally": [
-  [
-   "form",
-   "noun",
-   "biểu mẫu"
-  ],
   [
    "formal",
    "adjective",
@@ -4026,21 +3592,9 @@
  ],
  "garbage": [],
  "gasoline": [],
- "generic": [
-  [
-   "generically",
-   "adverb",
-   "nói chung"
-  ]
- ],
+ "generic": [],
  "genre": [],
- "getaway": [
-  [
-   "get",
-   "verb",
-   "đi"
-  ]
- ],
+ "getaway": [],
  "gossip": [],
  "graduation": [
   [
@@ -4112,23 +3666,7 @@
    "bánh mì kẹp phô mai"
   ]
  ],
- "hardworking": [
-  [
-   "hard",
-   "adjective",
-   "khó"
-  ],
-  [
-   "hardship",
-   "noun",
-   "khó khăn"
-  ],
-  [
-   "hardly",
-   "adverb",
-   "hầu như không"
-  ]
- ],
+ "hardworking": [],
  "hazardous": [
   [
    "hazard",
@@ -4142,11 +3680,6 @@
    "health",
    "noun",
    "sức khỏe"
-  ],
-  [
-   "healthful",
-   "adjective",
-   "tốt cho sức khỏe"
   ],
   [
    "healthy",
