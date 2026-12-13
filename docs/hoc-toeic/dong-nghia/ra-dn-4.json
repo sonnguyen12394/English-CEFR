@@ -5,7 +5,7 @@
    "pleasant"
   ],
   "g": "The hotel rooms are quiet and very comfortable.",
-  "d": "The rooms at the hotel are peaceful and extremely cozy.",
+  "d": "The rooms at the hotel are quiet and very cozy.",
   "vi": "Các phòng khách sạn yên tĩnh và rất thoải mái."
  },
  "amount": {
@@ -21,7 +21,7 @@
    "procedure"
   ],
   "g": "The approval process usually takes about two weeks.",
-  "d": "The approval procedure normally lasts around fourteen days.",
+  "d": "The approval procedure normally lasts around two weeks.",
   "vi": "Quy trình phê duyệt thường mất khoảng hai tuần."
  },
  "create": {
@@ -30,7 +30,7 @@
    "develop"
   ],
   "g": "Our design team will create a new logo for the brand.",
-  "d": "Our design team will develop a new emblem for the brand.",
+  "d": "Our design team will develop a new logo for the brand.",
   "vi": "Nhóm thiết kế của chúng tôi sẽ tạo ra một biểu tượng mới cho thương hiệu."
  },
  "personal": {
@@ -38,7 +38,7 @@
    "private"
   ],
   "g": "Please do not leave personal items in the meeting room.",
-  "d": "Please take your own belongings out of the conference room.",
+  "d": "Please do not leave private belongings in the meeting room.",
   "vi": "Vui lòng không để đồ cá nhân trong phòng họp."
  },
  "trainer": {
@@ -69,11 +69,12 @@
  },
  "interested": {
   "s": [
-   "keen"
+   "keen",
+   "eager"
   ],
-  "g": "Anyone interested in the position should contact Ms. Lee.",
-  "d": "People who want the job should get in touch with Ms. Lee.",
-  "vi": "Ai quan tâm đến vị trí này nên liên hệ cô Lee."
+  "g": "Several clients are interested to learn more about our new service.",
+  "d": "Several clients are eager to learn more about our new service.",
+  "vi": "Một số khách hàng muốn tìm hiểu thêm về dịch vụ mới của chúng tôi."
  },
  "lock": {
   "s": [
@@ -105,7 +106,7 @@
    "sold out"
   ],
   "g": "The blue model is currently unavailable in our store.",
-  "d": "We do not have the blue model at present in our shop.",
+  "d": "We do not have the blue model in stock at present.",
   "vi": "Mẫu màu xanh dương hiện không có hàng ở cửa hàng của chúng tôi."
  },
  "bad": {
@@ -127,8 +128,7 @@
  },
  "depart": {
   "s": [
-   "leave",
-   "set off"
+   "leave"
   ],
   "g": "The next train will depart from platform two at nine.",
   "d": "The following train will leave from platform two at 9:00.",
@@ -155,7 +155,7 @@
    "passenger boat"
   ],
   "g": "The ferry to the island runs every thirty minutes.",
-  "d": "A passenger boat sails to the island twice an hour.",
+  "d": "The passenger boat to the island runs every thirty minutes.",
   "vi": "Phà ra đảo chạy ba mươi phút một chuyến."
  },
  "fall": {
@@ -230,11 +230,11 @@
  },
  "decide": {
   "s": [
-   "determine",
+   "settle",
    "make a choice"
   ],
   "g": "The committee will decide on the budget next week.",
-  "d": "The committee will make a choice about the budget next week.",
+  "d": "The committee will settle on the budget next week.",
   "vi": "Ủy ban sẽ quyết định ngân sách vào tuần sau."
  },
  "shut": {
@@ -267,9 +267,9 @@
   "s": [
    "in writing"
   ],
-  "g": "A written statement is required to request a refund.",
-  "d": "To request a refund, you must provide a statement in writing.",
-  "vi": "Cần có văn bản bằng chữ viết để yêu cầu hoàn tiền."
+  "g": "Your complaint must be written and sent to the main office.",
+  "d": "Your complaint must be in writing and sent to the main office.",
+  "vi": "Khiếu nại của bạn phải được viết thành văn bản và gửi đến văn phòng chính."
  },
  "panel": {
   "s": [
@@ -307,7 +307,6 @@
  },
  "rate": {
   "s": [
-   "percentage",
    "level"
   ],
   "g": "The unemployment rate dropped slightly last quarter.",
@@ -319,7 +318,7 @@
    "put on"
   ],
   "g": "Workers will load the boxes onto the truck at noon.",
-  "d": "Employees will put the cartons on the lorry at 12:00.",
+  "d": "Employees will put the boxes on the truck at noon.",
   "vi": "Công nhân sẽ chất các thùng hàng lên xe tải vào buổi trưa."
  },
  "vegetable": {
@@ -374,10 +373,10 @@
  },
  "always": {
   "s": [
-   "constantly"
+   "at all times"
   ],
   "g": "Our staff is always ready to help customers.",
-  "d": "Our employees are constantly prepared to assist shoppers.",
+  "d": "Our staff is ready to help customers at all times.",
   "vi": "Nhân viên của chúng tôi luôn sẵn sàng giúp đỡ khách hàng."
  },
  "recent": {
@@ -443,8 +442,7 @@
  },
  "chat": {
   "s": [
-   "talk",
-   "converse"
+   "talk"
   ],
   "g": "The managers chat briefly before each morning meeting.",
   "d": "The managers talk for a short time ahead of every morning session.",
@@ -522,8 +520,7 @@
  },
  "single": {
   "s": [
-   "one",
-   "individual"
+   "one"
   ],
   "g": "Each customer may purchase a single ticket per order.",
   "d": "Each shopper is allowed to buy one ticket for every order.",
@@ -614,7 +611,7 @@
    "head cook"
   ],
   "g": "The chef prepares fresh seafood every evening.",
-  "d": "The head cook makes fresh seafood dishes every night.",
+  "d": "The head cook prepares fresh seafood every evening.",
   "vi": "Đầu bếp chế biến hải sản tươi mỗi tối."
  },
  "air": {
@@ -632,7 +629,7 @@
    "if not"
   ],
   "g": "Please sign in; otherwise, you cannot enter the lab.",
-  "d": "You must register, or else you will not be allowed into the lab.",
+  "d": "Please sign in, or else you cannot enter the lab.",
   "vi": "Vui lòng đăng nhập, nếu không bạn không thể vào phòng thí nghiệm."
  },
  "cater": {
@@ -734,7 +731,7 @@
    "equipment"
   ],
   "g": "Workers must bring their own tools to the site.",
-  "d": "Employees need to bring their own instruments to the location.",
+  "d": "Workers must bring their own equipment to the site.",
   "vi": "Công nhân phải tự mang dụng cụ đến công trường."
  },
  "bench": {
@@ -888,7 +885,7 @@
    "upgrade"
   ],
   "g": "We hope to improve our customer service this year.",
-  "d": "We aim to enhance how we help clients this year.",
+  "d": "We hope to enhance our customer service this year.",
   "vi": "Chúng tôi hy vọng cải thiện dịch vụ khách hàng trong năm nay."
  },
  "celebrate": {
@@ -980,9 +977,9 @@
   "s": [
    "advancement"
   ],
-  "g": "She received a promotion after two years with the firm.",
-  "d": "She advanced to a higher position after two years at the firm.",
-  "vi": "Cô ấy được thăng chức sau hai năm làm việc tại công ty."
+  "g": "Employees who perform well have good chances of promotion.",
+  "d": "Employees who perform well have good chances of advancement.",
+  "vi": "Nhân viên làm việc tốt có nhiều cơ hội thăng chức."
  },
  "produce": {
   "s": [
@@ -1085,7 +1082,7 @@
    "commercial"
   ],
   "g": "The ad will run on local radio all week.",
-  "d": "The commercial will be broadcast on regional radio for seven days.",
+  "d": "The commercial will run on local radio all week.",
   "vi": "Quảng cáo sẽ phát trên đài địa phương cả tuần."
  },
  "fit": {
@@ -1545,7 +1542,7 @@
    "preserves"
   ],
   "g": "The bakery sells homemade jam made from local fruit.",
-  "d": "The bakery sells homemade fruit preserves from regional fruit.",
+  "d": "The bakery sells homemade preserves made from local fruit.",
   "vi": "Tiệm bánh bán mứt tự làm từ trái cây địa phương."
  },
  "important": {

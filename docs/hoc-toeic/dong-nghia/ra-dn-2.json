@@ -42,10 +42,11 @@
  },
  "entrance": {
   "s": [
-   "entry"
+   "entryway",
+   "way in"
   ],
   "g": "The main entrance is on the east side of the building.",
-  "d": "The main entry is on the east side of the building.",
+  "d": "The main way into the building is on its east side.",
   "vi": "Lối vào chính nằm ở phía đông của tòa nhà."
  },
  "application": {
@@ -199,11 +200,11 @@
  },
  "director": {
   "s": [
-   "executive"
+   "head"
   ],
-  "g": "The director will speak at the conference on Thursday.",
-  "d": "The executive will speak at the conference on Thursday.",
-  "vi": "Giám đốc sẽ phát biểu tại hội nghị vào thứ Năm."
+  "g": "The director of marketing will speak at the conference on Thursday.",
+  "d": "The head of marketing will give a talk at the conference on Thursday.",
+  "vi": "Giám đốc tiếp thị sẽ phát biểu tại hội nghị vào thứ Năm."
  },
  "airport": null,
  "submit": {
@@ -399,11 +400,11 @@
  },
  "equipment": {
   "s": [
-   "gear",
-   "apparatus"
+   "apparatus",
+   "instruments"
   ],
   "g": "All laboratory equipment must be cleaned after each use.",
-  "d": "All laboratory gear must be cleaned after each use.",
+  "d": "All laboratory instruments must be cleaned after each use.",
   "vi": "Mọi thiết bị trong phòng thí nghiệm phải được lau chùi sau mỗi lần dùng."
  },
  "appointment": {
@@ -435,10 +436,10 @@
  },
  "experience": {
   "s": [
-   "expertise"
+   "background"
   ],
   "g": "We are looking for someone with sales experience.",
-  "d": "We are looking for someone with sales expertise.",
+  "d": "We are looking for someone with a background in sales.",
   "vi": "Chúng tôi đang tìm người có kinh nghiệm bán hàng."
  },
  "indicate": {
@@ -470,11 +471,11 @@
  },
  "branch": {
   "s": [
-   "outlet",
-   "local office"
+   "location",
+   "office"
   ],
   "g": "The bank is opening a new branch in the city center.",
-  "d": "The bank is opening a new outlet in the city center.",
+  "d": "The bank is opening a new location in the city center.",
   "vi": "Ngân hàng sắp mở chi nhánh mới ở trung tâm thành phố."
  },
  "projector": {
@@ -739,11 +740,10 @@
  "patient": null,
  "different": {
   "s": [
-   "distinct",
-   "varying"
+   "distinct"
   ],
   "g": "The two offices have different working hours.",
-  "d": "The two offices have distinct working hours.",
+  "d": "The working hours of the two offices are not the same.",
   "vi": "Hai văn phòng có giờ làm việc khác nhau."
  },
  "explain": {
@@ -810,7 +810,7 @@
    "expected"
   ],
   "g": "The report is due on Friday afternoon.",
-  "d": "The report is expected on Friday afternoon.",
+  "d": "The report must be submitted by Friday afternoon.",
   "vi": "Báo cáo đến hạn vào chiều thứ Sáu."
  },
  "badge": {
@@ -973,11 +973,10 @@
  },
  "note": {
   "s": [
-   "memo",
    "message"
   ],
   "g": "She left a note on his desk about the meeting.",
-  "d": "She left a memo on his desk about the meeting.",
+  "d": "She left a message on his desk about the meeting.",
   "vi": "Cô ấy để lại một lời nhắn trên bàn anh ấy về cuộc họp."
  },
  "found": {
@@ -1281,10 +1280,10 @@
  },
  "extend": {
   "s": [
-   "prolong"
+   "continue"
   ],
   "g": "We will extend the sale until the end of the month.",
-  "d": "We will prolong the sale until the end of the month.",
+  "d": "We will continue the sale until the end of the month.",
   "vi": "Chúng tôi sẽ kéo dài đợt giảm giá đến cuối tháng."
  },
  "colleague": {

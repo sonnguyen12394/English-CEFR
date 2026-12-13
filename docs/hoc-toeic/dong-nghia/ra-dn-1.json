@@ -106,8 +106,7 @@
  },
  "meeting": {
   "s": [
-   "session",
-   "gathering"
+   "session"
   ],
   "g": "Our weekly meeting will be held in the conference room.",
   "d": "Our weekly session will be held in the conference room.",
@@ -159,8 +158,7 @@
  },
  "move": {
   "s": [
-   "relocate",
-   "transfer"
+   "relocate"
   ],
   "g": "The marketing team will move to the second floor next week.",
   "d": "The marketing team will relocate to the second floor next week.",
@@ -219,8 +217,7 @@
  },
  "speak": {
   "s": [
-   "communicate in",
-   "converse in"
+   "communicate in"
   ],
   "g": "Our receptionist can speak three languages fluently.",
   "d": "Our receptionist can communicate in three languages fluently.",
@@ -297,11 +294,11 @@
  },
  "visit": {
   "s": [
-   "drop by",
-   "stop by"
+   "tour",
+   "come to"
   ],
   "g": "The director will visit our factory next Friday.",
-  "d": "The director will stop by our factory next Friday.",
+  "d": "The director will tour our factory next Friday.",
   "vi": "Giám đốc sẽ đến thăm nhà máy của chúng tôi vào thứ Sáu tới."
  },
  "bring": {
@@ -359,11 +356,13 @@
  "Saturday": null,
  "main": {
   "s": [
-   "primary"
+   "primary",
+   "chief",
+   "principal"
   ],
-  "g": "The main entrance is closed for renovation until June.",
-  "d": "The primary entrance is closed for renovation until June.",
-  "vi": "Cổng chính đóng để cải tạo đến hết tháng Sáu."
+  "g": "The main reason for the delay was the bad weather.",
+  "d": "The chief cause of the delay was the bad weather.",
+  "vi": "Lý do chính của việc chậm trễ là thời tiết xấu."
  },
  "plan": {
   "s": [
@@ -595,10 +594,10 @@
  },
  "tour": {
   "s": [
-   "guided visit"
+   "visit"
   ],
   "g": "Visitors can join a tour of the factory on Fridays.",
-  "d": "Visitors can join a guided visit of the factory on Fridays.",
+  "d": "On Fridays, visitors can be shown around the factory.",
   "vi": "Du khách có thể tham gia chuyến tham quan nhà máy vào các ngày thứ Sáu."
  },
  "city": {
@@ -612,8 +611,7 @@
  },
  "deliver": {
   "s": [
-   "ship",
-   "drop off"
+   "ship"
   ],
   "g": "We can deliver your furniture within three business days.",
   "d": "We can ship your furniture within three business days.",
@@ -646,11 +644,12 @@
  },
  "ticket": {
   "s": [
+   "admission",
    "pass"
   ],
-  "g": "Please keep your ticket until you reach the exit.",
-  "d": "Please keep your pass until you reach the exit.",
-  "vi": "Vui lòng giữ vé cho đến khi ra đến cửa thoát."
+  "g": "Tickets for the concert can be bought at the box office.",
+  "d": "Admission to the concert can be purchased at the box office.",
+  "vi": "Vé buổi hòa nhạc có thể mua ở quầy bán vé."
  },
  "cent": null,
  "event": {
@@ -682,8 +681,7 @@
  "March": null,
  "just": {
   "s": [
-   "recently",
-   "only now"
+   "recently"
   ],
   "g": "The shipment has just arrived at the warehouse.",
   "d": "The shipment has recently arrived at the warehouse.",
@@ -691,12 +689,11 @@
  },
  "cancel": {
   "s": [
-   "call off",
-   "scrap"
+   "call off"
   ],
-  "g": "The airline had to cancel the flight because of fog.",
-  "d": "The airline had to call off the flight because of fog.",
-  "vi": "Hãng hàng không phải hủy chuyến bay vì sương mù."
+  "g": "The manager had to cancel Friday's meeting because of the storm.",
+  "d": "The manager had to call off Friday's meeting because of the storm.",
+  "vi": "Quản lý phải hủy cuộc họp thứ Sáu vì cơn bão."
  },
  "announce": {
   "s": [
@@ -861,11 +858,10 @@
  },
  "charge": {
   "s": [
-   "bill",
    "ask for"
   ],
   "g": "The company charges forty dollars for each repair visit.",
-  "d": "The company bills forty dollars for each repair visit.",
+  "d": "Each repair visit by the company costs forty dollars.",
   "vi": "Công ty tính bốn mươi đô la cho mỗi lần đến sửa."
  },
  "front": null,
@@ -924,8 +920,7 @@
  },
  "list": {
   "s": [
-   "roster",
-   "register"
+   "roster"
   ],
   "g": "Please check the list of attendees before the session starts.",
   "d": "Please check the roster of attendees before the session starts.",
@@ -1225,7 +1220,7 @@
  "survey": {
   "s": [
    "poll",
-   "questionnaire"
+   "study"
   ],
   "g": "The survey shows that most customers prefer online shopping.",
   "d": "The poll shows that most customers prefer online shopping.",
@@ -1383,10 +1378,10 @@
  "result": {
   "s": [
    "outcome",
-   "finding"
+   "findings"
   ],
   "g": "The test results will be available on Monday morning.",
-  "d": "The test outcomes will be available on Monday morning.",
+  "d": "The outcome of the tests will be available on Monday morning.",
   "vi": "Kết quả bài kiểm tra sẽ có vào sáng thứ Hai."
  },
  "lot": {
