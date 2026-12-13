@@ -5,16 +5,6 @@
    "caller",
    "noun",
    "người gọi"
-  ],
-  [
-   "recall",
-   "verb",
-   "gọi lại, nhớ lại"
-  ],
-  [
-   "so-called",
-   "adjective",
-   "được gọi là"
   ]
  ],
  "order": [
@@ -41,11 +31,6 @@
    "nghèo túng"
   ],
   [
-   "needless",
-   "adjective",
-   "không cần thiết"
-  ],
-  [
    "unneeded",
    "adjective",
    "không cần"
@@ -61,11 +46,6 @@
    "takeover",
    "noun",
    "sự tiếp quản"
-  ],
-  [
-   "undertake",
-   "verb",
-   "đảm nhận"
   ]
  ],
  "up": [],
@@ -103,19 +83,9 @@
  ],
  "company": [
   [
-   "accompany",
-   "verb",
-   "đi cùng"
-  ],
-  [
    "companion",
    "noun",
    "bạn đồng hành"
-  ],
-  [
-   "accompanying",
-   "adjective",
-   "kèm theo"
   ]
  ],
  "client": [
@@ -135,11 +105,6 @@
    "unchanged",
    "adjective",
    "không đổi"
-  ],
-  [
-   "exchange",
-   "noun",
-   "sự trao đổi"
   ]
  ],
  "last": [
@@ -171,11 +136,6 @@
    "pricey",
    "adjective",
    "đắt"
-  ],
-  [
-   "priceless",
-   "adjective",
-   "vô giá"
   ],
   [
    "pricing",
@@ -210,6 +170,11 @@
    "employment",
    "noun",
    "việc làm"
+  ],
+  [
+   "unemployment",
+   "noun",
+   "tình trạng thất nghiệp"
   ]
  ],
  "hotel": [],
@@ -269,16 +234,6 @@
    "mainly",
    "adverb",
    "chủ yếu"
-  ],
-  [
-   "maintain",
-   "verb",
-   "duy trì"
-  ],
-  [
-   "mainstream",
-   "noun",
-   "xu hướng chính"
   ]
  ],
  "date": [
@@ -286,16 +241,6 @@
    "dated",
    "adjective",
    "lỗi thời"
-  ],
-  [
-   "outdated",
-   "adjective",
-   "lỗi thời"
-  ],
-  [
-   "update",
-   "verb",
-   "cập nhật"
   ]
  ],
  "minutes": [],
@@ -324,6 +269,11 @@
    "repairman",
    "noun",
    "thợ sửa"
+  ],
+  [
+   "repairperson",
+   "noun",
+   "thợ sửa chữa"
   ]
  ],
  "card": [],
@@ -334,13 +284,7 @@
    "bàn bạc"
   ]
  ],
- "out": [
-  [
-   "outing",
-   "noun",
-   "chuyến đi chơi"
-  ]
- ],
+ "out": [],
  "online": [],
  "Thursday": [],
  "guest": [],
@@ -390,37 +334,10 @@
   ]
  ],
  "cent": [],
- "event": [
-  [
-   "eventful",
-   "adjective",
-   "nhiều sự kiện"
-  ],
-  [
-   "uneventful",
-   "adjective",
-   "bình lặng"
-  ]
- ],
+ "event": [],
  "workshop": [],
  "March": [],
- "just": [
-  [
-   "justice",
-   "noun",
-   "công lý"
-  ],
-  [
-   "justify",
-   "verb",
-   "biện minh"
-  ],
-  [
-   "justification",
-   "noun",
-   "sự biện minh"
-  ]
- ],
+ "just": [],
  "second": [
   [
    "secondly",
@@ -456,7 +373,7 @@
   [
    "preview",
    "noun",
-   "bản xem trước"
+   "sự xem trước"
   ]
  ],
  "budget": [
@@ -471,26 +388,33 @@
    "việc lập ngân sách"
   ]
  ],
- "best": [],
+ "best": [
+  [
+   "better",
+   "adjective",
+   "tốt hơn"
+  ]
+ ],
  "department": [
   [
    "departmental",
    "adjective",
    "thuộc phòng ban"
-  ],
-  [
-   "depart",
-   "verb",
-   "khởi hành"
-  ],
-  [
-   "departure",
-   "noun",
-   "sự khởi hành"
   ]
  ],
  "June": [],
- "early": [],
+ "early": [
+  [
+   "earlier",
+   "adjective",
+   "sớm hơn"
+  ],
+  [
+   "earliest",
+   "adjective",
+   "sớm nhất"
+  ]
+ ],
  "restaurant": [
   [
    "restaurateur",
@@ -510,9 +434,19 @@
    "sạc lại được"
   ],
   [
-   "discharge",
+   "overcharge",
    "verb",
-   "cho xuất viện"
+   "tính giá quá cao"
+  ],
+  [
+   "chargeable",
+   "adjective",
+   "phải tính phí"
+  ],
+  [
+   "surcharge",
+   "noun",
+   "phụ phí"
   ]
  ],
  "front": [
@@ -524,33 +458,12 @@
  ],
  "back": [
   [
-   "backup",
-   "noun",
-   "bản dự phòng"
-  ],
-  [
-   "background",
-   "noun",
-   "bối cảnh"
-  ],
-  [
    "backward",
    "adverb",
    "về phía sau"
   ]
  ],
- "station": [
-  [
-   "stationary",
-   "adjective",
-   "đứng yên"
-  ],
-  [
-   "stationery",
-   "noun",
-   "văn phòng phẩm"
-  ]
- ],
+ "station": [],
  "contact": [],
  "October": [],
  "tomorrow": [],
@@ -577,13 +490,7 @@
  ],
  "already": [],
  "let": [],
- "factory": [
-  [
-   "manufacture",
-   "verb",
-   "sản xuất"
-  ]
- ],
+ "factory": [],
  "seat": [
   [
    "seating",
@@ -663,11 +570,6 @@
    "website",
    "noun",
    "trang mạng"
-  ],
-  [
-   "webcam",
-   "noun",
-   "camera mạng"
   ]
  ],
  "subject": [
@@ -675,11 +577,6 @@
    "subjective",
    "adjective",
    "chủ quan"
-  ],
-  [
-   "objective",
-   "adjective",
-   "khách quan"
   ]
  ],
  "used": [
@@ -687,21 +584,6 @@
    "use",
    "verb",
    "dùng"
-  ],
-  [
-   "user",
-   "noun",
-   "người dùng"
-  ],
-  [
-   "useful",
-   "adjective",
-   "hữu ích"
-  ],
-  [
-   "unused",
-   "adjective",
-   "chưa dùng"
   ]
  ],
  "same": [],
@@ -734,11 +616,6 @@
    "updated",
    "adjective",
    "cập nhật"
-  ],
-  [
-   "outdated",
-   "adjective",
-   "lỗi thời"
   ]
  ],
  "happen": [
@@ -756,24 +633,18 @@
    "nhà tư tưởng"
   ],
   [
-   "thoughtful",
-   "adjective",
-   "chu đáo"
-  ],
-  [
    "thought",
    "noun",
    "suy nghĩ"
+  ],
+  [
+   "rethink",
+   "verb",
+   "suy nghĩ lại"
   ]
  ],
  "instead": [],
- "software": [
-  [
-   "hardware",
-   "noun",
-   "phần cứng"
-  ]
- ],
+ "software": [],
  "project": [
   [
    "projection",
@@ -805,11 +676,6 @@
  ],
  "coffee": [],
  "join": [
-  [
-   "joint",
-   "adjective",
-   "chung"
-  ],
   [
    "joiner",
    "noun",
@@ -877,11 +743,6 @@
    "turnout",
    "noun",
    "lượng người tham dự"
-  ],
-  [
-   "turnover",
-   "noun",
-   "tổng doanh thu"
   ]
  ],
  "down": [
@@ -889,16 +750,6 @@
    "downward",
    "adjective",
    "đi xuống"
-  ],
-  [
-   "download",
-   "verb",
-   "tải xuống"
-  ],
-  [
-   "downturn",
-   "noun",
-   "sự suy giảm"
   ]
  ],
  "grant": [
@@ -909,13 +760,7 @@
   ]
  ],
  "course": [],
- "noon": [
-  [
-   "afternoon",
-   "noun",
-   "buổi chiều"
-  ]
- ],
+ "noon": [],
  "left": [],
  "plant": [
   [
@@ -924,9 +769,9 @@
    "việc trồng"
   ],
   [
-   "implant",
-   "noun",
-   "bộ phận cấy ghép"
+   "replant",
+   "verb",
+   "trồng lại"
   ]
  ],
  "road": [
@@ -941,13 +786,7 @@
    "công trình đường"
   ]
  ],
- "airport": [
-  [
-   "air",
-   "noun",
-   "không khí"
-  ]
- ],
+ "airport": [],
  "video": [
   [
    "videotape",
@@ -962,13 +801,7 @@
    "việc lấy mẫu"
   ]
  ],
- "pool": [
-  [
-   "carpool",
-   "noun",
-   "đi chung xe"
-  ]
- ],
+ "pool": [],
  "address": [
   [
    "addressee",
@@ -986,14 +819,20 @@
    "graph",
    "noun",
    "biểu đồ"
-  ],
-  [
-   "graphically",
-   "adverb",
-   "bằng đồ họa"
   ]
  ],
- "furniture": [],
+ "furniture": [
+  [
+   "furnish",
+   "verb",
+   "trang bị đồ đạc"
+  ],
+  [
+   "furnishing",
+   "noun",
+   "đồ đạc"
+  ]
+ ],
  "o'clock": [],
  "shift": [],
  "yesterday": [],
@@ -1002,20 +841,10 @@
    "faster",
    "adjective",
    "nhanh hơn"
-  ],
-  [
-   "fasten",
-   "verb",
-   "thắt chặt"
   ]
  ],
  "garage": [],
  "passenger": [
-  [
-   "pass",
-   "verb",
-   "đi qua"
-  ],
   [
    "passage",
    "noun",
@@ -1052,11 +881,6 @@
  ],
  "purpose": [
   [
-   "purposeful",
-   "adjective",
-   "có mục đích"
-  ],
-  [
    "purposely",
    "adverb",
    "có chủ ý"
@@ -1077,9 +901,9 @@
    "phiên điều trần"
   ],
   [
-   "unheard",
-   "adjective",
-   "chưa từng nghe"
+   "overhear",
+   "verb",
+   "nghe lỏm"
   ]
  ],
  "September": [],
@@ -1162,11 +986,6 @@
    "identification",
    "noun",
    "giấy tờ tùy thân"
-  ],
-  [
-   "identify",
-   "verb",
-   "nhận dạng"
   ]
  ],
  "better": [
@@ -1174,11 +993,6 @@
    "best",
    "adjective",
    "tốt nhất"
-  ],
-  [
-   "improve",
-   "verb",
-   "cải thiện"
   ]
  ],
  "keep": [
@@ -1207,14 +1021,9 @@
  ],
  "due": [
   [
-   "undue",
+   "overdue",
    "adjective",
-   "quá mức"
-  ],
-  [
-   "duly",
-   "adverb",
-   "đúng lúc"
+   "quá hạn"
   ]
  ],
  "badge": [],
@@ -1230,6 +1039,11 @@
    "oversized",
    "adjective",
    "quá khổ"
+  ],
+  [
+   "resize",
+   "verb",
+   "đổi kích thước"
   ]
  ],
  "museum": [],
@@ -1243,11 +1057,6 @@
    "marked",
    "adjective",
    "rõ rệt"
-  ],
-  [
-   "remark",
-   "noun",
-   "lời nhận xét"
   ]
  ],
  "menu": [],
@@ -1265,9 +1074,9 @@
    "khám phá"
   ],
   [
-   "discover",
-   "verb",
-   "khám phá"
+   "covered",
+   "adjective",
+   "bị phủ"
   ]
  ],
  "level": [],
@@ -1307,11 +1116,6 @@
    "filling",
    "noun",
    "chất trám"
-  ],
-  [
-   "full",
-   "adjective",
-   "đầy"
   ]
  ],
  "launch": [
@@ -1326,11 +1130,6 @@
    "wrongly",
    "adverb",
    "sai"
-  ],
-  [
-   "wrongful",
-   "adjective",
-   "bất công"
   ]
  ],
  "message": [
@@ -1350,15 +1149,14 @@
    "regardless",
    "adverb",
    "bất kể"
-  ]
- ],
- "slide": [
+  ],
   [
-   "slideshow",
-   "noun",
-   "trình chiếu"
+   "disregard",
+   "verb",
+   "bỏ qua"
   ]
  ],
+ "slide": [],
  "test": [
   [
    "testing",
@@ -1440,23 +1238,18 @@
    "unbreakable",
    "adjective",
    "không vỡ"
+  ],
+  [
+   "broken",
+   "adjective",
+   "bị hỏng"
   ]
  ],
  "grace": [
   [
-   "graceful",
-   "adjective",
-   "duyên dáng"
-  ],
-  [
    "gracious",
    "adjective",
    "lịch thiệp"
-  ],
-  [
-   "disgrace",
-   "noun",
-   "sự ô nhục"
   ]
  ],
  "filter": [
@@ -1510,11 +1303,6 @@
    "cutback",
    "noun",
    "sự cắt giảm"
-  ],
-  [
-   "haircut",
-   "noun",
-   "kiểu tóc ngắn"
   ]
  ],
  "river": [
@@ -1548,11 +1336,6 @@
    "lighten",
    "verb",
    "làm nhẹ"
-  ],
-  [
-   "lightly",
-   "adverb",
-   "nhẹ nhàng"
   ]
  ],
  "never": [
@@ -1568,24 +1351,9 @@
    "firmly",
    "adverb",
    "chắc chắn"
-  ],
-  [
-   "confirm",
-   "verb",
-   "xác nhận"
-  ],
-  [
-   "firmness",
-   "noun",
-   "sự vững chắc"
   ]
  ],
  "weekday": [
-  [
-   "weekend",
-   "noun",
-   "cuối tuần"
-  ],
   [
    "weekly",
    "adjective",
@@ -1593,28 +1361,12 @@
   ]
  ],
  "November": [],
- "way": [
-  [
-   "doorway",
-   "noun",
-   "lối vào"
-  ],
-  [
-   "highway",
-   "noun",
-   "đường cao tốc"
-  ]
- ],
+ "way": [],
  "vacation": [
   [
    "vacate",
    "verb",
    "dọn khỏi"
-  ],
-  [
-   "vacant",
-   "adjective",
-   "trống"
   ]
  ],
  "cause": [
@@ -1630,11 +1382,6 @@
    "creditor",
    "noun",
    "chủ nợ"
-  ],
-  [
-   "discredit",
-   "verb",
-   "làm mất uy tín"
   ],
   [
    "creditable",
@@ -1662,11 +1409,6 @@
    "application",
    "noun",
    "ứng dụng"
-  ],
-  [
-   "apply",
-   "verb",
-   "nộp đơn"
   ]
  ],
  "track": [
@@ -1679,11 +1421,6 @@
    "tracking",
    "noun",
    "việc theo dõi"
-  ],
-  [
-   "racetrack",
-   "noun",
-   "đường đua"
   ]
  ],
  "label": [
@@ -1691,11 +1428,6 @@
    "labeling",
    "noun",
    "việc dán nhãn"
-  ],
-  [
-   "mislabel",
-   "verb",
-   "dán nhãn sai"
   ]
  ],
  "downtown": [],
@@ -1730,28 +1462,12 @@
    "spender",
    "noun",
    "người chi tiêu"
-  ],
-  [
-   "expenditure",
-   "noun",
-   "khoản chi"
   ]
  ],
  "platform": [],
- "suitcase": [
-  [
-   "suit",
-   "noun",
-   "bộ com-lê"
-  ]
- ],
+ "suitcase": [],
  "cabinet": [],
  "resource": [
-  [
-   "resourceful",
-   "adjective",
-   "tháo vát"
-  ],
   [
    "resources",
    "noun",
@@ -1825,30 +1541,14 @@
    "switchboard",
    "noun",
    "tổng đài"
-  ],
-  [
-   "switchover",
-   "noun",
-   "sự chuyển đổi"
   ]
  ],
- "busy": [
-  [
-   "busily",
-   "adverb",
-   "bận rộn"
-  ]
- ],
+ "busy": [],
  "key": [
   [
    "keyboard",
    "noun",
    "bàn phím"
-  ],
-  [
-   "keynote",
-   "noun",
-   "bài phát biểu chính"
   ]
  ],
  "human": [
@@ -1861,11 +1561,6 @@
    "humanity",
    "noun",
    "nhân loại"
-  ],
-  [
-   "humanly",
-   "adverb",
-   "theo sức người"
   ]
  ],
  "campaign": [
@@ -1875,13 +1570,7 @@
    "người vận động"
   ]
  ],
- "chart": [
-  [
-   "flowchart",
-   "noun",
-   "lưu đồ"
-  ]
- ],
+ "chart": [],
  "outside": [
   [
    "outsider",
@@ -1913,18 +1602,7 @@
    "thuộc tiền tệ"
   ]
  ],
- "fine": [
-  [
-   "finely",
-   "adverb",
-   "tinh tế"
-  ],
-  [
-   "refine",
-   "verb",
-   "tinh chế"
-  ]
- ],
+ "fine": [],
  "university": [],
  "highway": [],
  "award": [
@@ -1973,28 +1651,12 @@
    "kiểm tra"
   ]
  ],
- "sound": [
-  [
-   "soundproof",
-   "adjective",
-   "cách âm"
-  ],
-  [
-   "soundly",
-   "adverb",
-   "vững chắc"
-  ]
- ],
+ "sound": [],
  "reschedule": [
   [
    "schedule",
    "noun",
    "lịch trình"
-  ],
-  [
-   "scheduled",
-   "adjective",
-   "theo lịch"
   ]
  ],
  "half": [
@@ -2014,6 +1676,11 @@
    "web",
    "noun",
    "mạng"
+  ],
+  [
+   "site",
+   "noun",
+   "địa điểm, trang web"
   ]
  ],
  "lease": [
@@ -2068,23 +1735,12 @@
    "thuộc tiến sĩ"
   ]
  ],
- "minute": [
-  [
-   "minutes",
-   "noun",
-   "biên bản họp"
-  ]
- ],
+ "minute": [],
  "forward": [
   [
    "forwarding",
    "noun",
    "việc chuyển tiếp"
-  ],
-  [
-   "straightforward",
-   "adjective",
-   "đơn giản"
   ]
  ],
  "voucher": [],
@@ -2168,11 +1824,6 @@
    "processing",
    "noun",
    "việc xử lý"
-  ],
-  [
-   "procedure",
-   "noun",
-   "quy trình"
   ]
  ],
  "festival": [
@@ -2217,11 +1868,6 @@
    "near",
    "adjective",
    "gần"
-  ],
-  [
-   "nearly",
-   "adverb",
-   "gần như"
   ]
  ],
  "mistake": [
@@ -2229,11 +1875,6 @@
    "mistaken",
    "adjective",
    "nhầm lẫn"
-  ],
-  [
-   "mistakenly",
-   "adverb",
-   "do nhầm"
   ]
  ],
  "ferry": [],
@@ -2263,13 +1904,7 @@
    "việc đăng cai"
   ]
  ],
- "media": [
-  [
-   "medium",
-   "noun",
-   "phương tiện"
-  ]
- ],
+ "media": [],
  "shut": [
   [
    "shutdown",
@@ -2334,18 +1969,7 @@
   ]
  ],
  "afraid": [],
- "mind": [
-  [
-   "reminder",
-   "noun",
-   "lời nhắc"
-  ],
-  [
-   "mindful",
-   "adjective",
-   "lưu tâm"
-  ]
- ],
+ "mind": [],
  "log": [
   [
    "login",
@@ -2382,11 +2006,6 @@
  ],
  "single": [
   [
-   "singly",
-   "adverb",
-   "riêng lẻ"
-  ],
-  [
    "singular",
    "adjective",
    "số ít"
@@ -2401,11 +2020,6 @@
  ],
  "fire": [
   [
-   "firefighter",
-   "noun",
-   "lính cứu hỏa"
-  ],
-  [
    "fireproof",
    "adjective",
    "chống cháy"
@@ -2416,11 +2030,6 @@
    "lower",
    "verb",
    "hạ thấp"
-  ],
-  [
-   "lowly",
-   "adjective",
-   "thấp kém"
   ]
  ],
  "match": [
@@ -2444,18 +2053,7 @@
  ],
  "venue": [],
  "chef": [],
- "air": [
-  [
-   "airy",
-   "adjective",
-   "thoáng khí"
-  ],
-  [
-   "airline",
-   "noun",
-   "hãng hàng không"
-  ]
- ],
+ "air": [],
  "otherwise": [
   [
    "other",
@@ -2522,11 +2120,6 @@
    "toolbox",
    "noun",
    "hộp dụng cụ"
-  ],
-  [
-   "toolkit",
-   "noun",
-   "bộ dụng cụ"
   ]
  ],
  "bench": [
@@ -2551,11 +2144,6 @@
   ]
  ],
  "upload": [
-  [
-   "download",
-   "verb",
-   "tải xuống"
-  ],
   [
    "uploaded",
    "adjective",
@@ -2603,11 +2191,6 @@
    "mobilize",
    "verb",
    "huy động"
-  ],
-  [
-   "immobile",
-   "adjective",
-   "bất động"
   ]
  ],
  "reach": [
@@ -2705,13 +2288,7 @@
    "bao bọc"
   ]
  ],
- "vendor": [
-  [
-   "vend",
-   "verb",
-   "bán"
-  ]
- ],
+ "vendor": [],
  "fund": [
   [
    "funding",
@@ -2724,9 +2301,9 @@
    "buổi gây quỹ"
   ],
   [
-   "refund",
+   "fundraising",
    "noun",
-   "tiền hoàn lại"
+   "việc gây quỹ"
   ]
  ],
  "court": [
@@ -2742,11 +2319,6 @@
   ]
  ],
  "terminal": [
-  [
-   "terminate",
-   "verb",
-   "chấm dứt"
-  ],
   [
    "termination",
    "noun",
@@ -2786,13 +2358,7 @@
   ]
  ],
  "version": [],
- "else": [
-  [
-   "elsewhere",
-   "adverb",
-   "nơi khác"
-  ]
- ],
+ "else": [],
  "snack": [],
  "lane": [],
  "upper": [],
@@ -2808,21 +2374,6 @@
  "quality": [],
  "author": [
   [
-   "authorize",
-   "verb",
-   "ủy quyền"
-  ],
-  [
-   "authority",
-   "noun",
-   "thẩm quyền"
-  ],
-  [
-   "authorization",
-   "noun",
-   "sự ủy quyền"
-  ],
-  [
    "authorship",
    "noun",
    "quyền tác giả"
@@ -2830,29 +2381,13 @@
  ],
  "grand": [
   [
-   "grandly",
-   "adverb",
-   "hoành tráng"
-  ],
-  [
    "grandeur",
    "noun",
    "sự hùng vĩ"
   ]
  ],
  "soup": [],
- "sum": [
-  [
-   "summary",
-   "noun",
-   "bản tóm tắt"
-  ],
-  [
-   "summarize",
-   "verb",
-   "tóm tắt"
-  ]
- ],
+ "sum": [],
  "daily": [
   [
    "day",
@@ -2868,11 +2403,6 @@
   ]
  ],
  "cold": [
-  [
-   "coldly",
-   "adverb",
-   "lạnh lùng"
-  ],
   [
    "colder",
    "adjective",
@@ -2897,13 +2427,7 @@
    "đổi thương hiệu"
   ]
  ],
- "sheet": [
-  [
-   "spreadsheet",
-   "noun",
-   "bảng tính"
-  ]
- ],
+ "sheet": [],
  "newsletter": [
   [
    "news",
@@ -2921,11 +2445,6 @@
  ],
  "empty": [
   [
-   "emptiness",
-   "noun",
-   "sự trống rỗng"
-  ],
-  [
    "empty-handed",
    "adjective",
    "tay không"
@@ -2936,13 +2455,7 @@
    "bỏ trống"
   ]
  ],
- "delicious": [
-  [
-   "deliciously",
-   "adverb",
-   "ngon lành"
-  ]
- ],
+ "delicious": [],
  "country": [
   [
    "countryside",
@@ -2992,11 +2505,6 @@
    "screening",
    "noun",
    "buổi chiếu"
-  ],
-  [
-   "screenshot",
-   "noun",
-   "ảnh chụp màn hình"
   ]
  ],
  "committee": [
@@ -3069,11 +2577,6 @@
    "porter",
    "noun",
    "người khuân vác"
-  ],
-  [
-   "export",
-   "noun",
-   "hàng xuất khẩu"
   ]
  ],
  "newspaper": [
@@ -3095,11 +2598,6 @@
    "township",
    "noun",
    "thị trấn"
-  ],
-  [
-   "downtown",
-   "noun",
-   "trung tâm thành phố"
   ]
  ],
  "balcony": [],
@@ -3127,11 +2625,6 @@
    "troublesome",
    "adjective",
    "gây phiền"
-  ],
-  [
-   "troubleshoot",
-   "verb",
-   "khắc phục sự cố"
   ]
  ],
  "salad": [],
@@ -3158,24 +2651,13 @@
  ],
  "hill": [
   [
-   "hilly",
-   "adjective",
-   "nhiều đồi"
-  ],
-  [
    "hillside",
    "noun",
    "sườn đồi"
   ]
  ],
  "seminar": [],
- "wish": [
-  [
-   "wishful",
-   "adjective",
-   "mong muốn"
-  ]
- ],
+ "wish": [],
  "ceremony": [
   [
    "ceremonial",
@@ -3233,30 +2715,14 @@
    "aged",
    "adjective",
    "lớn tuổi"
-  ],
-  [
-   "ageless",
-   "adjective",
-   "không già"
   ]
  ],
- "lake": [
-  [
-   "lakeside",
-   "noun",
-   "bờ hồ"
-  ]
- ],
+ "lake": [],
  "side": [
   [
    "sideways",
    "adverb",
    "sang bên"
-  ],
-  [
-   "sidewalk",
-   "noun",
-   "vỉa hè"
   ]
  ],
  "stage": [
@@ -3264,11 +2730,6 @@
    "staging",
    "noun",
    "việc dàn dựng"
-  ],
-  [
-   "backstage",
-   "adverb",
-   "hậu trường"
   ]
  ],
  "seed": [
@@ -3324,16 +2785,6 @@
   ]
  ],
  "whole": [
-  [
-   "wholly",
-   "adverb",
-   "hoàn toàn"
-  ],
-  [
-   "wholesale",
-   "noun",
-   "bán buôn"
-  ],
   [
    "wholesaler",
    "noun",
@@ -3400,11 +2851,6 @@
    "ruling",
    "noun",
    "phán quyết"
-  ],
-  [
-   "unruly",
-   "adjective",
-   "ngỗ ngược"
   ]
  ],
  "topic": [
@@ -3417,19 +2863,9 @@
  "cheese": [],
  "term": [
   [
-   "terms",
-   "noun",
-   "điều khoản"
-  ],
-  [
    "terminology",
    "noun",
    "thuật ngữ"
-  ],
-  [
-   "long-term",
-   "adjective",
-   "dài hạn"
   ]
  ],
  "salary": [
@@ -3511,11 +2947,6 @@
    "steeply",
    "adverb",
    "dốc"
-  ],
-  [
-   "steepness",
-   "noun",
-   "độ dốc"
   ]
  ],
  "pair": [
@@ -3549,13 +2980,7 @@
   ]
  ],
  "passport": [],
- "oil": [
-  [
-   "oily",
-   "adjective",
-   "nhiều dầu"
-  ]
- ],
+ "oil": [],
  "pour": [
   [
    "pouring",
@@ -3648,25 +3073,9 @@
  "orchard": [],
  "oven": [],
  "kettle": [],
- "appliance": [
-  [
-   "apply",
-   "verb",
-   "áp dụng"
-  ],
-  [
-   "applicable",
-   "adjective",
-   "áp dụng được"
-  ]
- ],
+ "appliance": [],
  "magazine": [],
  "parents": [
-  [
-   "parent",
-   "noun",
-   "cha mẹ"
-  ],
   [
    "parental",
    "adjective",

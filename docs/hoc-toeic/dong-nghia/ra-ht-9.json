@@ -147,6 +147,11 @@
    "repeatedly",
    "adverb",
    "nhiều lần"
+  ],
+  [
+   "repeated",
+   "adjective",
+   "lặp đi lặp lại"
   ]
  ],
  "ornament": [
@@ -298,11 +303,6 @@
    "cash",
    "noun",
    "tiền mặt"
-  ],
-  [
-   "cashier",
-   "noun",
-   "thu ngân"
   ]
  ],
  "tradition": [
@@ -365,13 +365,7 @@
  "wool": [],
  "silk": [],
  "cotton": [],
- "backpack": [
-  [
-   "pack",
-   "verb",
-   "đóng gói"
-  ]
- ],
+ "backpack": [],
  "flash": [],
  "phase": [],
  "carpool": [],
@@ -472,6 +466,11 @@
    "formality",
    "noun",
    "thủ tục"
+  ],
+  [
+   "formalize",
+   "verb",
+   "chính thức hóa"
   ]
  ],
  "objection": [
@@ -590,11 +589,6 @@
    "open",
    "verb",
    "mở"
-  ],
-  [
-   "opening",
-   "noun",
-   "sự khai mạc"
   ]
  ],
  "dividend": [
@@ -703,11 +697,6 @@
  ],
  "overstate": [
   [
-   "state",
-   "verb",
-   "nêu"
-  ],
-  [
    "understate",
    "verb",
    "nói giảm"
@@ -775,11 +764,6 @@
    "flower",
    "noun",
    "hoa"
-  ],
-  [
-   "floral",
-   "adjective",
-   "có hoa"
   ]
  ],
  "bookbinder": [
@@ -804,6 +788,11 @@
    "assorted",
    "adjective",
    "đa dạng"
+  ],
+  [
+   "sort",
+   "noun",
+   "loại"
   ]
  ],
  "gardener": [
@@ -935,20 +924,8 @@
  ],
  "metro": [],
  "tenth": [],
- "markdown": [
-  [
-   "mark",
-   "verb",
-   "đánh dấu"
-  ]
- ],
- "bartender": [
-  [
-   "bar",
-   "noun",
-   "quầy bar"
-  ]
- ],
+ "markdown": [],
+ "bartender": [],
  "goggles": [],
  "corridor": [],
  "splash": [],
@@ -972,28 +949,12 @@
  "shield": [],
  "reloadable": [
   [
-   "load",
-   "verb",
-   "nạp"
-  ],
-  [
    "reload",
    "verb",
    "nạp lại"
   ]
  ],
- "vending": [
-  [
-   "vend",
-   "verb",
-   "bán"
-  ],
-  [
-   "vendor",
-   "noun",
-   "nhà cung cấp"
-  ]
- ],
+ "vending": [],
  "loss": [
   [
    "lose",
@@ -1131,6 +1092,11 @@
    "tune",
    "verb",
    "chỉnh âm"
+  ],
+  [
+   "untuned",
+   "adjective",
+   "chưa được chỉnh âm"
   ]
  ],
  "vent": [
@@ -1150,11 +1116,6 @@
    "humid",
    "adjective",
    "ẩm"
-  ],
-  [
-   "humidify",
-   "verb",
-   "làm ẩm"
   ]
  ],
  "upright": [],
@@ -1163,11 +1124,6 @@
   [
    "tight",
    "adjective",
-   "chặt"
-  ],
-  [
-   "tightly",
-   "adverb",
    "chặt"
   ]
  ],
@@ -1497,13 +1453,7 @@
  ],
  "fluorescent": [],
  "bulb": [],
- "courthouse": [
-  [
-   "court",
-   "noun",
-   "tòa án"
-  ]
- ],
+ "courthouse": [],
  "disregard": [
   [
    "regard",
@@ -1516,11 +1466,6 @@
    "bookkeeper",
    "noun",
    "kế toán sổ sách"
-  ],
-  [
-   "keep",
-   "verb",
-   "giữ"
   ]
  ],
  "syllabus": [],
@@ -1562,13 +1507,7 @@
  ],
  "cardboard": [],
  "rattle": [],
- "shook": [
-  [
-   "shake",
-   "verb",
-   "lắc"
-  ]
- ],
+ "shook": [],
  "reuse": [
   [
    "use",
@@ -1586,11 +1525,6 @@
    "sign",
    "noun",
    "biển"
-  ],
-  [
-   "signature",
-   "noun",
-   "chữ ký"
   ]
  ],
  "dispose": [
@@ -1895,6 +1829,11 @@
    "originally",
    "adverb",
    "ban đầu"
+  ],
+  [
+   "origination",
+   "noun",
+   "sự khởi nguồn"
   ]
  ],
  "origination": [
@@ -1919,11 +1858,6 @@
    "check",
    "verb",
    "kiểm tra"
-  ],
-  [
-   "checklist",
-   "noun",
-   "danh sách kiểm tra"
   ]
  ],
  "foresee": [
@@ -2100,11 +2034,6 @@
  ],
  "webinar": [
   [
-   "web",
-   "noun",
-   "mạng"
-  ],
-  [
    "webpage",
    "noun",
    "trang web"
@@ -2124,6 +2053,11 @@
    "rotate",
    "verb",
    "xoay"
+  ],
+  [
+   "rotator",
+   "noun",
+   "bộ phận xoay"
   ]
  ],
  "rotator": [
@@ -2335,13 +2269,7 @@
    "sự phân bổ"
   ]
  ],
- "refit": [
-  [
-   "fit",
-   "verb",
-   "trang bị"
-  ]
- ],
+ "refit": [],
  "overcrowd": [
   [
    "crowd",
@@ -2428,11 +2356,6 @@
  ],
  "actress": [
   [
-   "act",
-   "verb",
-   "hành động"
-  ],
-  [
    "actor",
    "noun",
    "diễn viên"
@@ -2443,11 +2366,6 @@
    "adapt",
    "verb",
    "thích nghi"
-  ],
-  [
-   "adaptation",
-   "noun",
-   "sự thích nghi"
   ]
  ],
  "additionally": [
@@ -2472,11 +2390,6 @@
    "alternative",
    "adjective",
    "thay thế"
-  ],
-  [
-   "alternate",
-   "adjective",
-   "luân phiên"
   ]
  ],
  "ambassador": [
@@ -2594,13 +2507,7 @@
   ]
  ],
  "attorney": [],
- "await": [
-  [
-   "wait",
-   "verb",
-   "chờ"
-  ]
- ],
+ "await": [],
  "bacteria": [
   [
    "bacterial",
@@ -2657,11 +2564,6 @@
    "broad",
    "adjective",
    "rộng"
-  ],
-  [
-   "broadly",
-   "adverb",
-   "nói chung"
   ]
  ],
  "broom": [],
@@ -2684,11 +2586,6 @@
   ]
  ],
  "businessperson": [
-  [
-   "business",
-   "noun",
-   "doanh nghiệp"
-  ],
   [
    "businessman",
    "noun",
@@ -2717,11 +2614,6 @@
    "care",
    "noun",
    "sự chăm sóc"
-  ],
-  [
-   "carefully",
-   "adverb",
-   "cẩn thận"
   ],
   [
    "careful",
@@ -2907,13 +2799,7 @@
    "châu lục"
   ]
  ],
- "contraction": [
-  [
-   "contract",
-   "verb",
-   "co lại, thu hẹp"
-  ]
- ],
+ "contraction": [],
  "contradict": [
   [
    "contradiction",
@@ -2948,11 +2834,6 @@
    "convenience",
    "noun",
    "sự tiện lợi"
-  ],
-  [
-   "inconvenient",
-   "adjective",
-   "bất tiện"
   ]
  ],
  "cooler": [
@@ -2991,11 +2872,6 @@
    "correction",
    "noun",
    "sự sửa lỗi"
-  ],
-  [
-   "incorrect",
-   "adjective",
-   "sai"
   ]
  ],
  "costly": [
@@ -3026,11 +2902,6 @@
   ]
  ],
  "deluxe": [
-  [
-   "luxury",
-   "noun",
-   "sự sang trọng"
-  ],
   [
    "luxurious",
    "adjective",
@@ -3086,11 +2957,6 @@
  "diploma": [],
  "disable": [
   [
-   "able",
-   "adjective",
-   "có thể"
-  ],
-  [
    "disabled",
    "adjective",
    "khuyết tật"
@@ -3135,11 +3001,6 @@
    "document",
    "noun",
    "tài liệu"
-  ],
-  [
-   "documentation",
-   "noun",
-   "hồ sơ tài liệu"
   ]
  ],
  "donut": [],
@@ -3156,11 +3017,6 @@
    "downsizing",
    "noun",
    "việc thu nhỏ quy mô"
-  ],
-  [
-   "size",
-   "noun",
-   "kích cỡ"
   ]
  ],
  "drawback": [],
@@ -3283,6 +3139,11 @@
    "electricity",
    "noun",
    "điện"
+  ],
+  [
+   "electrical",
+   "adjective",
+   "thuộc điện"
   ]
  ],
  "elevate": [
@@ -3453,6 +3314,11 @@
    "familiarize",
    "verb",
    "làm quen"
+  ],
+  [
+   "unfamiliar",
+   "adjective",
+   "không quen"
   ]
  ],
  "fatigue": [
@@ -3466,18 +3332,7 @@
  "firefighter": [],
  "firework": [],
  "fiscal": [],
- "flextime": [
-  [
-   "flexible",
-   "adjective",
-   "linh hoạt"
-  ],
-  [
-   "flexibility",
-   "noun",
-   "sự linh hoạt"
-  ]
- ],
+ "flextime": [],
  "flu": [],
  "fluent": [
   [
@@ -3608,13 +3463,7 @@
    "sinh viên đại học"
   ]
  ],
- "gram": [
-  [
-   "kilogram",
-   "noun",
-   "ki-lô-gam"
-  ]
- ],
+ "gram": [],
  "graph": [
   [
    "graphic",
@@ -3677,11 +3526,6 @@
  "headache": [],
  "healthcare": [
   [
-   "health",
-   "noun",
-   "sức khỏe"
-  ],
-  [
    "healthy",
    "adjective",
    "khỏe mạnh"
@@ -3697,11 +3541,6 @@
    "health",
    "noun",
    "sức khỏe"
-  ],
-  [
-   "healthcare",
-   "noun",
-   "chăm sóc sức khỏe"
   ],
   [
    "healthy",

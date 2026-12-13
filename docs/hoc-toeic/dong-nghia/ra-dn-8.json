@@ -28,10 +28,10 @@
  },
  "widen": {
   "s": [
-   "broaden"
+   "expand"
   ],
   "g": "The city plans to widen the road near the airport.",
-  "d": "The city plans to broaden the road near the airport.",
+  "d": "The city plans to make the road near the airport wider.",
   "vi": "Thành phố dự định nới rộng con đường gần sân bay."
  },
  "self": null,
@@ -86,7 +86,8 @@
  "sugar": null,
  "stain": {
   "s": [
-   "mark"
+   "mark",
+   "spot"
   ],
   "g": "There is a coffee stain on the carpet in the lobby.",
   "d": "There is a coffee mark on the carpet in the lobby.",
@@ -138,8 +139,7 @@
  },
  "locker": {
   "s": [
-   "storage cabinet",
-   "storage unit"
+   "storage cabinet"
   ],
   "g": "Employees can keep their bags in a locker near the entrance.",
   "d": "Employees can keep their bags in a storage cabinet near the entrance.",
@@ -157,8 +157,7 @@
  "rope": null,
  "pause": {
   "s": [
-   "break",
-   "intermission"
+   "break"
   ],
   "g": "There will be a short pause after the first presentation.",
   "d": "There will be a short break after the first presentation.",
@@ -166,11 +165,10 @@
  },
  "separate": {
   "s": [
-   "individual",
-   "distinct"
+   "individual"
   ],
   "g": "Each department has a separate budget for training.",
-  "d": "Each department has an individual budget for training.",
+  "d": "Each department has its own budget for training.",
   "vi": "Mỗi phòng có ngân sách đào tạo riêng biệt."
  },
  "method": {
@@ -201,12 +199,12 @@
  },
  "blocked": {
   "s": [
-   "obstructed",
-   "closed off"
+   "clogged",
+   "stopped up"
   ],
-  "g": "Traffic was delayed because a truck blocked the main road.",
-  "d": "Traffic was delayed because a truck obstructed the main road.",
-  "vi": "Giao thông bị trễ vì xe tải chặn đường chính."
+  "g": "The kitchen sink is blocked, so please do not use it.",
+  "d": "The kitchen sink is clogged, so please do not use it.",
+  "vi": "Bồn rửa trong bếp bị tắc nên vui lòng đừng dùng."
  },
  "vary": {
   "s": [
@@ -361,7 +359,14 @@
   "d": "Call our IT support team if the printer fails.",
   "vi": "Hãy gọi nhóm hỗ trợ kỹ thuật nếu máy in bị hỏng."
  },
- "direction": null,
+ "direction": {
+  "s": [
+   "way"
+  ],
+  "g": "Which direction should I go to reach the main exit?",
+  "d": "Which way should I go to reach the main exit?",
+  "vi": "Tôi nên đi hướng nào để đến lối ra chính?"
+ },
  "weak": {
   "s": [
    "poor",
@@ -375,9 +380,9 @@
   "s": [
    "ease"
   ],
-  "g": "Online banking offers great convenience for busy customers.",
-  "d": "Online banking offers great ease for busy customers.",
-  "vi": "Ngân hàng trực tuyến mang lại sự tiện lợi lớn cho khách bận rộn."
+  "g": "Customers value the convenience of shopping online.",
+  "d": "Customers like how easy it is to shop online.",
+  "vi": "Khách hàng coi trọng sự tiện lợi của việc mua sắm trực tuyến."
  },
  "accountant": {
   "s": [
@@ -428,7 +433,7 @@
    "recommendation"
   ],
   "g": "Ms. Alvarez received a nomination for the employee of the year award.",
-  "d": "Ms. Alvarez received a recommendation for the employee of the year award.",
+  "d": "Ms. Alvarez was put forward as a candidate for the employee of the year award.",
   "vi": "Cô Alvarez được đề cử giải nhân viên của năm."
  },
  "winner": {
@@ -545,8 +550,7 @@
  },
  "consumer": {
   "s": [
-   "customer",
-   "shopper"
+   "customer"
   ],
   "g": "Consumer spending rose sharply during the holiday season.",
   "d": "Customer spending rose sharply during the holiday season.",
@@ -794,11 +798,11 @@
  },
  "typical": {
   "s": [
-   "standard",
-   "usual"
+   "normal",
+   "standard"
   ],
   "g": "A typical workday here starts at eight o'clock.",
-  "d": "A usual workday here starts at eight o'clock.",
+  "d": "A normal workday here starts at eight o'clock.",
   "vi": "Một ngày làm việc điển hình ở đây bắt đầu lúc tám giờ."
  },
  "waive": {
@@ -812,11 +816,12 @@
  },
  "repeat": {
   "s": [
-   "restate"
+   "restate",
+   "go over"
   ],
-  "g": "Could you repeat the flight number, please?",
-  "d": "Could you restate the flight number, please?",
-  "vi": "Bạn có thể nhắc lại số hiệu chuyến bay được không?"
+  "g": "The speaker repeated the main points at the end of the talk.",
+  "d": "The speaker went over the main points again at the end of the talk.",
+  "vi": "Diễn giả nhắc lại các ý chính ở cuối buổi nói chuyện."
  },
  "resign": {
   "s": [
@@ -891,20 +896,19 @@
  },
  "worksite": {
   "s": [
-   "construction site",
    "job site"
   ],
   "g": "All visitors must wear helmets at the worksite.",
-  "d": "All visitors must wear helmets at the construction site.",
+  "d": "All visitors must wear helmets at the job site.",
   "vi": "Mọi khách phải đội mũ bảo hộ ở công trường."
  },
  "referral": {
   "s": [
    "recommendation"
   ],
-  "g": "New patients need a referral from their family doctor.",
-  "d": "New patients need a recommendation from their family doctor.",
-  "vi": "Bệnh nhân mới cần giấy giới thiệu từ bác sĩ gia đình."
+  "g": "Most of our new clients come to us through referrals from existing customers.",
+  "d": "Most of our new clients are recommended to us by existing customers.",
+  "vi": "Phần lớn khách mới đến với chúng tôi nhờ khách hàng hiện tại giới thiệu."
  },
  "certification": {
   "s": [
@@ -981,7 +985,7 @@
    "attentive"
   ],
   "g": "The hotel staff were very considerate to all the guests.",
-  "d": "The hotel staff were very thoughtful to all the guests.",
+  "d": "The hotel staff were very attentive to all the guests.",
   "vi": "Nhân viên khách sạn rất chu đáo với mọi khách."
  },
  "abundant": {
@@ -995,8 +999,7 @@
  },
  "unwanted": {
   "s": [
-   "unneeded",
-   "spare"
+   "unneeded"
   ],
   "g": "Please donate any unwanted clothes to the charity.",
   "d": "Please donate any unneeded clothes to the charity.",
@@ -1260,8 +1263,7 @@
  },
  "comment": {
   "s": [
-   "review",
-   "note"
+   "review"
   ],
   "g": "Please leave a comment on our website after your visit.",
   "d": "Please leave a review on our website after your visit.",
@@ -1448,11 +1450,10 @@
  },
  "blog": {
   "s": [
-   "online journal",
    "website"
   ],
   "g": "The company posts travel tips on its blog every week.",
-  "d": "The company posts travel tips in its online journal every week.",
+  "d": "The company posts travel tips on its website every week.",
   "vi": "Công ty đăng mẹo du lịch trên blog mỗi tuần."
  },
  "pot": {

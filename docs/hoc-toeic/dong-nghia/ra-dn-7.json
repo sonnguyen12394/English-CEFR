@@ -2,7 +2,7 @@
  "auto": {
   "s": [
    "car",
-   "vehicle"
+   "automotive"
   ],
   "g": "The company supplies parts to the auto industry across the region.",
   "d": "The company supplies parts to the car industry across the region.",
@@ -68,11 +68,10 @@
  },
  "flexible": {
   "s": [
-   "adjustable",
-   "variable"
+   "adjustable"
   ],
   "g": "Our company offers flexible working hours for all new parents.",
-  "d": "Our company offers adjustable working hours for all new parents.",
+  "d": "Our company lets all new parents choose their own working hours.",
   "vi": "Công ty chúng tôi cho giờ làm việc linh hoạt với mọi bậc cha mẹ mới."
  },
  "global": {
@@ -141,12 +140,11 @@
  },
  "leak": {
   "s": [
-   "crack",
-   "hole"
+   "drip"
   ],
-  "g": "There is a leak in the water pipe near the entrance.",
-  "d": "There is a hole in the water pipe near the entrance.",
-  "vi": "Có một chỗ rò rỉ ở ống nước gần lối vào."
+  "g": "There is a leak under the kitchen sink on the second floor.",
+  "d": "Water is dripping from under the kitchen sink on the second floor.",
+  "vi": "Có chỗ rò nước dưới bồn rửa bát ở bếp tầng hai."
  },
  "satisfaction": {
   "s": [
@@ -203,18 +201,18 @@
  "tray": null,
  "substitute": {
   "s": [
-   "swap",
-   "exchange"
+   "fill in",
+   "stand in",
+   "cover"
   ],
-  "g": "You may substitute brown rice for white rice in this recipe.",
-  "d": "You may swap brown rice for white rice in this recipe.",
-  "vi": "Bạn có thể thay gạo trắng bằng gạo lứt trong công thức này."
+  "g": "Ms. Kim will substitute for Mr. Lee at Monday's meeting.",
+  "d": "Ms. Kim will fill in for Mr. Lee at Monday's meeting.",
+  "vi": "Cô Kim sẽ thay ông Lee tại cuộc họp thứ Hai."
  },
  "sand": null,
  "crop": {
   "s": [
-   "harvest",
-   "yield"
+   "harvest"
   ],
   "g": "Heavy rain has damaged this year's crop in several regions.",
   "d": "Heavy rain has harmed this year's harvest in several regions.",
@@ -274,8 +272,7 @@
  },
  "loan": {
   "s": [
-   "financing",
-   "credit"
+   "financing"
   ],
   "g": "The bank approved a loan for the company's new warehouse.",
   "d": "The bank approved financing for the company's new warehouse.",
@@ -309,11 +306,10 @@
  },
  "hostel": {
   "s": [
-   "budget inn",
-   "guesthouse"
+   "budget hotel"
   ],
   "g": "Many students stay at a hostel to save money while traveling.",
-  "d": "Many students stay at a budget inn to save money while traveling.",
+  "d": "Many students stay in cheap lodging to save money while traveling.",
   "vi": "Nhiều sinh viên ở nhà nghỉ giá rẻ để tiết kiệm khi đi du lịch."
  },
  "hike": {
@@ -327,10 +323,10 @@
  },
  "resort": {
   "s": [
-   "vacation spot"
+   "hotel"
   ],
   "g": "The company will hold its annual meeting at a beach resort.",
-  "d": "The company will hold its annual meeting at a beach vacation spot.",
+  "d": "The company's yearly meeting will take place at a seaside hotel.",
   "vi": "Công ty sẽ tổ chức họp thường niên tại một khu nghỉ dưỡng ven biển."
  },
  "furthermore": {
@@ -395,7 +391,14 @@
   "d": "All members are asked to cast a ballot on the proposal by Friday.",
   "vi": "Mọi thành viên được đề nghị bỏ phiếu về đề xuất trước thứ Sáu."
  },
- "knock": null,
+ "knock": {
+  "s": [
+   "tap"
+  ],
+  "g": "Please knock on the door before entering the manager's office.",
+  "d": "Please tap on the door before you go into the manager's office.",
+  "vi": "Vui lòng gõ cửa trước khi vào phòng quản lý."
+ },
  "push": {
   "s": [
    "press",
@@ -507,8 +510,7 @@
  "deck": null,
  "coast": {
   "s": [
-   "shore",
-   "seaside"
+   "shore"
   ],
   "g": "The hotel is located on the coast, close to several beaches.",
   "d": "The hotel is on the shore, close to several beaches.",
@@ -585,8 +587,7 @@
  },
  "lack": {
   "s": [
-   "shortage",
-   "scarcity"
+   "shortage"
   ],
   "g": "A lack of staff has slowed the project down.",
   "d": "A shortage of staff has slowed the project down.",
@@ -594,11 +595,11 @@
  },
  "draft": {
   "s": [
-   "rough copy",
+   "first version",
    "preliminary version"
   ],
   "g": "Please review the draft of the contract before Monday.",
-  "d": "Please look over the preliminary version of the contract before Monday.",
+  "d": "Please look over the first version of the contract before Monday.",
   "vi": "Vui lòng xem bản nháp hợp đồng trước thứ Hai."
  },
  "control": {
@@ -657,12 +658,13 @@
    "be afraid"
   ],
   "g": "Please do not hesitate to call us if you have questions.",
-  "d": "Please do not be afraid to call us if you have questions.",
+  "d": "Please feel free to call us if you have questions.",
   "vi": "Xin đừng ngần ngại gọi cho chúng tôi nếu có thắc mắc."
  },
  "rapid": {
   "s": [
-   "fast"
+   "fast",
+   "quick"
   ],
   "g": "The company has seen rapid growth in online sales.",
   "d": "The company has seen fast growth in online sales.",
@@ -936,19 +938,18 @@
  },
  "reimbursement": {
   "s": [
-   "repayment",
-   "refund"
+   "compensation"
   ],
   "g": "Please submit your receipts to request reimbursement for travel costs.",
-  "d": "Please submit your receipts to request repayment for travel costs.",
+  "d": "Please submit your receipts to get your travel costs paid back.",
   "vi": "Vui lòng nộp biên lai để yêu cầu hoàn trả chi phí đi lại."
  },
  "installment": {
   "s": [
-   "partial payment"
+   "payment"
   ],
   "g": "You can pay the fee in three monthly installments.",
-  "d": "You can pay the fee in three monthly partial payments.",
+  "d": "You can pay the fee in three monthly payments.",
   "vi": "Bạn có thể trả phí thành ba đợt hằng tháng."
  },
  "amenities": {
@@ -980,8 +981,7 @@
  },
  "pottery": {
   "s": [
-   "ceramics",
-   "earthenware"
+   "ceramics"
   ],
   "g": "The market is famous for its handmade pottery.",
   "d": "The market is famous for its handmade ceramics.",
@@ -1157,10 +1157,10 @@
  },
  "speed": {
   "s": [
-   "pace"
+   "rate"
   ],
   "g": "The new printer works at twice the speed of the old one.",
-  "d": "The new printer works at double the pace of the old one.",
+  "d": "The new printer is twice as fast as the old one.",
   "vi": "Máy in mới chạy với tốc độ gấp đôi máy cũ."
  },
  "duty": {
@@ -1568,5 +1568,13 @@
   "d": "The hotel offers beautiful views of the mountains.",
   "vi": "Khách sạn có tầm nhìn tuyệt đẹp ra những ngọn núi."
  },
- "soil": null
+ "soil": {
+  "s": [
+   "earth",
+   "dirt"
+  ],
+  "g": "The gardener is adding fresh soil to the flower pots.",
+  "d": "The gardener is putting fresh earth into the flower pots.",
+  "vi": "Người làm vườn đang cho thêm đất mới vào các chậu hoa."
+ }
 }

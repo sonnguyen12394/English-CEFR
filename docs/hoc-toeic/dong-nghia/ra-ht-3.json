@@ -52,6 +52,11 @@
    "handicraft",
    "noun",
    "đồ thủ công"
+  ],
+  [
+   "craftsperson",
+   "noun",
+   "thợ thủ công"
   ]
  ],
  "daughter": [],
@@ -128,11 +133,6 @@
    "sun",
    "noun",
    "mặt trời"
-  ],
-  [
-   "sunshine",
-   "noun",
-   "ánh nắng"
   ]
  ],
  "exhibition": [
@@ -177,11 +177,6 @@
  "pasta": [],
  "gas": [],
  "rest": [
-  [
-   "restroom",
-   "noun",
-   "nhà vệ sinh"
-  ],
   [
    "restless",
    "adjective",
@@ -293,11 +288,6 @@
    "short",
    "adjective",
    "ngắn, thiếu"
-  ],
-  [
-   "shorten",
-   "verb",
-   "rút ngắn"
   ]
  ],
  "worried": [
@@ -327,16 +317,6 @@
    "electronic",
    "adjective",
    "điện tử"
-  ],
-  [
-   "electric",
-   "adjective",
-   "thuộc điện"
-  ],
-  [
-   "electricity",
-   "noun",
-   "điện"
   ]
  ],
  "departure": [
@@ -497,6 +477,16 @@
    "communicative",
    "adjective",
    "giao tiếp tốt"
+  ],
+  [
+   "miscommunication",
+   "noun",
+   "sự hiểu lầm do thông tin"
+  ],
+  [
+   "telecommunication",
+   "noun",
+   "viễn thông"
   ]
  ],
  "detailed": [
@@ -552,6 +542,11 @@
    "impolite",
    "adjective",
    "thiếu lịch sự"
+  ],
+  [
+   "politeness",
+   "noun",
+   "sự lịch sự"
   ]
  ],
  "loose": [
@@ -725,21 +720,6 @@
    "train",
    "verb",
    "đào tạo"
-  ],
-  [
-   "trainer",
-   "noun",
-   "huấn luyện viên"
-  ],
-  [
-   "training",
-   "noun",
-   "việc đào tạo"
-  ],
-  [
-   "trainee",
-   "noun",
-   "người được đào tạo"
   ]
  ],
  "goal": [],
@@ -817,13 +797,7 @@
   ]
  ],
  "solar": [],
- "roof": [
-  [
-   "rooftop",
-   "noun",
-   "sân thượng, nóc nhà"
-  ]
- ],
+ "roof": [],
  "discussion": [
   [
    "discuss",
@@ -861,21 +835,11 @@
    "dish",
    "noun",
    "đĩa"
-  ],
-  [
-   "wash",
-   "verb",
-   "rửa"
   ]
  ],
  "notify": [
   [
    "notification",
-   "noun",
-   "thông báo"
-  ],
-  [
-   "notice",
    "noun",
    "thông báo"
   ]
@@ -975,16 +939,6 @@
    "information",
    "noun",
    "thông tin"
-  ],
-  [
-   "inform",
-   "verb",
-   "thông báo"
-  ],
-  [
-   "informative",
-   "adjective",
-   "nhiều thông tin"
   ]
  ],
  "bonus": [],
@@ -993,11 +947,6 @@
    "confidentiality",
    "noun",
    "tính bảo mật"
-  ],
-  [
-   "confidentially",
-   "adverb",
-   "một cách bí mật"
   ]
  ],
  "trail": [],
@@ -1026,11 +975,6 @@
    "law",
    "noun",
    "luật"
-  ],
-  [
-   "lawful",
-   "adjective",
-   "hợp pháp"
   ],
   [
    "lawsuit",
@@ -1167,11 +1111,6 @@
    "tính linh hoạt"
   ],
   [
-   "flexibly",
-   "adverb",
-   "linh hoạt"
-  ],
-  [
    "inflexible",
    "adjective",
    "cứng nhắc"
@@ -1217,6 +1156,11 @@
    "healthcare",
    "noun",
    "chăm sóc sức khỏe"
+  ],
+  [
+   "healthful",
+   "adjective",
+   "tốt cho sức khỏe"
   ]
  ],
  "necessary": [
@@ -1283,6 +1227,11 @@
    "dissatisfied",
    "adjective",
    "không hài lòng"
+  ],
+  [
+   "dissatisfaction",
+   "noun",
+   "sự không hài lòng"
   ]
  ],
  "bit": [],
@@ -1408,11 +1357,6 @@
    "utility",
    "noun",
    "tiện ích"
-  ],
-  [
-   "utilize",
-   "verb",
-   "sử dụng"
   ]
  ],
  "loan": [
@@ -1420,11 +1364,6 @@
    "lender",
    "noun",
    "người cho vay"
-  ],
-  [
-   "lend",
-   "verb",
-   "cho vay"
   ]
  ],
  "rug": [],
@@ -1469,7 +1408,18 @@
   ]
  ],
  "charter": [],
- "tune": [],
+ "tune": [
+  [
+   "tuning",
+   "noun",
+   "việc chỉnh âm"
+  ],
+  [
+   "untuned",
+   "adjective",
+   "chưa được chỉnh âm"
+  ]
+ ],
  "instrument": [
   [
    "instrumental",
@@ -1872,11 +1822,6 @@
    "considerably",
    "adverb",
    "đáng kể"
-  ],
-  [
-   "considerate",
-   "adjective",
-   "chu đáo"
   ]
  ],
  "accompany": [
@@ -2162,13 +2107,7 @@
   ]
  ],
  "installment": [],
- "amenities": [
-  [
-   "amenity",
-   "noun",
-   "tiện nghi"
-  ]
- ],
+ "amenities": [],
  "detour": [],
  "restock": [
   [
@@ -2182,11 +2121,6 @@
    "potter",
    "noun",
    "thợ gốm"
-  ],
-  [
-   "pot",
-   "noun",
-   "cái nồi"
   ]
  ],
  "implement": [
@@ -2390,6 +2324,11 @@
    "collective",
    "adjective",
    "tập thể"
+  ],
+  [
+   "uncollected",
+   "adjective",
+   "chưa được nhận"
   ]
  ],
  "combine": [
@@ -2404,13 +2343,7 @@
    "kết hợp"
   ]
  ],
- "notebook": [
-  [
-   "note",
-   "noun",
-   "ghi chú"
-  ]
- ],
+ "notebook": [],
  "condition": [
   [
    "conditional",
@@ -2421,6 +2354,11 @@
    "conditioning",
    "noun",
    "việc điều hòa"
+  ],
+  [
+   "conditioner",
+   "noun",
+   "dầu xả"
   ]
  ],
  "glad": [
@@ -2663,6 +2601,11 @@
    "distrust",
    "noun",
    "sự ngờ vực"
+  ],
+  [
+   "entrust",
+   "verb",
+   "giao phó"
   ]
  ],
  "bar": [],
@@ -2791,11 +2734,6 @@
    "sự hạ cánh"
   ],
   [
-   "landlord",
-   "noun",
-   "chủ nhà"
-  ],
-  [
    "landscape",
    "noun",
    "phong cảnh"
@@ -2910,11 +2848,6 @@
    "width",
    "noun",
    "chiều rộng"
-  ],
-  [
-   "widespread",
-   "adjective",
-   "lan rộng"
   ]
  ],
  "self": [],
@@ -2924,16 +2857,6 @@
    "time",
    "noun",
    "thời gian"
-  ],
-  [
-   "timely",
-   "adjective",
-   "kịp thời"
-  ],
-  [
-   "timer",
-   "noun",
-   "đồng hồ bấm giờ"
   ]
  ],
  "teeth": [
@@ -2941,11 +2864,6 @@
    "tooth",
    "noun",
    "cái răng"
-  ],
-  [
-   "toothbrush",
-   "noun",
-   "bàn chải đánh răng"
   ]
  ],
  "reflect": [
@@ -3094,6 +3012,11 @@
    "restored",
    "adjective",
    "được phục hồi"
+  ],
+  [
+   "restorative",
+   "adjective",
+   "có tác dụng phục hồi"
   ]
  ],
  "wooden": [
@@ -3157,6 +3080,11 @@
    "unemployment",
    "noun",
    "nạn thất nghiệp"
+  ],
+  [
+   "unemployed",
+   "adjective",
+   "thất nghiệp"
   ]
  ],
  "landlord": [
@@ -3228,16 +3156,6 @@
    "profit",
    "noun",
    "lợi nhuận"
-  ],
-  [
-   "profitable",
-   "adjective",
-   "có lợi nhuận"
-  ],
-  [
-   "profitability",
-   "noun",
-   "khả năng sinh lời"
   ]
  ],
  "float": [
@@ -3249,11 +3167,6 @@
  ],
  "plate": [],
  "photocopier": [
-  [
-   "copy",
-   "noun",
-   "bản sao"
-  ],
   [
    "photocopy",
    "noun",
@@ -3466,13 +3379,7 @@
    "được tài trợ"
   ]
  ],
- "net": [
-  [
-   "network",
-   "noun",
-   "mạng lưới"
-  ]
- ],
+ "net": [],
  "wind": [
   [
    "windy",
@@ -3712,6 +3619,11 @@
    "participant",
    "noun",
    "người tham gia"
+  ],
+  [
+   "participatory",
+   "adjective",
+   "có sự tham gia"
   ]
  ],
  "competitive": [
@@ -3751,6 +3663,11 @@
    "considerably",
    "adverb",
    "đáng kể"
+  ],
+  [
+   "reconsider",
+   "verb",
+   "cân nhắc lại"
   ]
  ],
  "retain": [
@@ -4004,11 +3921,6 @@
    "house",
    "noun",
    "ngôi nhà"
-  ],
-  [
-   "household",
-   "noun",
-   "hộ gia đình"
   ]
  ],
  "farewell": [],
@@ -4044,18 +3956,7 @@
   ]
  ],
  "liaison": [],
- "worksite": [
-  [
-   "work",
-   "noun",
-   "công việc"
-  ],
-  [
-   "worker",
-   "noun",
-   "công nhân"
-  ]
- ],
+ "worksite": [],
  "referral": [
   [
    "refer",
@@ -4129,16 +4030,6 @@
    "person",
    "noun",
    "người"
-  ],
-  [
-   "personal",
-   "adjective",
-   "cá nhân"
-  ],
-  [
-   "personally",
-   "adverb",
-   "đích thân"
   ]
  ],
  "forklift": [],
@@ -4171,11 +4062,6 @@
    "inconsiderate",
    "adjective",
    "thiếu chu đáo"
-  ],
-  [
-   "considerately",
-   "adverb",
-   "chu đáo"
   ]
  ],
  "abundant": [
@@ -4209,11 +4095,6 @@
    "publicity",
    "noun",
    "sự quảng bá"
-  ],
-  [
-   "publicly",
-   "adverb",
-   "công khai"
   ]
  ],
  "implementation": [
@@ -4351,6 +4232,11 @@
    "preferred",
    "adjective",
    "được ưu tiên"
+  ],
+  [
+   "preferably",
+   "adverb",
+   "tốt hơn là"
   ]
  ],
  "summit": [],
@@ -4419,18 +4305,7 @@
    "mức độ"
   ]
  ],
- "workforce": [
-  [
-   "work",
-   "noun",
-   "công việc"
-  ],
-  [
-   "worker",
-   "noun",
-   "công nhân"
-  ]
- ],
+ "workforce": [],
  "twist": [
   [
    "twisted",
@@ -4660,11 +4535,6 @@
    "primarily",
    "adverb",
    "chủ yếu"
-  ],
-  [
-   "prime",
-   "adjective",
-   "chính"
   ]
  ],
  "son": [],
@@ -4691,11 +4561,6 @@
    "difficult",
    "adjective",
    "khó"
-  ],
-  [
-   "difficultly",
-   "adverb",
-   "một cách khó khăn"
   ]
  ],
  "operator": [
@@ -4713,6 +4578,11 @@
    "operational",
    "adjective",
    "đang hoạt động"
+  ],
+  [
+   "operative",
+   "adjective",
+   "đang có hiệu lực"
   ]
  ],
  "leadership": [
@@ -4725,11 +4595,6 @@
    "leader",
    "noun",
    "lãnh đạo"
-  ],
-  [
-   "leading",
-   "adjective",
-   "hàng đầu"
   ],
   [
    "misleading",

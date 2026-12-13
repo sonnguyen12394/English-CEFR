@@ -1,8 +1,7 @@
 {
  "power": {
   "s": [
-   "electricity",
-   "electric power"
+   "electricity"
   ],
   "g": "The power went out in the whole building during the storm.",
   "d": "The electricity went out in the whole building during the storm.",
@@ -94,18 +93,17 @@
  },
  "quick": {
   "s": [
+   "prompt",
    "fast",
-   "rapid",
    "speedy"
   ],
   "g": "Thank you for your quick reply to my inquiry.",
-  "d": "Thank you for your fast reply to my inquiry.",
+  "d": "Thank you for your prompt reply to my inquiry.",
   "vi": "Cảm ơn bạn đã trả lời nhanh câu hỏi của tôi."
  },
  "fix": {
   "s": [
-   "repair",
-   "sort out"
+   "repair"
   ],
   "g": "A technician will fix the printer this afternoon.",
   "d": "A technician will repair the printer this afternoon.",
@@ -143,7 +141,7 @@
    "earnings",
    "net income"
   ],
-  "g": "The company reported a large profit last year.",
+  "g": "The company reported large profits last year.",
   "d": "The company reported high earnings last year.",
   "vi": "Công ty báo cáo lợi nhuận lớn vào năm ngoái."
  },
@@ -214,7 +212,6 @@
  "approval": {
   "s": [
    "permission",
-   "consent",
    "authorization"
   ],
   "g": "You need approval from your manager before booking travel.",
@@ -249,8 +246,7 @@
  },
  "regional": {
   "s": [
-   "local",
-   "area"
+   "local"
   ],
   "g": "The regional office handles all complaints from nearby cities.",
   "d": "The local office handles all complaints from nearby cities.",
@@ -349,12 +345,11 @@
  },
  "inside": {
   "s": [
-   "interior",
-   "inner"
+   "indoors"
   ],
-  "g": "The inside walls of the building need fresh paint.",
-  "d": "The interior walls of the building need fresh paint.",
-  "vi": "Các bức tường bên trong tòa nhà cần sơn mới."
+  "g": "Please wait inside until your name is called.",
+  "d": "Please wait indoors until your name is called.",
+  "vi": "Vui lòng đợi bên trong cho đến khi được gọi tên."
  },
  "waste": {
   "s": [
@@ -430,11 +425,11 @@
  },
  "legal": {
   "s": [
-   "lawful",
+   "allowed",
    "permitted"
   ],
   "g": "It is legal to park here after six o'clock.",
-  "d": "It is permitted to park here after six o'clock.",
+  "d": "It is allowed to park here after six o'clock.",
   "vi": "Đậu xe ở đây sau sáu giờ là hợp pháp."
  },
  "secure": {
@@ -464,7 +459,14 @@
   "vi": "Hôm qua chúng tôi gặp rắc rối khi kết nối Wi-Fi."
  },
  "salad": null,
- "wing": null,
+ "wing": {
+  "s": [
+   "section"
+  ],
+  "g": "The new offices are in the east wing of the building.",
+  "d": "The new offices are in the east section of the building.",
+  "vi": "Các văn phòng mới nằm ở dãy phía đông của tòa nhà."
+ },
  "property": {
   "s": [
    "real estate"
@@ -547,8 +549,7 @@
  },
  "lighting": {
   "s": [
-   "light",
-   "lights"
+   "light"
   ],
   "g": "The lighting in the conference room is too dim.",
   "d": "The light in the conference room is too dim.",
@@ -563,14 +564,7 @@
   "d": "Switching suppliers greatly reduced the company's costs.",
   "vi": "Việc đổi nhà cung cấp giúp công ty tiết kiệm được nhiều chi phí."
  },
- "hill": {
-  "s": [
-   "high ground"
-  ],
-  "g": "The hotel stands on a hill above the town.",
-  "d": "The hotel stands on high ground above the town.",
-  "vi": "Khách sạn nằm trên một ngọn đồi phía trên thị trấn."
- },
+ "hill": null,
  "kind": {
   "s": [
    "nice",
@@ -689,11 +683,10 @@
  },
  "ceremony": {
   "s": [
-   "event",
-   "celebration"
+   "event"
   ],
   "g": "The award ceremony will begin at seven o'clock.",
-  "d": "The award celebration will begin at seven o'clock.",
+  "d": "The award event will begin at seven o'clock.",
   "vi": "Lễ trao giải sẽ bắt đầu lúc bảy giờ."
  },
  "courier": {
@@ -779,7 +772,7 @@
  "modern": {
   "s": [
    "up-to-date",
-   "latest"
+   "state-of-the-art"
   ],
   "g": "The office has modern equipment and a bright kitchen.",
   "d": "The office has up-to-date equipment and a bright kitchen.",
@@ -806,11 +799,10 @@
  },
  "expansion": {
   "s": [
-   "enlargement",
    "extension"
   ],
   "g": "The expansion of the factory will create new jobs.",
-  "d": "The enlargement of the factory will create new jobs.",
+  "d": "Enlarging the factory will create new jobs.",
   "vi": "Việc mở rộng nhà máy sẽ tạo thêm việc làm."
  },
  "assistance": {
@@ -928,8 +920,7 @@
  },
  "whole": {
   "s": [
-   "entire",
-   "full"
+   "entire"
   ],
   "g": "The whole team worked late on Thursday.",
   "d": "The entire team worked late on Thursday.",
@@ -1019,8 +1010,7 @@
  },
  "supermarket": {
   "s": [
-   "grocery store",
-   "market"
+   "grocery store"
   ],
   "g": "The supermarket opens at seven every morning.",
   "d": "The grocery store opens at seven every morning.",
@@ -1089,8 +1079,7 @@
  },
  "term": {
   "s": [
-   "period",
-   "duration"
+   "period"
   ],
   "g": "The lease runs for a term of two years.",
   "d": "The lease runs for a period of two years.",
@@ -1301,8 +1290,7 @@
  },
  "remote": {
   "s": [
-   "isolated",
-   "faraway"
+   "isolated"
   ],
   "g": "The plant is located in a remote area.",
   "d": "The plant is located in an isolated area.",
@@ -1328,11 +1316,10 @@
  },
  "distribution": {
   "s": [
-   "delivery",
-   "handing out"
+   "delivery"
   ],
   "g": "The distribution of the brochures starts next week.",
-  "d": "The handing out of the brochures starts next week.",
+  "d": "The brochures will be handed out starting next week.",
   "vi": "Việc phát tờ rơi bắt đầu vào tuần sau."
  },
  "decline": {
@@ -1438,11 +1425,10 @@
  },
  "adjust": {
   "s": [
-   "modify",
-   "alter"
+   "change"
   ],
   "g": "You can adjust the seat height with this lever.",
-  "d": "You can modify the seat height with this lever.",
+  "d": "You can change the seat height with this lever.",
   "vi": "Bạn có thể điều chỉnh độ cao ghế bằng cần gạt này."
  },
  "passport": {
@@ -1465,8 +1451,7 @@
  },
  "oil": {
   "s": [
-   "petroleum",
-   "crude oil"
+   "petroleum"
   ],
   "g": "The company imports oil from several countries.",
   "d": "The company imports petroleum from several countries.",

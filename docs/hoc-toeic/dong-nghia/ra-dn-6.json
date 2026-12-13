@@ -161,8 +161,7 @@
  },
  "learning": {
   "s": [
-   "education",
-   "study"
+   "education"
   ],
   "g": "Online learning has become popular among employees.",
   "d": "Online education has become popular among employees.",
@@ -239,20 +238,13 @@
  },
  "period": {
   "s": [
-   "span"
+   "time"
   ],
-  "g": "The sale will run for a period of two weeks.",
-  "d": "The sale will run for a span of two weeks.",
-  "vi": "Đợt giảm giá kéo dài trong khoảng thời gian hai tuần."
+  "g": "Applications will be accepted for a limited period only.",
+  "d": "Applications will be accepted for a limited time only.",
+  "vi": "Hồ sơ chỉ được nhận trong một khoảng thời gian có hạn."
  },
- "engineer": {
-  "s": [
-   "technician"
-  ],
-  "g": "An engineer will inspect the equipment on Monday.",
-  "d": "A technician will inspect the equipment on Monday.",
-  "vi": "Một kỹ sư sẽ kiểm tra thiết bị vào thứ Hai."
- },
+ "engineer": null,
  "unable": {
   "s": [
    "not able",
@@ -318,8 +310,8 @@
  },
  "rehearsal": {
   "s": [
-   "practice",
-   "run-through"
+   "run-through",
+   "practice session"
   ],
   "g": "The rehearsal begins at four o'clock this afternoon.",
   "d": "The practice session begins at four o'clock this afternoon.",
@@ -363,8 +355,7 @@
  },
  "permanent": {
   "s": [
-   "long-term",
-   "ongoing"
+   "long-term"
   ],
   "g": "She was offered a permanent position at the firm.",
   "d": "She was offered a long-term position at the firm.",
@@ -437,7 +428,6 @@
  },
  "teach": {
   "s": [
-   "instruct",
    "show"
   ],
   "g": "He teaches new employees how to use the software.",
@@ -507,7 +497,6 @@
  },
  "packet": {
   "s": [
-   "pack",
    "folder"
   ],
   "g": "Each guest received a packet of information at the door.",
@@ -686,11 +675,11 @@
  },
  "confirmation": {
   "s": [
-   "proof",
+   "acknowledgment",
    "verification"
   ],
   "g": "We will send you written confirmation of your order.",
-  "d": "We will send you written proof of your order.",
+  "d": "We will send you written acknowledgment of your order.",
   "vi": "Chúng tôi sẽ gửi cho bạn văn bản xác nhận đơn hàng."
  },
  "dry": null,
@@ -751,8 +740,8 @@
  },
  "matter": {
   "s": [
-   "count",
-   "mean a lot"
+   "mean a lot",
+   "be important"
   ],
   "g": "Your opinion matters to our design team.",
   "d": "Your opinion means a lot to our design team.",
@@ -832,8 +821,7 @@
  },
  "success": {
   "s": [
-   "hit",
-   "triumph"
+   "hit"
   ],
   "g": "The event was a great success.",
   "d": "The event was a great hit.",
@@ -1056,10 +1044,10 @@
  },
  "helmet": {
   "s": [
-   "protective headgear"
+   "hard hat"
   ],
   "g": "The workers are wearing helmets on the site.",
-  "d": "The workers are wearing protective headgear on the site.",
+  "d": "The workers are wearing hard hats on the site.",
   "vi": "Các công nhân đang đội mũ bảo hiểm trên công trường."
  },
  "showroom": {
@@ -1126,7 +1114,6 @@
  },
  "cooperation": {
   "s": [
-   "collaboration",
    "assistance"
   ],
   "g": "Thank you for your cooperation during the renovation.",
@@ -1153,8 +1140,7 @@
  },
  "trainers": {
   "s": [
-   "instructors",
-   "coaches"
+   "instructors"
   ],
   "g": "The trainers will arrive at nine to prepare the room.",
   "d": "The instructors will arrive at nine to prepare the room.",
@@ -1207,11 +1193,10 @@
  },
  "architect": {
   "s": [
-   "building designer",
    "designer"
   ],
   "g": "The architect presented the plans for the new library.",
-  "d": "The building designer presented the plans for the new library.",
+  "d": "The designer presented the plans for the new library.",
   "vi": "Kiến trúc sư đã trình bày bản vẽ cho thư viện mới."
  },
  "advantage": {
@@ -1236,8 +1221,7 @@
  },
  "arrangement": {
   "s": [
-   "plan",
-   "preparation"
+   "plan"
   ],
   "g": "I made arrangements for a car to meet you at the airport.",
   "d": "I made plans for a car to meet you at the airport.",
@@ -1245,8 +1229,7 @@
  },
  "medium": {
   "s": [
-   "mid-sized",
-   "average-sized"
+   "mid-sized"
   ],
   "g": "Please choose a medium box for the books.",
   "d": "Please choose a mid-sized box for the books.",
@@ -1254,11 +1237,11 @@
  },
  "minimum": {
   "s": [
-   "smallest"
+   "lowest"
   ],
-  "g": "The minimum order is fifty units.",
-  "d": "The smallest order is fifty units.",
-  "vi": "Đơn hàng tối thiểu là năm mươi sản phẩm."
+  "g": "The minimum price for a ticket is ten dollars.",
+  "d": "The lowest price for a ticket is ten dollars.",
+  "vi": "Giá vé tối thiểu là mười đô la."
  },
  "dishwasher": null,
  "notify": {
@@ -1272,8 +1255,7 @@
  },
  "guarantee": {
   "s": [
-   "warranty",
-   "coverage"
+   "warranty"
   ],
   "g": "The laptop comes with a two-year guarantee.",
   "d": "The laptop comes with a two-year warranty.",
@@ -1307,8 +1289,7 @@
  },
  "interrupt": {
   "s": [
-   "cut off",
-   "talk over"
+   "cut off"
   ],
   "g": "Please do not interrupt the speaker during the talk.",
   "d": "Please do not cut off the speaker during the talk.",
@@ -1350,11 +1331,10 @@
  },
  "degree": {
   "s": [
-   "qualification",
-   "diploma"
+   "qualification"
   ],
   "g": "She holds a degree in business administration.",
-  "d": "She holds a diploma in business administration.",
+  "d": "She holds a qualification in business administration.",
   "vi": "Cô ấy có bằng về quản trị kinh doanh."
  },
  "lab": {
@@ -1377,8 +1357,7 @@
  },
  "bonus": {
   "s": [
-   "extra pay",
-   "incentive"
+   "extra pay"
   ],
   "g": "Employees received a bonus at the end of the year.",
   "d": "Employees received extra pay at the end of the year.",

@@ -119,9 +119,20 @@
    "publisher",
    "noun",
    "nhà xuất bản"
+  ],
+  [
+   "publishing",
+   "noun",
+   "ngành xuất bản"
   ]
  ],
- "wire": [],
+ "wire": [
+  [
+   "wireless",
+   "adjective",
+   "không dây"
+  ]
+ ],
  "sticker": [
   [
    "stick",
@@ -141,9 +152,9 @@
    "cơ sở"
   ],
   [
-   "basically",
-   "adverb",
-   "về cơ bản"
+   "based",
+   "adjective",
+   "có trụ sở"
   ]
  ],
  "screw": [],
@@ -191,16 +202,17 @@
    "open",
    "verb",
    "mở"
-  ],
-  [
-   "opening",
-   "noun",
-   "sự khai mạc"
   ]
  ],
  "pedestrian": [],
  "steel": [],
- "wood": [],
+ "wood": [
+  [
+   "wooden",
+   "adjective",
+   "bằng gỗ"
+  ]
+ ],
  "reopening": [
   [
    "reopen",
@@ -218,15 +230,31 @@
    "commute",
    "verb",
    "đi làm hằng ngày"
-  ],
-  [
-   "commute",
-   "noun",
-   "quãng đường đi làm"
   ]
  ],
  "midpoint": [],
- "intend": [],
+ "intend": [
+  [
+   "intended",
+   "adjective",
+   "dành cho"
+  ],
+  [
+   "intention",
+   "noun",
+   "ý định"
+  ],
+  [
+   "intentional",
+   "adjective",
+   "có chủ ý"
+  ],
+  [
+   "intent",
+   "noun",
+   "ý định"
+  ]
+ ],
  "tourist": [
   [
    "tour",
@@ -245,11 +273,6 @@
    "scholar",
    "noun",
    "học giả"
-  ],
-  [
-   "scholarly",
-   "adjective",
-   "uyên bác"
   ]
  ],
  "workday": [],
@@ -258,16 +281,6 @@
    "respond",
    "verb",
    "phản hồi"
-  ],
-  [
-   "response",
-   "noun",
-   "câu trả lời"
-  ],
-  [
-   "responsive",
-   "adjective",
-   "phản hồi nhanh"
   ]
  ],
  "kilometer": [],
@@ -276,11 +289,6 @@
    "far",
    "adjective",
    "xa"
-  ],
-  [
-   "further",
-   "adjective",
-   "thêm nữa"
   ]
  ],
  "unpack": [
@@ -288,11 +296,6 @@
    "pack",
    "verb",
    "đóng gói"
-  ],
-  [
-   "package",
-   "noun",
-   "gói hàng"
   ]
  ],
  "wardrobe": [],
@@ -337,11 +340,6 @@
    "physical",
    "adjective",
    "thuộc thể chất"
-  ],
-  [
-   "physics",
-   "noun",
-   "vật lý"
   ]
  ],
  "specialist": [
@@ -373,11 +371,6 @@
    "pay",
    "verb",
    "trả tiền"
-  ],
-  [
-   "payment",
-   "noun",
-   "khoản thanh toán"
   ]
  ],
  "related": [
@@ -449,7 +442,18 @@
   ]
  ],
  "mainland": [],
- "bakery": [],
+ "bakery": [
+  [
+   "bake",
+   "verb",
+   "nướng"
+  ],
+  [
+   "baker",
+   "noun",
+   "thợ làm bánh"
+  ]
+ ],
  "easier": [
   [
    "easy",
@@ -460,11 +464,6 @@
    "easily",
    "adverb",
    "dễ dàng"
-  ],
-  [
-   "ease",
-   "noun",
-   "sự dễ dàng"
   ]
  ],
  "workspace": [],
@@ -519,7 +518,13 @@
    "đáng ngờ"
   ]
  ],
- "surface": [],
+ "surface": [
+  [
+   "resurface",
+   "verb",
+   "trải lại mặt đường"
+  ]
+ ],
  "carefulness": [
   [
    "care",
@@ -590,11 +595,6 @@
    "infinite",
    "adjective",
    "vô hạn"
-  ],
-  [
-   "infinity",
-   "noun",
-   "sự vô tận"
   ]
  ],
  "certainty": [
@@ -612,6 +612,11 @@
    "uncertainty",
    "noun",
    "sự không chắc chắn"
+  ],
+  [
+   "uncertain",
+   "adjective",
+   "không chắc chắn"
   ]
  ],
  "justice": [
@@ -619,11 +624,6 @@
    "just",
    "adjective",
    "công bằng"
-  ],
-  [
-   "justify",
-   "verb",
-   "biện minh"
   ],
   [
    "unjust",
@@ -864,11 +864,6 @@
    "duplicate",
    "verb",
    "sao lại"
-  ],
-  [
-   "duplicate",
-   "noun",
-   "bản sao"
   ]
  ],
  "declaration": [
@@ -976,11 +971,6 @@
  ],
  "nursery": [
   [
-   "nurse",
-   "noun",
-   "y tá"
-  ],
-  [
    "nurture",
    "verb",
    "nuôi dưỡng"
@@ -993,11 +983,6 @@
    "expert",
    "noun",
    "chuyên gia"
-  ],
-  [
-   "expert",
-   "adjective",
-   "thành thạo"
   ]
  ],
  "unmatched": [
@@ -1005,11 +990,6 @@
    "match",
    "verb",
    "phù hợp"
-  ],
-  [
-   "match",
-   "noun",
-   "trận đấu"
   ]
  ],
  "enhance": [
@@ -1056,11 +1036,6 @@
    "realize",
    "verb",
    "nhận ra"
-  ],
-  [
-   "really",
-   "adverb",
-   "thực sự"
   ]
  ],
  "moisture": [
@@ -1088,11 +1063,6 @@
    "sáng tạo"
   ],
   [
-   "creation",
-   "noun",
-   "sự sáng tạo"
-  ],
-  [
    "creator",
    "noun",
    "người sáng tạo"
@@ -1113,6 +1083,11 @@
    "refinement",
    "noun",
    "sự tinh chỉnh"
+  ],
+  [
+   "refinery",
+   "noun",
+   "nhà máy lọc"
   ]
  ],
  "particularly": [
@@ -1123,7 +1098,13 @@
   ]
  ],
  "airy": [],
- "refill": [],
+ "refill": [
+  [
+   "fill",
+   "verb",
+   "đổ đầy"
+  ]
+ ],
  "confusion": [
   [
    "confuse",
@@ -1187,6 +1168,11 @@
    "specification",
    "noun",
    "thông số"
+  ],
+  [
+   "unspecified",
+   "adjective",
+   "không nêu rõ"
   ]
  ],
  "mosaic": [],
@@ -1274,6 +1260,11 @@
    "decorative",
    "adjective",
    "để trang trí"
+  ],
+  [
+   "redecorate",
+   "verb",
+   "trang trí lại"
   ]
  ],
  "potential": [
@@ -1288,16 +1279,6 @@
    "sad",
    "adjective",
    "buồn"
-  ],
-  [
-   "sadly",
-   "adverb",
-   "buồn bã"
-  ],
-  [
-   "sadness",
-   "noun",
-   "nỗi buồn"
   ]
  ],
  "cite": [
@@ -1319,16 +1300,6 @@
    "project",
    "noun",
    "dự án"
-  ],
-  [
-   "project",
-   "verb",
-   "dự báo"
-  ],
-  [
-   "projector",
-   "noun",
-   "máy chiếu"
   ]
  ],
  "childhood": [
@@ -1430,9 +1401,9 @@
    "thiết kế"
   ],
   [
-   "design",
+   "redesign",
    "verb",
-   "thiết kế"
+   "thiết kế lại"
   ]
  ],
  "environment": [
@@ -1470,11 +1441,6 @@
    "initial",
    "adjective",
    "ban đầu"
-  ],
-  [
-   "initiate",
-   "verb",
-   "khởi xướng"
   ],
   [
    "initiative",
@@ -1535,7 +1501,13 @@
    "theo truyền thống"
   ]
  ],
- "huge": [],
+ "huge": [
+  [
+   "hugely",
+   "adverb",
+   "cực kỳ"
+  ]
+ ],
  "queue": [],
  "apology": [
   [
@@ -1556,11 +1528,6 @@
    "kế hoạch"
   ],
   [
-   "plan",
-   "verb",
-   "lên kế hoạch"
-  ],
-  [
    "planning",
    "noun",
    "việc lên kế hoạch"
@@ -1578,20 +1545,8 @@
    "tự nhiên"
   ]
  ],
- "crucial": [
-  [
-   "crucially",
-   "adverb",
-   "một cách quyết định"
-  ]
- ],
- "bold": [
-  [
-   "boldly",
-   "adverb",
-   "táo bạo"
-  ]
- ],
+ "crucial": [],
+ "bold": [],
  "prominently": [
   [
    "prominent",
@@ -1616,23 +1571,12 @@
    "tập đoàn"
   ]
  ],
- "vivid": [
-  [
-   "vividly",
-   "adverb",
-   "sống động"
-  ]
- ],
+ "vivid": [],
  "appealing": [
   [
    "appeal",
    "noun",
    "sức hấp dẫn"
-  ],
-  [
-   "appeal",
-   "verb",
-   "thu hút"
   ]
  ],
  "biographical": [
@@ -1710,24 +1654,9 @@
    "change",
    "verb",
    "thay đổi"
-  ],
-  [
-   "change",
-   "noun",
-   "sự thay đổi"
   ]
  ],
  "successive": [
-  [
-   "succeed",
-   "verb",
-   "thành công"
-  ],
-  [
-   "success",
-   "noun",
-   "thành công"
-  ],
   [
    "succession",
    "noun",
@@ -1759,21 +1688,16 @@
   ]
  ],
  "source": [],
- "artwork": [
-  [
-   "art",
-   "noun",
-   "nghệ thuật"
-  ],
-  [
-   "artist",
-   "noun",
-   "nghệ sĩ"
-  ]
- ],
+ "artwork": [],
  "array": [],
  "attic": [],
- "pride": [],
+ "pride": [
+  [
+   "proud",
+   "adjective",
+   "tự hào"
+  ]
+ ],
  "transparent": [
   [
    "transparency",
@@ -1816,11 +1740,6 @@
    "ước tính"
   ],
   [
-   "estimate",
-   "noun",
-   "bản ước tính"
-  ],
-  [
    "estimation",
    "noun",
    "sự ước tính"
@@ -1861,11 +1780,6 @@
    "internal",
    "adjective",
    "bên trong"
-  ],
-  [
-   "externally",
-   "adverb",
-   "bên ngoài"
   ]
  ],
  "bound": [],
@@ -1898,11 +1812,6 @@
  ],
  "salesperson": [
   [
-   "sale",
-   "noun",
-   "việc bán"
-  ],
-  [
    "sales",
    "noun",
    "doanh số"
@@ -1918,11 +1827,6 @@
    "maximize",
    "verb",
    "tối đa hóa"
-  ],
-  [
-   "minimum",
-   "noun",
-   "mức tối thiểu"
   ]
  ],
  "drone": [],
@@ -1931,11 +1835,6 @@
    "procedure",
    "noun",
    "thủ tục"
-  ],
-  [
-   "proceeds",
-   "noun",
-   "tiền thu được"
   ]
  ],
  "enlist": [],
@@ -1964,11 +1863,6 @@
    "significant",
    "adjective",
    "đáng kể"
-  ],
-  [
-   "significantly",
-   "adverb",
-   "đáng kể"
   ]
  ],
  "significance": [
@@ -1994,11 +1888,6 @@
    "thick",
    "adjective",
    "dày"
-  ],
-  [
-   "thickness",
-   "noun",
-   "độ dày"
   ]
  ],
  "abundance": [
@@ -2094,34 +1983,29 @@
    "giới hạn"
   ],
   [
-   "limit",
-   "verb",
-   "giới hạn"
-  ],
-  [
    "limited",
    "adjective",
    "có hạn"
   ]
  ],
- "ample": [
+ "ample": [],
+ "exception": [
   [
-   "amply",
+   "exceptionally",
    "adverb",
-   "dồi dào"
+   "đặc biệt"
+  ],
+  [
+   "exceptional",
+   "adjective",
+   "xuất sắc"
   ]
  ],
- "exception": [],
  "colorful": [
   [
    "color",
    "noun",
    "màu sắc"
-  ],
-  [
-   "colorless",
-   "adjective",
-   "không màu"
   ]
  ],
  "notable": [
@@ -2141,11 +2025,6 @@
    "notable",
    "adjective",
    "đáng chú ý"
-  ],
-  [
-   "note",
-   "noun",
-   "ghi chú"
   ]
  ],
  "deceptively": [
@@ -2189,11 +2068,6 @@
    "distinguished",
    "adjective",
    "xuất sắc"
-  ],
-  [
-   "distinct",
-   "adjective",
-   "rõ rệt"
   ],
   [
    "distinctive",
@@ -2277,6 +2151,11 @@
    "substantially",
    "adverb",
    "đáng kể"
+  ],
+  [
+   "substantiate",
+   "verb",
+   "chứng minh"
   ]
  ],
  "unscented": [
@@ -2386,6 +2265,11 @@
    "inactive",
    "adjective",
    "không hoạt động"
+  ],
+  [
+   "deactivate",
+   "verb",
+   "vô hiệu hóa"
   ]
  ],
  "corporation": [
@@ -2413,11 +2297,6 @@
    "nation",
    "noun",
    "quốc gia"
-  ],
-  [
-   "national",
-   "adjective",
-   "quốc gia"
   ]
  ],
  "accordance": [
@@ -2436,11 +2315,6 @@
   [
    "private",
    "adjective",
-   "riêng tư"
-  ],
-  [
-   "privately",
-   "adverb",
    "riêng tư"
   ]
  ],
@@ -2488,7 +2362,18 @@
   ]
  ],
  "sweater": [],
- "style": [],
+ "style": [
+  [
+   "styling",
+   "noun",
+   "kiểu cách"
+  ],
+  [
+   "stylish",
+   "adjective",
+   "phong cách"
+  ]
+ ],
  "personalize": [
   [
    "person",
@@ -2519,16 +2404,6 @@
    "power",
    "noun",
    "sức mạnh"
-  ],
-  [
-   "power",
-   "verb",
-   "cung cấp năng lượng"
-  ],
-  [
-   "powerless",
-   "adjective",
-   "bất lực"
   ]
  ],
  "engine": [],
@@ -2637,11 +2512,6 @@
  "curtain": [],
  "custom": [
   [
-   "customer",
-   "noun",
-   "khách hàng"
-  ],
-  [
    "customize",
    "verb",
    "tùy chỉnh"
@@ -2658,11 +2528,6 @@
    "overpay",
    "verb",
    "trả quá"
-  ],
-  [
-   "pay",
-   "verb",
-   "trả"
   ]
  ],
  "fabulous": [],
@@ -2754,19 +2619,9 @@
    "collapse",
    "verb",
    "sụp đổ"
-  ],
-  [
-   "collapse",
-   "noun",
-   "sự sụp đổ"
   ]
  ],
  "multiple": [
-  [
-   "multiply",
-   "verb",
-   "nhân lên"
-  ],
   [
    "multiplication",
    "noun",
@@ -2792,11 +2647,6 @@
    "refill",
    "verb",
    "đổ đầy lại"
-  ],
-  [
-   "fill",
-   "verb",
-   "đổ đầy"
   ]
  ],
  "nonrecyclable": [
@@ -2853,11 +2703,6 @@
    "travel",
    "verb",
    "đi du lịch"
-  ],
-  [
-   "travel",
-   "noun",
-   "việc đi lại"
   ]
  ],
  "comparable": [
@@ -2874,11 +2719,6 @@
   [
    "comparative",
    "adjective",
-   "tương đối"
-  ],
-  [
-   "comparatively",
-   "adverb",
    "tương đối"
   ]
  ],
@@ -2913,11 +2753,6 @@
    "major",
    "adjective",
    "chính"
-  ],
-  [
-   "minority",
-   "noun",
-   "thiểu số"
   ]
  ],
  "acceptability": [
@@ -2986,6 +2821,11 @@
    "specifically",
    "adverb",
    "cụ thể"
+  ],
+  [
+   "unspecified",
+   "adjective",
+   "không nêu rõ"
   ]
  ],
  "specificity": [
@@ -3042,11 +2882,6 @@
   [
    "formal",
    "adjective",
-   "chính thức"
-  ],
-  [
-   "formally",
-   "adverb",
    "chính thức"
   ],
   [
@@ -3124,6 +2959,11 @@
    "automated",
    "adjective",
    "tự động"
+  ],
+  [
+   "automatically",
+   "adverb",
+   "một cách tự động"
   ]
  ],
  "automation": [
@@ -3141,6 +2981,11 @@
    "automated",
    "adjective",
    "tự động"
+  ],
+  [
+   "automatically",
+   "adverb",
+   "một cách tự động"
   ]
  ],
  "generosity": [
@@ -3181,11 +3026,6 @@
    "uniquely",
    "adverb",
    "độc đáo"
-  ],
-  [
-   "uniqueness",
-   "noun",
-   "tính độc đáo"
   ]
  ],
  "destined": [],
@@ -3207,11 +3047,6 @@
    "progress",
    "noun",
    "tiến độ"
-  ],
-  [
-   "progress",
-   "verb",
-   "tiến triển"
   ],
   [
    "progression",
@@ -3241,6 +3076,11 @@
    "functionality",
    "noun",
    "chức năng"
+  ],
+  [
+   "malfunction",
+   "verb",
+   "hỏng"
   ]
  ],
  "enable": [
@@ -3253,11 +3093,6 @@
    "ability",
    "noun",
    "khả năng"
-  ],
-  [
-   "unable",
-   "adjective",
-   "không thể"
   ]
  ],
  "innovation": [
@@ -3327,11 +3162,6 @@
    "load",
    "verb",
    "chất hàng"
-  ],
-  [
-   "load",
-   "noun",
-   "hàng hóa"
   ]
  ],
  "default": [],
@@ -3402,6 +3232,16 @@
    "dependent",
    "adjective",
    "phụ thuộc"
+  ],
+  [
+   "depend",
+   "verb",
+   "phụ thuộc"
+  ],
+  [
+   "dependence",
+   "noun",
+   "sự phụ thuộc"
   ]
  ],
  "substantial": [
@@ -3414,6 +3254,11 @@
    "substantially",
    "adverb",
    "đáng kể"
+  ],
+  [
+   "substantiate",
+   "verb",
+   "chứng minh"
   ]
  ],
  "assignment": [
@@ -3426,6 +3271,11 @@
    "assigned",
    "adjective",
    "được giao"
+  ],
+  [
+   "reassign",
+   "verb",
+   "giao lại"
   ]
  ],
  "analytical": [
@@ -3443,6 +3293,11 @@
    "analyst",
    "noun",
    "nhà phân tích"
+  ],
+  [
+   "analytics",
+   "noun",
+   "phân tích dữ liệu"
   ]
  ],
  "sense": [
@@ -3458,7 +3313,13 @@
   ]
  ],
  "humour": [],
- "headquartered": [],
+ "headquartered": [
+  [
+   "headquarters",
+   "noun",
+   "trụ sở chính"
+  ]
+ ],
  "perspective": [],
  "academia": [
   [
@@ -3567,11 +3428,6 @@
  "birdlife": [],
  "lifelong": [
   [
-   "life",
-   "noun",
-   "cuộc sống"
-  ],
-  [
    "long",
    "adjective",
    "dài"
@@ -3654,11 +3510,6 @@
    "organization",
    "noun",
    "tổ chức"
-  ],
-  [
-   "organizer",
-   "noun",
-   "người tổ chức"
   ]
  ],
  "fulfill": [
@@ -3671,6 +3522,11 @@
    "fulfilling",
    "adjective",
    "thỏa mãn"
+  ],
+  [
+   "unfulfilled",
+   "adjective",
+   "chưa được thực hiện"
   ]
  ],
  "craftsperson": [
@@ -3696,23 +3552,28 @@
    "dramatically",
    "adverb",
    "đáng kể"
+  ],
+  [
+   "dramatize",
+   "verb",
+   "kịch tính hóa"
+  ],
+  [
+   "dramatization",
+   "noun",
+   "sự kịch tính hóa"
   ]
  ],
  "surge": [],
- "coworker": [
+ "coworker": [],
+ "encounter": [],
+ "feel": [
   [
-   "work",
-   "verb",
-   "làm việc"
-  ],
-  [
-   "worker",
+   "feeling",
    "noun",
-   "người lao động"
+   "cảm giác"
   ]
  ],
- "encounter": [],
- "feel": [],
  "joke": [],
  "prime": [],
  "organisation": [
@@ -3741,11 +3602,6 @@
    "chức năng"
   ],
   [
-   "function",
-   "verb",
-   "hoạt động"
-  ],
-  [
    "functionality",
    "noun",
    "chức năng"
@@ -3771,11 +3627,6 @@
    "thực tế"
   ],
   [
-   "practice",
-   "noun",
-   "thực hành"
-  ],
-  [
    "impractical",
    "adjective",
    "không thực tế"
@@ -3786,11 +3637,6 @@
    "marvel",
    "noun",
    "kỳ quan"
-  ],
-  [
-   "marvel",
-   "verb",
-   "kinh ngạc"
   ]
  ],
  "historical": [
@@ -3835,13 +3681,7 @@
   ]
  ],
  "earthenware": [],
- "unearth": [
-  [
-   "earth",
-   "noun",
-   "đất"
-  ]
- ],
+ "unearth": [],
  "literally": [
   [
    "literal",
@@ -3853,11 +3693,6 @@
  "dig": [],
  "everyday": [],
  "delicate": [
-  [
-   "delicately",
-   "adverb",
-   "tinh tế"
-  ],
   [
    "delicacy",
    "noun",
