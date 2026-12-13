@@ -1,0 +1,1137 @@
+{
+ "primary": {
+  "nh": [],
+  "ex": "Customer safety is our primary concern.",
+  "exVi": "An toàn của khách hàng là mối quan tâm hàng đầu của chúng tôi."
+ },
+ "son": {
+  "nh": [
+   [
+    "sun",
+    "âm",
+    "Part 2: son (con trai) và sun (mặt trời) cùng âm /sʌn/; nghe cả câu"
+   ]
+  ],
+  "ex": "Mr. Lee's son now manages the family bakery.",
+  "exVi": "Con trai ông Lee giờ quản lý tiệm bánh của gia đình."
+ },
+ "pump": {
+  "nh": [],
+  "ex": "The water pump in the basement needs to be repaired.",
+  "exVi": "Máy bơm nước dưới tầng hầm cần được sửa."
+ },
+ "lovely": {
+  "nh": [],
+  "ex": "The hotel has a lovely view of the harbor.",
+  "exVi": "Khách sạn có cảnh nhìn ra bến cảng rất đẹp."
+ },
+ "difficulty": {
+  "nh": [],
+  "ex": "Please call us if you have any difficulty with your order.",
+  "exVi": "Vui lòng gọi cho chúng tôi nếu bạn gặp khó khăn với đơn hàng."
+ },
+ "operator": {
+  "nh": []
+ },
+ "leadership": {
+  "nh": []
+ },
+ "identify": {
+  "nh": [],
+  "ex": "Name tags help visitors identify our staff.",
+  "exVi": "Bảng tên giúp khách nhận ra nhân viên của chúng tôi."
+ },
+ "paragraph": {
+  "nh": [],
+  "ex": "Please check the last paragraph of the contract.",
+  "exVi": "Vui lòng xem đoạn cuối của hợp đồng."
+ },
+ "pharmaceutical": {
+  "nh": []
+ },
+ "fail": {
+  "nh": [],
+  "ex": "The old generator failed during the storm.",
+  "exVi": "Máy phát điện cũ bị hỏng trong cơn bão."
+ },
+ "ability": {
+  "nh": [],
+  "ex": "Applicants must show the ability to lead a team.",
+  "exVi": "Ứng viên phải cho thấy khả năng dẫn dắt một nhóm."
+ },
+ "knowledge": {
+  "nh": [],
+  "ex": "Our guides have expert knowledge of the local area.",
+  "exVi": "Hướng dẫn viên của chúng tôi có hiểu biết sâu về khu vực."
+ },
+ "blog": {
+  "nh": [],
+  "ex": "Read our blog for news about upcoming sales.",
+  "exVi": "Đọc blog của chúng tôi để biết tin về các đợt giảm giá sắp tới."
+ },
+ "pot": {
+  "nh": [],
+  "ex": "Several pots are hanging above the stove.",
+  "exVi": "Vài cái nồi đang treo phía trên bếp."
+ },
+ "soap": {
+  "nh": [],
+  "ex": "Free soap and towels are provided in every room.",
+  "exVi": "Mọi phòng đều có sẵn xà phòng và khăn miễn phí."
+ },
+ "verbal": {
+  "nh": []
+ },
+ "refreshments": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "snacks",
+    "food and drinks"
+   ],
+   "g": "Refreshments will be served in the lobby during the break.",
+   "d": "Food and drinks will be served in the lobby during the break.",
+   "vi": "Đồ ăn nhẹ và nước uống sẽ được phục vụ ở sảnh trong giờ nghỉ."
+  }
+ },
+ "decade": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "ten years"
+   ],
+   "g": "Ms. Park has worked at the firm for over a decade.",
+   "d": "Ms. Park has worked at the firm for over ten years.",
+   "vi": "Bà Park đã làm ở công ty hơn một thập kỷ."
+  }
+ },
+ "remains": {
+  "nh": []
+ },
+ "image": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "picture",
+    "photo"
+   ],
+   "g": "Please upload a clear image of your receipt.",
+   "d": "Please upload a clear photo of your receipt.",
+   "vi": "Vui lòng tải lên hình ảnh rõ nét của hóa đơn."
+  }
+ },
+ "productive": {
+  "nh": [],
+  "ex": "The new software has made our team more productive.",
+  "exVi": "Phần mềm mới giúp nhóm chúng tôi làm việc năng suất hơn."
+ },
+ "congratulate": {
+  "nh": []
+ },
+ "worth": {
+  "nh": []
+ },
+ "tube": {
+  "nh": []
+ },
+ "closet": {
+  "nh": []
+ },
+ "glass": {
+  "nh": [
+   [
+    "glasses",
+    "nghĩa",
+    "glasses = kính đeo mắt (He's wearing glasses); a glass = cái ly (a glass of water)"
+   ]
+  ]
+ },
+ "trading": {
+  "nh": []
+ },
+ "frame": {
+  "nh": []
+ },
+ "destination": {
+  "nh": []
+ },
+ "translate": {
+  "nh": []
+ },
+ "teaching": {
+  "nh": []
+ },
+ "reporter": {
+  "nh": []
+ },
+ "cosmetics": {
+  "nh": []
+ },
+ "canvas": {
+  "nh": [],
+  "ex": "The store sells canvas bags for shoppers.",
+  "exVi": "Cửa hàng bán túi vải bạt cho khách mua sắm."
+ },
+ "retired": {
+  "nh": [],
+  "ex": "A retired engineer will lead the factory tour.",
+  "exVi": "Một kỹ sư đã nghỉ hưu sẽ dẫn chuyến tham quan nhà máy."
+ },
+ "brief": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "short"
+   ],
+   "g": "Ms. Tan will give a brief talk before lunch.",
+   "d": "Ms. Tan will give a short talk before lunch.",
+   "vi": "Bà Tan sẽ có một bài nói ngắn trước bữa trưa."
+  }
+ },
+ "disrupt": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "interrupt",
+    "affect"
+   ],
+   "g": "The repairs will disrupt Internet service for two hours.",
+   "d": "The repairs will interrupt Internet service for two hours.",
+   "vi": "Việc sửa chữa sẽ làm gián đoạn dịch vụ Internet trong hai giờ."
+  }
+ },
+ "benefit": {
+  "nh": []
+ },
+ "campus": {
+  "nh": [],
+  "ex": "The company's new campus has three office buildings.",
+  "exVi": "Khu làm việc mới của công ty có ba tòa văn phòng."
+ },
+ "electrical": {
+  "nh": []
+ },
+ "outlet": {
+  "nh": []
+ },
+ "chapter": {
+  "nh": [],
+  "ex": "Chapter 3 of the manual explains how to set up the printer.",
+  "exVi": "Chương 3 của sách hướng dẫn giải thích cách lắp máy in."
+ },
+ "aged": {
+  "nh": []
+ },
+ "stamp": {
+  "nh": []
+ },
+ "contain": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "include",
+    "hold"
+   ],
+   "g": "The box contains a printer and two ink cartridges.",
+   "d": "The box includes a printer and two ink cartridges.",
+   "vi": "Hộp có chứa một máy in và hai hộp mực."
+  }
+ },
+ "allergy": {
+  "nh": [],
+  "ex": "Please tell your server about any food allergies.",
+  "exVi": "Vui lòng báo người phục vụ nếu bạn dị ứng món nào."
+ },
+ "nut": {
+  "nh": [],
+  "ex": "Our cookies may contain nuts.",
+  "exVi": "Bánh quy của chúng tôi có thể có hạt."
+ },
+ "souvenir": {
+  "nh": []
+ },
+ "photographer": {
+  "nh": []
+ },
+ "step": {
+  "nh": [],
+  "ex": "Follow these steps to reset your password.",
+  "exVi": "Làm theo các bước này để đặt lại mật khẩu."
+ },
+ "rude": {
+  "nh": [],
+  "ex": "Several customers said the driver was rude.",
+  "exVi": "Vài khách hàng nói tài xế bất lịch sự."
+ },
+ "analytics": {
+  "nh": []
+ },
+ "passion": {
+  "nh": [],
+  "ex": "We want someone with a passion for customer service.",
+  "exVi": "Chúng tôi cần người có đam mê với dịch vụ khách hàng."
+ },
+ "satisfy": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "meet",
+    "fulfill"
+   ],
+   "g": "All applicants must satisfy the basic requirements.",
+   "d": "All applicants must meet the basic requirements.",
+   "vi": "Mọi ứng viên phải đáp ứng các yêu cầu cơ bản."
+  }
+ },
+ "suspend": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "stop",
+    "halt"
+   ],
+   "g": "The company suspended production for two days.",
+   "d": "The company stopped production for two days.",
+   "vi": "Công ty tạm dừng sản xuất trong hai ngày."
+  },
+  "ex": "Train service will be suspended during the repairs.",
+  "exVi": "Dịch vụ tàu sẽ tạm ngưng trong thời gian sửa chữa."
+ },
+ "extreme": {
+  "nh": [],
+  "ex": "Several flights were delayed due to extreme weather.",
+  "exVi": "Nhiều chuyến bay bị hoãn vì thời tiết khắc nghiệt."
+ },
+ "partnership": {
+  "nh": []
+ },
+ "prevent": {
+  "nh": [],
+  "ex": "Regular checks prevent problems with the machines.",
+  "exVi": "Kiểm tra thường xuyên giúp ngăn sự cố máy móc."
+ },
+ "interesting": {
+  "nh": [
+   [
+    "interested",
+    "ngữ pháp",
+    "interesting = gây hứng thú (an interesting talk); interested = người thấy hứng thú (interested in the job)"
+   ]
+  ],
+  "ex": "The speaker gave an interesting talk on marketing.",
+  "exVi": "Diễn giả có một bài nói thú vị về tiếp thị."
+ },
+ "redesign": {
+  "nh": []
+ },
+ "stun": {
+  "nh": []
+ },
+ "manufacturing": {
+  "nh": []
+ },
+ "banquet": {
+  "nh": []
+ },
+ "royal": {
+  "nh": []
+ },
+ "greet": {
+  "nh": []
+ },
+ "practice": {
+  "nh": []
+ },
+ "associate": {
+  "nh": []
+ },
+ "silver": {
+  "nh": []
+ },
+ "grass": {
+  "nh": []
+ },
+ "sailing": {
+  "nh": []
+ },
+ "shore": {
+  "nh": []
+ },
+ "scissors": {
+  "nh": []
+ },
+ "trainee": {
+  "nh": []
+ },
+ "ah": {
+  "nh": []
+ },
+ "suggestion": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "idea",
+    "recommendation"
+   ],
+   "g": "Thank you for your suggestions about the new menu.",
+   "d": "Thank you for your ideas about the new menu.",
+   "vi": "Cảm ơn những gợi ý của bạn về thực đơn mới."
+  },
+  "ex": "Do you have any suggestions for improving our service?",
+  "exVi": "Bạn có gợi ý nào để cải thiện dịch vụ của chúng tôi không?"
+ },
+ "moment": {
+  "nh": []
+ },
+ "comfort": {
+  "nh": []
+ },
+ "living": {
+  "nh": []
+ },
+ "hurry": {
+  "nh": []
+ },
+ "strengthen": {
+  "nh": [],
+  "ex": "The deal will strengthen our position in Asia.",
+  "exVi": "Thỏa thuận sẽ củng cố vị thế của chúng tôi ở châu Á."
+ },
+ "everywhere": {
+  "nh": [],
+  "ex": "Our products are sold almost everywhere in Europe.",
+  "exVi": "Sản phẩm của chúng tôi được bán gần như khắp châu Âu."
+ },
+ "admission": {
+  "nh": []
+ },
+ "solution": {
+  "nh": []
+ },
+ "fact": {
+  "nh": [],
+  "ex": "In fact, sales rose by ten percent last month.",
+  "exVi": "Thực tế, doanh số tăng mười phần trăm tháng trước."
+ },
+ "recreation": {
+  "nh": []
+ },
+ "toothbrush": {
+  "nh": []
+ },
+ "specialize": {
+  "nh": []
+ },
+ "lawn": {
+  "nh": [],
+  "ex": "A man is mowing the lawn in front of the building.",
+  "exVi": "Một người đàn ông đang cắt cỏ trước tòa nhà."
+ },
+ "inbox": {
+  "nh": []
+ },
+ "survive": {
+  "nh": [],
+  "ex": "The small company survived a difficult year.",
+  "exVi": "Công ty nhỏ đã vượt qua một năm khó khăn."
+ },
+ "organic": {
+  "nh": []
+ },
+ "shower": {
+  "nh": [],
+  "ex": "Every room has a private shower.",
+  "exVi": "Mỗi phòng đều có vòi sen riêng."
+ },
+ "seasonal": {
+  "nh": []
+ },
+ "deep": {
+  "nh": []
+ },
+ "scratch": {
+  "nh": []
+ },
+ "examine": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "inspect",
+    "check"
+   ],
+   "g": "An engineer will examine the damaged roof on Monday.",
+   "d": "An engineer will inspect the damaged roof on Monday.",
+   "vi": "Một kỹ sư sẽ xem xét phần mái bị hỏng vào thứ Hai."
+  }
+ },
+ "sweep": {
+  "nh": [],
+  "ex": "A worker is sweeping the sidewalk.",
+  "exVi": "Một công nhân đang quét vỉa hè."
+ },
+ "depend": {
+  "nh": []
+ },
+ "basket": {
+  "nh": []
+ },
+ "stapler": {
+  "nh": []
+ },
+ "drawer": {
+  "nh": []
+ },
+ "disappointing": {
+  "nh": [
+   [
+    "disappointed",
+    "ngữ pháp",
+    "disappointing = gây thất vọng (disappointing sales); disappointed = người thấy thất vọng (disappointed customers)"
+   ]
+  ],
+  "ex": "Sales were disappointing in the first quarter.",
+  "exVi": "Doanh số quý một gây thất vọng."
+ },
+ "heating": {
+  "nh": []
+ },
+ "slip": {
+  "nh": []
+ },
+ "noodle": {
+  "nh": []
+ },
+ "shape": {
+  "nh": [],
+  "ex": "The new logo has a simple round shape.",
+  "exVi": "Logo mới có hình tròn đơn giản."
+ },
+ "inexpensive": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "cheap",
+    "affordable",
+    "low-cost"
+   ],
+   "g": "The hotel offers inexpensive rooms near the airport.",
+   "d": "The hotel offers affordable rooms near the airport.",
+   "vi": "Khách sạn có phòng giá rẻ gần sân bay."
+  }
+ },
+ "silent": {
+  "nh": [],
+  "ex": "Please keep your phone on silent during the meeting.",
+  "exVi": "Vui lòng để điện thoại ở chế độ im lặng trong cuộc họp."
+ },
+ "captain": {
+  "nh": [],
+  "ex": "The captain announced that we will land shortly.",
+  "exVi": "Cơ trưởng thông báo chúng ta sắp hạ cánh."
+ },
+ "clearly": {
+  "nh": []
+ },
+ "belt": {
+  "nh": [],
+  "ex": "Please keep your seat belt fastened.",
+  "exVi": "Vui lòng giữ dây an toàn được thắt."
+ },
+ "measure": {
+  "nh": []
+ },
+ "shed": {
+  "nh": []
+ },
+ "besides": {
+  "nh": [
+   [
+    "beside",
+    "nghĩa",
+    "besides = ngoài ra, ngoài … còn (besides salary); beside = bên cạnh (sit beside the window)"
+   ]
+  ]
+ },
+ "natural": {
+  "nh": []
+ },
+ "weigh": {
+  "nh": [
+   [
+    "way",
+    "âm",
+    "Part 2: weigh (cân) và way (đường, cách) cùng âm /weɪ/; nghe cả câu"
+   ]
+  ],
+  "ex": "Your suitcase must weigh less than twenty kilograms.",
+  "exVi": "Vali của bạn phải nặng dưới hai mươi ký."
+ },
+ "assemble": {
+  "nh": []
+ },
+ "youth": {
+  "nh": [],
+  "ex": "The city runs a summer program for local youth.",
+  "exVi": "Thành phố tổ chức chương trình hè cho thanh niên địa phương."
+ },
+ "affordable": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "inexpensive",
+    "reasonably priced"
+   ],
+   "g": "The restaurant serves affordable lunches near the office.",
+   "d": "The restaurant serves inexpensive lunches near the office.",
+   "vi": "Nhà hàng phục vụ bữa trưa giá phải chăng gần văn phòng."
+  }
+ },
+ "laundry": {
+  "nh": [],
+  "ex": "The hotel offers same-day laundry service.",
+  "exVi": "Khách sạn có dịch vụ giặt ủi trong ngày."
+ },
+ "flour": {
+  "nh": [
+   [
+    "flower",
+    "âm",
+    "Part 1 / 2: flour (bột mì) và flower (hoa) cùng âm; nghe cả câu (a vase of flowers)"
+   ]
+  ]
+ },
+ "beam": {
+  "nh": []
+ },
+ "expectation": {
+  "nh": []
+ },
+ "volume": {
+  "nh": []
+ },
+ "whale": {
+  "nh": [],
+  "ex": "Our boat tours let visitors watch whales.",
+  "exVi": "Tour thuyền của chúng tôi cho khách ngắm cá voi."
+ },
+ "forest": {
+  "nh": [],
+  "ex": "The resort is surrounded by forest.",
+  "exVi": "Khu nghỉ dưỡng được rừng bao quanh."
+ },
+ "alone": {
+  "nh": [],
+  "ex": "Visitors may not enter the lab alone.",
+  "exVi": "Khách không được vào phòng thí nghiệm một mình."
+ },
+ "fence": {
+  "nh": [],
+  "ex": "A fence surrounds the parking area.",
+  "exVi": "Một hàng rào bao quanh bãi đỗ xe."
+ },
+ "diving": {
+  "nh": []
+ },
+ "ocean": {
+  "nh": [],
+  "ex": "All rooms have a view of the ocean.",
+  "exVi": "Mọi phòng đều nhìn ra biển."
+ },
+ "guard": {
+  "nh": []
+ },
+ "internship": {
+  "nh": []
+ },
+ "skiing": {
+  "nh": []
+ },
+ "frozen": {
+  "nh": []
+ },
+ "dentist": {
+  "nh": []
+ },
+ "motor": {
+  "nh": []
+ },
+ "crack": {
+  "nh": []
+ },
+ "industrial": {
+  "nh": []
+ },
+ "born": {
+  "nh": [],
+  "ex": "The company's founder was born in a small town.",
+  "exVi": "Người sáng lập công ty sinh ra ở một thị trấn nhỏ."
+ },
+ "ease": {
+  "nh": [],
+  "ex": "The new app lets you book tickets with ease.",
+  "exVi": "Ứng dụng mới giúp bạn đặt vé dễ dàng."
+ },
+ "tap": {
+  "nh": []
+ },
+ "symbol": {
+  "nh": [],
+  "ex": "This symbol on the map shows a parking area.",
+  "exVi": "Biểu tượng này trên bản đồ chỉ bãi đỗ xe."
+ },
+ "theft": {
+  "nh": []
+ },
+ "county": {
+  "nh": []
+ },
+ "development": {
+  "nh": []
+ },
+ "recipe": {
+  "nh": [],
+  "ex": "The chef created a new recipe for the lunch menu.",
+  "exVi": "Đầu bếp tạo một công thức mới cho thực đơn trưa."
+ },
+ "wheelchair": {
+  "nh": []
+ },
+ "accessible": {
+  "nh": []
+ },
+ "fan": {
+  "nh": [],
+  "ex": "Thousands of fans waited outside the arena.",
+  "exVi": "Hàng nghìn người hâm mộ chờ bên ngoài nhà thi đấu."
+ },
+ "musical": {
+  "nh": []
+ },
+ "rock": {
+  "nh": []
+ },
+ "drill": {
+  "nh": []
+ },
+ "sometime": {
+  "nh": [
+   [
+    "sometimes",
+    "nghĩa",
+    "sometime = vào lúc nào đó (call me sometime next week); sometimes = thỉnh thoảng (sometimes works late)"
+   ]
+  ]
+ },
+ "signature": {
+  "nh": []
+ },
+ "freezing": {
+  "nh": []
+ },
+ "nephew": {
+  "nh": [],
+  "ex": "Mr. Kim's nephew will take over the store next year.",
+  "exVi": "Cháu trai ông Kim sẽ tiếp quản cửa hàng năm sau."
+ },
+ "spin": {
+  "nh": []
+ },
+ "artistic": {
+  "nh": [],
+  "ex": "The job requires artistic skills and computer knowledge.",
+  "exVi": "Công việc cần năng khiếu nghệ thuật và kiến thức máy tính."
+ },
+ "blood": {
+  "nh": []
+ },
+ "arena": {
+  "nh": []
+ },
+ "wallet": {
+  "nh": []
+ },
+ "timeline": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "schedule"
+   ],
+   "g": "The manager approved the timeline for the new website.",
+   "d": "The manager approved the schedule for the new website.",
+   "vi": "Quản lý đã duyệt tiến độ cho trang web mới."
+  }
+ },
+ "hub": {
+  "nh": []
+ },
+ "concentrate": {
+  "nh": [],
+  "ex": "It's hard to concentrate in a noisy office.",
+  "exVi": "Khó tập trung trong một văn phòng ồn ào."
+ },
+ "elsewhere": {
+  "nh": []
+ },
+ "favor": {
+  "nh": []
+ },
+ "ordinary": {
+  "nh": []
+ },
+ "bookstore": {
+  "nh": []
+ },
+ "grocery": {
+  "nh": []
+ },
+ "selection": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "range",
+    "variety"
+   ],
+   "g": "The store carries a wide selection of office furniture.",
+   "d": "The store carries a wide range of office furniture.",
+   "vi": "Cửa hàng có nhiều loại đồ nội thất văn phòng để chọn."
+  }
+ },
+ "reusable": {
+  "nh": []
+ },
+ "handmade": {
+  "nh": []
+ },
+ "tuition": {
+  "nh": []
+ },
+ "conduct": {
+  "nh": []
+ },
+ "calendar": {
+  "nh": []
+ },
+ "telephone": {
+  "nh": []
+ },
+ "dental": {
+  "nh": []
+ },
+ "examination": {
+  "nh": []
+ },
+ "enrollment": {
+  "nh": []
+ },
+ "piece": {
+  "nh": [
+   [
+    "peace",
+    "âm",
+    "Part 2: piece (mảnh, món) và peace (hòa bình) cùng âm /piːs/; nghe cả câu"
+   ]
+  ]
+ },
+ "unframed": {
+  "nh": []
+ },
+ "enclose": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "include"
+   ],
+   "g": "I have enclosed a copy of my résumé with this letter.",
+   "d": "I have included a copy of my résumé with this letter.",
+   "vi": "Tôi đã gửi kèm một bản sơ yếu lý lịch theo thư này."
+  }
+ },
+ "ramp": {
+  "nh": []
+ },
+ "landfill": {
+  "nh": []
+ },
+ "wastebasket": {
+  "nh": []
+ },
+ "color": {
+  "nh": []
+ },
+ "navy": {
+  "nh": []
+ },
+ "refuel": {
+  "nh": []
+ },
+ "squash": {
+  "nh": []
+ },
+ "unanimous": {
+  "nh": []
+ },
+ "deduct": {
+  "nh": []
+ },
+ "defective": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "faulty"
+   ],
+   "g": "Customers may return defective products within thirty days.",
+   "d": "Customers may return faulty products within thirty days.",
+   "vi": "Khách hàng có thể trả lại sản phẩm bị lỗi trong vòng ba mươi ngày."
+  }
+ },
+ "unauthorized": {
+  "nh": []
+ },
+ "harbor": {
+  "nh": []
+ },
+ "roast": {
+  "nh": []
+ },
+ "tote": {
+  "nh": []
+ },
+ "digitize": {
+  "nh": []
+ },
+ "archive": {
+  "nh": []
+ },
+ "creative": {
+  "nh": []
+ },
+ "shipper": {
+  "nh": []
+ },
+ "buyer": {
+  "nh": []
+ },
+ "proceeds": {
+  "nh": []
+ },
+ "surface": {
+  "nh": []
+ },
+ "calculate": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "figure out",
+    "work out"
+   ],
+   "g": "The accountant will calculate the total cost of the trip.",
+   "d": "The accountant will figure out the total cost of the trip.",
+   "vi": "Kế toán sẽ tính tổng chi phí chuyến đi."
+  }
+ },
+ "diagnose": {
+  "nh": []
+ },
+ "dream": {
+  "nh": []
+ },
+ "telescope": {
+  "nh": []
+ },
+ "neighbor": {
+  "nh": []
+ },
+ "source": {
+  "nh": []
+ },
+ "estimator": {
+  "nh": []
+ },
+ "creation": {
+  "nh": []
+ },
+ "influence": {
+  "nh": []
+ },
+ "driveway": {
+  "nh": []
+ },
+ "style": {
+  "nh": []
+ },
+ "sketch": {
+  "nh": []
+ },
+ "structure": {
+  "nh": []
+ },
+ "specify": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "indicate",
+    "state"
+   ],
+   "g": "Please specify your preferred delivery date on the form.",
+   "d": "Please indicate your preferred delivery date on the form.",
+   "vi": "Vui lòng ghi rõ ngày giao hàng bạn muốn trên phiếu."
+  }
+ },
+ "commission": {
+  "nh": []
+ },
+ "particular": {
+  "nh": []
+ },
+ "sense": {
+  "nh": []
+ },
+ "establish": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "found",
+    "set up"
+   ],
+   "g": "Our bakery was established over fifty years ago.",
+   "d": "Our bakery was founded over fifty years ago.",
+   "vi": "Tiệm bánh của chúng tôi được thành lập hơn năm mươi năm trước."
+  }
+ },
+ "trend": {
+  "nh": []
+ },
+ "feel": {
+  "nh": [
+   [
+    "fill",
+    "âm",
+    "Part 2: feel /fiːl/ và fill /fɪl/ (điền: fill out a form) nghe gần giống; nghe nguyên âm dài / ngắn"
+   ]
+  ]
+ },
+ "theatre": {
+  "nh": []
+ },
+ "sustain": {
+  "nh": []
+ },
+ "facilitate": {
+  "nh": []
+ },
+ "validate": {
+  "nh": []
+ },
+ "delight": {
+  "nh": []
+ },
+ "demonstrate": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "show"
+   ],
+   "g": "A technician will demonstrate how to use the new copier.",
+   "d": "A technician will show how to use the new copier.",
+   "vi": "Một kỹ thuật viên sẽ trình bày cách dùng máy photocopy mới."
+  }
+ },
+ "stream": {
+  "nh": []
+ },
+ "outfit": {
+  "nh": []
+ },
+ "persist": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "continue"
+   ],
+   "g": "If the noise persists, please contact the front desk.",
+   "d": "If the noise continues, please contact the front desk.",
+   "vi": "Nếu tiếng ồn vẫn kéo dài, vui lòng liên hệ quầy lễ tân."
+  }
+ },
+ "aspect": {
+  "nh": []
+ },
+ "urge": {
+  "nh": []
+ },
+ "succeed": {
+  "nh": []
+ },
+ "malfunction": {
+  "nh": []
+ },
+ "blueberry": {
+  "nh": []
+ },
+ "booster": {
+  "nh": []
+ },
+ "butterfly": {
+  "nh": []
+ },
+ "generate": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "create",
+    "attract"
+   ],
+   "g": "The new advertising campaign generated a lot of interest.",
+   "d": "The new advertising campaign created a lot of interest.",
+   "vi": "Chiến dịch quảng cáo mới tạo ra nhiều sự quan tâm."
+  }
+ },
+ "jet": {
+  "nh": []
+ },
+ "roll": {
+  "nh": [
+   [
+    "role",
+    "âm",
+    "Part 2: roll (cuộn) và role (vai trò) cùng âm /rəʊl/ (a roll of tape / a key role)"
+   ]
+  ]
+ },
+ "excite": {
+  "nh": []
+ },
+ "gather": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "meet",
+    "assemble"
+   ],
+   "g": "All participants will gather in the main hall at nine.",
+   "d": "All participants will meet in the main hall at nine.",
+   "vi": "Mọi người tham gia sẽ tập trung ở hội trường chính lúc chín giờ."
+  }
+ },
+ "quicken": {
+  "nh": []
+ },
+ "undergraduate": {
+  "nh": []
+ },
+ "prize": {
+  "nh": [
+   [
+    "price",
+    "âm",
+    "Part 2: prize /praɪz/ = giải thưởng, price /praɪs/ = giá (the price of a ticket); nghe âm cuối"
+   ]
+  ]
+ },
+ "score": {
+  "nh": []
+ },
+ "drum": {
+  "nh": []
+ }
+}
