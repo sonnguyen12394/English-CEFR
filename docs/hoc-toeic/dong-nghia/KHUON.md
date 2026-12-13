@@ -11,6 +11,8 @@ Mỗi từ: `{"s":[…], "g":"…", "d":"…", "vi":"…"}` hoặc `null`.
 3. `d`: câu "đáp án" diễn đạt lại `g`: KHÔNG chứa từ đang học (kể cả dạng chia), dùng một mục trong `s` hoặc cách nói khác cùng nghĩa; `g` đúng thì `d` đúng. Như đáp án Part 3, 4, 7.
 4. `vi`: dịch `g` sang tiếng Việt tự nhiên (một câu).
 5. `null` khi không có từ thay tự nhiên (tên riêng, chữ số, vật rất cụ thể không có tên khác) — ít dùng.
+6. (thêm sau lô dn 3–4) CẤM tự ghép cụm diễn giải không ai nói ("mailing cover" cho envelope, "tongue" cho language). Mỗi mục `s` phải là từ / cụm người bản ngữ thật sự dùng thay trong câu đó. Không có thì dùng từ khái quát có thật (pharmacy → drugstore) hoặc `null`.
+7. Từ nhiều nghĩa: chọn nghĩa TOEIC hay gặp nhất (minutes = biên bản họp → record, notes); ghi rõ nghĩa đã chọn ở `vi` của câu.
 
 ## `ht` — họ từ (mọi từ nội dung, `vao-ht-N.json`)
 Mỗi từ: mảng `[[từ, loại, nghĩa], …]` 0–5 mục, hoặc `[]`.
