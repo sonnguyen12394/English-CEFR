@@ -25,8 +25,10 @@ def key(t):    # = clipKey
 def texts():
     tv = json.load(open(os.path.join(V, 'tuvung.json'), encoding='utf-8'))
     col = json.load(open(os.path.join(V, 'col.json'), encoding='utf-8'))
-    seq = [x['w'] for x in tv['W']] + [p['p'] for g in col['G'] for p in g['C']] + list(tv.get('pre', [])) + ['hello', 'information']   # 2 từ thử của khung 🩺
+    seq = [x['w'] for x in tv['W'] if x.get('b') != 8] + [p['p'] for g in col['G'] for p in g['C']] + list(tv.get('pre', [])) + ['hello', 'information']   # 2 từ thử của khung 🩺
     if os.environ.get('THEM'): seq += json.load(open(os.environ['THEM'], encoding='utf-8'))   # vd. mảnh chữ ✍️ Cách dùng (xc-manh.json)
+    seq += [x['w'] for x in tv['W'] if x.get('b') == 8]   # từ chuẩn TOEIC thêm 13/12/2026 xếp cuối → gói cũ giữ nguyên, chỉ thêm gói mới
+    if os.environ.get('THEM2'): seq += json.load(open(os.environ['THEM2'], encoding='utf-8'))   # mảnh chữ của câu từ mới
     seen, out = set(), []
     for t in seq:
         k = key(t)

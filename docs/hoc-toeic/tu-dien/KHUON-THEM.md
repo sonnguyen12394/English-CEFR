@@ -19,3 +19,7 @@ Danh sách: `them-chon.json` (`tsl` 393, `ngsl` 272 từ cần thêm; `boTSL`, `
 ## Từ bỏ
 - TSL (10): từ của sách luyện thi, không có trong đề (distractor, paraphrase, inference…).
 - NGSL (239): chủ đề đề TOEIC tránh (chiến tranh, tội phạm, tôn giáo, chính trị, tình dục, bệnh nặng, cái chết), từ quá khẩu ngữ / Anh–Anh (yeah, reckon, whilst), thuật ngữ học thuật xa TOEIC (hypothesis, phenomenon). Đây là ý kiến của Claude, không phải danh sách chính thức của ETS.
+
+## Kết quả (13/12/2026)
+- Sonnet soạn 4 đợt (them-1…4.json, 665 mục), kiem-them 0 lỗi. Opus soát ngẫu nhiên: đợt 1 sai 2/22 (concierge IPA, disgust câu động từ) + conditioner ngoài mẫu; đợt 2, 3, 4 không sai trong mẫu; mục tự báo sai: clinical, ray, mister. Sửa: sua-them-N.json (`node sua-them.cjs them-N.json sua-them-N.json`). "pant" (TSL, họ pants) đổi thành mục "pants".
+- Áp: `node ap-them.cjs <v2>` → `python ipa-my.py <v2>/tuvung.json <tạm>` → `node ap-them-us.cjs <tạm> <v2>/tuvung.json` (580 phiên âm Mỹ) → `node ap-tu-dien.cjs <v2>` → `node gan-nguon.cjs <trang>`. Giọng: lam-giong.py xếp từ b=8 cuối (gói cũ giữ nguyên), THEM2 = mảnh chữ câu mới.
