@@ -1,41 +1,740 @@
-{"explanatory":{"m":[["explanatory + N","Read the explanatory notes on the back.","Hãy đọc phần ghi chú giải thích ở mặt sau."],["an explanatory + N","The brochure includes an explanatory diagram.","Tờ rơi có kèm sơ đồ giải thích."]],"b":["Họ từ: explain (v), explanation (n), explanatory (adj). Part 5: trước danh từ chọn adj explanatory.","Cụm: explanatory note / notes / text."]},
-"explorer":{"m":[["a famous explorer","The museum honors a famous explorer.","Bảo tàng tôn vinh một nhà thám hiểm nổi tiếng."],["an explorer of + N","She is an explorer of deep caves.","Cô ấy là nhà thám hiểm các hang động sâu."]],"b":["Họ từ: explore (v, khám phá), exploration (n), explorer (n). Cụm: space explorer, polar explorer.","Danh từ đếm được; trong IT cũng là tên trình duyệt (Internet Explorer)."]},
-"extinguisher":{"m":[["a fire extinguisher","A fire extinguisher hangs near the exit.","Một bình chữa cháy treo gần lối ra."],["an extinguisher + for + N","Keep an extinguisher for the kitchen.","Hãy để một bình chữa cháy cho nhà bếp."]],"b":["Danh từ đếm được. Họ từ: extinguish (v, dập tắt). Cụm: fire extinguisher, fire alarm, fire exit.","Part 1 / 7: thông báo an toàn tòa nhà."]},
-"factual":{"m":[["factual + N","The report gives factual information only.","Báo cáo chỉ nêu thông tin có thật."],["be factual","The article should be factual and clear.","Bài viết cần dựa trên sự thật và rõ ràng."]],"b":["Họ từ: fact (n, sự thật), factually (adv). Cụm: factual error (sai sự thật), factual report.","Cùng nghĩa: accurate, true to fact; trái nghĩa: fictional, imaginary."]},
-"familiarity":{"m":[["familiarity with + N","Familiarity with Excel is a plus.","Biết Excel là một lợi thế."],["a familiarity with + N","She has a good familiarity with our products.","Cô ấy hiểu rõ các sản phẩm của chúng tôi."]],"b":["Giới từ đi kèm là with, không phải of / to. Họ từ: familiar (adj, quen: be familiar with), familiarize (v).","Trong mô tả công việc: familiarity with + phần mềm / quy trình."]},
-"fatigue":{"m":[["suffer from fatigue","Drivers can suffer from fatigue on long trips.","Tài xế có thể bị mệt mỏi trên các chuyến dài."],["fatigue + N","Fatigue symptoms include headaches.","Triệu chứng mệt mỏi gồm đau đầu."]],"b":["Danh từ không đếm được. Họ từ: fatigued (adj, mệt lả). Cụm: driver fatigue, eye fatigue.","Cùng nghĩa: exhaustion, tiredness; mạnh hơn tired."]},
-"fax":{"m":[["send / receive a fax","Please send the form by fax.","Vui lòng gửi mẫu đơn bằng fax."],["fax + sth + to sb","I will fax the contract to you today.","Hôm nay tôi sẽ fax hợp đồng cho bạn."]],"b":["Giới từ: by fax (bằng fax), a fax machine, a fax number. Danh từ đếm được; cũng là động từ.","Phân biệt: fax (gửi qua máy fax) và email (thư điện tử)."]},
-"firefighter":{"m":[["a firefighter + V","A firefighter climbed the ladder.","Một lính cứu hỏa leo lên thang."],["the firefighters arrived at + nơi","Firefighters arrived at the scene quickly.","Lính cứu hỏa đến hiện trường nhanh chóng."]],"b":["Danh từ đếm được; thay fireman cho cả hai giới. Họ từ: fire (n, v), fire department (sở cứu hỏa).","Part 1: firefighters in uniform with hoses."]},
-"firework":{"m":[["a firework display","The city will hold a firework display tonight.","Thành phố sẽ bắn pháo hoa tối nay."],["fireworks + V","Fireworks lit up the sky.","Pháo hoa thắp sáng bầu trời."]],"b":["Thường dùng số nhiều fireworks. Cụm: a fireworks show, a firework display, set off fireworks.","Danh từ đếm được."]},
-"fiscal":{"m":[["a fiscal year","Our fiscal year ends in June.","Năm tài chính của chúng tôi kết thúc vào tháng Sáu."],["fiscal + N","The government released the fiscal report.","Chính phủ công bố báo cáo tài chính."]],"b":["Fiscal (thuộc ngân sách, thuế): fiscal year, fiscal policy; khác financial (thuộc tài chính nói chung). Hay gặp ở Part 7: FY.","Họ từ: fiscally (adv)."]},
-"flextime":{"m":[["work flextime","Many staff work flextime to avoid traffic.","Nhiều nhân viên làm giờ linh hoạt để tránh kẹt xe."],["offer flextime","The firm offers flextime to parents.","Công ty cho phụ huynh làm giờ linh hoạt."]],"b":["Danh từ không đếm được; cũng viết flexitime (Anh). Họ từ: flexible (adj, linh hoạt), flexibility (n).","Cụm: flexible hours, flexible schedule, flextime policy."]},
-"flu":{"m":[["have / catch the flu","He caught the flu last week.","Tuần trước anh ấy bị cúm."],["a flu + N","A flu shot is free for all staff.","Mũi tiêm cúm miễn phí cho mọi nhân viên."]],"b":["Viết tắt của influenza. Thường dùng the flu (cúm). Cụm: flu shot (mũi tiêm), flu season (mùa cúm).","Phân biệt: flu (cúm) và cold (cảm lạnh, nhẹ hơn)."]},
-"fluent":{"m":[["be fluent in + ngôn ngữ","She is fluent in English and French.","Cô ấy thông thạo tiếng Anh và tiếng Pháp."],["fluent + N","He gave a fluent presentation.","Anh ấy có bài thuyết trình trôi chảy."]],"b":["Giới từ đi kèm là in: fluent in English. Họ từ: fluency (n), fluently (adv).","Part 5: speak fluently (adv); a fluent speaker (adj) — vị trí quyết định loại từ."]},
-"flyer":{"m":[["hand out flyers","We handed out flyers at the station.","Chúng tôi phát tờ rơi ở nhà ga."],["a flyer for + N","The flyer for the sale is on the door.","Tờ rơi về đợt giảm giá dán ở cửa."]],"b":["Danh từ đếm được; cũng viết flier. Cùng nghĩa: leaflet, handout, brochure (dày hơn).","Chữ flyer còn nghĩa người đi máy bay: frequent flyer (khách bay thường xuyên)."]},
-"folder":{"m":[["in a folder","The files are in the red folder.","Các hồ sơ ở trong bìa màu đỏ."],["a folder on + máy","Save the file to a folder on your desktop.","Lưu tệp vào thư mục trên màn hình nền."]],"b":["Nghĩa văn phòng: bìa hồ sơ; nghĩa máy tính: thư mục. Danh từ đếm được.","Phân biệt: folder (bìa mỏng đựng giấy) và binder (bìa còng)."]},
-"foreman":{"m":[["the foreman + V","The foreman checked the equipment.","Đốc công kiểm tra thiết bị."],["a foreman at / of + nơi","He is a foreman at a construction site.","Ông là đốc công ở một công trường xây dựng."]],"b":["Số nhiều foremen. Người đứng đầu tổ công nhân. Từ trung tính hơn: supervisor, crew leader.","Danh từ đếm được; cũng nghĩa chủ tịch hội đồng bồi thẩm."]},
-"fork":{"m":[["a knife and fork","Set a knife and fork on each plate.","Hãy đặt dao và nĩa lên mỗi đĩa."],["a fork in the road","Turn left at the fork in the road.","Rẽ trái ở ngã ba đường."]],"b":["Danh từ đếm được. Part 1: forks and knives on a table. Bộ ăn: knife, fork, spoon.","Động từ fork out (chi tiền, thân mật)."]},
-"formally":{"m":[["formally + V3","The CEO was formally introduced.","Tổng giám đốc được giới thiệu chính thức."],["V + formally","Please dress formally for the dinner.","Vui lòng ăn mặc trang trọng cho bữa tối."]],"b":["Họ từ: formal (adj), formally (adv), informal (adj), informally (adv). Part 5: trước V3 chọn adv formally.","Phân biệt: formally (chính thức) và formerly (trước đây); hai từ chỉ giống nhau về chữ."]},
-"fortunately":{"m":[["Fortunately, + mệnh đề","Fortunately, the flight was not delayed.","May là chuyến bay không bị hoãn."],["fortunately for + sb","Fortunately for us, the store was open.","Thật may cho chúng tôi, cửa hàng đang mở."]],"b":["Họ từ: fortune (n), fortunate (adj), fortunately (adv), unfortunately (adv, thật không may). Part 5: đầu câu chọn adv.","Cùng nghĩa: luckily; trái nghĩa: unfortunately."]},
-"fountain":{"m":[["a fountain in + nơi","A fountain stands in the town square.","Một đài phun nước nằm giữa quảng trường."],["a drinking fountain","The drinking fountain is near the lobby.","Vòi uống nước công cộng ở gần sảnh."]],"b":["Danh từ đếm được. Part 1: a fountain in front of a building. Cụm: fountain pen (bút máy), water fountain.","Water fountain (Mỹ) = vòi nước uống công cộng."]},
-"franchise":{"m":[["a franchise of + N","He owns a franchise of a burger chain.","Anh sở hữu một cửa hàng nhượng quyền của chuỗi bánh mì kẹp."],["franchise + N","The franchise agreement lasts ten years.","Hợp đồng nhượng quyền kéo dài mười năm."]],"b":["Danh từ đếm được. Họ từ: franchisee (n, bên nhận quyền), franchisor (n, bên nhượng quyền). Cụm: franchise fee, franchise owner.","Cũng là động từ: franchise a brand (nhượng quyền thương hiệu)."]},
-"freighter":{"m":[["a freighter + V","A freighter docked at the port.","Một tàu chở hàng cập cảng."],["on a freighter","The goods will travel on a freighter.","Hàng hóa sẽ đi bằng tàu chở hàng."]],"b":["Danh từ đếm được. Họ từ: freight (n, hàng vận chuyển; cước), freight train. Part 7: freight charge (phí vận chuyển).","Tàu chở khách khác: cruise ship, ferry."]},
-"frustrate":{"m":[["frustrate + sb","Delays frustrate our customers.","Việc chậm trễ làm khách hàng bực bội."],["be frustrated by / with + N","Staff were frustrated by the old system.","Nhân viên nản vì hệ thống cũ."]],"b":["Họ từ: frustrating (adj, gây bực), frustrated (adj, cảm thấy bực), frustration (n). Part 5 hay hỏi -ing / -ed.","Giới từ: frustrated by / with / at."]},
-"fry":{"m":[["fry + N","Fry the onions in a little oil.","Chiên hành trong một ít dầu."],["deep-fry + N","They deep-fry the fish for five minutes.","Họ chiên ngập dầu cá trong năm phút."]],"b":["Chia quá khứ: fried (y đổi thành ied). Cụm: fried chicken, french fries (khoai tây chiên), stir-fry (xào).","Phân biệt: fry (chiên trong dầu) và grill (nướng vỉ), bake (nướng lò)."]},
-"garbage":{"m":[["take out the garbage","Please take out the garbage tonight.","Tối nay vui lòng đem rác ra ngoài."],["a garbage + N","A garbage truck comes every Monday.","Xe rác đến vào mỗi thứ Hai."]],"b":["Danh từ không đếm được (Mỹ); Anh dùng rubbish. Cụm: garbage can, garbage truck, garbage collection.","Cùng nghĩa: trash, waste. Part 1: garbage bin."]},
-"gasoline":{"m":[["gasoline + N","Gasoline prices rose last month.","Giá xăng đã tăng tháng trước."],["run on gasoline","The generator runs on gasoline.","Máy phát chạy bằng xăng."]],"b":["Tiếng Anh Mỹ; Anh dùng petrol. Viết tắt gas (Mỹ). Danh từ không đếm được: a gallon of gasoline.","Cụm: gasoline tax, gas station (trạm xăng)."]},
-"generic":{"m":[["a generic + N","The store sells a generic version of the drug.","Cửa hàng bán thuốc chung không nhãn hiệu."],["generic + N","Send a generic email to all clients.","Gửi một email chung cho mọi khách hàng."]],"b":["Họ từ: general (adj, chung), generally (adv), generic (adj, không nhãn hiệu / chung chung). Trái nghĩa: brand-name, specific.","Cụm: generic drug, generic brand, generic term."]},
-"genre":{"m":[["a genre of + N","Jazz is a genre of music.","Nhạc jazz là một thể loại âm nhạc."],["by genre","Books are arranged by genre.","Sách được sắp xếp theo thể loại."]],"b":["Danh từ đếm được. Giới từ: of (genre of music / film). Cụm: film genre, music genre.","Cùng nghĩa: type, category, style."]},
-"getaway":{"m":[["a weekend getaway","The hotel offers a weekend getaway package.","Khách sạn có gói nghỉ ngắn cuối tuần."],["a getaway to + nơi","We planned a getaway to the coast.","Chúng tôi lên kế hoạch một chuyến nghỉ ngắn ra biển."]],"b":["Danh từ đếm được. Cụm: weekend getaway, romantic getaway, getaway package. Cũng nghĩa cuộc tẩu thoát (getaway car).","Động từ cụm: get away = đi nghỉ, trốn khỏi."]},
-"gossip":{"m":[["office gossip","Office gossip spread quickly.","Chuyện tầm phào ở văn phòng lan nhanh."],["gossip about + sb","They gossip about coworkers.","Họ buôn chuyện về đồng nghiệp."]],"b":["Danh từ không đếm được; cũng là động từ: gossip about sb, spread gossip. Tính từ: gossipy.","Cùng nghĩa: rumor (tin đồn, đếm được); gossip có sắc thái xấu."]},
-"graduation":{"m":[["a graduation ceremony","The graduation ceremony starts at ten.","Lễ tốt nghiệp bắt đầu lúc mười giờ."],["after graduation","He found a job soon after graduation.","Anh ấy tìm được việc ngay sau khi tốt nghiệp."]],"b":["Danh từ không đếm được khi nói quá trình. Họ từ: graduate (v, n), graduate from + trường (tốt nghiệp trường nào).","Giới từ: graduate from (không graduate at / in)."]},
-"gram":{"m":[["N + grams of + N","Add two hundred grams of flour.","Cho thêm hai trăm gam bột."],["per gram","The price is ten cents per gram.","Giá mười xu mỗi gam."]],"b":["Viết tắt g. Danh từ đếm được: 100 grams. Cũng viết gramme (Anh).","Đơn vị: gram, kilogram (kg), pound, ounce."]},
-"graph":{"m":[["a graph of + N","This graph of sales shows a sharp rise.","Biểu đồ doanh số này cho thấy mức tăng mạnh."],["as shown in the graph","As shown in the graph, costs fell in May.","Như biểu đồ cho thấy, chi phí giảm vào tháng Năm."]],"b":["Danh từ đếm được. Part 7: a graph / chart / table. Họ từ: graphic (adj, đồ họa), graphics (n), photograph (n).","Cụm: a line graph, a bar graph (biểu đồ cột)."]},
-"gum":{"m":[["chew gum","Please do not chew gum in class.","Vui lòng không nhai kẹo cao su trong lớp."],["a piece / pack of gum","She offered me a piece of gum.","Cô ấy mời tôi một viên kẹo cao su."]],"b":["Danh từ không đếm được: a piece of gum, a pack of gum. Cụm: chewing gum, bubble gum.","Gum còn nghĩa lợi (răng), keo; tùy ngữ cảnh."]},
-"gymnasium":{"m":[["a gymnasium + V","The gymnasium is on the fifth floor.","Phòng tập ở tầng năm."],["in the gymnasium","Staff exercise in the gymnasium after work.","Nhân viên tập thể dục trong phòng tập sau giờ làm."]],"b":["Thường viết tắt gym. Họ từ: gymnastics (n, môn thể dục dụng cụ). Danh từ đếm được.","Cụm: fitness center (trung tâm thể hình), gym membership (thẻ phòng tập)."]},
-"habitual":{"m":[["a habitual + N","He is a habitual latecomer.","Anh ấy hay đến muộn thành thói quen."],["habitual + N","Habitual lateness may lead to a warning.","Đi muộn thường xuyên có thể bị nhắc nhở."]],"b":["Họ từ: habit (n, thói quen), habitually (adv), habitable (adj, ở được; khác nghĩa). Cụm: a habitual offender.","Cùng nghĩa: regular, usual, chronic (xấu)."]},
-"hacker":{"m":[["a hacker + V","A hacker stole customer data.","Một tin tặc đã đánh cắp dữ liệu khách hàng."],["protect against hackers","This software protects against hackers.","Phần mềm này bảo vệ trước tin tặc."]],"b":["Họ từ: hack (v), hacking (n, hành vi tấn công). Cụm: computer hacker, ethical hacker, hacker attack.","Danh từ đếm được."]},
-"hamburger":{"m":[["order a hamburger","I'll order a hamburger and a drink.","Tôi gọi một bánh hamburger và một đồ uống."],["a hamburger and + N","He had a hamburger and fries.","Anh ấy ăn một hamburger và khoai chiên."]],"b":["Danh từ đếm được. Cũng gọi burger. Hay gặp ở Part 1 (người đang ăn) và Part 3 (gọi món).","Phân biệt: hamburger (thịt bò viên) và cheeseburger (thêm phô mai)."]},
-"hardworking":{"m":[["a hardworking + N","We hired a hardworking assistant.","Chúng tôi tuyển một trợ lý chăm chỉ."],["be hardworking","The team is hardworking and reliable.","Nhóm làm việc chăm chỉ và đáng tin."]],"b":["Cũng viết hard-working. Tính từ ghép: hardworking staff. Cùng nghĩa: diligent, industrious.","Không nhầm với work hard (v + adv): She works hard."]},
-"hazardous":{"m":[["hazardous + N","Wear gloves with hazardous chemicals.","Đeo găng tay khi dùng hóa chất nguy hiểm."],["be hazardous to + N","Smoking is hazardous to your health.","Hút thuốc có hại cho sức khỏe."]],"b":["Họ từ: hazard (n, mối nguy), hazardous (adj). Giới từ to: hazardous to health. Cụm: hazardous materials / waste, a safety hazard.","Cùng nghĩa: dangerous, risky."]},
-"headache":{"m":[["have a headache","I have a headache after the meeting.","Tôi bị đau đầu sau cuộc họp."],["a headache for + sb","Parking is a headache for staff.","Chỗ đỗ xe là điều phiền toái cho nhân viên."]],"b":["Danh từ đếm được. Nghĩa đen: đau đầu; nghĩa bóng: điều phiền toái (a real headache). Cụm: a splitting headache.","Phân biệt: headache (cơn đau đầu) và ache (đau âm ỉ nói chung)."]}}
+{
+ "explanatory": {
+  "m": [
+   [
+    "explanatory + N",
+    "Read the explanatory notes on the back.",
+    "Hãy đọc phần ghi chú giải thích ở mặt sau."
+   ],
+   [
+    "an explanatory + N",
+    "The brochure includes an explanatory diagram.",
+    "Tờ rơi có kèm sơ đồ giải thích."
+   ]
+  ],
+  "b": [
+   "Họ từ: explain (v), explanation (n), explanatory (adj). Part 5: trước danh từ chọn adj explanatory.",
+   "Cụm: explanatory note / notes / text."
+  ]
+ },
+ "explorer": {
+  "m": [
+   [
+    "a famous explorer",
+    "The museum honors a famous explorer.",
+    "Bảo tàng tôn vinh một nhà thám hiểm nổi tiếng."
+   ],
+   [
+    "an explorer of + N",
+    "She is an explorer of deep caves.",
+    "Cô ấy là nhà thám hiểm các hang động sâu."
+   ]
+  ],
+  "b": [
+   "Họ từ: explore (v, khám phá), exploration (n), explorer (n). Cụm: space explorer, polar explorer.",
+   "Danh từ đếm được; trong IT cũng là tên trình duyệt (Internet Explorer)."
+  ]
+ },
+ "extinguisher": {
+  "m": [
+   [
+    "a fire extinguisher",
+    "A fire extinguisher hangs near the exit.",
+    "Một bình chữa cháy treo gần lối ra."
+   ],
+   [
+    "an extinguisher + for + N",
+    "Keep an extinguisher for the kitchen.",
+    "Hãy để một bình chữa cháy cho nhà bếp."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Họ từ: extinguish (v, dập tắt). Cụm: fire extinguisher, fire alarm, fire exit.",
+   "Part 1 / 7: thông báo an toàn tòa nhà."
+  ]
+ },
+ "factual": {
+  "m": [
+   [
+    "factual + N",
+    "The report gives factual information only.",
+    "Báo cáo chỉ nêu thông tin có thật."
+   ],
+   [
+    "be factual",
+    "The article should be factual and clear.",
+    "Bài viết cần dựa trên sự thật và rõ ràng."
+   ]
+  ],
+  "b": [
+   "Họ từ: fact (n, sự thật), factually (adv). Cụm: factual error (sai sự thật), factual report.",
+   "Cùng nghĩa: accurate, true to fact; trái nghĩa: fictional, imaginary."
+  ]
+ },
+ "familiarity": {
+  "m": [
+   [
+    "familiarity with + N",
+    "Familiarity with Excel is a plus.",
+    "Biết Excel là một lợi thế."
+   ],
+   [
+    "a familiarity with + N",
+    "She has a good familiarity with our products.",
+    "Cô ấy hiểu rõ các sản phẩm của chúng tôi."
+   ]
+  ],
+  "b": [
+   "Giới từ đi kèm là with, không phải of / to. Họ từ: familiar (adj, quen: be familiar with), familiarize (v).",
+   "Trong mô tả công việc: familiarity with + phần mềm / quy trình."
+  ]
+ },
+ "fatigue": {
+  "m": [
+   [
+    "suffer from fatigue",
+    "Drivers can suffer from fatigue on long trips.",
+    "Tài xế có thể bị mệt mỏi trên các chuyến dài."
+   ],
+   [
+    "fatigue + N",
+    "Fatigue symptoms include headaches.",
+    "Triệu chứng mệt mỏi gồm đau đầu."
+   ]
+  ],
+  "b": [
+   "Danh từ không đếm được. Họ từ: fatigued (adj, mệt lả). Cụm: driver fatigue, eye fatigue.",
+   "Cùng nghĩa: exhaustion, tiredness; mạnh hơn tired."
+  ]
+ },
+ "fax": {
+  "m": [
+   [
+    "send / receive a fax",
+    "Please send the form by fax.",
+    "Vui lòng gửi mẫu đơn bằng fax."
+   ],
+   [
+    "fax + sth + to sb",
+    "I will fax the contract to you today.",
+    "Hôm nay tôi sẽ fax hợp đồng cho bạn."
+   ]
+  ],
+  "b": [
+   "Giới từ: by fax (bằng fax), a fax machine, a fax number. Danh từ đếm được; cũng là động từ.",
+   "Phân biệt: fax (gửi qua máy fax) và email (thư điện tử)."
+  ]
+ },
+ "firefighter": {
+  "m": [
+   [
+    "a firefighter + V",
+    "A firefighter climbed the ladder.",
+    "Một lính cứu hỏa leo lên thang."
+   ],
+   [
+    "the firefighters arrived at + nơi",
+    "Firefighters arrived at the scene quickly.",
+    "Lính cứu hỏa đến hiện trường nhanh chóng."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được; thay fireman cho cả hai giới. Họ từ: fire (n, v), fire department (sở cứu hỏa).",
+   "Part 1: firefighters in uniform with hoses."
+  ]
+ },
+ "firework": {
+  "m": [
+   [
+    "a firework display",
+    "The city will hold a firework display tonight.",
+    "Thành phố sẽ bắn pháo hoa tối nay."
+   ],
+   [
+    "fireworks + V",
+    "Fireworks lit up the sky.",
+    "Pháo hoa thắp sáng bầu trời."
+   ]
+  ],
+  "b": [
+   "Thường dùng số nhiều fireworks. Cụm: a fireworks show, a firework display, set off fireworks.",
+   "Danh từ đếm được."
+  ]
+ },
+ "fiscal": {
+  "m": [
+   [
+    "a fiscal year",
+    "Our fiscal year ends in June.",
+    "Năm tài chính của chúng tôi kết thúc vào tháng Sáu."
+   ],
+   [
+    "fiscal + N",
+    "The government released the fiscal report.",
+    "Chính phủ công bố báo cáo tài chính."
+   ]
+  ],
+  "b": [
+   "Fiscal (thuộc ngân sách, thuế): fiscal year, fiscal policy; khác financial (thuộc tài chính nói chung). Hay gặp ở Part 7: FY.",
+   "Họ từ: fiscally (adv)."
+  ]
+ },
+ "flextime": {
+  "m": [
+   [
+    "work flextime",
+    "Many staff work flextime to avoid traffic.",
+    "Nhiều nhân viên làm giờ linh hoạt để tránh kẹt xe."
+   ],
+   [
+    "offer flextime",
+    "The firm offers flextime to parents.",
+    "Công ty cho phụ huynh làm giờ linh hoạt."
+   ]
+  ],
+  "b": [
+   "Danh từ không đếm được; cũng viết flexitime (Anh). Họ từ: flexible (adj, linh hoạt), flexibility (n).",
+   "Cụm: flexible hours, flexible schedule, flextime policy."
+  ]
+ },
+ "flu": {
+  "m": [
+   [
+    "have / catch the flu",
+    "He caught the flu last week.",
+    "Tuần trước anh ấy bị cúm."
+   ],
+   [
+    "a flu + N",
+    "A flu shot is free for all staff.",
+    "Mũi tiêm cúm miễn phí cho mọi nhân viên."
+   ]
+  ],
+  "b": [
+   "Viết tắt của influenza. Thường dùng the flu (cúm). Cụm: flu shot (mũi tiêm), flu season (mùa cúm).",
+   "Phân biệt: flu (cúm) và cold (cảm lạnh, nhẹ hơn)."
+  ]
+ },
+ "fluent": {
+  "m": [
+   [
+    "be fluent in + ngôn ngữ",
+    "She is fluent in English and French.",
+    "Cô ấy thông thạo tiếng Anh và tiếng Pháp."
+   ],
+   [
+    "fluent + N",
+    "He gave a fluent presentation.",
+    "Anh ấy có bài thuyết trình trôi chảy."
+   ]
+  ],
+  "b": [
+   "Giới từ đi kèm là in: fluent in English. Họ từ: fluency (n), fluently (adv).",
+   "Part 5: speak fluently (adv); a fluent speaker (adj) — vị trí quyết định loại từ."
+  ]
+ },
+ "flyer": {
+  "m": [
+   [
+    "hand out flyers",
+    "We handed out flyers at the station.",
+    "Chúng tôi phát tờ rơi ở nhà ga."
+   ],
+   [
+    "a flyer for + N",
+    "The flyer for the sale is on the door.",
+    "Tờ rơi về đợt giảm giá dán ở cửa."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được; cũng viết flier. Cùng nghĩa: leaflet, handout, brochure (dày hơn).",
+   "Chữ flyer còn nghĩa người đi máy bay: frequent flyer (khách bay thường xuyên)."
+  ]
+ },
+ "folder": {
+  "m": [
+   [
+    "in a folder",
+    "The files are in the red folder.",
+    "Các hồ sơ ở trong bìa màu đỏ."
+   ],
+   [
+    "a folder on + máy",
+    "Save the file to a folder on your desktop.",
+    "Lưu tệp vào thư mục trên màn hình nền."
+   ]
+  ],
+  "b": [
+   "Nghĩa văn phòng: bìa hồ sơ; nghĩa máy tính: thư mục. Danh từ đếm được.",
+   "Phân biệt: folder (bìa mỏng đựng giấy) và binder (bìa còng)."
+  ]
+ },
+ "foreman": {
+  "m": [
+   [
+    "the foreman + V",
+    "The foreman checked the equipment.",
+    "Đốc công kiểm tra thiết bị."
+   ],
+   [
+    "a foreman at / of + nơi",
+    "He is a foreman at a construction site.",
+    "Ông là đốc công ở một công trường xây dựng."
+   ]
+  ],
+  "b": [
+   "Số nhiều foremen. Người đứng đầu tổ công nhân. Từ trung tính hơn: supervisor, crew leader.",
+   "Danh từ đếm được; cũng nghĩa chủ tịch hội đồng bồi thẩm."
+  ]
+ },
+ "fork": {
+  "m": [
+   [
+    "a knife and fork",
+    "Set a knife and fork on each plate.",
+    "Hãy đặt dao và nĩa lên mỗi đĩa."
+   ],
+   [
+    "a fork in the road",
+    "Turn left at the fork in the road.",
+    "Rẽ trái ở ngã ba đường."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Part 1: forks and knives on a table. Bộ ăn: knife, fork, spoon.",
+   "Động từ fork out (chi tiền, thân mật)."
+  ]
+ },
+ "formally": {
+  "m": [
+   [
+    "formally + V3",
+    "The CEO was formally introduced.",
+    "Tổng giám đốc được giới thiệu chính thức."
+   ],
+   [
+    "V + formally",
+    "Please dress formally for the dinner.",
+    "Vui lòng ăn mặc trang trọng cho bữa tối."
+   ]
+  ],
+  "b": [
+   "Họ từ: formal (adj), formally (adv), informal (adj), informally (adv). Part 5: trước V3 chọn adv formally.",
+   "Phân biệt: formally (chính thức) và formerly (trước đây); hai từ chỉ giống nhau về chữ."
+  ]
+ },
+ "fortunately": {
+  "m": [
+   [
+    "Fortunately, + mệnh đề",
+    "Fortunately, the flight was not delayed.",
+    "May là chuyến bay không bị hoãn."
+   ],
+   [
+    "fortunately for + sb",
+    "Fortunately for us, the store was open.",
+    "Thật may cho chúng tôi, cửa hàng đang mở."
+   ]
+  ],
+  "b": [
+   "Họ từ: fortune (n), fortunate (adj), fortunately (adv), unfortunately (adv, thật không may). Part 5: đầu câu chọn adv.",
+   "Cùng nghĩa: luckily; trái nghĩa: unfortunately."
+  ]
+ },
+ "fountain": {
+  "m": [
+   [
+    "a fountain in + nơi",
+    "A fountain stands in the town square.",
+    "Một đài phun nước nằm giữa quảng trường."
+   ],
+   [
+    "a drinking fountain",
+    "The drinking fountain is near the lobby.",
+    "Vòi uống nước công cộng ở gần sảnh."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Part 1: a fountain in front of a building. Cụm: fountain pen (bút máy), water fountain.",
+   "Water fountain (Mỹ) = vòi nước uống công cộng."
+  ]
+ },
+ "franchise": {
+  "m": [
+   [
+    "a franchise of + N",
+    "He owns a franchise of a burger chain.",
+    "Anh sở hữu một cửa hàng nhượng quyền của chuỗi bánh mì kẹp."
+   ],
+   [
+    "franchise + N",
+    "The franchise agreement lasts ten years.",
+    "Hợp đồng nhượng quyền kéo dài mười năm."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Họ từ: franchisee (n, bên nhận quyền), franchisor (n, bên nhượng quyền). Cụm: franchise fee, franchise owner.",
+   "Cũng là động từ: franchise a brand (nhượng quyền thương hiệu)."
+  ]
+ },
+ "freighter": {
+  "m": [
+   [
+    "a freighter + V",
+    "A freighter docked at the port.",
+    "Một tàu chở hàng cập cảng."
+   ],
+   [
+    "on a freighter",
+    "The goods will travel on a freighter.",
+    "Hàng hóa sẽ đi bằng tàu chở hàng."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Họ từ: freight (n, hàng vận chuyển; cước), freight train. Part 7: freight charge (phí vận chuyển).",
+   "Tàu chở khách khác: cruise ship, ferry."
+  ]
+ },
+ "frustrate": {
+  "m": [
+   [
+    "frustrate + sb",
+    "Delays frustrate our customers.",
+    "Việc chậm trễ làm khách hàng bực bội."
+   ],
+   [
+    "be frustrated by / with + N",
+    "Staff were frustrated by the old system.",
+    "Nhân viên nản vì hệ thống cũ."
+   ]
+  ],
+  "b": [
+   "Họ từ: frustrating (adj, gây bực), frustrated (adj, cảm thấy bực), frustration (n). Part 5 hay hỏi -ing / -ed.",
+   "Giới từ: frustrated by / with / at."
+  ]
+ },
+ "fry": {
+  "m": [
+   [
+    "fry + N",
+    "Fry the onions in a little oil.",
+    "Chiên hành trong một ít dầu."
+   ],
+   [
+    "deep-fry + N",
+    "They deep-fry the fish for five minutes.",
+    "Họ chiên ngập dầu cá trong năm phút."
+   ]
+  ],
+  "b": [
+   "Chia quá khứ: fried (y đổi thành ied). Cụm: fried chicken, french fries (khoai tây chiên), stir-fry (xào).",
+   "Phân biệt: fry (chiên trong dầu) và grill (nướng vỉ), bake (nướng lò)."
+  ]
+ },
+ "garbage": {
+  "m": [
+   [
+    "take out the garbage",
+    "Please take out the garbage tonight.",
+    "Tối nay vui lòng đem rác ra ngoài."
+   ],
+   [
+    "a garbage + N",
+    "A garbage truck comes every Monday.",
+    "Xe rác đến vào mỗi thứ Hai."
+   ]
+  ],
+  "b": [
+   "Danh từ không đếm được (Mỹ); Anh dùng rubbish. Cụm: garbage can, garbage truck, garbage collection.",
+   "Cùng nghĩa: trash, waste. Part 1: garbage bin."
+  ]
+ },
+ "gasoline": {
+  "m": [
+   [
+    "gasoline + N",
+    "Gasoline prices rose last month.",
+    "Giá xăng đã tăng tháng trước."
+   ],
+   [
+    "run on gasoline",
+    "The generator runs on gasoline.",
+    "Máy phát chạy bằng xăng."
+   ]
+  ],
+  "b": [
+   "Tiếng Anh Mỹ; Anh dùng petrol. Viết tắt gas (Mỹ). Danh từ không đếm được: a gallon of gasoline.",
+   "Cụm: gasoline tax, gas station (trạm xăng)."
+  ]
+ },
+ "generic": {
+  "m": [
+   [
+    "a generic + N",
+    "The store sells a generic version of the drug.",
+    "Cửa hàng bán thuốc chung không nhãn hiệu."
+   ],
+   [
+    "generic + N",
+    "Send a generic email to all clients.",
+    "Gửi một email chung cho mọi khách hàng."
+   ]
+  ],
+  "b": [
+   "Họ từ: general (adj, chung), generally (adv), generic (adj, không nhãn hiệu / chung chung). Trái nghĩa: brand-name, specific.",
+   "Cụm: generic drug, generic brand, generic term."
+  ]
+ },
+ "genre": {
+  "m": [
+   [
+    "a genre of + N",
+    "Jazz is a genre of music.",
+    "Nhạc jazz là một thể loại âm nhạc."
+   ],
+   [
+    "by genre",
+    "Books are arranged by genre.",
+    "Sách được sắp xếp theo thể loại."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Giới từ: of (genre of music / film). Cụm: film genre, music genre.",
+   "Cùng nghĩa: type, category, style."
+  ]
+ },
+ "getaway": {
+  "m": [
+   [
+    "a weekend getaway",
+    "The hotel offers a weekend getaway package.",
+    "Khách sạn có gói nghỉ ngắn cuối tuần."
+   ],
+   [
+    "a getaway to + nơi",
+    "We planned a getaway to the coast.",
+    "Chúng tôi lên kế hoạch một chuyến nghỉ ngắn ra biển."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Cụm: weekend getaway, romantic getaway, getaway package. Cũng nghĩa cuộc tẩu thoát (getaway car).",
+   "Động từ cụm: get away = đi nghỉ, trốn khỏi."
+  ]
+ },
+ "gossip": {
+  "m": [
+   [
+    "office gossip",
+    "Office gossip spread quickly.",
+    "Chuyện tầm phào ở văn phòng lan nhanh."
+   ],
+   [
+    "gossip about + sb",
+    "They gossip about coworkers.",
+    "Họ buôn chuyện về đồng nghiệp."
+   ]
+  ],
+  "b": [
+   "Danh từ không đếm được; cũng là động từ: gossip about sb, spread gossip. Tính từ: gossipy.",
+   "Cùng nghĩa: rumor (tin đồn, đếm được); gossip có sắc thái xấu."
+  ]
+ },
+ "graduation": {
+  "m": [
+   [
+    "a graduation ceremony",
+    "The graduation ceremony starts at ten.",
+    "Lễ tốt nghiệp bắt đầu lúc mười giờ."
+   ],
+   [
+    "after graduation",
+    "He found a job soon after graduation.",
+    "Anh ấy tìm được việc ngay sau khi tốt nghiệp."
+   ]
+  ],
+  "b": [
+   "Danh từ không đếm được khi nói quá trình. Họ từ: graduate (v, n), graduate from + trường (tốt nghiệp trường nào).",
+   "Giới từ: graduate from (không graduate at / in)."
+  ]
+ },
+ "gram": {
+  "m": [
+   [
+    "N + grams of + N",
+    "Add two hundred grams of flour.",
+    "Cho thêm hai trăm gam bột."
+   ],
+   [
+    "per gram",
+    "The price is ten cents per gram.",
+    "Giá mười xu mỗi gam."
+   ]
+  ],
+  "b": [
+   "Viết tắt g. Danh từ đếm được: 100 grams. Cũng viết gramme (Anh).",
+   "Đơn vị: gram, kilogram (kg), pound, ounce."
+  ]
+ },
+ "graph": {
+  "m": [
+   [
+    "a graph of + N",
+    "This graph of sales shows a sharp rise.",
+    "Biểu đồ doanh số này cho thấy mức tăng mạnh."
+   ],
+   [
+    "as shown in the graph",
+    "As shown in the graph, costs fell in May.",
+    "Như biểu đồ cho thấy, chi phí giảm vào tháng Năm."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Part 7: a graph / chart / table. Họ từ: graphic (adj, đồ họa), graphics (n), photograph (n).",
+   "Cụm: a line graph, a bar graph (biểu đồ cột)."
+  ]
+ },
+ "gum": {
+  "m": [
+   [
+    "chew gum",
+    "Please do not chew gum in class.",
+    "Vui lòng không nhai kẹo cao su trong lớp."
+   ],
+   [
+    "a piece / pack of gum",
+    "She offered me a piece of gum.",
+    "Cô ấy mời tôi một viên kẹo cao su."
+   ]
+  ],
+  "b": [
+   "Danh từ không đếm được: a piece of gum, a pack of gum. Cụm: chewing gum, bubble gum.",
+   "Gum còn nghĩa lợi (răng), keo; tùy ngữ cảnh."
+  ]
+ },
+ "gymnasium": {
+  "m": [
+   [
+    "a gymnasium + V",
+    "The gymnasium is on the fifth floor.",
+    "Phòng tập ở tầng năm."
+   ],
+   [
+    "in the gymnasium",
+    "Staff exercise in the gymnasium after work.",
+    "Nhân viên tập thể dục trong phòng tập sau giờ làm."
+   ]
+  ],
+  "b": [
+   "Thường viết tắt gym. Họ từ: gymnastics (n, môn thể dục dụng cụ). Danh từ đếm được.",
+   "Cụm: fitness center (trung tâm thể hình), gym membership (thẻ phòng tập)."
+  ]
+ },
+ "habitual": {
+  "m": [
+   [
+    "a habitual + N",
+    "He is a habitual latecomer.",
+    "Anh ấy hay đến muộn thành thói quen."
+   ],
+   [
+    "habitual + N",
+    "Habitual lateness may lead to a warning.",
+    "Đi muộn thường xuyên có thể bị nhắc nhở."
+   ]
+  ],
+  "b": [
+   "Họ từ: habit (n, thói quen), habitually (adv), habitable (adj, ở được; khác nghĩa). Cụm: a habitual offender.",
+   "Cùng nghĩa: regular, usual, chronic (xấu)."
+  ]
+ },
+ "hacker": {
+  "m": [
+   [
+    "a hacker + V",
+    "A hacker stole customer data.",
+    "Một tin tặc đã đánh cắp dữ liệu khách hàng."
+   ],
+   [
+    "protect against hackers",
+    "This software protects against hackers.",
+    "Phần mềm này bảo vệ trước tin tặc."
+   ]
+  ],
+  "b": [
+   "Họ từ: hack (v), hacking (n, hành vi tấn công). Cụm: computer hacker, ethical hacker, hacker attack.",
+   "Danh từ đếm được."
+  ]
+ },
+ "hamburger": {
+  "m": [
+   [
+    "order a hamburger",
+    "I'll order a hamburger and a drink.",
+    "Tôi gọi một bánh hamburger và một đồ uống."
+   ],
+   [
+    "a hamburger with + N",
+    "He ordered a hamburger with fries.",
+    "Anh ấy gọi một hamburger kèm khoai chiên."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Cũng gọi burger. Hay gặp ở Part 1 (người đang ăn) và Part 3 (gọi món).",
+   "Phân biệt: hamburger (bánh kẹp thịt bò xay) và cheeseburger (thêm phô mai)."
+  ]
+ },
+ "hardworking": {
+  "m": [
+   [
+    "a hardworking + N",
+    "We hired a hardworking assistant.",
+    "Chúng tôi tuyển một trợ lý chăm chỉ."
+   ],
+   [
+    "be hardworking",
+    "The team is hardworking and reliable.",
+    "Nhóm làm việc chăm chỉ và đáng tin."
+   ]
+  ],
+  "b": [
+   "Cũng viết hard-working. Tính từ ghép: hardworking staff. Cùng nghĩa: diligent, industrious.",
+   "Không nhầm với work hard (v + adv): She works hard."
+  ]
+ },
+ "hazardous": {
+  "m": [
+   [
+    "hazardous + N",
+    "Wear gloves with hazardous chemicals.",
+    "Đeo găng tay khi dùng hóa chất nguy hiểm."
+   ],
+   [
+    "be hazardous to + N",
+    "Smoking is hazardous to your health.",
+    "Hút thuốc có hại cho sức khỏe."
+   ]
+  ],
+  "b": [
+   "Họ từ: hazard (n, mối nguy), hazardous (adj). Giới từ to: hazardous to health. Cụm: hazardous materials / waste, a safety hazard.",
+   "Cùng nghĩa: dangerous, risky."
+  ]
+ },
+ "headache": {
+  "m": [
+   [
+    "have a headache",
+    "I have a headache after the meeting.",
+    "Tôi bị đau đầu sau cuộc họp."
+   ],
+   [
+    "a headache for + sb",
+    "Parking is a headache for staff.",
+    "Chỗ đỗ xe là điều phiền toái cho nhân viên."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Nghĩa đen: đau đầu; nghĩa bóng: điều phiền toái (a real headache). Cụm: a splitting headache.",
+   "Phân biệt: headache (cơn đau đầu) và ache (đau âm ỉ nói chung)."
+  ]
+ }
+}

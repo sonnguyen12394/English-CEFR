@@ -1,0 +1,668 @@
+{
+ "supporter": {
+  "m": [
+   [
+    "a supporter of + N",
+    "She is a strong supporter of the plan.",
+    "Cô ấy là người ủng hộ mạnh kế hoạch này."
+   ],
+   [
+    "supporters of + N",
+    "Supporters of the team filled the stadium.",
+    "Người hâm mộ đội bóng chật sân vận động."
+   ]
+  ],
+  "b": [
+   "Họ từ: support (v, n), supportive (adj: a supportive manager).",
+   "Giới từ: supporter of."
+  ]
+ },
+ "surely": {
+  "m": [
+   [
+    "Surely + mệnh đề",
+    "Surely the invoice was sent last week.",
+    "Chắc hẳn hóa đơn đã được gửi tuần trước."
+   ],
+   [
+    "slowly but surely",
+    "The business is growing slowly but surely.",
+    "Việc kinh doanh phát triển chậm mà chắc."
+   ]
+  ],
+  "b": [
+   "Surely thường diễn tả sự tin chắc (kèm ngạc nhiên). Cụm: slowly but surely.",
+   "Tính từ: sure (be sure of / about sth)."
+  ]
+ },
+ "surprisingly": {
+  "m": [
+   [
+    "Surprisingly, + mệnh đề",
+    "Surprisingly, the event sold out in one day.",
+    "Thật bất ngờ, sự kiện bán hết vé trong một ngày."
+   ],
+   [
+    "surprisingly + adj",
+    "The test was surprisingly easy.",
+    "Bài kiểm tra dễ đến bất ngờ."
+   ]
+  ],
+  "b": [
+   "Họ từ: surprise (n, v), surprised (adj, người), surprising (adj, việc).",
+   "Part 5: trước tính từ chọn surprisingly (adv)."
+  ]
+ },
+ "survival": {
+  "m": [
+   [
+    "the survival of + N",
+    "The survival of small shops depends on local support.",
+    "Sự tồn tại của các cửa hàng nhỏ phụ thuộc vào sự ủng hộ địa phương."
+   ],
+   [
+    "survival + N",
+    "The company has a survival plan.",
+    "Công ty có kế hoạch sống còn."
+   ]
+  ],
+  "b": [
+   "Động từ: survive; người: survivor (người sống sót).",
+   "Cụm: survival rate (tỉ lệ sống sót)."
+  ]
+ },
+ "swing": {
+  "m": [
+   [
+    "swing open / shut",
+    "The door swings open easily.",
+    "Cánh cửa mở ra dễ dàng."
+   ],
+   [
+    "a swing in + N",
+    "Sharp swings in fuel prices hurt airlines.",
+    "Giá nhiên liệu biến động mạnh gây thiệt hại cho các hãng bay."
+   ]
+  ],
+  "b": [
+   "Chia: swing – swung – swung. Cụm: in full swing (đang diễn ra sôi nổi nhất).",
+   "Danh từ: a swing (cái xích đu; sự dao động). Cụm: mood swings (tâm trạng thất thường)."
+  ]
+ },
+ "teenager": {
+  "m": [
+   [
+    "a teenager + V",
+    "A teenager helped carry the boxes.",
+    "Một thiếu niên giúp khiêng các thùng."
+   ],
+   [
+    "teenagers aged + số",
+    "The camp is for teenagers aged 13 to 17.",
+    "Trại hè dành cho thiếu niên từ 13 đến 17 tuổi."
+   ]
+  ],
+  "b": [
+   "Đếm được. Nói tắt: teen. Tính từ: teenage (teenage customers).",
+   "Chỉ người 13 – 19 tuổi."
+  ]
+ },
+ "tension": {
+  "m": [
+   [
+    "tension between A and B",
+    "There is tension between the two departments.",
+    "Có căng thẳng giữa hai phòng ban."
+   ],
+   [
+    "ease the tension",
+    "A joke helped ease the tension.",
+    "Một câu đùa giúp xoa dịu căng thẳng."
+   ]
+  ],
+  "b": [
+   "Giới từ: tension between / over. Tính từ: tense (căng thẳng).",
+   "Nghĩa khác: độ căng (của dây)."
+  ]
+ },
+ "terrible": {
+  "m": [
+   [
+    "a terrible + N",
+    "We had a terrible experience at the hotel.",
+    "Chúng tôi có một trải nghiệm tồi tệ ở khách sạn."
+   ],
+   [
+    "be terrible at + V-ing",
+    "He is terrible at remembering names.",
+    "Anh ấy rất dở trong việc nhớ tên."
+   ]
+  ],
+  "b": [
+   "Trạng từ: terribly (terribly sorry = rất tiếc). Gần nghĩa: awful, dreadful.",
+   "Mạnh hơn bad."
+  ]
+ },
+ "thick": {
+  "m": [
+   [
+    "a thick + N",
+    "He wore a thick coat in the snow.",
+    "Anh mặc áo khoác dày trong tuyết."
+   ],
+   [
+    "N + cm thick",
+    "The wall is ten centimeters thick.",
+    "Bức tường dày mười xăng-ti-mét."
+   ]
+  ],
+  "b": [
+   "Danh từ: thickness (độ dày). Trái nghĩa: thin.",
+   "Nghĩa chất lỏng đặc: thick soup."
+  ]
+ },
+ "tiny": {
+  "m": [
+   [
+    "a tiny + N",
+    "The office is in a tiny building.",
+    "Văn phòng nằm trong một tòa nhà nhỏ xíu."
+   ],
+   [
+    "be tiny",
+    "The print on the label is tiny.",
+    "Chữ trên nhãn rất nhỏ."
+   ]
+  ],
+  "b": [
+   "Mạnh hơn small / little. Trái nghĩa: huge.",
+   "So sánh: tinier, tiniest."
+  ]
+ },
+ "tissue": {
+  "m": [
+   [
+    "a box of tissues",
+    "Please leave a box of tissues on the desk.",
+    "Vui lòng để một hộp khăn giấy trên bàn."
+   ],
+   [
+    "tissue (mô)",
+    "The scan shows damage to the tissue.",
+    "Ảnh chụp cho thấy mô bị tổn thương."
+   ]
+  ],
+  "b": [
+   "Khăn giấy: tissue (đếm được: tissues). Mô cơ thể: không đếm được.",
+   "Cụm: tissue paper (giấy mỏng gói quà)."
+  ]
+ },
+ "tone": {
+  "m": [
+   [
+    "a + adj + tone",
+    "She spoke in a friendly tone.",
+    "Cô ấy nói bằng giọng thân thiện."
+   ],
+   [
+    "set the tone",
+    "The opening speech set the tone for the conference.",
+    "Bài phát biểu mở đầu định hình không khí hội nghị."
+   ]
+  ],
+  "b": [
+   "Cụm: set the tone (định hướng không khí), tone of voice (giọng điệu).",
+   "Dùng cho email: a polite / formal tone."
+  ]
+ },
+ "totally": {
+  "m": [
+   [
+    "totally + adj",
+    "I am totally satisfied with the service.",
+    "Tôi hoàn toàn hài lòng với dịch vụ."
+   ],
+   [
+    "totally + V3",
+    "The old system was totally replaced.",
+    "Hệ thống cũ được thay hoàn toàn."
+   ]
+  ],
+  "b": [
+   "= completely. Tính từ: total (adj, n: tổng); danh từ: total.",
+   "Part 5: trước tính từ / V3 chọn totally (adv)."
+  ]
+ },
+ "tournament": {
+  "m": [
+   [
+    "a tournament + V",
+    "The company sponsors a golf tournament.",
+    "Công ty tài trợ một giải đấu gôn."
+   ],
+   [
+    "win a tournament",
+    "Our team won the regional tournament.",
+    "Đội chúng tôi thắng giải khu vực."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Gần nghĩa: competition, championship.",
+   "Giới từ: in a tournament."
+  ]
+ },
+ "trace": {
+  "m": [
+   [
+    "trace + N",
+    "Technicians traced the problem to a loose cable.",
+    "Kỹ thuật viên lần ra sự cố do dây cáp lỏng."
+   ],
+   [
+    "no trace of + N",
+    "There was no trace of the missing file.",
+    "Không thấy dấu vết nào của tệp bị mất."
+   ]
+  ],
+  "b": [
+   "Động từ: trace sth to / back to (lần ngược về). Danh từ: trace of (chút dấu vết).",
+   "Gần nghĩa: track (theo dõi)."
+  ]
+ },
+ "trigger": {
+  "m": [
+   [
+    "trigger + N",
+    "The alarm was triggered by smoke.",
+    "Chuông báo động bị kích hoạt bởi khói."
+   ],
+   [
+    "a trigger for + N",
+    "The price rise was a trigger for protests.",
+    "Việc tăng giá là nguyên nhân gây ra phản đối."
+   ]
+  ],
+  "b": [
+   "Động từ: trigger (gây ra, kích hoạt). Danh từ: trigger (cò súng; nguyên nhân).",
+   "Cụm: trigger a response / an alert."
+  ]
+ },
+ "truth": {
+  "m": [
+   [
+    "tell the truth",
+    "Please tell the truth about the delay.",
+    "Hãy nói sự thật về việc chậm trễ."
+   ],
+   [
+    "the truth about + N",
+    "The report reveals the truth about the accident.",
+    "Báo cáo tiết lộ sự thật về vụ tai nạn."
+   ]
+  ],
+  "b": [
+   "Tính từ: true; trạng từ: truly; trái nghĩa: lie (lời nói dối).",
+   "Cụm: to tell the truth (nói thật là)."
+  ]
+ },
+ "typically": {
+  "m": [
+   [
+    "typically + V",
+    "Meetings typically start at nine.",
+    "Các cuộc họp thường bắt đầu lúc chín giờ."
+   ],
+   [
+    "typically + adj",
+    "The fee is typically low.",
+    "Mức phí thường thấp."
+   ]
+  ],
+  "b": [
+   "= usually. Tính từ: typical (be typical of sb / sth).",
+   "Part 5: bổ nghĩa động từ chọn typically."
+  ]
+ },
+ "ultimately": {
+  "m": [
+   [
+    "Ultimately, + mệnh đề",
+    "Ultimately, the board must decide.",
+    "Cuối cùng, hội đồng quản trị phải quyết định."
+   ],
+   [
+    "ultimately + V",
+    "The change ultimately saved money.",
+    "Thay đổi đó rốt cuộc đã tiết kiệm được tiền."
+   ]
+  ],
+  "b": [
+   "= in the end, finally. Tính từ: ultimate (cuối cùng, tối thượng).",
+   "Văn phong trang trọng hơn finally."
+  ]
+ },
+ "uncertainty": {
+  "m": [
+   [
+    "uncertainty about + N",
+    "There is uncertainty about next year's budget.",
+    "Có sự bất định về ngân sách năm tới."
+   ],
+   [
+    "a period of uncertainty",
+    "The firm faces a period of uncertainty.",
+    "Công ty đang đối mặt giai đoạn bất định."
+   ]
+  ],
+  "b": [
+   "Tính từ: uncertain (be uncertain about sth). Trái nghĩa: certainty.",
+   "Thường không đếm được."
+  ]
+ },
+ "unclear": {
+  "m": [
+   [
+    "be unclear",
+    "The instructions are unclear.",
+    "Hướng dẫn không rõ ràng."
+   ],
+   [
+    "It is unclear + whether / why / how",
+    "It is unclear whether the order was shipped.",
+    "Chưa rõ đơn hàng đã được gửi chưa."
+   ]
+  ],
+  "b": [
+   "Trái nghĩa: clear. Trạng từ: unclearly (ít dùng).",
+   "Cụm: remain unclear (vẫn chưa rõ)."
+  ]
+ },
+ "unemployment": {
+  "m": [
+   [
+    "the unemployment rate",
+    "The unemployment rate fell to four percent.",
+    "Tỉ lệ thất nghiệp giảm xuống bốn phần trăm."
+   ],
+   [
+    "unemployment benefits",
+    "She receives unemployment benefits.",
+    "Cô ấy nhận trợ cấp thất nghiệp."
+   ]
+  ],
+  "b": [
+   "Không đếm được. Tính từ: unemployed (thất nghiệp).",
+   "Trái nghĩa: employment (việc làm)."
+  ]
+ },
+ "unite": {
+  "m": [
+   [
+    "unite to V",
+    "Employees united to protest the pay cut.",
+    "Nhân viên đoàn kết lại để phản đối việc cắt lương."
+   ],
+   [
+    "unite + N",
+    "The merger united two rival firms.",
+    "Vụ sáp nhập đã hợp nhất hai công ty đối thủ."
+   ]
+  ],
+  "b": [
+   "Họ từ: united (adj), unity (n, sự thống nhất), union (n, liên minh; công đoàn).",
+   "Tên riêng: the United States, the United Kingdom."
+  ]
+ },
+ "universal": {
+  "m": [
+   [
+    "universal + N",
+    "The charger has a universal plug.",
+    "Bộ sạc có đầu cắm đa năng."
+   ],
+   [
+    "be universal",
+    "Smartphone use is now universal.",
+    "Việc dùng điện thoại thông minh nay đã phổ biến."
+   ]
+  ],
+  "b": [
+   "Họ từ: universe (n), universally (adv), university (n, khác nghĩa).",
+   "Cụm: universal design, universal access."
+  ]
+ },
+ "unlikely": {
+  "m": [
+   [
+    "be unlikely to V",
+    "The store is unlikely to open on time.",
+    "Cửa hàng khó mở cửa đúng giờ."
+   ],
+   [
+    "It is unlikely that + mệnh đề",
+    "It is unlikely that prices will fall.",
+    "Giá khó mà giảm."
+   ]
+  ],
+  "b": [
+   "Trái nghĩa: likely. Unlikely tận cùng -ly nhưng là tính từ, không phải trạng từ.",
+   "Mẫu: be likely to V ↔ be unlikely to V."
+  ]
+ },
+ "wake": {
+  "m": [
+   [
+    "wake up",
+    "I wake up at six every day.",
+    "Tôi dậy lúc sáu giờ mỗi ngày."
+   ],
+   [
+    "wake sb up",
+    "Please wake me up at five.",
+    "Làm ơn gọi tôi dậy lúc năm giờ."
+   ]
+  ],
+  "b": [
+   "Chia: wake – woke – woken. Cụm: wake up (thức dậy), wake-up call (cuộc gọi báo thức).",
+   "Gần nghĩa: awake (tỉnh)."
+  ]
+ },
+ "weakness": {
+  "m": [
+   [
+    "a weakness in + N",
+    "We found a weakness in the security system.",
+    "Chúng tôi tìm thấy điểm yếu trong hệ thống an ninh."
+   ],
+   [
+    "strengths and weaknesses",
+    "Review the strengths and weaknesses of each plan.",
+    "Hãy xem điểm mạnh và điểm yếu của từng kế hoạch."
+   ]
+  ],
+  "b": [
+   "Trái nghĩa: strength. Tính từ: weak; trạng từ: weakly.",
+   "Đếm được khi nói điểm yếu: weaknesses."
+  ]
+ },
+ "wealth": {
+  "m": [
+   [
+    "a wealth of + N",
+    "The website offers a wealth of information.",
+    "Trang web có vô vàn thông tin."
+   ],
+   [
+    "build wealth",
+    "Smart investing helps people build wealth.",
+    "Đầu tư khôn ngoan giúp con người tạo dựng tài sản."
+   ]
+  ],
+  "b": [
+   "Họ từ: wealthy (adj, giàu có). Danh từ không đếm được.",
+   "Cụm: a wealth of (rất nhiều)."
+  ]
+ },
+ "weekly": {
+  "m": [
+   [
+    "weekly + N",
+    "The weekly meeting is on Monday.",
+    "Cuộc họp hằng tuần diễn ra vào thứ Hai."
+   ],
+   [
+    "V + weekly",
+    "The magazine is published weekly.",
+    "Tạp chí phát hành hằng tuần."
+   ]
+  ],
+  "b": [
+   "Weekly vừa là tính từ vừa là trạng từ. Danh từ: a weekly (tạp chí ra hằng tuần).",
+   "Cùng nhóm: daily, monthly, yearly."
+  ]
+ },
+ "wherever": {
+  "m": [
+   [
+    "wherever + mệnh đề",
+    "Wherever you go, bring your ID.",
+    "Bạn đi đâu cũng hãy mang theo giấy tờ."
+   ],
+   [
+    "wherever + S + V",
+    "Staff can work wherever they like.",
+    "Nhân viên có thể làm việc ở bất cứ đâu họ thích."
+   ]
+  ],
+  "b": [
+   "= at any place that. Cùng nhóm: whenever (bất cứ khi nào), whoever (bất cứ ai), whatever.",
+   "Đứng đầu mệnh đề phụ."
+  ]
+ },
+ "whisper": {
+  "m": [
+   [
+    "whisper to + sb",
+    "He whispered to his colleague during the talk.",
+    "Anh thì thầm với đồng nghiệp trong lúc có bài nói."
+   ],
+   [
+    "a whisper",
+    "Please speak in a whisper in the library.",
+    "Vui lòng nói thì thầm trong thư viện."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được: a whisper. Gần nghĩa: murmur.",
+   "Trái nghĩa: shout."
+  ]
+ },
+ "widely": {
+  "m": [
+   [
+    "widely + V3",
+    "The product is widely available.",
+    "Sản phẩm bán rộng rãi."
+   ],
+   [
+    "V + widely",
+    "Prices vary widely between shops.",
+    "Giá chênh lệch nhiều giữa các cửa hàng."
+   ]
+  ],
+  "b": [
+   "Tính từ: wide (rộng). Cụm: widely known, widely used.",
+   "Part 5: widely (adv) đứng trước V3."
+  ]
+ },
+ "wine": {
+  "m": [
+   [
+    "a glass of wine",
+    "She ordered a glass of wine.",
+    "Cô gọi một ly rượu vang."
+   ],
+   [
+    "wine list",
+    "The waiter brought the wine list.",
+    "Người phục vụ mang thực đơn rượu."
+   ]
+  ],
+  "b": [
+   "Không đếm được khi nói chung; đếm được khi nói loại: a red wine.",
+   "Part 1: wine glasses (ly rượu)."
+  ]
+ },
+ "wise": {
+  "m": [
+   [
+    "a wise + N",
+    "She made a wise decision.",
+    "Cô ấy đưa ra quyết định khôn ngoan."
+   ],
+   [
+    "be wise to V",
+    "It is wise to read the contract first.",
+    "Nên đọc hợp đồng trước thì hơn."
+   ]
+  ],
+  "b": [
+   "Danh từ: wisdom; trạng từ: wisely. Trái nghĩa: unwise.",
+   "Mẫu: It is wise to V."
+  ]
+ },
+ "witness": {
+  "m": [
+   [
+    "a witness to + N",
+    "He was a witness to the accident.",
+    "Anh là nhân chứng của vụ tai nạn."
+   ],
+   [
+    "witness + N",
+    "We witnessed a sharp rise in sales.",
+    "Chúng tôi chứng kiến doanh số tăng mạnh."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được: a witness. Động từ: witness (chứng kiến).",
+   "Cụm: eyewitness (nhân chứng trực tiếp)."
+  ]
+ },
+ "yard": {
+  "m": [
+   [
+    "in the yard",
+    "The delivery truck is parked in the yard.",
+    "Xe giao hàng đỗ ngoài sân."
+   ],
+   [
+    "số + yards",
+    "The store is about fifty yards away.",
+    "Cửa hàng cách đây khoảng năm mươi yard."
+   ]
+  ],
+  "b": [
+   "Hai nghĩa: sân (nhà, kho) và đơn vị đo yard (khoảng 0,9 mét).",
+   "Cụm: backyard (sân sau), shipyard (xưởng đóng tàu)."
+  ]
+ },
+ "zone": {
+  "m": [
+   [
+    "a no-parking zone",
+    "This is a no-parking zone.",
+    "Đây là khu vực cấm đỗ xe."
+   ],
+   [
+    "in the + N + zone",
+    "Passengers wait in the loading zone.",
+    "Hành khách chờ ở khu vực đón trả."
+   ]
+  ],
+  "b": [
+   "Cụm: time zone (múi giờ), loading zone, parking zone.",
+   "Gần nghĩa: area, region."
+  ]
+ }
+}

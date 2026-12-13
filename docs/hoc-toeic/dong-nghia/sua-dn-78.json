@@ -1,0 +1,329 @@
+[
+ {
+  "w": "participation",
+  "loi": "'your attendance in the customer survey' sai: attendance không dùng cho khảo sát",
+  "sua": {
+   "s": [
+    "involvement",
+    "cooperation"
+   ],
+   "g": "Thank you for your participation in the customer survey.",
+   "d": "Thank you for your involvement in the customer survey.",
+   "vi": "Cảm ơn bạn đã tham gia khảo sát khách hàng."
+  }
+ },
+ {
+  "w": "impression",
+  "loi": "'made a good feeling / opinion' sai kết hợp; d 'left a positive feeling' gượng",
+  "sua": {
+   "s": [
+    "opinion",
+    "view"
+   ],
+   "g": "What is your impression of the new scheduling software?",
+   "d": "What is your opinion of the new scheduling software?",
+   "vi": "Bạn có ấn tượng thế nào về phần mềm xếp lịch mới?"
+  }
+ },
+ {
+  "w": "smooth",
+  "loi": "'even' là phẳng (nghĩa vật lý), sai nghĩa 'suôn sẻ': 'the transition was even' sai",
+  "sua": {
+   "s": [
+    "trouble-free",
+    "seamless",
+    "easy"
+   ],
+   "g": "The transition to the new system was smooth.",
+   "d": "The change to the new system was trouble-free.",
+   "vi": "Việc chuyển sang hệ thống mới diễn ra suôn sẻ."
+  }
+ },
+ {
+  "w": "effective",
+  "loi": "efficient khác nghĩa effective (cặp Part 5 hay bẫy); 'very efficient campaign' sai sắc thái",
+  "sua": {
+   "s": [
+    "successful",
+    "fruitful"
+   ],
+   "g": "The new ad campaign has been very effective.",
+   "d": "The new ad campaign has been very successful.",
+   "vi": "Chiến dịch quảng cáo mới rất hiệu quả."
+  }
+ },
+ {
+  "w": "history",
+  "loi": "'tells the past / background of the port' không tự nhiên; d dùng từ ngoài s",
+  "sua": {
+   "s": [
+    "record",
+    "tradition",
+    "track record"
+   ],
+   "g": "The company has a long history of serving local customers.",
+   "d": "The company has served local customers for many years.",
+   "vi": "Công ty có lịch sử lâu năm phục vụ khách hàng địa phương."
+  }
+ },
+ {
+  "w": "spacious",
+  "loi": "d 'roomy rooms' lặp âm, gượng",
+  "sua": {
+   "s": [
+    "roomy",
+    "large"
+   ],
+   "g": "The hotel offers spacious rooms with city views.",
+   "d": "The hotel offers large rooms with city views.",
+   "vi": "Khách sạn có phòng rộng rãi nhìn ra thành phố."
+  }
+ },
+ {
+  "w": "healthy",
+  "loi": "'good for you meals' không đứng trước danh từ được",
+  "sua": {
+   "s": [
+    "nutritious",
+    "wholesome"
+   ],
+   "g": "The cafeteria now serves healthy meals at lower prices.",
+   "d": "The cafeteria now serves nutritious meals at lower prices.",
+   "vi": "Căng tin nay phục vụ bữa ăn tốt cho sức khoẻ với giá thấp hơn."
+  }
+ },
+ {
+  "w": "alarm",
+  "loi": "'fire warning signal' tự ghép; d 'The warning signal for fire sounded' gượng",
+  "sua": {
+   "s": [
+    "siren",
+    "bell"
+   ],
+   "g": "The fire alarm went off during the staff meeting.",
+   "d": "The fire bell rang during the staff meeting.",
+   "vi": "Chuông báo cháy vang lên trong buổi họp nhân viên."
+  }
+ },
+ {
+  "w": "winner",
+  "loi": "'victor' văn chương; 'champion of the contest' gượng",
+  "sua": {
+   "s": [
+    "champion",
+    "prizewinner"
+   ],
+   "g": "The winner of the design contest will receive a free trip.",
+   "d": "The champion of the design contest will receive a free trip.",
+   "vi": "Người thắng cuộc thi thiết kế sẽ nhận một chuyến đi miễn phí."
+  }
+ },
+ {
+  "w": "compare",
+  "loi": "'weigh / contrast prices' không tự nhiên",
+  "sua": {
+   "s": [
+    "check",
+    "assess"
+   ],
+   "g": "Customers can compare prices from several suppliers on our site.",
+   "d": "Customers can check prices from several suppliers side by side on our site.",
+   "vi": "Khách hàng có thể so sánh giá của nhiều nhà cung cấp trên trang của chúng tôi."
+  }
+ },
+ {
+  "w": "regardless",
+  "loi": "'no matter what of the weather' sai cấu trúc; s không thay được vào chỗ 'regardless of'",
+  "sua": {
+   "s": [
+    "irrespective",
+    "whatever"
+   ],
+   "g": "The event will go ahead regardless of the weather.",
+   "d": "The event will go ahead whatever the weather.",
+   "vi": "Sự kiện vẫn diễn ra bất kể thời tiết."
+  }
+ },
+ {
+  "w": "west",
+  "loi": "'westward side' sai; westward là hướng di chuyển",
+  "sua": {
+   "s": [
+    "western"
+   ],
+   "g": "The new branch will open on the west side of the city.",
+   "d": "The new branch will open in the western part of the city.",
+   "vi": "Chi nhánh mới sẽ mở ở phía tây thành phố."
+  }
+ },
+ {
+  "w": "uncomfortable",
+  "loi": "'found the seats awkward' sai nghĩa",
+  "sua": {
+   "s": [
+    "unpleasant",
+    "not comfortable"
+   ],
+   "g": "Several passengers found the seats uncomfortable on the long flight.",
+   "d": "Several passengers found the seats unpleasant on the long flight.",
+   "vi": "Vài hành khách thấy ghế không thoải mái trong chuyến bay dài."
+  }
+ },
+ {
+  "w": "investment",
+  "loi": "'made a large funding / financing' sai kết hợp",
+  "sua": {
+   "s": [
+    "outlay",
+    "expenditure"
+   ],
+   "g": "The firm made a large investment in new equipment.",
+   "d": "The firm made a large outlay on new equipment.",
+   "vi": "Công ty đã đầu tư lớn vào thiết bị mới."
+  }
+ },
+ {
+  "w": "instrument",
+  "loi": "s 'musical instrument' chứa từ gốc; 'tool' sai nghĩa nhạc cụ; d bỏ mất 'music class' và gượng",
+  "sua": {
+   "s": [
+    "device",
+    "tool",
+    "equipment"
+   ],
+   "g": "The lab uses precise instruments to measure air quality.",
+   "d": "The lab uses precise devices to measure air quality.",
+   "vi": "Phòng thí nghiệm dùng các dụng cụ chính xác để đo chất lượng không khí."
+  }
+ },
+ {
+  "w": "negotiate",
+  "loi": "'bargain a new contract' thiếu 'over'; 'discuss terms a new contract' sai cấu trúc",
+  "sua": {
+   "s": [
+    "work out",
+    "bargain over"
+   ],
+   "g": "The union will negotiate a new contract with the company.",
+   "d": "The union will work out a new contract with the company.",
+   "vi": "Công đoàn sẽ đàm phán hợp đồng mới với công ty."
+  }
+ },
+ {
+  "w": "win",
+  "loi": "'come first the competition' thiếu 'in'; 'be victorious' văn chương",
+  "sua": {
+   "s": [
+    "come first in",
+    "take first place in"
+   ],
+   "g": "Our team hopes to win the regional sales competition.",
+   "d": "Our team hopes to come first in the regional sales competition.",
+   "vi": "Nhóm chúng tôi hy vọng thắng cuộc thi bán hàng khu vực."
+  }
+ },
+ {
+  "w": "competitive",
+  "loi": "'strong salaries' gượng; d 'pay that can match other firms' diễn giải, không tự nhiên",
+  "sua": {
+   "s": [
+    "attractive",
+    "generous"
+   ],
+   "g": "The company offers competitive salaries to attract skilled workers.",
+   "d": "The company offers attractive pay to bring in skilled workers.",
+   "vi": "Công ty đưa ra mức lương cạnh tranh để thu hút lao động lành nghề."
+  }
+ },
+ {
+  "w": "operator",
+  "loi": "'machine handler' tự ghép; thay vào thành 'machine machine handler'",
+  "sua": {
+   "s": [
+    "technician",
+    "worker"
+   ],
+   "g": "The crane operator received safety training last week.",
+   "d": "The crane technician received safety training last week.",
+   "vi": "Người vận hành cần cẩu đã được đào tạo an toàn tuần trước."
+  }
+ },
+ {
+  "w": "charter",
+  "loi": "'private hire flight', 'rental flight' không tự nhiên; d đổi thành 'private plane'",
+  "sua": {
+   "s": [
+    "private",
+    "privately hired"
+   ],
+   "g": "We booked a charter flight to take the whole team to the conference.",
+   "d": "We booked a private flight to take the whole team to the conference.",
+   "vi": "Chúng tôi đặt chuyến bay thuê riêng để đưa cả nhóm đến hội nghị."
+  }
+ },
+ {
+  "w": "availability",
+  "loi": "'accessibility' sai nghĩa; 'open slots of rooms' gượng",
+  "sua": {
+   "s": [
+    "vacancies",
+    "free rooms"
+   ],
+   "g": "The hotel has limited availability during the festival.",
+   "d": "The hotel has only a few rooms free during the festival.",
+   "vi": "Khách sạn còn ít phòng trống trong dịp lễ hội."
+  }
+ },
+ {
+  "w": "preference",
+  "loi": "'your seating favorite' sai",
+  "sua": {
+   "s": [
+    "choice",
+    "request"
+   ],
+   "g": "Please let us know your seating preference when you book.",
+   "d": "Please let us know your seating choice when you book.",
+   "vi": "Vui lòng cho chúng tôi biết chỗ ngồi bạn ưa thích khi đặt."
+  }
+ },
+ {
+  "w": "plate",
+  "loi": "null sai: plates → dishes là cách diễn đạt lại rất hay gặp ở Part 1",
+  "sua": {
+   "s": [
+    "dish",
+    "tableware"
+   ],
+   "g": "The waiter is clearing the plates from the table.",
+   "d": "The waiter is removing the dishes from the table.",
+   "vi": "Người phục vụ đang dọn đĩa khỏi bàn."
+  }
+ },
+ {
+  "w": "hollow",
+  "loi": "null sai: có 'empty' tự nhiên",
+  "sua": {
+   "s": [
+    "empty",
+    "not solid"
+   ],
+   "g": "The display columns are hollow, so they are easy to move.",
+   "d": "The display columns are empty inside, so they are easy to move.",
+   "vi": "Các cột trưng bày rỗng bên trong nên dễ di chuyển."
+  }
+ },
+ {
+  "w": "pot",
+  "loi": "null sai: có 'pan' và từ khái quát 'cookware'",
+  "sua": {
+   "s": [
+    "pan",
+    "cookware"
+   ],
+   "g": "The chef is stirring soup in a large pot.",
+   "d": "The chef is stirring soup in a big pan.",
+   "vi": "Đầu bếp đang khuấy súp trong một cái nồi lớn."
+  }
+ }
+]

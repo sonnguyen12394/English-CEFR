@@ -38,11 +38,11 @@
  "digital": {
   "s": [
    "electronic",
-   "computerized"
+   "soft"
   ],
   "g": "Please send a digital copy of the contract.",
   "d": "Please send an electronic copy of the contract.",
-  "vi": "Vui lòng gửi bản hợp đồng kỹ thuật số."
+  "vi": "Vui lòng gửi bản hợp đồng dạng điện tử."
  },
  "organizer": {
   "s": [
@@ -53,7 +53,15 @@
   "d": "The planner of the event reserved a larger hall.",
   "vi": "Người tổ chức sự kiện đã đặt một hội trường lớn hơn."
  },
- "shelf": null,
+ "shelf": {
+  "s": [
+   "rack",
+   "display"
+  ],
+  "g": "The clerk is stocking the shelf with canned goods.",
+  "d": "The clerk is filling the rack with canned goods.",
+  "vi": "Nhân viên đang xếp đồ hộp lên kệ."
+ },
  "offering": {
   "s": [
    "option",
@@ -92,7 +100,15 @@
   "d": "It was hard to reach the manager by phone.",
   "vi": "Rất khó liên lạc với quản lý qua điện thoại."
  },
- "exit": null,
+ "exit": {
+  "s": [
+   "way out",
+   "door"
+  ],
+  "g": "Please use the rear exit during the renovation.",
+  "d": "Please use the back door during the renovation.",
+  "vi": "Vui lòng dùng lối ra phía sau trong thời gian sửa chữa."
+ },
  "expert": {
   "s": [
    "specialist",
@@ -114,7 +130,7 @@
  "parade": {
   "s": [
    "procession",
-   "march"
+   "street procession"
   ],
   "g": "The town holds a parade every summer.",
   "d": "The town holds a procession every summer.",
@@ -276,7 +292,15 @@
   "vi": "Cửa hàng có nhiều lựa chọn máy tính xách tay."
  },
  "tie": null,
- "balance": null,
+ "balance": {
+  "s": [
+   "remaining amount",
+   "rest"
+  ],
+  "g": "The balance is due upon delivery.",
+  "d": "The remaining amount must be paid upon delivery.",
+  "vi": "Số tiền còn lại phải trả khi giao hàng (nghĩa số dư)."
+ },
  "advise": {
   "s": [
    "recommend",
@@ -317,11 +341,12 @@
  "employ": {
   "s": [
    "hire",
-   "take on"
+   "take on",
+   "recruit"
   ],
-  "g": "The factory employs about two hundred workers.",
-  "d": "The factory has a workforce of about two hundred.",
-  "vi": "Nhà máy thuê khoảng hai trăm công nhân."
+  "g": "The firm plans to employ ten more engineers next year.",
+  "d": "The firm intends to hire ten additional engineers next year.",
+  "vi": "Công ty dự định tuyển thêm mười kỹ sư vào năm tới."
  },
  "permanent": {
   "s": [
@@ -334,16 +359,24 @@
  },
  "hot": {
   "s": [
-   "boiling",
-   "scorching"
+   "very warm",
+   "the heat"
   ],
   "g": "It was a hot day, so we canceled the outdoor event.",
-  "d": "It was a scorching day, so we canceled the outdoor event.",
+  "d": "Because of the heat that day, we canceled the outdoor event.",
   "vi": "Hôm đó trời nóng, nên chúng tôi hủy sự kiện ngoài trời."
  },
  "oven": null,
  "kettle": null,
- "appliance": null,
+ "appliance": {
+  "s": [
+   "device",
+   "machine"
+  ],
+  "g": "The store sells kitchen appliances at reduced prices.",
+  "d": "The store sells kitchen devices at lower prices.",
+  "vi": "Cửa hàng bán đồ gia dụng nhà bếp với giá giảm."
+ },
  "magazine": {
   "s": [
    "periodical",
@@ -353,7 +386,15 @@
   "d": "I read an interesting article in a business journal.",
   "vi": "Tôi đọc một bài hay trên tạp chí kinh doanh."
  },
- "subscription": null,
+ "subscription": {
+  "s": [
+   "membership",
+   "plan"
+  ],
+  "g": "Your magazine subscription will expire next month.",
+  "d": "Your magazine membership will end next month.",
+  "vi": "Gói đăng ký tạp chí của bạn sẽ hết hạn vào tháng sau."
+ },
  "ill": {
   "s": [
    "sick",
@@ -562,7 +603,15 @@
   "d": "The restaurant thanked its customers for their loyalty.",
   "vi": "Nhà hàng cảm ơn khách quen vì sự gắn bó."
  },
- "waiter": null,
+ "waiter": {
+  "s": [
+   "server",
+   "staff member"
+  ],
+  "g": "The waiter brought us the menu.",
+  "d": "The server brought us the menu.",
+  "vi": "Người phục vụ mang thực đơn cho chúng tôi."
+ },
  "shake": {
   "s": [
    "vibrate",
@@ -583,7 +632,15 @@
  },
  "cup": null,
  "ton": null,
- "meantime": null,
+ "meantime": {
+  "s": [
+   "meanwhile",
+   "for now"
+  ],
+  "g": "In the meantime, please use the stairs.",
+  "d": "For now, please use the stairs.",
+  "vi": "Trong lúc chờ đợi, vui lòng đi cầu thang bộ."
+ },
  "recall": {
   "s": [
    "remember",
@@ -643,7 +700,7 @@
  "raise": {
   "s": [
    "increase",
-   "boost"
+   "put up"
   ],
   "g": "The company plans to raise prices next spring.",
   "d": "The company plans to increase prices next spring.",
@@ -651,11 +708,11 @@
  },
  "setup": {
   "s": [
-   "installation",
-   "configuration"
+   "assembly",
+   "construction"
   ],
   "g": "The setup of the stage took four hours.",
-  "d": "The installation of the stage took four hours.",
+  "d": "Putting up the stage took four hours.",
   "vi": "Việc dựng sân khấu mất bốn giờ."
  },
  "matter": {
@@ -676,11 +733,43 @@
   "d": "She has worked in the tourism sector for years.",
   "vi": "Cô ấy làm việc trong ngành du lịch nhiều năm."
  },
- "electronics": null,
- "departure": null,
+ "electronics": {
+  "s": [
+   "electronic devices",
+   "electronic goods"
+  ],
+  "g": "The store has a large section for electronics.",
+  "d": "The store has a large section for electronic goods.",
+  "vi": "Cửa hàng có khu đồ điện tử lớn."
+ },
+ "departure": {
+  "s": [
+   "leaving",
+   "takeoff"
+  ],
+  "g": "Please arrive two hours before departure.",
+  "d": "Please get there two hours before takeoff.",
+  "vi": "Vui lòng đến trước giờ khởi hành hai tiếng."
+ },
  "greenhouse": null,
- "touch": null,
- "impressed": null,
+ "touch": {
+  "s": [
+   "contact",
+   "reach"
+  ],
+  "g": "Please get in touch with our sales team for details.",
+  "d": "Please contact our sales team for details.",
+  "vi": "Vui lòng liên hệ đội bán hàng để biết chi tiết."
+ },
+ "impressed": {
+  "s": [
+   "pleased",
+   "struck"
+  ],
+  "g": "The clients were impressed with our presentation.",
+  "d": "The clients were pleased with our presentation.",
+  "vi": "Khách hàng ấn tượng với bài thuyết trình của chúng tôi."
+ },
  "emergency": {
   "s": [
    "crisis",
@@ -735,7 +824,15 @@
   "d": "The package arrived precisely on time.",
   "vi": "Gói hàng đến đúng giờ."
  },
- "handling": null,
+ "handling": {
+  "s": [
+   "processing",
+   "management"
+  ],
+  "g": "There is a small fee for the handling of returns.",
+  "d": "There is a small fee for the processing of returns.",
+  "vi": "Có một khoản phí nhỏ cho việc xử lý hàng trả lại."
+ },
  "perform": {
   "s": [
    "play",
@@ -790,7 +887,16 @@
   "d": "The two firms plan to combine next year.",
   "vi": "Hai công ty dự định sáp nhập vào năm tới."
  },
- "communicate": null,
+ "communicate": {
+  "s": [
+   "share",
+   "contact",
+   "talk with"
+  ],
+  "g": "Managers should communicate changes to their teams quickly.",
+  "d": "Managers should share changes with their teams quickly.",
+  "vi": "Quản lý nên truyền đạt các thay đổi cho nhóm mình nhanh chóng."
+ },
  "detailed": {
   "s": [
    "thorough",
@@ -838,11 +944,12 @@
  },
  "loose": {
   "s": [
-   "slack",
-   "baggy"
+   "baggy",
+   "big",
+   "large"
   ],
   "g": "The shirt was too loose, so I returned it.",
-  "d": "The shirt was too baggy, so I returned it.",
+  "d": "The shirt was too big, so I returned it.",
   "vi": "Chiếc áo quá rộng nên tôi đã trả lại."
  },
  "promise": {
@@ -959,14 +1066,22 @@
  },
  "responsive": {
   "s": [
-   "attentive",
-   "receptive"
+   "quick to respond",
+   "prompt"
   ],
   "g": "The customer service team is very responsive.",
-  "d": "The customer service team is very attentive.",
+  "d": "The customer service team responds very quickly.",
   "vi": "Đội chăm sóc khách hàng phản hồi rất nhanh."
  },
- "spite": null,
+ "spite": {
+  "s": [
+   "despite",
+   "regardless of"
+  ],
+  "g": "In spite of the rain, the outdoor concert went ahead.",
+  "d": "Despite the rain, the outdoor concert went ahead.",
+  "vi": "Dù trời mưa, buổi hòa nhạc ngoài trời vẫn diễn ra."
+ },
  "cooperation": {
   "s": [
    "collaboration",
@@ -1024,7 +1139,7 @@
  "performance": {
   "s": [
    "show",
-   "concert"
+   "event"
   ],
   "g": "The evening performance starts at eight o'clock.",
   "d": "The evening show starts at eight o'clock.",
@@ -1125,7 +1240,14 @@
   "d": "We are sure that the shipment will arrive on time.",
   "vi": "Chúng tôi chắc chắn lô hàng sẽ đến đúng giờ."
  },
- "autumn": null,
+ "autumn": {
+  "s": [
+   "fall"
+  ],
+  "g": "The new branch will open in the autumn.",
+  "d": "The new branch will open in the fall.",
+  "vi": "Chi nhánh mới sẽ khai trương vào mùa thu."
+ },
  "advanced": {
   "s": [
    "sophisticated",
@@ -1174,7 +1296,15 @@
   "d": "She holds a diploma in business administration.",
   "vi": "Cô ấy có bằng về quản trị kinh doanh."
  },
- "lab": null,
+ "lab": {
+  "s": [
+   "laboratory",
+   "research facility"
+  ],
+  "g": "The samples were sent to the lab for testing.",
+  "d": "The samples were sent to the laboratory for testing.",
+  "vi": "Các mẫu được gửi đến phòng thí nghiệm để kiểm tra."
+ },
  "info": {
   "s": [
    "information",
@@ -1239,7 +1369,15 @@
   "d": "Please ask your attorney to review the contract.",
   "vi": "Vui lòng nhờ luật sư của bạn xem lại hợp đồng."
  },
- "ingredient": null,
+ "ingredient": {
+  "s": [
+   "component",
+   "item"
+  ],
+  "g": "All ingredients are bought from local farms.",
+  "d": "All components are bought from local farms.",
+  "vi": "Mọi nguyên liệu đều mua từ các trang trại địa phương."
+ },
  "instructor": {
   "s": [
    "teacher",
@@ -1252,10 +1390,10 @@
  "reference": {
   "s": [
    "recommendation",
-   "referee"
+   "letter of recommendation"
   ],
   "g": "Please include a reference from your previous employer.",
-  "d": "Please include a recommendation from your previous employer.",
+  "d": "Please include a letter of recommendation from your previous employer.",
   "vi": "Vui lòng đính kèm thư giới thiệu từ nơi làm việc trước."
  },
  "real": {
@@ -1267,5 +1405,13 @@
   "d": "Is this genuine leather or an imitation?",
   "vi": "Đây là da thật hay hàng nhái?"
  },
- "estate": null
+ "estate": {
+  "s": [
+   "property",
+   "grounds"
+  ],
+  "g": "The wedding will take place on a private estate outside the city.",
+  "d": "The wedding will be held on private property outside the city.",
+  "vi": "Đám cưới sẽ tổ chức tại một khu đất tư nhân ngoài thành phố."
+ }
 }

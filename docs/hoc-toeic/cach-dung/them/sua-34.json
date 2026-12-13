@@ -1,0 +1,254 @@
+[
+ {
+  "w": "sight",
+  "loi": "Thiếu mẫu cho nghĩa 'thị lực' (luật 7); 'good sight' ít dùng.",
+  "sua": {
+   "m": [
+    [
+     "the sights of + N",
+     "We saw the sights of the old town.",
+     "Chúng tôi tham quan các thắng cảnh của phố cổ."
+    ],
+    [
+     "in sight",
+     "No taxis were in sight.",
+     "Không thấy chiếc taxi nào."
+    ],
+    [
+     "lose / have poor sight",
+     "He lost the sight in one eye after the accident.",
+     "Sau tai nạn, anh ấy bị mất thị lực một bên mắt."
+    ]
+   ],
+   "b": [
+    "Nghĩa nơi tham quan: dùng số nhiều sights. Nghĩa thị lực: không đếm được (lose one's sight); nói thường ngày hay dùng eyesight.",
+    "Cụm: out of sight (khuất tầm mắt), catch sight of (chợt thấy), sightseeing (tham quan)."
+   ]
+  }
+ },
+ {
+  "w": "skin",
+  "loi": "Mẫu 'skin + N' nhưng câu ví dụ là 'dry skin' (tính từ + skin), sai luật 1.",
+  "sua": {
+   "m": [
+    [
+     "adj + skin",
+     "The cream is good for dry skin.",
+     "Kem này tốt cho da khô."
+    ],
+    [
+     "skin care + N",
+     "The shop sells skin care products.",
+     "Cửa hàng bán sản phẩm chăm sóc da."
+    ]
+   ],
+   "b": [
+    "Không đếm được khi nói da nói chung: sensitive skin, dry skin (không nói a dry skin).",
+    "Cụm: skin care (chăm sóc da), skin type (loại da)."
+   ]
+  }
+ },
+ {
+  "w": "mainly",
+  "loi": "Lưu ý Part 5 sai: muốn bổ nghĩa cho danh từ phải chọn main (adj), không chọn mainly. Mẫu 'mainly + N' cũng không chính xác.",
+  "sua": {
+   "m": [
+    [
+     "be mainly + N / adj",
+     "Our customers are mainly students.",
+     "Khách hàng của chúng tôi chủ yếu là sinh viên."
+    ],
+    [
+     "be mainly due to + N",
+     "The delay was mainly due to bad weather.",
+     "Việc chậm trễ chủ yếu do thời tiết xấu."
+    ]
+   ],
+   "b": [
+    "= mostly, chiefly. Tính từ: main (chính: the main entrance).",
+    "Part 5: đứng trước danh từ để bổ nghĩa cho danh từ thì chọn main (the main reason). Bổ nghĩa cho động từ, cụm giới từ thì chọn mainly (consist mainly of, mainly because)."
+   ]
+  }
+ },
+ {
+  "w": "closely",
+  "loi": "Lỗi nhẹ: câu dịch gượng ('làm đúng sát hướng dẫn', 'quan hệ gần gũi'), sai luật 5.",
+  "sua": {
+   "m": [
+    [
+     "V + N + closely",
+     "Please follow the instructions closely.",
+     "Vui lòng làm theo đúng hướng dẫn."
+    ],
+    [
+     "closely + V3",
+     "The two companies are closely related.",
+     "Hai công ty có liên quan mật thiết."
+    ],
+    [
+     "work closely with + sb",
+     "We work closely with local suppliers.",
+     "Chúng tôi hợp tác chặt chẽ với các nhà cung cấp địa phương."
+    ]
+   ],
+   "b": [
+    "Closely (adv) nghĩa là chặt chẽ, kỹ; close (adj / adv) nghĩa là gần: stand close to the door.",
+    "Cụm: examine closely, monitor closely, closely related."
+   ]
+  }
+ },
+ {
+  "w": "secretary",
+  "loi": "'gọi tắt assistant' sai: đây là chức danh thay thế, không phải gọi tắt. Mẫu Secretary of State xa bối cảnh TOEIC và trùng ý với b.",
+  "sua": {
+   "m": [
+    [
+     "the secretary + V",
+     "The secretary booked the meeting room.",
+     "Thư ký đã đặt phòng họp."
+    ],
+    [
+     "secretary to + sb",
+     "She works as secretary to the director.",
+     "Cô ấy làm thư ký cho giám đốc."
+    ]
+   ],
+   "b": [
+    "Nhiều công ty nay gọi chức này là administrative assistant hoặc assistant.",
+    "Ở Mỹ, Secretary còn là bộ trưởng: Secretary of State = Ngoại trưởng."
+   ]
+  }
+ },
+ {
+  "w": "index",
+  "loi": "Dịch index sách là 'mục lục' dễ gây nhầm: index là bảng tra cứu cuối sách, mục lục đầu sách là table of contents.",
+  "sua": {
+   "m": [
+    [
+     "an index of + N",
+     "The book has an index of key terms.",
+     "Cuốn sách có bảng tra cứu các thuật ngữ chính."
+    ],
+    [
+     "the price index",
+     "The consumer price index rose by two percent.",
+     "Chỉ số giá tiêu dùng tăng hai phần trăm."
+    ]
+   ],
+   "b": [
+    "Dễ nhầm: index (bảng tra cứu cuối sách) khác table of contents (mục lục đầu sách).",
+    "Số nhiều: indexes hoặc indices. Cụm: price index, stock index, index card (thẻ ghi chú)."
+   ]
+  }
+ },
+ {
+  "w": "newly",
+  "loi": "Mẫu 'newly + adj' và câu 'newly independent' hiếm, không hợp bối cảnh TOEIC.",
+  "sua": {
+   "m": [
+    [
+     "newly + V3 + N",
+     "The newly opened branch has a cafe.",
+     "Chi nhánh mới mở có một quán cà phê."
+    ],
+    [
+     "be newly + V3",
+     "The lobby was newly painted last week.",
+     "Sảnh vừa được sơn lại tuần trước."
+    ]
+   ],
+   "b": [
+    "Newly + V3 hay đứng trước danh từ: newly renovated, newly hired, newly appointed.",
+    "Part 5: trước V3 chọn newly (adv), không chọn new (adj)."
+   ]
+  }
+ },
+ {
+  "w": "unite",
+  "loi": "Mẫu 'unite A and B' nhưng câu ví dụ là 'united two rival firms' (không có A and B), sai luật 1.",
+  "sua": {
+   "m": [
+    [
+     "unite to V",
+     "Employees united to protest the pay cut.",
+     "Nhân viên đoàn kết lại để phản đối việc cắt lương."
+    ],
+    [
+     "unite + N",
+     "The merger united two rival firms.",
+     "Vụ sáp nhập đã hợp nhất hai công ty đối thủ."
+    ]
+   ],
+   "b": [
+    "Họ từ: united (adj), unity (n, sự thống nhất), union (n, liên minh; công đoàn).",
+    "Tên riêng: the United States, the United Kingdom."
+   ]
+  }
+ },
+ {
+  "w": "sector",
+  "loi": "Câu 'employs most of the staff' vô nghĩa (staff của ai?), câu dịch không khớp. Lưu ý 2 lặp lại mẫu 1.",
+  "sua": {
+   "m": [
+    [
+     "in the + adj + sector",
+     "He works in the financial sector.",
+     "Anh ấy làm trong lĩnh vực tài chính."
+    ],
+    [
+     "the + N + sector",
+     "The service sector employs most of the city's workers.",
+     "Khu vực dịch vụ sử dụng phần lớn lao động của thành phố."
+    ]
+   ],
+   "b": [
+    "Cụm: private / public sector (khu vực tư nhân / nhà nước), banking sector, retail sector.",
+    "Gần nghĩa: industry (ngành), field (lĩnh vực)."
+   ]
+  }
+ },
+ {
+  "w": "swing",
+  "loi": "'swings open': open là tính từ, không phải adv. Câu dịch thêm 'khi đẩy' (luật 5).",
+  "sua": {
+   "m": [
+    [
+     "swing open / shut",
+     "The door swings open easily.",
+     "Cánh cửa mở ra dễ dàng."
+    ],
+    [
+     "a swing in + N",
+     "Sharp swings in fuel prices hurt airlines.",
+     "Giá nhiên liệu biến động mạnh gây thiệt hại cho các hãng bay."
+    ]
+   ],
+   "b": [
+    "Chia: swing – swung – swung. Cụm: in full swing (đang diễn ra sôi nổi nhất).",
+    "Danh từ: a swing (cái xích đu; sự dao động). Cụm: mood swings (tâm trạng thất thường)."
+   ]
+  }
+ },
+ {
+  "w": "yard",
+  "loi": "Mẫu ghi 'N + yards' nhưng chỗ đó là số đo (fifty yards).",
+  "sua": {
+   "m": [
+    [
+     "in the yard",
+     "The delivery truck is parked in the yard.",
+     "Xe giao hàng đỗ ngoài sân."
+    ],
+    [
+     "số + yards",
+     "The store is about fifty yards away.",
+     "Cửa hàng cách đây khoảng năm mươi yard."
+    ]
+   ],
+   "b": [
+    "Hai nghĩa: sân (nhà, kho) và đơn vị đo yard (khoảng 0,9 mét).",
+    "Cụm: backyard (sân sau), shipyard (xưởng đóng tàu)."
+   ]
+  }
+ }
+]

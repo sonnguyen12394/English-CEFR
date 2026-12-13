@@ -26,3 +26,7 @@ Mỗi từ: mảng `[[từ, loại, nghĩa], …]` 0–5 mục, hoặc `[]`.
 7. (thêm sau lô ht 11) Không ghi số nhiều thường (dishes); chỉ ghi số nhiều có nghĩa riêng TOEIC hay dùng (minutes = biên bản, terms = điều khoản, grounds = khuôn viên). Không ghi từ chỉ giống chữ mà khác gốc / khác họ trong cách dùng (memo ≠ memory, quality ≠ qualify).
 
 ## Mẫu đã duyệt: `mau.json`. Kiểm: `node kiem.cjs <tệp ra…>`.
+
+### Thêm sau soát dn 5–8 (trượt 30% và 42,5%: lỗi ở mục `s` thứ 2–3)
+9. Với MỖI mục `s` (không chỉ mục dùng trong `d`): viết ra câu `g` đã thay (ghi nháp), đọc to. Gượng, sai kết hợp (boost prices, made its conclusion), sai giới từ (come first the …), hẹp hơn (concert cho performance), mạnh hơn (scorching cho hot), khác chức (chairperson cho president), văn chương (victor) → bỏ. Thà còn 2 mục chắc chắn còn hơn 3 mục có 1 mục gượng; chỉ còn 1 mục tự nhiên thì được giữ 1.
+10. Null chỉ cho đồ vật / món ăn cụ thể không có từ thay hay khái quát tự nhiên (salad, kettle, ladder). Người, chỗ, thời gian, giấy tờ, đồ vật Part 1 có từ khái quát (waiter → server, basement → lower level, plate → dish, autumn → fall) KHÔNG để null.

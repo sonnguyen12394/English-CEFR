@@ -1,45 +1,820 @@
-{"countryside":{"m":[["in the countryside","They live in the countryside near Hue.","Họ sống ở vùng nông thôn gần Huế."],["the countryside + N","The countryside tour starts at nine.","Chuyến đi về vùng quê bắt đầu lúc chín giờ."]],"b":["Danh từ không đếm được, thường có the. Cụm: in / through the countryside; beautiful countryside.","Phân biệt: countryside (cảnh quê) và country (quốc gia, đất nước)."]},
-"crane":{"m":[["a crane + V (cần cẩu)","A crane lifted the beam into place.","Cần cẩu nâng dầm vào đúng vị trí."],["a crane (con sếu)","A crane stood by the river.","Một con sếu đứng cạnh sông."]],"b":["Nghĩa công trường: cần cẩu (a tower crane). Động từ crane (vươn cổ để nhìn). Part 1: hay gặp ở công trường.","Danh từ đếm được."]},
-"cumulative":{"m":[["cumulative + N","The cumulative total is shown at the bottom.","Tổng cộng dồn được ghi ở cuối trang."],["a cumulative effect","Small delays have a cumulative effect on the schedule.","Những chậm trễ nhỏ cộng dồn gây ảnh hưởng đến tiến độ."]],"b":["Họ từ: accumulate (v, tích lũy), accumulation (n), cumulatively (adv).","Cụm hay gặp: cumulative total, cumulative sales, cumulative effect."]},
-"deluxe":{"m":[["a deluxe + N","We booked a deluxe suite for two nights.","Chúng tôi đặt một phòng cao cấp hai đêm."],["upgrade to deluxe","Guests can upgrade to deluxe for a small fee.","Khách có thể nâng lên hạng cao cấp với phí nhỏ."]],"b":["Tính từ, không có dạng so sánh thường. Cùng nghĩa: luxury, premium. Cụm: deluxe room, deluxe edition.","Thường đứng trước danh từ."]},
-"descriptive":{"m":[["a descriptive + N","The catalog has a descriptive label for each item.","Danh mục có nhãn mô tả cho từng mặt hàng."],["descriptive of + N","The title is descriptive of the content.","Tiêu đề phản ánh đúng nội dung."]],"b":["Họ từ: describe (v), description (n), descriptive (adj), descriptively (adv). Part 5: trước danh từ chọn adj.","Cụm: job description, a detailed description."]},
-"desirable":{"m":[["it is desirable that / to V","It is desirable to have some sales experience.","Nên có chút kinh nghiệm bán hàng."],["a desirable + N","The location is a desirable place to live.","Vị trí này là nơi đáng sống."]],"b":["Phân biệt: desirable (đáng mong muốn) và desirous (khao khát, văn viết). Họ từ: desire (n, v), undesirable (adj).","Trong tuyển dụng: essential (bắt buộc) và desirable (nên có)."]},
-"deteriorate":{"m":[["deteriorate + into / to + N","The situation deteriorated into chaos.","Tình hình xấu đi thành hỗn loạn."],["deteriorate + rapidly / quickly","Her health began to deteriorate rapidly.","Sức khỏe cô ấy bắt đầu xấu đi nhanh."]],"b":["Nội động từ, không có tân ngữ: the roads deteriorate ✓. Họ từ: deterioration (n, sự xuống cấp).","Cùng nghĩa: worsen, decline."]},
-"devastate":{"m":[["devastate + N","The storm devastated the coastal town.","Cơn bão tàn phá thị trấn ven biển."],["be devastated by + N","The farmers were devastated by the loss.","Nông dân bị suy sụp vì mất mát."]],"b":["Họ từ: devastation (n), devastating (adj, tàn khốc), devastated (adj, bị tàn phá / suy sụp). Part 5 hay hỏi -ing / -ed.","Cùng nghĩa: destroy, ruin; mạnh hơn damage."]},
-"diagram":{"m":[["a diagram of + N","The manual has a diagram of the engine.","Sách hướng dẫn có sơ đồ của động cơ."],["as shown in the diagram","Connect the cables as shown in the diagram.","Nối dây như hình trong sơ đồ."]],"b":["Danh từ đếm được. Cụm: see the diagram below, a wiring diagram. Part 7: biểu đồ hoặc sơ đồ đi kèm bài.","Phân biệt: diagram (sơ đồ minh họa), chart / graph (biểu đồ số liệu)."]},
-"dial":{"m":[["dial + số","Please dial nine for an outside line.","Vui lòng bấm số chín để gọi ra ngoài."],["turn the dial","Turn the dial to raise the temperature.","Xoay nút để tăng nhiệt độ."]],"b":["Động từ: dial a number (bấm số), dial in (tham gia cuộc gọi). Danh từ: núm xoay, mặt đồng hồ.","Sau dial là số hoặc mã: dial 0, dial the front desk."]},
-"diamond":{"m":[["a diamond + N","She wore a diamond necklace to the gala.","Cô ấy đeo dây chuyền kim cương đến buổi dạ tiệc."],["a diamond in + N","A diamond in the display case caught his eye.","Viên kim cương trong tủ trưng bày thu hút sự chú ý của anh."]],"b":["Danh từ đếm được. Cụm: diamond ring, diamond necklace. Nghĩa rộng: hình thoi, sân bóng chày (baseball diamond)."]},
-"diploma":{"m":[["a diploma in + môn","She has a diploma in accounting.","Cô ấy có bằng chứng nhận kế toán."],["hold / earn a diploma","He earned a diploma last June.","Anh ấy nhận bằng tốt nghiệp hồi tháng Sáu."]],"b":["Danh từ đếm được. Giới từ: diploma in + ngành. Trong yêu cầu tuyển dụng: a high school diploma. Khác degree (bằng đại học)."]},
-"disable":{"m":[["disable + N","You can disable the alarm with a code.","Bạn có thể tắt báo động bằng mã."],["be disabled (bị vô hiệu)","The camera is disabled during repairs.","Camera bị tắt trong lúc sửa chữa."]],"b":["Trong IT: disable (tắt / vô hiệu) trái nghĩa với enable (bật / cho phép). Họ từ: disabled (adj, khuyết tật / bị tắt), disability (n, khuyết tật).","Nói về người nên dùng person with a disability (lịch sự)."]},
-"disagreement":{"m":[["a disagreement about / over + N","They had a disagreement over the budget.","Họ bất đồng về ngân sách."],["a disagreement with sb","I had a disagreement with my manager.","Tôi bất đồng ý kiến với quản lý."]],"b":["Danh từ đếm được. Họ từ: disagree (v), agreement (n, đồng ý; hợp đồng). Động từ đi với with: disagree with sb.","Part 5: danh từ disagreement; động từ disagree."]},
-"disgust":{"m":[["disgust at + N","She expressed disgust at the dirty kitchen.","Cô ấy tỏ ra ghê tởm trước căn bếp bẩn."],["be disgusted by / at + N","Guests were disgusted by the smell.","Khách thấy ghê tởm vì mùi đó."]],"b":["Họ từ: disgusting (adj, gây ghê tởm), disgusted (adj, cảm thấy ghê tởm). Part 5 hay hỏi -ing / -ed.","Danh từ không đếm được; to one's disgust = làm ai ghê tởm / khó chịu."]},
-"documentary":{"m":[["a documentary about / on + N","We watched a documentary about coffee farms.","Chúng tôi xem phim tài liệu về trang trại cà phê."],["a documentary film","The documentary film won an award.","Bộ phim tài liệu đã đoạt giải."]],"b":["Danh từ đếm được; cũng là tính từ (documentary evidence = chứng cứ bằng tài liệu).","Họ từ: document (n, v), documentation (n, hồ sơ, tài liệu)."]},
-"donut":{"m":[["a box of donuts","She brought a box of donuts to the office.","Cô ấy mang một hộp bánh vòng đến văn phòng."],["coffee and donuts","The meeting starts with coffee and donuts.","Cuộc họp bắt đầu với cà phê và bánh vòng."]],"b":["Danh từ đếm được. Cũng viết doughnut (Anh). Hay gặp ở Part 1 / 3 như quán ăn nhẹ, họp buổi sáng.","Cụm: donut shop."]},
-"doorman":{"m":[["the doorman + V","The doorman opened the taxi door.","Người gác cửa mở cửa taxi."],["ask the doorman to V","Ask the doorman to call a cab.","Hãy nhờ người gác cửa gọi taxi."]],"b":["Số nhiều doormen. Làm việc ở khách sạn, chung cư; khác concierge (hỗ trợ khách bên trong). Danh từ đếm được.","Part 1 / 3: doorman holding the door, helping with luggage (người gác cửa mở cửa, giúp mang hành lý)."]},
-"dose":{"m":[["a dose of + N","Take one dose of the medicine daily.","Uống một liều thuốc mỗi ngày."],["the recommended dose","Do not exceed the recommended dose.","Không dùng quá liều khuyến cáo."]],"b":["Danh từ đếm được. Cụm: recommended dose, a daily dose, overdose (n, v: quá liều). Nghĩa bóng: a dose of luck.","Part 7: hướng dẫn thuốc, dose per day."]},
-"downsize":{"m":[["downsize + N","The company will downsize its staff next year.","Công ty sẽ cắt giảm nhân sự năm sau."],["downsize to + N","They downsized to a smaller office.","Họ chuyển xuống văn phòng nhỏ hơn."]],"b":["Họ từ: downsizing (n, việc cắt giảm quy mô). Trái nghĩa: expand, upsize.","Cùng nghĩa với cut jobs, reduce the workforce, reduce the scale."]},
-"drawback":{"m":[["a drawback of / to + N","A drawback of this model is its weight.","Nhược điểm của mẫu này là nặng."],["The drawback is that + mệnh đề","The only drawback is that it costs more.","Nhược điểm duy nhất là nó đắt hơn."]],"b":["Danh từ đếm được. Giới từ: drawback of / to / with. Cùng nghĩa: disadvantage, downside. Trái nghĩa: advantage, benefit.","Cụm: a major drawback, the main drawback."]},
-"drought":{"m":[["a severe drought","A severe drought hit the region last year.","Một đợt hạn hán nghiêm trọng đã tấn công vùng này năm ngoái."],["during / after a drought","Crop prices rose after the drought.","Giá nông sản tăng sau đợt hạn hán."]],"b":["Danh từ đếm được và không đếm được. Chữ gh trong drought là âm câm. Gần nghĩa: dry spell.","Cụm: drought-resistant (adj, chịu hạn)."]},
-"duplicate":{"m":[["duplicate + N","Do not duplicate the key without permission.","Không sao chép chìa khóa khi chưa được phép."],["a duplicate of + N","Keep a duplicate of the receipt.","Hãy giữ một bản sao của biên lai."]],"b":["Trọng âm giữ nguyên, nhưng cách đọc đuôi đổi: danh từ / tính từ đọc đuôi nhẹ, động từ đọc rõ -cate. Cụm: in duplicate = làm hai bản.","Họ từ: duplication (n, việc sao chép)."]},
-"duration":{"m":[["the duration of + N","The duration of the contract is one year.","Thời hạn của hợp đồng là một năm."],["for the duration of + N","Please stay seated for the duration of the flight.","Vui lòng ngồi yên trong suốt chuyến bay."]],"b":["Danh từ không đếm được. Giới từ: of the duration; cụm: for the duration of (trong suốt), of short duration (ngắn).","Cùng nghĩa: length, period."]},
-"earthquake":{"m":[["an earthquake hits / strikes","An earthquake struck the region at noon.","Một trận động đất đã xảy ra ở vùng này vào buổi trưa."],["after / during an earthquake","Buildings were checked after the earthquake.","Các tòa nhà được kiểm tra sau trận động đất."]],"b":["Danh từ đếm được. Cụm: earthquake damage, earthquake drill (diễn tập động đất), earthquake-proof (chống động đất).","Họ từ: quake (v, rung)."]},
-"e-book":{"m":[["download an e-book","You can download the e-book for free.","Bạn có thể tải sách điện tử miễn phí."],["an e-book reader","He read the report on an e-book reader.","Anh ấy đọc báo cáo trên máy đọc sách điện tử."]],"b":["Cũng viết ebook. Danh từ đếm được. Cụm: e-book reader, e-book edition, print book (sách giấy).","Part 7: thông báo bán sách, thư viện, in-store pickup vs. e-book download."]},
-"economical":{"m":[["an economical + N","This is an economical way to travel.","Đây là cách đi lại tiết kiệm."],["be economical with + N","Be economical with printer paper.","Hãy tiết kiệm giấy in."]],"b":["Phân biệt: economical (tiết kiệm tiền) và economic (thuộc kinh tế): economic growth, economical car. Part 5 hay gài.","Họ từ: economy (n), economics (n, kinh tế học), economist (n)."]},
-"economically":{"m":[["economically + adj","The project is economically viable.","Dự án khả thi về mặt kinh tế."],["V + economically (tiết kiệm)","We can travel economically by train.","Chúng tôi có thể đi tiết kiệm bằng tàu."]],"b":["Họ từ: economic (adj), economical (adj), economically (adv). Part 5: bổ nghĩa adj / V chọn adv economically.","Hai nghĩa: về kinh tế (economically stable) và tiết kiệm (live economically)."]},
-"economize":{"m":[["economize on + N","We should economize on printing costs.","Chúng ta nên tiết kiệm chi phí in ấn."],["economize by V-ing","She economized by cooking at home.","Cô ấy tiết kiệm bằng cách nấu ăn ở nhà."]],"b":["Giới từ on (tiết kiệm khoản gì); Anh cũng viết economise. Cùng nghĩa: save, cut back on.","Họ từ: economy (n), economical (adj)."]},
-"efficiently":{"m":[["V + efficiently","The staff handled orders efficiently.","Nhân viên xử lý đơn hàng hiệu quả."],["efficiently + V3","Waste is efficiently sorted by the machine.","Rác được máy phân loại hiệu quả."]],"b":["Họ từ: efficient (adj), efficiency (n), inefficient (adj). Part 5: sau động từ, chọn adv efficiently.","Cụm: work / run / operate efficiently."]},
-"electrician":{"m":[["call an electrician","Please call an electrician about the lights.","Vui lòng gọi thợ điện sửa đèn."],["a licensed electrician","A licensed electrician installed the wiring.","Một thợ điện có giấy phép đã lắp hệ thống dây."]],"b":["Danh từ đếm được. Họ từ: electric (adj), electrical (adj), electricity (n), electrify (v). Nhóm nghề: plumber (thợ ống nước), carpenter (thợ mộc).","Part 1: người đang làm việc với dây điện."]},
-"elevate":{"m":[["elevate + N","The training will elevate service quality.","Đợt đào tạo sẽ nâng chất lượng dịch vụ."],["be elevated to + chức","She was elevated to vice president.","Cô được nâng lên chức phó chủ tịch."]],"b":["Họ từ: elevation (n, độ cao), elevator (n, thang máy). Cùng nghĩa: raise, lift, promote.","Giới từ to dùng cho chức, bậc."]},
-"embassy":{"m":[["at the embassy","You must apply at the embassy.","Bạn phải nộp đơn tại đại sứ quán."],["the + nước + embassy","The Japanese embassy is open on weekdays.","Đại sứ quán Nhật mở cửa các ngày trong tuần."]],"b":["Danh từ đếm được. Khác consulate (lãnh sự quán, xử lý visa tại thành phố khác). Người đứng đầu: ambassador.","Giới từ: at the embassy; in the embassy."]},
-"embed":{"m":[["embed + N + in / into + N","Embed the video in your web page.","Hãy nhúng video vào trang web của bạn."],["be embedded in + N","The chip is embedded in the card.","Chip được gắn trong thẻ."]],"b":["Chia: embed, embedded, embedded. Cũng viết imbed. Giới từ in / into.","Trong IT: embed a link / video / code (nhúng)."]},
-"energetic":{"m":[["an energetic + N","We need an energetic person for this job.","Chúng tôi cần một người năng động cho công việc này."],["be energetic about + N","She is energetic about her new project.","Cô ấy tràn đầy năng lượng với dự án mới."]],"b":["Họ từ: energy (n), energize (v), energetically (adv). Cùng nghĩa: lively, dynamic.","Trong quảng cáo tuyển dụng: energetic, motivated, team player."]},
-"engagement":{"m":[["a prior engagement","I have a prior engagement on Monday.","Tôi đã có hẹn khác vào thứ Hai."],["engagement with + N","The campaign increased customer engagement.","Chiến dịch tăng mức độ gắn kết của khách hàng."],["an engagement ring","He bought an engagement ring for her.","Anh ấy mua nhẫn đính hôn cho cô ấy."]],"b":["Ba nghĩa: cuộc hẹn (a prior engagement), sự gắn kết / tham gia (customer engagement), sự đính hôn. Họ từ: engage (v).","Trong lịch hẹn, a speaking engagement = buổi diễn thuyết đã nhận lời."]},
-"enjoyable":{"m":[["an enjoyable + N","It was an enjoyable evening.","Đó là một buổi tối thú vị."],["be enjoyable for + sb","The tour was enjoyable for all ages.","Chuyến tham quan thú vị với mọi lứa tuổi."]],"b":["Họ từ: enjoy (v), enjoyment (n), enjoyable (adj). Part 5: sau be hay a / an chọn adj enjoyable; sau động từ enjoy chọn V-ing / N.","Enjoy + V-ing, không enjoy to V."]},
-"environmentally":{"m":[["environmentally friendly","The firm sells environmentally friendly products.","Công ty bán sản phẩm thân thiện với môi trường."],["environmentally + adj","The plan is environmentally responsible.","Kế hoạch có trách nhiệm với môi trường."]],"b":["Họ từ: environment (n), environmental (adj), environmentalist (n). Part 5: environmentally + adj.","Cụm: environmentally friendly / conscious / safe."]},
-"erase":{"m":[["erase + N","Please erase the board after the lesson.","Vui lòng xóa bảng sau buổi học."],["be erased from + N","The data was erased from the server.","Dữ liệu bị xóa khỏi máy chủ."]],"b":["Họ từ: eraser (n, cục tẩy / bảng xóa), erasure (n). Cùng nghĩa với delete (xóa tệp), erase (xóa hẳn dấu vết).","Part 1: someone erasing the whiteboard."]},
-"escalator":{"m":[["take the escalator","Take the escalator to the second floor.","Đi thang cuốn lên tầng hai."],["on the escalator","People are standing on the escalator.","Mọi người đang đứng trên thang cuốn."]],"b":["Danh từ đếm được. Part 1: escalator (thang cuốn), stairs (cầu thang), elevator (thang máy).","Giới từ on the escalator, up / down the escalator."]},
-"ethics":{"m":[["business ethics","The class covers business ethics.","Lớp học bàn về đạo đức kinh doanh."],["a code of ethics","Every employee signs a code of ethics.","Mỗi nhân viên ký một bộ quy tắc ứng xử."]],"b":["Danh từ không đếm được; chia số ít (ethics is). Họ từ: ethical (adj), ethically (adv), unethical (adj).","Cụm: code of ethics, ethics committee."]},
-"euro":{"m":[["a price in euros","The room costs eighty euros a night.","Phòng giá tám mươi euro một đêm."],["convert + N + to / into euros","Please convert dollars into euros.","Vui lòng đổi đô la sang euro."]],"b":["Số nhiều thường euros (vd. 40 euros). Viết hoa Euro khi chỉ đồng tiền chung. Ký hiệu €.","Giới từ: in euros; the euro zone (khu vực đồng euro)."]},
-"evenly":{"m":[["divide / spread + evenly","Spread the paint evenly on the wall.","Hãy trải sơn đều trên tường."],["evenly + V3","The tasks are evenly distributed.","Công việc được phân bổ đều."]],"b":["Họ từ: even (adj, adv, v), uneven (adj), evenly (adv). Cùng nghĩa: equally, uniformly.","Part 5: sau động từ chọn adv evenly; spread evenly, divide evenly, evenly distributed."]},
-"evident":{"m":[["it is evident that + mệnh đề","It is evident that sales are falling.","Rõ ràng là doanh số đang giảm."],["be evident in + N","The improvement is evident in the results.","Sự cải thiện thấy rõ trong kết quả."]],"b":["Họ từ: evidence (n, bằng chứng), evidently (adv, rõ ràng), evident (adj). Evidence không đếm được.","Cùng nghĩa: obvious, clear, apparent."]},
-"exotic":{"m":[["exotic + N","The menu has exotic fruit and spices.","Thực đơn có trái cây và gia vị lạ."],["an exotic destination","They chose an exotic destination for the retreat.","Họ chọn một điểm đến mang phong vị xa lạ để nghỉ dưỡng."]],"b":["Họ từ: exotically (adv). Hay ở Part 7 quảng cáo du lịch, nhà hàng: exotic location, exotic flavors, exotic pets.","Nghĩa lạ, ngoại lai, không phải thường ngày."]}}
+{
+ "countryside": {
+  "m": [
+   [
+    "in the countryside",
+    "They live in the countryside near Hue.",
+    "Họ sống ở vùng nông thôn gần Huế."
+   ],
+   [
+    "the countryside + N",
+    "The countryside tour starts at nine.",
+    "Chuyến đi về vùng quê bắt đầu lúc chín giờ."
+   ]
+  ],
+  "b": [
+   "Danh từ không đếm được, thường có the. Cụm: in / through the countryside; beautiful countryside.",
+   "Phân biệt: countryside (cảnh quê) và country (quốc gia, đất nước)."
+  ]
+ },
+ "crane": {
+  "m": [
+   [
+    "a crane + V (cần cẩu)",
+    "A crane lifted the beam into place.",
+    "Cần cẩu nâng dầm vào đúng vị trí."
+   ],
+   [
+    "a crane (con sếu)",
+    "A crane stood by the river.",
+    "Một con sếu đứng cạnh sông."
+   ]
+  ],
+  "b": [
+   "Nghĩa công trường: cần cẩu (a tower crane). Động từ crane (vươn cổ để nhìn). Part 1: hay gặp ở công trường.",
+   "Danh từ đếm được."
+  ]
+ },
+ "cumulative": {
+  "m": [
+   [
+    "cumulative + N",
+    "The cumulative total is shown at the bottom.",
+    "Tổng cộng dồn được ghi ở cuối trang."
+   ],
+   [
+    "a cumulative effect",
+    "Small delays have a cumulative effect on the schedule.",
+    "Những chậm trễ nhỏ cộng dồn gây ảnh hưởng đến tiến độ."
+   ]
+  ],
+  "b": [
+   "Họ từ: accumulate (v, tích lũy), accumulation (n), cumulatively (adv).",
+   "Cụm hay gặp: cumulative total, cumulative sales, cumulative effect."
+  ]
+ },
+ "deluxe": {
+  "m": [
+   [
+    "a deluxe + N",
+    "We booked a deluxe suite for two nights.",
+    "Chúng tôi đặt một phòng cao cấp hai đêm."
+   ],
+   [
+    "upgrade to deluxe",
+    "Guests can upgrade to deluxe for a small fee.",
+    "Khách có thể nâng lên hạng cao cấp với phí nhỏ."
+   ]
+  ],
+  "b": [
+   "Tính từ, không có dạng so sánh thường. Cùng nghĩa: luxury, premium. Cụm: deluxe room, deluxe edition.",
+   "Thường đứng trước danh từ."
+  ]
+ },
+ "descriptive": {
+  "m": [
+   [
+    "a descriptive + N",
+    "The catalog has a descriptive label for each item.",
+    "Danh mục có nhãn mô tả cho từng mặt hàng."
+   ],
+   [
+    "descriptive of + N",
+    "The title is descriptive of the content.",
+    "Tiêu đề phản ánh đúng nội dung."
+   ]
+  ],
+  "b": [
+   "Họ từ: describe (v), description (n), descriptive (adj), descriptively (adv). Part 5: trước danh từ chọn adj.",
+   "Cụm: descriptive text, descriptive language. Phân biệt: a job description (danh từ)."
+  ]
+ },
+ "desirable": {
+  "m": [
+   [
+    "it is desirable that / to V",
+    "It is desirable to have some sales experience.",
+    "Nên có chút kinh nghiệm bán hàng."
+   ],
+   [
+    "a desirable + N",
+    "The location is a desirable place to live.",
+    "Vị trí này là nơi đáng sống."
+   ]
+  ],
+  "b": [
+   "Phân biệt: desirable (đáng mong muốn) và desirous (khao khát, văn viết). Họ từ: desire (n, v), undesirable (adj).",
+   "Trong tuyển dụng: essential (bắt buộc) và desirable (nên có)."
+  ]
+ },
+ "deteriorate": {
+  "m": [
+   [
+    "deteriorate + into / to + N",
+    "The situation deteriorated into chaos.",
+    "Tình hình xấu đi thành hỗn loạn."
+   ],
+   [
+    "deteriorate + rapidly / quickly",
+    "Her health began to deteriorate rapidly.",
+    "Sức khỏe cô ấy bắt đầu xấu đi nhanh."
+   ]
+  ],
+  "b": [
+   "Nội động từ, không có tân ngữ: the roads deteriorate ✓. Họ từ: deterioration (n, sự xuống cấp).",
+   "Cùng nghĩa: worsen, decline."
+  ]
+ },
+ "devastate": {
+  "m": [
+   [
+    "devastate + N",
+    "The storm devastated the coastal town.",
+    "Cơn bão tàn phá thị trấn ven biển."
+   ],
+   [
+    "be devastated by + N",
+    "The farmers were devastated by the loss.",
+    "Nông dân bị suy sụp vì mất mát."
+   ]
+  ],
+  "b": [
+   "Họ từ: devastation (n), devastating (adj, tàn khốc), devastated (adj, bị tàn phá / suy sụp). Part 5 hay hỏi -ing / -ed.",
+   "Cùng nghĩa: destroy, ruin; mạnh hơn damage."
+  ]
+ },
+ "diagram": {
+  "m": [
+   [
+    "a diagram of + N",
+    "The manual has a diagram of the engine.",
+    "Sách hướng dẫn có sơ đồ của động cơ."
+   ],
+   [
+    "as shown in the diagram",
+    "Connect the cables as shown in the diagram.",
+    "Nối dây như hình trong sơ đồ."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Cụm: see the diagram below, a wiring diagram. Part 7: biểu đồ hoặc sơ đồ đi kèm bài.",
+   "Phân biệt: diagram (sơ đồ minh họa), chart / graph (biểu đồ số liệu)."
+  ]
+ },
+ "dial": {
+  "m": [
+   [
+    "dial + số",
+    "Please dial nine for an outside line.",
+    "Vui lòng bấm số chín để gọi ra ngoài."
+   ],
+   [
+    "turn the dial",
+    "Turn the dial to raise the temperature.",
+    "Xoay nút để tăng nhiệt độ."
+   ]
+  ],
+  "b": [
+   "Động từ: dial a number (bấm số), dial in (tham gia cuộc gọi). Danh từ: núm xoay, mặt đồng hồ.",
+   "Sau dial là số hoặc mã: dial 0, dial the front desk."
+  ]
+ },
+ "diamond": {
+  "m": [
+   [
+    "a diamond + N",
+    "She wore a diamond necklace to the gala.",
+    "Cô ấy đeo dây chuyền kim cương đến buổi dạ tiệc."
+   ],
+   [
+    "a diamond in + N",
+    "A diamond in the display case caught his eye.",
+    "Viên kim cương trong tủ trưng bày thu hút sự chú ý của anh."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Cụm: diamond ring, diamond necklace. Nghĩa rộng: hình thoi, sân bóng chày (baseball diamond)."
+  ]
+ },
+ "diploma": {
+  "m": [
+   [
+    "a diploma in + môn",
+    "She has a diploma in accounting.",
+    "Cô ấy có bằng chứng nhận kế toán."
+   ],
+   [
+    "hold / earn a diploma",
+    "He earned a diploma last June.",
+    "Anh ấy nhận bằng tốt nghiệp hồi tháng Sáu."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Giới từ: diploma in + ngành. Trong yêu cầu tuyển dụng: a high school diploma. Khác degree (bằng đại học)."
+  ]
+ },
+ "disable": {
+  "m": [
+   [
+    "disable + N",
+    "You can disable the alarm with a code.",
+    "Bạn có thể tắt báo động bằng mã."
+   ],
+   [
+    "be disabled (bị vô hiệu)",
+    "The camera is disabled during repairs.",
+    "Camera bị tắt trong lúc sửa chữa."
+   ]
+  ],
+  "b": [
+   "Trong IT: disable (tắt / vô hiệu) trái nghĩa với enable (bật / cho phép). Họ từ: disabled (adj, khuyết tật / bị tắt), disability (n, khuyết tật).",
+   "Nói về người nên dùng person with a disability (lịch sự)."
+  ]
+ },
+ "disagreement": {
+  "m": [
+   [
+    "a disagreement about / over + N",
+    "They had a disagreement over the budget.",
+    "Họ bất đồng về ngân sách."
+   ],
+   [
+    "a disagreement with sb",
+    "I had a disagreement with my manager.",
+    "Tôi bất đồng ý kiến với quản lý."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Họ từ: disagree (v), agreement (n, đồng ý; hợp đồng). Động từ đi với with: disagree with sb.",
+   "Part 5: danh từ disagreement; động từ disagree."
+  ]
+ },
+ "disgust": {
+  "m": [
+   [
+    "disgust at + N",
+    "She expressed disgust at the dirty kitchen.",
+    "Cô ấy tỏ ra ghê tởm trước căn bếp bẩn."
+   ],
+   [
+    "be disgusted by / at + N",
+    "Guests were disgusted by the smell.",
+    "Khách thấy ghê tởm vì mùi đó."
+   ]
+  ],
+  "b": [
+   "Họ từ: disgusting (adj, gây ghê tởm), disgusted (adj, cảm thấy ghê tởm). Part 5 hay hỏi -ing / -ed.",
+   "Danh từ không đếm được; to one's disgust = làm ai ghê tởm / khó chịu."
+  ]
+ },
+ "documentary": {
+  "m": [
+   [
+    "a documentary about / on + N",
+    "We watched a documentary about coffee farms.",
+    "Chúng tôi xem phim tài liệu về trang trại cà phê."
+   ],
+   [
+    "a documentary film",
+    "The documentary film won an award.",
+    "Bộ phim tài liệu đã đoạt giải."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được; cũng là tính từ (documentary evidence = chứng cứ bằng tài liệu).",
+   "Họ từ: document (n, v), documentation (n, hồ sơ, tài liệu)."
+  ]
+ },
+ "donut": {
+  "m": [
+   [
+    "a box of donuts",
+    "She brought a box of donuts to the office.",
+    "Cô ấy mang một hộp bánh vòng đến văn phòng."
+   ],
+   [
+    "coffee and donuts",
+    "The meeting starts with coffee and donuts.",
+    "Cuộc họp bắt đầu với cà phê và bánh vòng."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Cũng viết doughnut (Anh). Hay gặp ở Part 1 / 3 như quán ăn nhẹ, họp buổi sáng.",
+   "Cụm: donut shop."
+  ]
+ },
+ "doorman": {
+  "m": [
+   [
+    "the doorman + V",
+    "The doorman opened the taxi door.",
+    "Người gác cửa mở cửa taxi."
+   ],
+   [
+    "ask the doorman to V",
+    "Ask the doorman to call a cab.",
+    "Hãy nhờ người gác cửa gọi taxi."
+   ]
+  ],
+  "b": [
+   "Số nhiều doormen. Làm việc ở khách sạn, chung cư; khác concierge (hỗ trợ khách bên trong). Danh từ đếm được.",
+   "Part 1 / 3: doorman holding the door, helping with luggage (người gác cửa mở cửa, giúp mang hành lý)."
+  ]
+ },
+ "dose": {
+  "m": [
+   [
+    "a dose of + N",
+    "Take one dose of the medicine daily.",
+    "Uống một liều thuốc mỗi ngày."
+   ],
+   [
+    "the recommended dose",
+    "Do not exceed the recommended dose.",
+    "Không dùng quá liều khuyến cáo."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Cụm: recommended dose, a daily dose, overdose (n, v: quá liều). Nghĩa bóng: a dose of luck.",
+   "Part 7: hướng dẫn thuốc, dose per day."
+  ]
+ },
+ "downsize": {
+  "m": [
+   [
+    "downsize + N",
+    "The company will downsize its staff next year.",
+    "Công ty sẽ cắt giảm nhân sự năm sau."
+   ],
+   [
+    "downsize to + N",
+    "They downsized to a smaller office.",
+    "Họ chuyển xuống văn phòng nhỏ hơn."
+   ]
+  ],
+  "b": [
+   "Họ từ: downsizing (n, việc cắt giảm quy mô). Trái nghĩa: expand, upsize.",
+   "Cùng nghĩa với cut jobs, reduce the workforce, reduce the scale."
+  ]
+ },
+ "drawback": {
+  "m": [
+   [
+    "a drawback of / to + N",
+    "A drawback of this model is its weight.",
+    "Nhược điểm của mẫu này là nặng."
+   ],
+   [
+    "The drawback is that + mệnh đề",
+    "The only drawback is that it costs more.",
+    "Nhược điểm duy nhất là nó đắt hơn."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Giới từ: drawback of / to / with. Cùng nghĩa: disadvantage, downside. Trái nghĩa: advantage, benefit.",
+   "Cụm: a major drawback, the main drawback."
+  ]
+ },
+ "drought": {
+  "m": [
+   [
+    "a severe drought",
+    "A severe drought hit the region last year.",
+    "Một đợt hạn hán nghiêm trọng đã tấn công vùng này năm ngoái."
+   ],
+   [
+    "during / after a drought",
+    "Crop prices rose after the drought.",
+    "Giá nông sản tăng sau đợt hạn hán."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được và không đếm được. Chữ gh trong drought là âm câm. Gần nghĩa: dry spell.",
+   "Cụm: drought-resistant (adj, chịu hạn)."
+  ]
+ },
+ "duplicate": {
+  "m": [
+   [
+    "duplicate + N",
+    "Do not duplicate the key without permission.",
+    "Không sao chép chìa khóa khi chưa được phép."
+   ],
+   [
+    "a duplicate of + N",
+    "Keep a duplicate of the receipt.",
+    "Hãy giữ một bản sao của biên lai."
+   ]
+  ],
+  "b": [
+   "Trọng âm giữ nguyên, nhưng cách đọc đuôi đổi: danh từ / tính từ đọc đuôi nhẹ, động từ đọc rõ -cate. Cụm: in duplicate = làm hai bản.",
+   "Họ từ: duplication (n, việc sao chép)."
+  ]
+ },
+ "duration": {
+  "m": [
+   [
+    "the duration of + N",
+    "The duration of the contract is one year.",
+    "Thời hạn của hợp đồng là một năm."
+   ],
+   [
+    "for the duration of + N",
+    "Please stay seated for the duration of the flight.",
+    "Vui lòng ngồi yên trong suốt chuyến bay."
+   ]
+  ],
+  "b": [
+   "Danh từ không đếm được. Giới từ: of the duration; cụm: for the duration of (trong suốt), of short duration (ngắn).",
+   "Cùng nghĩa: length, period."
+  ]
+ },
+ "earthquake": {
+  "m": [
+   [
+    "an earthquake hits / strikes",
+    "An earthquake struck the region at noon.",
+    "Một trận động đất đã xảy ra ở vùng này vào buổi trưa."
+   ],
+   [
+    "after / during an earthquake",
+    "Buildings were checked after the earthquake.",
+    "Các tòa nhà được kiểm tra sau trận động đất."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Cụm: earthquake damage, earthquake drill (diễn tập động đất), earthquake-proof (chống động đất).",
+   "Họ từ: quake (v, rung)."
+  ]
+ },
+ "e-book": {
+  "m": [
+   [
+    "download an e-book",
+    "You can download the e-book for free.",
+    "Bạn có thể tải sách điện tử miễn phí."
+   ],
+   [
+    "an e-book reader",
+    "He read the report on an e-book reader.",
+    "Anh ấy đọc báo cáo trên máy đọc sách điện tử."
+   ]
+  ],
+  "b": [
+   "Cũng viết ebook. Danh từ đếm được. Cụm: e-book reader, e-book edition, print book (sách giấy).",
+   "Part 7: thông báo bán sách, thư viện, in-store pickup vs. e-book download."
+  ]
+ },
+ "economical": {
+  "m": [
+   [
+    "an economical + N",
+    "This is an economical way to travel.",
+    "Đây là cách đi lại tiết kiệm."
+   ],
+   [
+    "be economical with + N",
+    "Be economical with printer paper.",
+    "Hãy tiết kiệm giấy in."
+   ]
+  ],
+  "b": [
+   "Phân biệt: economical (tiết kiệm tiền) và economic (thuộc kinh tế): economic growth, economical car. Part 5 hay gài.",
+   "Họ từ: economy (n), economics (n, kinh tế học), economist (n)."
+  ]
+ },
+ "economically": {
+  "m": [
+   [
+    "economically + adj",
+    "The project is economically viable.",
+    "Dự án khả thi về mặt kinh tế."
+   ],
+   [
+    "V + economically (tiết kiệm)",
+    "We can travel economically by train.",
+    "Chúng tôi có thể đi tiết kiệm bằng tàu."
+   ]
+  ],
+  "b": [
+   "Họ từ: economic (adj), economical (adj), economically (adv). Part 5: bổ nghĩa adj / V chọn adv economically.",
+   "Hai nghĩa: về kinh tế (economically stable) và tiết kiệm (live economically)."
+  ]
+ },
+ "economize": {
+  "m": [
+   [
+    "economize on + N",
+    "We should economize on printing costs.",
+    "Chúng ta nên tiết kiệm chi phí in ấn."
+   ],
+   [
+    "economize by V-ing",
+    "She economized by cooking at home.",
+    "Cô ấy tiết kiệm bằng cách nấu ăn ở nhà."
+   ]
+  ],
+  "b": [
+   "Giới từ on (tiết kiệm khoản gì); Anh cũng viết economise. Cùng nghĩa: save, cut back on.",
+   "Họ từ: economy (n), economical (adj)."
+  ]
+ },
+ "efficiently": {
+  "m": [
+   [
+    "V + efficiently",
+    "The staff handled orders efficiently.",
+    "Nhân viên xử lý đơn hàng hiệu quả."
+   ],
+   [
+    "efficiently + V3",
+    "Waste is efficiently sorted by the machine.",
+    "Rác được máy phân loại hiệu quả."
+   ]
+  ],
+  "b": [
+   "Họ từ: efficient (adj), efficiency (n), inefficient (adj). Part 5: sau động từ, chọn adv efficiently.",
+   "Cụm: work / run / operate efficiently."
+  ]
+ },
+ "electrician": {
+  "m": [
+   [
+    "call an electrician",
+    "Please call an electrician about the lights.",
+    "Vui lòng gọi thợ điện sửa đèn."
+   ],
+   [
+    "a licensed electrician",
+    "A licensed electrician installed the wiring.",
+    "Một thợ điện có giấy phép đã lắp hệ thống dây."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Họ từ: electric (adj), electrical (adj), electricity (n), electrify (v). Nhóm nghề: plumber (thợ ống nước), carpenter (thợ mộc).",
+   "Part 1: người đang làm việc với dây điện."
+  ]
+ },
+ "elevate": {
+  "m": [
+   [
+    "elevate + N",
+    "The training will elevate service quality.",
+    "Đợt đào tạo sẽ nâng chất lượng dịch vụ."
+   ],
+   [
+    "be elevated to + chức",
+    "She was elevated to vice president.",
+    "Cô được nâng lên chức phó chủ tịch."
+   ]
+  ],
+  "b": [
+   "Họ từ: elevation (n, độ cao), elevator (n, thang máy). Cùng nghĩa: raise, lift, promote.",
+   "Giới từ to dùng cho chức, bậc."
+  ]
+ },
+ "embassy": {
+  "m": [
+   [
+    "at the embassy",
+    "You must apply at the embassy.",
+    "Bạn phải nộp đơn tại đại sứ quán."
+   ],
+   [
+    "the + nước + embassy",
+    "The Japanese embassy is open on weekdays.",
+    "Đại sứ quán Nhật mở cửa các ngày trong tuần."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Khác consulate (lãnh sự quán, xử lý visa tại thành phố khác). Người đứng đầu: ambassador.",
+   "Giới từ: at the embassy; in the embassy."
+  ]
+ },
+ "embed": {
+  "m": [
+   [
+    "embed + N + in / into + N",
+    "Embed the video in your web page.",
+    "Hãy nhúng video vào trang web của bạn."
+   ],
+   [
+    "be embedded in + N",
+    "The chip is embedded in the card.",
+    "Chip được gắn trong thẻ."
+   ]
+  ],
+  "b": [
+   "Chia: embed, embedded, embedded. Cũng viết imbed. Giới từ in / into.",
+   "Trong IT: embed a link / video / code (nhúng)."
+  ]
+ },
+ "energetic": {
+  "m": [
+   [
+    "an energetic + N",
+    "We need an energetic person for this job.",
+    "Chúng tôi cần một người năng động cho công việc này."
+   ],
+   [
+    "be energetic about + N",
+    "She is energetic about her new project.",
+    "Cô ấy tràn đầy năng lượng với dự án mới."
+   ]
+  ],
+  "b": [
+   "Họ từ: energy (n), energize (v), energetically (adv). Cùng nghĩa: lively, dynamic.",
+   "Trong quảng cáo tuyển dụng: energetic, motivated, team player."
+  ]
+ },
+ "engagement": {
+  "m": [
+   [
+    "a prior engagement",
+    "I have a prior engagement on Monday.",
+    "Tôi đã có hẹn khác vào thứ Hai."
+   ],
+   [
+    "engagement with + N",
+    "The campaign increased customer engagement.",
+    "Chiến dịch tăng mức độ gắn kết của khách hàng."
+   ],
+   [
+    "an engagement ring",
+    "He bought an engagement ring for her.",
+    "Anh ấy mua nhẫn đính hôn cho cô ấy."
+   ]
+  ],
+  "b": [
+   "Ba nghĩa: cuộc hẹn (a prior engagement), sự gắn kết / tham gia (customer engagement), sự đính hôn. Họ từ: engage (v).",
+   "Trong lịch hẹn, a speaking engagement = buổi diễn thuyết đã nhận lời."
+  ]
+ },
+ "enjoyable": {
+  "m": [
+   [
+    "an enjoyable + N",
+    "It was an enjoyable evening.",
+    "Đó là một buổi tối thú vị."
+   ],
+   [
+    "be enjoyable for + sb",
+    "The tour was enjoyable for all ages.",
+    "Chuyến tham quan thú vị với mọi lứa tuổi."
+   ]
+  ],
+  "b": [
+   "Họ từ: enjoy (v), enjoyment (n), enjoyable (adj). Part 5: sau be hay a / an chọn adj enjoyable; sau động từ enjoy chọn V-ing / N.",
+   "Enjoy + V-ing, không enjoy to V."
+  ]
+ },
+ "environmentally": {
+  "m": [
+   [
+    "environmentally friendly",
+    "The firm sells environmentally friendly products.",
+    "Công ty bán sản phẩm thân thiện với môi trường."
+   ],
+   [
+    "environmentally + adj",
+    "The plan is environmentally responsible.",
+    "Kế hoạch có trách nhiệm với môi trường."
+   ]
+  ],
+  "b": [
+   "Họ từ: environment (n), environmental (adj), environmentalist (n). Part 5: environmentally + adj.",
+   "Cụm: environmentally friendly / conscious / safe."
+  ]
+ },
+ "erase": {
+  "m": [
+   [
+    "erase + N",
+    "Please erase the board after the lesson.",
+    "Vui lòng xóa bảng sau buổi học."
+   ],
+   [
+    "be erased from + N",
+    "The data was erased from the server.",
+    "Dữ liệu bị xóa khỏi máy chủ."
+   ]
+  ],
+  "b": [
+   "Họ từ: eraser (n, cục tẩy / bảng xóa), erasure (n). Cùng nghĩa với delete (xóa tệp), erase (xóa hẳn dấu vết).",
+   "Part 1: someone erasing the whiteboard."
+  ]
+ },
+ "escalator": {
+  "m": [
+   [
+    "take the escalator",
+    "Take the escalator to the second floor.",
+    "Đi thang cuốn lên tầng hai."
+   ],
+   [
+    "on the escalator",
+    "People are standing on the escalator.",
+    "Mọi người đang đứng trên thang cuốn."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Part 1: escalator (thang cuốn), stairs (cầu thang), elevator (thang máy).",
+   "Giới từ on the escalator, up / down the escalator."
+  ]
+ },
+ "ethics": {
+  "m": [
+   [
+    "business ethics",
+    "The class covers business ethics.",
+    "Lớp học bàn về đạo đức kinh doanh."
+   ],
+   [
+    "a code of ethics",
+    "Every employee signs a code of ethics.",
+    "Mỗi nhân viên ký một bộ quy tắc ứng xử."
+   ]
+  ],
+  "b": [
+   "Danh từ không đếm được; chia số ít (ethics is). Họ từ: ethical (adj), ethically (adv), unethical (adj).",
+   "Cụm: code of ethics, ethics committee."
+  ]
+ },
+ "euro": {
+  "m": [
+   [
+    "a price in euros",
+    "All prices are listed in euros.",
+    "Mọi giá đều được niêm yết bằng euro."
+   ],
+   [
+    "N + euros",
+    "The room costs eighty euros a night.",
+    "Phòng giá tám mươi euro một đêm."
+   ],
+   [
+    "convert + N + into euros",
+    "Please convert the dollars into euros.",
+    "Vui lòng đổi số đô la sang euro."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được, viết thường: euro, số nhiều thường là euros (40 euros). Ký hiệu €.",
+   "Giới từ: pay in euros, prices in euros. Cụm: the eurozone (khu vực đồng euro), exchange rate."
+  ]
+ },
+ "evenly": {
+  "m": [
+   [
+    "divide / spread + evenly",
+    "Spread the paint evenly on the wall.",
+    "Hãy trải sơn đều trên tường."
+   ],
+   [
+    "evenly + V3",
+    "The tasks are evenly distributed.",
+    "Công việc được phân bổ đều."
+   ]
+  ],
+  "b": [
+   "Họ từ: even (adj, adv, v), uneven (adj), evenly (adv). Cùng nghĩa: equally, uniformly.",
+   "Part 5: sau động từ chọn adv evenly; spread evenly, divide evenly, evenly distributed."
+  ]
+ },
+ "evident": {
+  "m": [
+   [
+    "it is evident that + mệnh đề",
+    "It is evident that sales are falling.",
+    "Rõ ràng là doanh số đang giảm."
+   ],
+   [
+    "be evident in + N",
+    "The improvement is evident in the results.",
+    "Sự cải thiện thấy rõ trong kết quả."
+   ]
+  ],
+  "b": [
+   "Họ từ: evidence (n, bằng chứng), evidently (adv, rõ ràng), evident (adj). Evidence không đếm được.",
+   "Cùng nghĩa: obvious, clear, apparent."
+  ]
+ },
+ "exotic": {
+  "m": [
+   [
+    "exotic + N",
+    "The menu has exotic fruit and spices.",
+    "Thực đơn có trái cây và gia vị lạ."
+   ],
+   [
+    "an exotic destination",
+    "They chose an exotic destination for the retreat.",
+    "Họ chọn một điểm đến mang phong vị xa lạ để nghỉ dưỡng."
+   ]
+  ],
+  "b": [
+   "Họ từ: exotically (adv). Hay ở Part 7 quảng cáo du lịch, nhà hàng: exotic location, exotic flavors, exotic pets.",
+   "Nghĩa lạ, ngoại lai, không phải thường ngày."
+  ]
+ }
+}

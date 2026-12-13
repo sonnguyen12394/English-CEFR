@@ -1,34 +1,618 @@
-{"layoff":{"m":[["announce layoffs","The firm announced layoffs on Monday.","Công ty thông báo cắt giảm nhân sự hôm thứ Hai."],["a layoff of + số + N","A layoff of fifty workers worried the town.","Việc sa thải năm mươi công nhân khiến thị trấn lo lắng."]],"b":["Danh từ đếm được; động từ cụm: lay off sb (sa thải do công ty khó khăn). Be laid off = bị cho thôi việc.","Phân biệt: layoff (công ty cắt giảm) và fire (sa thải vì lỗi cá nhân)."]},
-"librarian":{"m":[["ask the librarian","Ask the librarian for help with the catalog.","Hãy nhờ thủ thư giúp tra danh mục."],["a librarian at + nơi","She is a librarian at the city library.","Cô ấy là thủ thư ở thư viện thành phố."]],"b":["Danh từ đếm được. Họ từ: library (n, thư viện) — chú ý viết library, không phải libary. Nhầm: bookstore (hiệu sách).","Part 1: a librarian shelving books."]},
-"lifestyle":{"m":[["a healthy lifestyle","A healthy lifestyle lowers stress.","Lối sống lành mạnh giúp giảm căng thẳng."],["lifestyle + N","The lifestyle magazine features home design.","Tạp chí lối sống đăng bài về thiết kế nhà."]],"b":["Danh từ đếm được: lifestyles. Cụm: active lifestyle, lifestyle change, lifestyle brand.","Cùng nghĩa: way of life."]},
-"lifetime":{"m":[["a lifetime warranty","This coat has a lifetime warranty.","Chiếc áo này có bảo hành trọn đời."],["in a lifetime","It is a chance of a lifetime.","Đó là cơ hội có một không hai trong đời."]],"b":["Danh từ đếm được; cũng là tính từ (a lifetime membership). Cụm: lifetime warranty / guarantee / membership, once in a lifetime.","Phân biệt: lifetime (cả đời) và life (cuộc sống)."]},
-"lighter":{"m":[["a lighter and + N","He keeps a lighter and a pen in his bag.","Anh để một cái bật lửa và một cây bút trong túi."],["a lighter for + N","She bought a lighter for the candles.","Cô mua cái bật lửa để đốt nến."]],"b":["Lighter (n) = bật lửa; lighter (adj, so sánh hơn của light) = nhẹ hơn / sáng hơn: a lighter bag. Phân biệt theo ngữ cảnh.","Danh từ đếm được."]},
-"locally":{"m":[["locally + V3","The vegetables are locally grown.","Rau được trồng tại địa phương."],["V + locally","We buy our supplies locally.","Chúng tôi mua vật tư tại địa phương."]],"b":["Họ từ: local (adj, n), locally (adv), locate (v), location (n). Cụm: locally grown / produced / owned.","Part 5: locally (adv) bổ nghĩa động từ hoặc V3."]},
-"logical":{"m":[["a logical + N","She gave a logical reason for the delay.","Cô nêu lý do hợp lý cho việc trì hoãn."],["it is logical to V","It is logical to test the app first.","Thử ứng dụng trước là hợp lý."]],"b":["Họ từ: logic (n), logical (adj), logically (adv), illogical (adj). Cụm: logical order, logical choice.","Cùng nghĩa: reasonable, sensible."]},
-"loudly":{"m":[["speak / talk loudly","Please do not talk loudly in the library.","Vui lòng không nói to trong thư viện."],["V + loudly","The alarm rang loudly.","Chuông báo động reo to."]],"b":["Họ từ: loud (adj, adv), loudly (adv), loudspeaker (n, loa). Loud cũng có thể làm trạng từ trong văn nói: Speak louder.","Part 5: sau động từ chọn loudly (adv)."]},
-"ma'am":{"m":[["Yes, ma'am","Yes, ma'am, I will check right away.","Vâng thưa bà, tôi sẽ kiểm tra ngay."],["Excuse me, ma'am","Excuse me, ma'am, your table is ready.","Xin lỗi bà, bàn của bà đã sẵn sàng."]],"b":["Cách xưng hô lịch sự với phụ nữ (viết gọn từ madam). Hay gặp ở Part 3 khi nhân viên nói với khách. Đối ứng: sir.","Dùng một mình sau câu, không kèm họ tên."]},
-"mask":{"m":[["wear a mask","Please wear a mask in the lab.","Vui lòng đeo khẩu trang trong phòng thí nghiệm."],["a mask for + N","This mask is for dust protection.","Chiếc khẩu trang này để chống bụi."]],"b":["Danh từ đếm được. Cụm: face mask, dust mask, safety mask, mask on / off. Cũng là động từ (che giấu: mask a smell).","Part 1: workers wearing masks."]},
-"massage":{"m":[["a massage + N","She booked a massage at the hotel spa.","Cô đặt một buổi mát-xa ở spa khách sạn."],["massage + N (v)","He massaged his tired shoulders.","Anh xoa bóp đôi vai mỏi."]],"b":["Danh từ đếm được và không đếm được: a massage, give sb a massage. Cũng là động từ. Cụm: foot massage, massage therapist.","Part 7: quảng cáo spa, khách sạn."]},
-"meaningful":{"m":[["a meaningful + N","The project gave her meaningful work.","Dự án cho cô một công việc có ý nghĩa."],["meaningful + N (đáng kể)","We made a meaningful change to the plan.","Chúng tôi thay đổi kế hoạch đáng kể."]],"b":["Họ từ: mean (v), meaning (n), meaningful (adj), meaningless (adj, vô nghĩa), meaningfully (adv).","Cụm: meaningful work / discussion / contribution."]},
-"memorandum":{"m":[["a memorandum about / on + N","The director sent a memorandum about the schedule.","Giám đốc gửi thông báo nội bộ về lịch."],["in a memorandum","The rule was explained in a memorandum.","Quy định được giải thích trong bản ghi nhớ."]],"b":["Thường viết ngắn là memo; số nhiều memoranda hoặc memorandums. Danh từ đếm được. Cụm: send a memo, internal memo.","Part 7: dạng bài memo có To / From / Date / Subject."]},
-"memorize":{"m":[["memorize + N","Staff must memorize the safety rules.","Nhân viên phải học thuộc nội quy an toàn."],["memorize + N + by V-ing","She memorized the list by repeating it.","Cô học thuộc danh sách bằng cách đọc lặp."]],"b":["Họ từ: memory (n, trí nhớ; bộ nhớ), memorable (adj, đáng nhớ), memorization (n). Cụm: memorize by heart.","Phân biệt: memorize (học thuộc) và remember (nhớ)."]},
-"merchant":{"m":[["a merchant + V","The merchant sells silk to buyers abroad.","Thương nhân bán lụa cho người mua ở nước ngoài."],["a merchant of + N","He was a merchant of fine tea.","Ông là thương nhân buôn trà ngon."]],"b":["Họ từ: merchandise (n, v: hàng hóa; kinh doanh), merchandising (n). Danh từ đếm được.","Cụm: wine merchant, merchant ship (tàu buôn), merchant bank."]},
-"merit":{"m":[["judge sth on its merit(s)","Each idea is judged on its merit.","Mỗi ý tưởng được đánh giá theo giá trị riêng."],["a merit of + N / the merits of + N","The merits of the plan are clear.","Ưu điểm của kế hoạch rất rõ."]],"b":["Danh từ đếm được hoặc không đếm được. Cụm: on merit (theo năng lực), merit-based, merit pay. Họ từ: meritorious (adj, hiếm), merit (v, đáng được).","Cùng nghĩa: strength, value."]},
-"messenger":{"m":[["a messenger + V","A messenger delivered the package.","Một người chuyển phát đã giao gói hàng."],["by messenger","We sent the contract by messenger.","Chúng tôi gửi hợp đồng qua người chuyển phát."]],"b":["Họ từ: message (n, lời nhắn), messaging (n). Cụm: bike messenger, courier (chuyển phát nhanh), instant messenger.","Danh từ đếm được."]},
-"microscope":{"m":[["under a microscope","The cells were studied under a microscope.","Các tế bào được quan sát dưới kính hiển vi."],["use a microscope to V","Use a microscope to check the sample.","Dùng kính hiển vi để kiểm tra mẫu."]],"b":["Danh từ đếm được. Giới từ: under the microscope. Họ từ: microscopic (adj, rất nhỏ).","Part 1: a scientist looking into a microscope."]},
-"mild":{"m":[["mild + N","The climate is mild in winter.","Khí hậu ôn hòa vào mùa đông."],["be mild","The side effects are usually mild.","Tác dụng phụ thường nhẹ."]],"b":["Họ từ: mildly (adv), mildness (n). Cụm: mild weather / climate, mild symptoms, mild flavor (vị nhẹ).","Phân biệt: mild (nhẹ, dịu) và gentle (nhẹ nhàng, hiền)."]},
-"mini":{"m":[["a mini + N","Each room has a mini fridge.","Mỗi phòng có một tủ lạnh nhỏ."],["mini + N","We offer mini sizes of the product.","Chúng tôi có loại cỡ nhỏ của sản phẩm."]],"b":["Tiền tố hoặc tính từ: mini- (nhỏ). Cụm: mini bar (tủ đồ uống trong phòng khách sạn), mini fridge.","Cùng nghĩa: small; trái nghĩa: maxi."]},
-"mislead":{"m":[["mislead + sb","The ad may mislead buyers.","Quảng cáo có thể làm người mua hiểu sai."],["mislead sb about + N","The label misled us about the price.","Nhãn làm chúng tôi hiểu sai về giá."]],"b":["Chia: mislead, misled, misled. Họ từ: misleading (adj, gây hiểu lầm), misled (adj / V3). Part 5 hay hỏi -ing / -ed.","Cụm: misleading information / advertisement."]},
-"mister":{"m":[["Mister + họ tên","Mister Lee will meet you in the lobby.","Ông Lee sẽ gặp bạn ở sảnh."],["addressed to Mister + tên","The letter was addressed to Mister Park.","Thư gửi cho ông Park."]],"b":["Mister là dạng đầy đủ của Mr.; trong thư từ thường viết Mr. Nữ: Ms., Mrs., Miss.","Khi không biết tên, xưng hô trang trọng dùng sir."]},
-"modem":{"m":[["restart / reset the modem","Reset the modem to fix the connection.","Hãy khởi động lại modem để sửa kết nối."],["a modem and a router","We need a modem and a router.","Chúng tôi cần một modem và một bộ định tuyến."]],"b":["Danh từ đếm được. Phân biệt: modem (nối nhà với nhà mạng), router (chia mạng cho nhiều máy), Wi-Fi (sóng không dây).","Part 3: kỹ thuật viên hướng dẫn xử lý mạng chậm."]},
-"modification":{"m":[["a modification to + N","We made a modification to the design.","Chúng tôi đã sửa đổi thiết kế."],["make modifications","The software needs some modifications.","Phần mềm cần vài điều chỉnh."]],"b":["Danh từ đếm được. Giới từ: to (modification to the contract). Họ từ: modify (v), modified (adj). Cùng nghĩa: change, adjustment, alteration.","Trang trọng hơn change."]},
-"monument":{"m":[["a monument to + sb","The city built a monument to the founder.","Thành phố dựng đài tưởng niệm người sáng lập."],["a national monument","The old fort is a national monument.","Pháo đài cổ là di tích quốc gia."]],"b":["Danh từ đếm được. Giới từ: monument to. Họ từ: monumental (adj, đồ sộ). Cụm: historic monument, war monument.","Part 1: people looking at a monument."]},
-"mosquito":{"m":[["mosquito + N","Mosquito nets are provided in all rooms.","Màn chống muỗi có trong mọi phòng."],["be bitten by mosquitoes","I was bitten by mosquitoes at night.","Tôi bị muỗi cắn vào ban đêm."]],"b":["Danh từ đếm được; số nhiều mosquitoes (có -es). Cụm: mosquito net, mosquito bite, mosquito repellent (thuốc chống muỗi).","Chữ q đọc như k."]},
-"motorcycle":{"m":[["ride a motorcycle","He rides a motorcycle to work.","Anh ấy đi xe máy đi làm."],["on a motorcycle","Two men were on a motorcycle.","Hai người đàn ông ngồi trên một chiếc xe máy."]],"b":["Danh từ đếm được. Cùng nghĩa: motorbike (Anh), bike (nói tắt). Cụm: motorcycle helmet (mũ bảo hiểm).","Part 1: riding a motorcycle."]},
-"mower":{"m":[["a lawn mower","A worker pushed the lawn mower.","Một công nhân đẩy máy cắt cỏ."],["use a mower to V","Use a mower to trim the grass.","Dùng máy cắt cỏ để tỉa cỏ."]],"b":["Họ từ: mow (v, cắt cỏ), mown / mowed (V3). Cụm: lawn mower, mow the lawn. Danh từ đếm được.","Part 1: a man mowing the lawn."]},
-"nap":{"m":[["take a nap","I take a nap after lunch.","Tôi chợp mắt sau bữa trưa."],["nap + in / on + nơi","He napped on the train.","Anh ngủ chợp mắt trên tàu."]],"b":["Danh từ đếm được: a short nap, a power nap (ngủ ngắn lấy sức). Chia: napped, napping.","Cùng nghĩa: short sleep."]},
-"necessity":{"m":[["a necessity for + N","A phone is a necessity for the job.","Điện thoại là thứ cần thiết cho công việc."],["out of necessity","They moved out of necessity.","Họ chuyển đi vì bắt buộc."],["the necessity of + V-ing","The necessity of saving money is clear.","Việc cần tiết kiệm tiền là rõ ràng."]],"b":["Danh từ đếm được (nhu yếu phẩm) hoặc không đếm được (sự cần thiết). Họ từ: necessary (adj), necessarily (adv), necessitate (v).","Cụm: basic necessities, of necessity."]},
-"necklace":{"m":[["wear a necklace","She wore a pearl necklace.","Cô đeo một chuỗi ngọc trai."],["a necklace made of + N","This necklace is made of silver.","Chiếc dây chuyền này làm bằng bạc."]],"b":["Danh từ đếm được. Part 1: a woman wearing a necklace. Nhóm trang sức: bracelet (vòng tay), earrings (khuyên tai), ring (nhẫn)."]},
-"needy":{"m":[["needy + N","We help needy families with food.","Chúng tôi giúp các gia đình khó khăn bằng thực phẩm."],["the needy","The charity gives money to the needy.","Tổ chức từ thiện đưa tiền cho người nghèo."]],"b":["Họ từ: need (n, v), needy (adj). The needy = những người nghèo khó (số nhiều).","Cụm: needy children, needy students."]},
-"newsstand":{"m":[["at a newsstand","I bought a paper at the newsstand.","Tôi mua tờ báo ở quầy báo."],["a newsstand + near + nơi","There is a newsstand near the station.","Có một quầy báo gần nhà ga."]],"b":["Danh từ đếm được (Mỹ); Anh: newsagent / news-stand. Bán báo, tạp chí. Phân biệt: kiosk (quầy nhỏ bán nhiều thứ).","Cụm: newsstand price."]},
-"nutrition":{"m":[["nutrition + N","The class teaches nutrition and health.","Lớp học dạy về dinh dưỡng và sức khỏe."],["good nutrition","Good nutrition helps children grow.","Dinh dưỡng tốt giúp trẻ lớn lên."]],"b":["Danh từ không đếm được. Họ từ: nutrient (n, chất dinh dưỡng), nutritious (adj, bổ dưỡng), nutritional (adj, thuộc dinh dưỡng), nutritionist (n).","Cụm: nutrition label (nhãn dinh dưỡng)."]}}
+{
+ "layoff": {
+  "m": [
+   [
+    "announce layoffs",
+    "The firm announced layoffs on Monday.",
+    "Công ty thông báo cắt giảm nhân sự hôm thứ Hai."
+   ],
+   [
+    "a layoff of + số + N",
+    "A layoff of fifty workers worried the town.",
+    "Việc sa thải năm mươi công nhân khiến thị trấn lo lắng."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được; động từ cụm: lay off sb (sa thải do công ty khó khăn). Be laid off = bị cho thôi việc.",
+   "Phân biệt: layoff (công ty cắt giảm) và fire (sa thải vì lỗi cá nhân)."
+  ]
+ },
+ "librarian": {
+  "m": [
+   [
+    "ask the librarian",
+    "Ask the librarian for help with the catalog.",
+    "Hãy nhờ thủ thư giúp tra danh mục."
+   ],
+   [
+    "a librarian at + nơi",
+    "She is a librarian at the city library.",
+    "Cô ấy là thủ thư ở thư viện thành phố."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Họ từ: library (n, thư viện) — chú ý viết library, không phải libary. Nhầm: bookstore (hiệu sách).",
+   "Part 1: a librarian shelving books."
+  ]
+ },
+ "lifestyle": {
+  "m": [
+   [
+    "a healthy lifestyle",
+    "A healthy lifestyle lowers stress.",
+    "Lối sống lành mạnh giúp giảm căng thẳng."
+   ],
+   [
+    "lifestyle + N",
+    "The lifestyle magazine features home design.",
+    "Tạp chí lối sống đăng bài về thiết kế nhà."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được: lifestyles. Cụm: active lifestyle, lifestyle change, lifestyle brand.",
+   "Cùng nghĩa: way of life."
+  ]
+ },
+ "lifetime": {
+  "m": [
+   [
+    "a lifetime warranty",
+    "This coat has a lifetime warranty.",
+    "Chiếc áo này có bảo hành trọn đời."
+   ],
+   [
+    "in a lifetime",
+    "It is a chance of a lifetime.",
+    "Đó là cơ hội có một không hai trong đời."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được; cũng là tính từ (a lifetime membership). Cụm: lifetime warranty / guarantee / membership, once in a lifetime.",
+   "Phân biệt: lifetime (cả đời) và life (cuộc sống)."
+  ]
+ },
+ "lighter": {
+  "m": [
+   [
+    "a cigarette / gas lighter",
+    "The store sells gas lighters and matches.",
+    "Cửa hàng bán bật lửa ga và diêm."
+   ],
+   [
+    "a lighter for + N",
+    "She bought a lighter for the candles.",
+    "Cô mua cái bật lửa để đốt nến."
+   ]
+  ],
+  "b": [
+   "Lighter (n) = bật lửa; lighter (adj, so sánh hơn của light) = nhẹ hơn / sáng hơn: a lighter bag. Phân biệt theo ngữ cảnh.",
+   "Danh từ đếm được."
+  ]
+ },
+ "locally": {
+  "m": [
+   [
+    "locally + V3",
+    "The vegetables are locally grown.",
+    "Rau được trồng tại địa phương."
+   ],
+   [
+    "V + locally",
+    "We buy our supplies locally.",
+    "Chúng tôi mua vật tư tại địa phương."
+   ]
+  ],
+  "b": [
+   "Họ từ: local (adj, n), locally (adv), locate (v), location (n). Cụm: locally grown / produced / owned.",
+   "Part 5: locally (adv) bổ nghĩa động từ hoặc V3."
+  ]
+ },
+ "logical": {
+  "m": [
+   [
+    "a logical + N",
+    "She gave a logical reason for the delay.",
+    "Cô nêu lý do hợp lý cho việc trì hoãn."
+   ],
+   [
+    "it is logical to V",
+    "It is logical to test the app first.",
+    "Thử ứng dụng trước là hợp lý."
+   ]
+  ],
+  "b": [
+   "Họ từ: logic (n), logical (adj), logically (adv), illogical (adj). Cụm: logical order, logical choice.",
+   "Cùng nghĩa: reasonable, sensible."
+  ]
+ },
+ "loudly": {
+  "m": [
+   [
+    "speak / talk loudly",
+    "Please do not talk loudly in the library.",
+    "Vui lòng không nói to trong thư viện."
+   ],
+   [
+    "V + loudly",
+    "The alarm rang loudly.",
+    "Chuông báo động reo to."
+   ]
+  ],
+  "b": [
+   "Họ từ: loud (adj, adv), loudly (adv), loudspeaker (n, loa). Loud cũng có thể làm trạng từ trong văn nói: Speak louder.",
+   "Part 5: sau động từ chọn loudly (adv)."
+  ]
+ },
+ "ma'am": {
+  "m": [
+   [
+    "Yes, ma'am",
+    "Yes, ma'am, I will check right away.",
+    "Vâng thưa bà, tôi sẽ kiểm tra ngay."
+   ],
+   [
+    "Excuse me, ma'am",
+    "Excuse me, ma'am, your table is ready.",
+    "Xin lỗi bà, bàn của bà đã sẵn sàng."
+   ]
+  ],
+  "b": [
+   "Cách xưng hô lịch sự với phụ nữ (viết gọn từ madam), hay dùng ở Mỹ. Hay gặp ở Part 3 khi nhân viên nói với khách. Đối ứng: sir.",
+   "Dùng thay cho tên, không kèm họ tên: ma'am Smith ✗, Ms. Smith ✓. Có thể đứng đầu, giữa hoặc cuối câu."
+  ]
+ },
+ "mask": {
+  "m": [
+   [
+    "wear a mask",
+    "Please wear a mask in the lab.",
+    "Vui lòng đeo khẩu trang trong phòng thí nghiệm."
+   ],
+   [
+    "a mask for + N",
+    "This mask is for dust protection.",
+    "Chiếc khẩu trang này để chống bụi."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Cụm: face mask, dust mask, safety mask, mask on / off. Cũng là động từ (che giấu: mask a smell).",
+   "Part 1: workers wearing masks."
+  ]
+ },
+ "massage": {
+  "m": [
+   [
+    "a massage + N",
+    "She booked a massage at the hotel spa.",
+    "Cô đặt một buổi mát-xa ở spa khách sạn."
+   ],
+   [
+    "massage + N (v)",
+    "He massaged his tired shoulders.",
+    "Anh xoa bóp đôi vai mỏi."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được và không đếm được: a massage, give sb a massage. Cũng là động từ. Cụm: foot massage, massage therapist.",
+   "Part 7: quảng cáo spa, khách sạn."
+  ]
+ },
+ "meaningful": {
+  "m": [
+   [
+    "a meaningful + N",
+    "The project gave her meaningful work.",
+    "Dự án cho cô một công việc có ý nghĩa."
+   ],
+   [
+    "meaningful + N (đáng kể)",
+    "We made a meaningful change to the plan.",
+    "Chúng tôi thay đổi kế hoạch đáng kể."
+   ]
+  ],
+  "b": [
+   "Họ từ: mean (v), meaning (n), meaningful (adj), meaningless (adj, vô nghĩa), meaningfully (adv).",
+   "Cụm: meaningful work / discussion / contribution."
+  ]
+ },
+ "memorandum": {
+  "m": [
+   [
+    "a memorandum about / on + N",
+    "The director sent a memorandum about the schedule.",
+    "Giám đốc gửi thông báo nội bộ về lịch."
+   ],
+   [
+    "in a memorandum",
+    "The rule was explained in a memorandum.",
+    "Quy định được giải thích trong bản ghi nhớ."
+   ]
+  ],
+  "b": [
+   "Thường viết ngắn là memo; số nhiều memoranda hoặc memorandums. Danh từ đếm được. Cụm: send a memo, internal memo.",
+   "Part 7: dạng bài memo có To / From / Date / Subject."
+  ]
+ },
+ "memorize": {
+  "m": [
+   [
+    "memorize + N",
+    "Staff must memorize the safety rules.",
+    "Nhân viên phải học thuộc nội quy an toàn."
+   ],
+   [
+    "memorize + N + by V-ing",
+    "She memorized the list by repeating it.",
+    "Cô học thuộc danh sách bằng cách đọc lặp."
+   ]
+  ],
+  "b": [
+   "Họ từ: memory (n, trí nhớ; bộ nhớ), memorable (adj, đáng nhớ), memorization (n). Cụm: memorize by heart.",
+   "Phân biệt: memorize (học thuộc) và remember (nhớ)."
+  ]
+ },
+ "merchant": {
+  "m": [
+   [
+    "a merchant + V",
+    "The merchant sells silk to buyers abroad.",
+    "Thương nhân bán lụa cho người mua ở nước ngoài."
+   ],
+   [
+    "a merchant of + N",
+    "He was a merchant of fine tea.",
+    "Ông là thương nhân buôn trà ngon."
+   ]
+  ],
+  "b": [
+   "Họ từ: merchandise (n, v: hàng hóa; kinh doanh), merchandising (n). Danh từ đếm được.",
+   "Cụm: wine merchant, merchant ship (tàu buôn), merchant bank."
+  ]
+ },
+ "merit": {
+  "m": [
+   [
+    "judge sth on its merit(s)",
+    "Each idea is judged on its merit.",
+    "Mỗi ý tưởng được đánh giá theo giá trị riêng."
+   ],
+   [
+    "a merit of + N / the merits of + N",
+    "The merits of the plan are clear.",
+    "Ưu điểm của kế hoạch rất rõ."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được hoặc không đếm được. Cụm: on merit (theo năng lực), merit-based, merit pay. Họ từ: meritorious (adj, hiếm), merit (v, đáng được).",
+   "Cùng nghĩa: strength, value."
+  ]
+ },
+ "messenger": {
+  "m": [
+   [
+    "a messenger + V",
+    "A messenger delivered the package.",
+    "Một người chuyển phát đã giao gói hàng."
+   ],
+   [
+    "by messenger",
+    "We sent the contract by messenger.",
+    "Chúng tôi gửi hợp đồng qua người chuyển phát."
+   ]
+  ],
+  "b": [
+   "Họ từ: message (n, lời nhắn), messaging (n). Cụm: bike messenger, courier (chuyển phát nhanh), instant messenger.",
+   "Danh từ đếm được."
+  ]
+ },
+ "microscope": {
+  "m": [
+   [
+    "under a microscope",
+    "The cells were studied under a microscope.",
+    "Các tế bào được quan sát dưới kính hiển vi."
+   ],
+   [
+    "use a microscope to V",
+    "Use a microscope to check the sample.",
+    "Dùng kính hiển vi để kiểm tra mẫu."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Giới từ: under the microscope. Họ từ: microscopic (adj, rất nhỏ).",
+   "Part 1: a scientist looking into a microscope."
+  ]
+ },
+ "mild": {
+  "m": [
+   [
+    "mild + N",
+    "The climate is mild in winter.",
+    "Khí hậu ôn hòa vào mùa đông."
+   ],
+   [
+    "be mild",
+    "The side effects are usually mild.",
+    "Tác dụng phụ thường nhẹ."
+   ]
+  ],
+  "b": [
+   "Họ từ: mildly (adv), mildness (n). Cụm: mild weather / climate, mild symptoms, mild flavor (vị nhẹ).",
+   "Phân biệt: mild (nhẹ, dịu) và gentle (nhẹ nhàng, hiền)."
+  ]
+ },
+ "mini": {
+  "m": [
+   [
+    "a mini + N",
+    "Each room has a mini fridge.",
+    "Mỗi phòng có một tủ lạnh nhỏ."
+   ],
+   [
+    "mini + N",
+    "We offer mini sizes of the product.",
+    "Chúng tôi có loại cỡ nhỏ của sản phẩm."
+   ]
+  ],
+  "b": [
+   "Tiền tố hoặc tính từ: mini- (nhỏ). Cụm: mini bar (tủ đồ uống trong phòng khách sạn), mini fridge.",
+   "Cùng nghĩa: small; trái nghĩa: maxi."
+  ]
+ },
+ "mislead": {
+  "m": [
+   [
+    "mislead + sb",
+    "The ad may mislead buyers.",
+    "Quảng cáo có thể làm người mua hiểu sai."
+   ],
+   [
+    "mislead sb about + N",
+    "The label misled us about the price.",
+    "Nhãn làm chúng tôi hiểu sai về giá."
+   ]
+  ],
+  "b": [
+   "Chia: mislead, misled, misled. Họ từ: misleading (adj, gây hiểu lầm), misled (adj / V3). Part 5 hay hỏi -ing / -ed.",
+   "Cụm: misleading information / advertisement."
+  ]
+ },
+ "mister": {
+  "m": [
+   [
+    "Mister + họ tên",
+    "Mister Lee will meet you in the lobby.",
+    "Ông Lee sẽ gặp bạn ở sảnh."
+   ],
+   [
+    "addressed to Mister + tên",
+    "The letter was addressed to Mister Park.",
+    "Thư gửi cho ông Park."
+   ]
+  ],
+  "b": [
+   "Mister là dạng đầy đủ của Mr.; trong thư từ thường viết Mr. Nữ: Ms., Mrs., Miss.",
+   "Khi không biết tên, xưng hô trang trọng dùng sir."
+  ]
+ },
+ "modem": {
+  "m": [
+   [
+    "restart / reset the modem",
+    "Reset the modem to fix the connection.",
+    "Hãy khởi động lại modem để sửa kết nối."
+   ],
+   [
+    "a modem and a router",
+    "We need a modem and a router.",
+    "Chúng tôi cần một modem và một bộ định tuyến."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Phân biệt: modem (nối nhà với nhà mạng), router (chia mạng cho nhiều máy), Wi-Fi (sóng không dây).",
+   "Part 3: kỹ thuật viên hướng dẫn xử lý mạng chậm."
+  ]
+ },
+ "modification": {
+  "m": [
+   [
+    "a modification to + N",
+    "We made a modification to the design.",
+    "Chúng tôi đã sửa đổi thiết kế."
+   ],
+   [
+    "make modifications",
+    "The software needs some modifications.",
+    "Phần mềm cần vài điều chỉnh."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Giới từ: to (modification to the contract). Họ từ: modify (v), modified (adj). Cùng nghĩa: change, adjustment, alteration.",
+   "Trang trọng hơn change."
+  ]
+ },
+ "monument": {
+  "m": [
+   [
+    "a monument to + sb",
+    "The city built a monument to the founder.",
+    "Thành phố dựng đài tưởng niệm người sáng lập."
+   ],
+   [
+    "a national monument",
+    "The old fort is a national monument.",
+    "Pháo đài cổ là di tích quốc gia."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Giới từ: monument to. Họ từ: monumental (adj, đồ sộ). Cụm: historic monument, war monument.",
+   "Part 1: people looking at a monument."
+  ]
+ },
+ "mosquito": {
+  "m": [
+   [
+    "mosquito + N",
+    "Mosquito nets are provided in all rooms.",
+    "Màn chống muỗi có trong mọi phòng."
+   ],
+   [
+    "be bitten by mosquitoes",
+    "I was bitten by mosquitoes at night.",
+    "Tôi bị muỗi cắn vào ban đêm."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được; số nhiều mosquitoes (có -es). Cụm: mosquito net, mosquito bite, mosquito repellent (thuốc chống muỗi).",
+   "Chữ q đọc như k."
+  ]
+ },
+ "motorcycle": {
+  "m": [
+   [
+    "ride a motorcycle",
+    "He rides a motorcycle to work.",
+    "Anh ấy đi xe máy đi làm."
+   ],
+   [
+    "on a motorcycle",
+    "Two men were on a motorcycle.",
+    "Hai người đàn ông ngồi trên một chiếc xe máy."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Cùng nghĩa: motorbike (Anh), bike (nói tắt). Cụm: motorcycle helmet (mũ bảo hiểm).",
+   "Part 1: riding a motorcycle."
+  ]
+ },
+ "mower": {
+  "m": [
+   [
+    "a lawn mower",
+    "A worker pushed the lawn mower.",
+    "Một công nhân đẩy máy cắt cỏ."
+   ],
+   [
+    "use a mower to V",
+    "Use a mower to trim the grass.",
+    "Dùng máy cắt cỏ để tỉa cỏ."
+   ]
+  ],
+  "b": [
+   "Họ từ: mow (v, cắt cỏ), mown / mowed (V3). Cụm: lawn mower, mow the lawn. Danh từ đếm được.",
+   "Part 1: a man mowing the lawn."
+  ]
+ },
+ "nap": {
+  "m": [
+   [
+    "take a nap",
+    "I take a nap after lunch.",
+    "Tôi chợp mắt sau bữa trưa."
+   ],
+   [
+    "nap + in / on + nơi",
+    "He napped on the train.",
+    "Anh ngủ chợp mắt trên tàu."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được: a short nap, a power nap (ngủ ngắn lấy sức). Chia: napped, napping.",
+   "Cùng nghĩa: short sleep."
+  ]
+ },
+ "necessity": {
+  "m": [
+   [
+    "a necessity for + N",
+    "A phone is a necessity for the job.",
+    "Điện thoại là thứ cần thiết cho công việc."
+   ],
+   [
+    "out of necessity",
+    "They moved out of necessity.",
+    "Họ chuyển đi vì bắt buộc."
+   ],
+   [
+    "the necessity of + V-ing",
+    "The necessity of saving money is clear.",
+    "Việc cần tiết kiệm tiền là rõ ràng."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được (nhu yếu phẩm) hoặc không đếm được (sự cần thiết). Họ từ: necessary (adj), necessarily (adv), necessitate (v).",
+   "Cụm: basic necessities, of necessity."
+  ]
+ },
+ "necklace": {
+  "m": [
+   [
+    "wear a necklace",
+    "She wore a pearl necklace.",
+    "Cô đeo một chuỗi ngọc trai."
+   ],
+   [
+    "a necklace made of + N",
+    "This necklace is made of silver.",
+    "Chiếc dây chuyền này làm bằng bạc."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Part 1: a woman wearing a necklace. Nhóm trang sức: bracelet (vòng tay), earrings (khuyên tai), ring (nhẫn)."
+  ]
+ },
+ "needy": {
+  "m": [
+   [
+    "needy + N",
+    "We help needy families with food.",
+    "Chúng tôi giúp các gia đình khó khăn bằng thực phẩm."
+   ],
+   [
+    "the needy",
+    "The charity gives money to the needy.",
+    "Tổ chức từ thiện đưa tiền cho người nghèo."
+   ]
+  ],
+  "b": [
+   "Họ từ: need (n, v), needy (adj). The needy = những người nghèo khó (số nhiều).",
+   "Cụm: needy children, needy students."
+  ]
+ },
+ "newsstand": {
+  "m": [
+   [
+    "at a newsstand",
+    "I bought a paper at the newsstand.",
+    "Tôi mua tờ báo ở quầy báo."
+   ],
+   [
+    "a newsstand + near + nơi",
+    "There is a newsstand near the station.",
+    "Có một quầy báo gần nhà ga."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được (Mỹ); Anh: newsagent / news-stand. Bán báo, tạp chí. Phân biệt: kiosk (quầy nhỏ bán nhiều thứ).",
+   "Cụm: newsstand price."
+  ]
+ },
+ "nutrition": {
+  "m": [
+   [
+    "nutrition + N",
+    "The class teaches nutrition and health.",
+    "Lớp học dạy về dinh dưỡng và sức khỏe."
+   ],
+   [
+    "good nutrition",
+    "Good nutrition helps children grow.",
+    "Dinh dưỡng tốt giúp trẻ lớn lên."
+   ]
+  ],
+  "b": [
+   "Danh từ không đếm được. Họ từ: nutrient (n, chất dinh dưỡng), nutritious (adj, bổ dưỡng), nutritional (adj, thuộc dinh dưỡng), nutritionist (n).",
+   "Cụm: nutrition label (nhãn dinh dưỡng)."
+  ]
+ }
+}

@@ -27,7 +27,15 @@
   "d": "I had a brief talk with the manager about my schedule.",
   "vi": "Tôi có một cuộc trò chuyện ngắn với quản lý về lịch làm việc của mình."
  },
- "code": null,
+ "code": {
+  "s": [
+   "password",
+   "PIN"
+  ],
+  "g": "Enter the access code to open the storage room.",
+  "d": "Enter the password to open the storage room.",
+  "vi": "Nhập mã truy cập để mở phòng kho."
+ },
  "identification": {
   "s": [
    "ID",
@@ -78,7 +86,15 @@
   "d": "The construction team completed the repairs earlier than planned.",
   "vi": "Đội thi công đã hoàn thành việc sửa chữa sớm hơn kế hoạch."
  },
- "hospital": null,
+ "hospital": {
+  "s": [
+   "medical center",
+   "medical facility"
+  ],
+  "g": "The new hospital will open next spring.",
+  "d": "The new medical center will open next spring.",
+  "vi": "Bệnh viện mới sẽ mở cửa vào mùa xuân tới."
+ },
  "quick": {
   "s": [
    "fast",
@@ -213,7 +229,15 @@
   "d": "She received a certification once she finished the training course.",
   "vi": "Cô ấy nhận được chứng chỉ sau khi hoàn thành khóa đào tạo."
  },
- "network": null,
+ "network": {
+  "s": [
+   "system",
+   "computer system"
+  ],
+  "g": "The office network will be down for maintenance tonight.",
+  "d": "The office computer system will be unavailable tonight for maintenance.",
+  "vi": "Mạng máy tính văn phòng sẽ ngừng hoạt động tối nay để bảo trì."
+ },
  "connection": {
   "s": [
    "link",
@@ -237,10 +261,10 @@
  "device": {
   "s": [
    "gadget",
-   "machine"
+   "equipment"
   ],
   "g": "Please turn off all electronic devices during the flight.",
-  "d": "Please switch off all electronic gadgets during the flight.",
+  "d": "Please switch off all electronic equipment during the flight.",
   "vi": "Vui lòng tắt mọi thiết bị điện tử trong suốt chuyến bay."
  },
  "friendly": {
@@ -255,12 +279,12 @@
  },
  "estimate": {
   "s": [
-   "calculate",
-   "work out",
+   "expect",
+   "predict",
    "figure"
   ],
   "g": "We estimate that the repairs will cost about two thousand dollars.",
-  "d": "We calculate that the repairs will cost around two thousand dollars.",
+  "d": "We expect the repairs to cost around two thousand dollars.",
   "vi": "Chúng tôi ước tính việc sửa chữa tốn khoảng hai nghìn đô la."
  },
  "inn": {
@@ -336,7 +360,15 @@
   "d": "The factory must get rid of its garbage safely.",
   "vi": "Nhà máy phải xử lý rác thải một cách an toàn (nghĩa rác thải)."
  },
- "town": null,
+ "town": {
+  "s": [
+   "community",
+   "city"
+  ],
+  "g": "The festival attracts visitors from nearby towns.",
+  "d": "The festival attracts visitors from nearby communities.",
+  "vi": "Lễ hội thu hút khách từ các thị trấn lân cận."
+ },
  "hard": {
   "s": [
    "difficult",
@@ -347,7 +379,15 @@
   "d": "It is difficult to find parking in the city center.",
   "vi": "Rất khó tìm chỗ đậu xe ở trung tâm thành phố (nghĩa khó)."
  },
- "prescription": null,
+ "prescription": {
+  "s": [
+   "medication",
+   "medicine"
+  ],
+  "g": "You can pick up your prescription at the pharmacy counter.",
+  "d": "You can collect your medication at the pharmacy counter.",
+  "vi": "Bạn có thể nhận thuốc theo đơn tại quầy thuốc."
+ },
  "balcony": null,
  "south": null,
  "ladder": null,
@@ -432,7 +472,7 @@
  "decision": {
   "s": [
    "choice",
-   "conclusion"
+   "call"
   ],
   "g": "The board made its decision on Monday.",
   "d": "The board made its choice on Monday.",
@@ -496,12 +536,12 @@
  },
  "saving": {
   "s": [
-   "reduction",
-   "cut"
+   "cost reductions",
+   "lower costs"
   ],
-  "g": "The new policy will bring big savings to the company.",
-  "d": "The new policy will bring a major reduction in costs to the company.",
-  "vi": "Chính sách mới sẽ giúp công ty tiết kiệm được nhiều chi phí."
+  "g": "Switching suppliers led to big savings for the company.",
+  "d": "Switching suppliers greatly reduced the company's costs.",
+  "vi": "Việc đổi nhà cung cấp giúp công ty tiết kiệm được nhiều chi phí."
  },
  "hill": null,
  "kind": {
@@ -586,7 +626,7 @@
    "combination"
   ],
   "g": "The merger of the two banks was announced yesterday.",
-  "d": "The combination of the two banks was announced yesterday.",
+  "d": "It was announced yesterday that the two banks will combine.",
   "vi": "Việc sáp nhập hai ngân hàng được thông báo hôm qua."
  },
  "successful": {
@@ -729,11 +769,12 @@
  },
  "president": {
   "s": [
-   "chairperson",
-   "chief executive"
+   "chief executive",
+   "head",
+   "CEO"
   ],
   "g": "The company president will give a speech tomorrow.",
-  "d": "The chief executive will give a speech tomorrow.",
+  "d": "The head of the company will give a speech tomorrow.",
   "vi": "Chủ tịch công ty sẽ phát biểu vào ngày mai."
  },
  "license": {
@@ -826,15 +867,24 @@
   "vi": "Cửa hàng bán hàng hóa từ khắp nơi trên thế giới."
  },
  "historic": null,
- "pickup": null,
+ "pickup": {
+  "s": [
+   "collection",
+   "picking up"
+  ],
+  "g": "Your order is ready for pickup at the front desk.",
+  "d": "Your order is ready for collection at the front desk.",
+  "vi": "Đơn hàng của bạn đã sẵn sàng để nhận tại quầy lễ tân."
+ },
  "block": null,
  "preview": {
   "s": [
    "sneak peek",
-   "trailer"
+   "first look",
+   "early look"
   ],
   "g": "Guests enjoyed a preview of the new exhibit.",
-  "d": "Guests enjoyed a sneak peek of the new exhibit.",
+  "d": "Guests enjoyed an early look at the new exhibit.",
   "vi": "Khách được xem trước phần trưng bày mới."
  },
  "research": {
@@ -897,8 +947,8 @@
  "release": {
   "s": [
    "launch",
-   "issue",
-   "put out"
+   "put out",
+   "bring out"
   ],
   "g": "The company will release its new phone in May.",
   "d": "The company will launch its new phone in May.",
@@ -1053,11 +1103,11 @@
  },
  "council": {
   "s": [
-   "committee",
-   "board"
+   "local government",
+   "city officials"
   ],
   "g": "The city council approved the new parking plan.",
-  "d": "The city committee approved the new parking plan.",
+  "d": "City officials approved the new parking plan.",
   "vi": "Hội đồng thành phố đã phê duyệt kế hoạch bãi đậu xe mới."
  },
  "representative": {
@@ -1285,11 +1335,12 @@
  },
  "manual": {
   "s": [
+   "guide",
    "handbook",
-   "guidebook"
+   "instructions"
   ],
   "g": "Please read the user manual before using the machine.",
-  "d": "Please read the user handbook before using the machine.",
+  "d": "Please read the user guide before using the machine.",
   "vi": "Vui lòng đọc sách hướng dẫn sử dụng trước khi dùng máy."
  },
  "somewhere": null,
@@ -1320,7 +1371,15 @@
   "d": "The company office is on the tenth floor.",
   "vi": "Văn phòng công ty nằm ở tầng mười."
  },
- "basement": null,
+ "basement": {
+  "s": [
+   "lower level",
+   "cellar"
+  ],
+  "g": "Extra chairs are stored in the basement.",
+  "d": "Extra chairs are kept on the lower level.",
+  "vi": "Ghế dư được cất ở tầng hầm."
+ },
  "steep": null,
  "pair": null,
  "publish": {

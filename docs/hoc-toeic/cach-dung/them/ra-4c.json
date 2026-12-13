@@ -1,32 +1,542 @@
 {
-"observation":{"m":[["make an observation","The inspector made several observations about safety.","Thanh tra đưa ra vài nhận xét về an toàn."],["under observation","The patient is under observation overnight.","Bệnh nhân được theo dõi qua đêm."]],"b":["Động từ: observe (quan sát; tuân thủ: observe the rules). Đếm được khi nghĩa nhận xét.","Người quan sát: observer."]},
-"obviously":{"m":[["Obviously, + mệnh đề","Obviously, the budget needs to change.","Rõ ràng ngân sách cần thay đổi."],["obviously + adj","The room was obviously too small.","Phòng rõ ràng là quá nhỏ."]],"b":["= clearly. Tính từ: obvious (it is obvious that ...).","Part 5: bổ nghĩa cả câu / tính từ chọn obviously (adv)."]},
-"opera":{"m":[["go to the opera","We are going to the opera on Saturday.","Thứ Bảy chúng tôi đi xem nhạc kịch opera."],["an opera house","The city has a famous opera house.","Thành phố có một nhà hát opera nổi tiếng."]],"b":["Danh từ đếm được: an opera. Cụm: opera house (nhà hát opera).","Cùng nhóm: concert, ballet, theater."]},
-"originally":{"m":[["originally + V3","The store was originally a bank.","Cửa hàng này vốn là một ngân hàng."],["originally + V","We originally planned to open in May.","Ban đầu chúng tôi định khai trương vào tháng Năm."]],"b":["Họ từ: original (adj, n: bản gốc), origin (n, nguồn gốc), originate (v).","Thường đi với thì quá khứ (cái ban đầu đã đổi)."]},
-"outcome":{"m":[["the outcome of + N","The outcome of the vote will be announced today.","Kết quả cuộc bỏ phiếu sẽ được công bố hôm nay."],["a positive outcome","We hope for a positive outcome.","Chúng tôi hy vọng có kết quả tốt."]],"b":["Gần nghĩa: result. Outcome nhấn kết cục cuối cùng của một quá trình.","Đếm được: outcome(s)."]},
-"parallel":{"m":[["parallel to + N","The road runs parallel to the river.","Con đường chạy song song với dòng sông."],["a parallel between A and B","There is a parallel between the two cases.","Có điểm tương đồng giữa hai trường hợp."]],"b":["Giới từ: parallel to / with. Part 1: parallel lines (đường song song).","Cụm: in parallel (đồng thời)."]},
-"perfectly":{"m":[["perfectly + adj","The plan is perfectly clear.","Kế hoạch hoàn toàn rõ ràng."],["V + perfectly","The new printer works perfectly.","Máy in mới chạy hoàn hảo."]],"b":["Tính từ: perfect; danh từ: perfection. Động từ: perfect (hoàn thiện).","Perfectly + adj = hoàn toàn: perfectly normal."]},
-"personally":{"m":[["personally + V","I personally checked every invoice.","Chính tôi đã kiểm tra từng hóa đơn."],["Personally, + mệnh đề","Personally, I prefer the first design.","Cá nhân tôi thích mẫu đầu hơn."]],"b":["Hai nghĩa: đích thân (personally deliver) và theo ý riêng.","Họ từ: personal (adj), personnel (n, nhân sự: khác nghĩa, khác chính tả)."]},
-"pollution":{"m":[["air / water pollution","The city is trying to reduce air pollution.","Thành phố đang cố giảm ô nhiễm không khí."],["pollution from + N","Pollution from factories has dropped.","Ô nhiễm từ các nhà máy đã giảm."]],"b":["Không đếm được. Động từ: pollute; tính từ: polluted.","Cụm: noise pollution (ô nhiễm tiếng ồn)."]},
-"pop":{"m":[["pop up","A message popped up on the screen.","Một thông báo bật lên trên màn hình."],["a pop + N","He loves pop music.","Anh ấy mê nhạc pop."]],"b":["Cụm: pop-up window (cửa sổ bật lên), pop in (ghé qua nhanh).","Nghĩa nhạc: pop music."]},
-"potentially":{"m":[["potentially + adj","This is a potentially serious problem.","Đây là vấn đề có thể nghiêm trọng."],["potentially + V","The change could potentially save money.","Thay đổi này có thể tiết kiệm tiền."]],"b":["Họ từ: potential (adj: có tiềm năng; n: tiềm năng).","Thường đi với could / may: could potentially."]},
-"poverty":{"m":[["live in poverty","Many families live in poverty.","Nhiều gia đình sống trong cảnh nghèo."],["reduce poverty","The program aims to reduce poverty.","Chương trình nhằm giảm nghèo."]],"b":["Không đếm được. Tính từ: poor; trái nghĩa: wealth.","Cụm: poverty line (ngưỡng nghèo)."]},
-"pretend":{"m":[["pretend to V","He pretended to read the report.","Anh ta giả vờ đọc báo cáo."],["pretend (that) + mệnh đề","Don't pretend that nothing happened.","Đừng giả vờ như không có chuyện gì."]],"b":["Sau pretend dùng to V hoặc that + mệnh đề.","Danh từ: pretense / pretence (sự giả vờ)."]},
-"pretty":{"m":[["pretty + adj","The results were pretty good.","Kết quả khá tốt."],["a pretty + N","She wore a pretty dress.","Cô mặc một chiếc váy xinh."]],"b":["Pretty + adj (nghĩa khá) hay dùng nói chuyện thân mật; bài thi trang trọng hay dùng fairly / quite.","Nghĩa xinh chỉ nói về người, vật nhỏ."]},
-"primarily":{"m":[["primarily + adj / N","The office is used primarily for meetings.","Văn phòng chủ yếu dùng để họp."],["primarily + V","The group primarily serves local firms.","Nhóm chủ yếu phục vụ các công ty địa phương."]],"b":["= mainly. Tính từ: primary (chính: primary goal).","Part 5: primarily (adv) khác primary (adj)."]},
-"principle":{"m":[["in principle","In principle, the plan is acceptable.","Về nguyên tắc, kế hoạch chấp nhận được."],["on principle","He refused the gift on principle.","Anh từ chối món quà vì nguyên tắc."]],"b":["Dễ nhầm chính tả: principle (nguyên tắc) và principal (hiệu trưởng; chính, chủ yếu).","Đếm được: principle(s)."]},
-"pro":{"m":[["pros and cons","We listed the pros and cons of each plan.","Chúng tôi liệt kê ưu và nhược điểm của từng kế hoạch."],["a pro (chuyên nghiệp)","She is a pro at negotiating prices.","Cô ấy là tay chuyên mặc cả giá."]],"b":["Cụm cố định: pros and cons (ưu và nhược). Nghĩa người chuyên nghiệp: nói tắt của professional.","Tiền tố pro-: pro-business (ủng hộ kinh doanh)."]},
-"probability":{"m":[["the probability of + N","The probability of rain is low today.","Khả năng có mưa hôm nay thấp."],["a high / low probability","There is a high probability of delay.","Khả năng bị chậm là cao."]],"b":["Tính từ: probable; trạng từ: probably.","Giới từ: probability of."]},
-"protein":{"m":[["rich in protein","Beans are rich in protein.","Đậu giàu chất đạm."],["protein + N","The cafe sells protein snacks.","Quán bán đồ ăn nhẹ giàu đạm."]],"b":["Không đếm được: protein.","Cụm: high-protein diet (chế độ nhiều đạm)."]},
-"provision":{"m":[["the provision of + N","The provision of free meals is part of the deal.","Việc cung cấp bữa ăn miễn phí nằm trong thỏa thuận."],["a provision for + N","The contract has a provision for late payments.","Hợp đồng có điều khoản về thanh toán trễ."]],"b":["Hai nghĩa: sự cung cấp (không đếm được) và điều khoản (đếm được: provisions).","Động từ: provide (provide sb with sth)."]},
-"psychological":{"m":[["psychological + N","The study looks at psychological effects of stress.","Nghiên cứu xem xét tác động tâm lý của căng thẳng."],["be psychological","The problem is partly psychological.","Vấn đề một phần là do tâm lý."]],"b":["Họ từ: psychology (n), psychologist (n), psychologically (adv).","Gần nghĩa: mental."]},
-"pure":{"m":[["pure + N","The label says it is pure cotton.","Nhãn ghi đây là cotton nguyên chất."],["be pure","The water in the lake is very pure.","Nước trong hồ rất tinh khiết."]],"b":["Danh từ: purity; trạng từ: purely (hoàn toàn: purely a matter of cost).","Động từ: purify (làm sạch)."]},
-"random":{"m":[["a random + N","We called a random sample of customers.","Chúng tôi gọi cho một mẫu khách hàng ngẫu nhiên."],["at random","Winners are chosen at random.","Người thắng được chọn ngẫu nhiên."]],"b":["Cụm: at random (ngẫu nhiên), random sample (mẫu ngẫu nhiên).","Trạng từ: randomly."]},
-"rapidly":{"m":[["V + rapidly","The company is growing rapidly.","Công ty đang phát triển nhanh."],["rapidly + V3 / adj","The market is rapidly changing.","Thị trường đang thay đổi nhanh."]],"b":["Tính từ: rapid (a rapid increase). Part 5: bổ nghĩa động từ chọn rapidly.","= quickly (nhưng rapidly hay đi với tăng trưởng, thay đổi)."]},
-"ratio":{"m":[["the ratio of A to B","The ratio of staff to clients is one to ten.","Tỉ lệ nhân viên trên khách là một trên mười."],["in a ratio of + số","The two are mixed in a ratio of two to one.","Hai loại được pha theo tỉ lệ hai trên một."]],"b":["Giới từ: ratio of A to B; ratio between A and B.","Đếm được: ratio(s)."]},
-"react":{"m":[["react to + N","Customers reacted well to the new design.","Khách hàng phản ứng tốt với thiết kế mới."],["react by V-ing","The firm reacted by lowering its prices.","Công ty phản ứng bằng cách hạ giá."]],"b":["Giới từ: react to (không phải react on). Danh từ: reaction (reaction to sth).","Gần nghĩa: respond."]},
-"regularly":{"m":[["V + regularly","Employees should check their email regularly.","Nhân viên nên kiểm tra email thường xuyên."],["regularly + V3","The machines are regularly inspected.","Máy móc được kiểm tra định kỳ."]],"b":["Tính từ: regular (đều đặn; thường xuyên). Trái nghĩa: irregularly.","Part 5: bổ nghĩa động từ chọn regularly."]},
-"relatively":{"m":[["relatively + adj","The new model is relatively cheap.","Mẫu mới tương đối rẻ."],["relatively + adv","The system runs relatively quietly.","Hệ thống chạy khá êm."]],"b":["= comparatively, fairly. Họ từ: relative (adj), relation (n), relationship (n).","Trạng từ chỉ mức độ, đứng trước tính từ / trạng từ."]},
-"rescue":{"m":[["rescue + N","Firefighters rescued two people from the building.","Lính cứu hỏa cứu hai người khỏi tòa nhà."],["a rescue + N","The rescue team arrived within minutes.","Đội cứu hộ đến trong vài phút."]],"b":["Danh từ và động từ cùng dạng: rescue. Giới từ: rescue sb from + N.","Cụm: rescue operation, come to the rescue (đến cứu)."]},
-"resistance":{"m":[["resistance to + N","There was strong resistance to the new policy.","Có sự phản đối mạnh với chính sách mới."],["air resistance","Cyclists try to reduce air resistance.","Người đạp xe cố giảm sức cản không khí."]],"b":["Giới từ: resistance to. Động từ: resist; tính từ: resistant (resistant to heat = chịu nhiệt).","Không đếm được."]}
+ "observation": {
+  "m": [
+   [
+    "make an observation",
+    "The inspector made several observations about safety.",
+    "Thanh tra đưa ra vài nhận xét về an toàn."
+   ],
+   [
+    "under observation",
+    "The patient is under observation overnight.",
+    "Bệnh nhân được theo dõi qua đêm."
+   ]
+  ],
+  "b": [
+   "Động từ: observe (quan sát; tuân thủ: observe the rules). Đếm được khi nghĩa nhận xét.",
+   "Người quan sát: observer."
+  ]
+ },
+ "obviously": {
+  "m": [
+   [
+    "Obviously, + mệnh đề",
+    "Obviously, the budget needs to change.",
+    "Rõ ràng ngân sách cần thay đổi."
+   ],
+   [
+    "obviously + adj",
+    "The room was obviously too small.",
+    "Phòng rõ ràng là quá nhỏ."
+   ]
+  ],
+  "b": [
+   "= clearly. Tính từ: obvious (it is obvious that ...).",
+   "Part 5: bổ nghĩa cả câu / tính từ chọn obviously (adv)."
+  ]
+ },
+ "opera": {
+  "m": [
+   [
+    "go to the opera",
+    "We are going to the opera on Saturday.",
+    "Thứ Bảy chúng tôi đi xem nhạc kịch opera."
+   ],
+   [
+    "an opera house",
+    "The city has a famous opera house.",
+    "Thành phố có một nhà hát opera nổi tiếng."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được: an opera. Cụm: opera house (nhà hát opera).",
+   "Cùng nhóm: concert, ballet, theater."
+  ]
+ },
+ "originally": {
+  "m": [
+   [
+    "originally + V3",
+    "The store was originally a bank.",
+    "Cửa hàng này vốn là một ngân hàng."
+   ],
+   [
+    "originally + V",
+    "We originally planned to open in May.",
+    "Ban đầu chúng tôi định khai trương vào tháng Năm."
+   ]
+  ],
+  "b": [
+   "Họ từ: original (adj, n: bản gốc), origin (n, nguồn gốc), originate (v).",
+   "Thường đi với thì quá khứ (cái ban đầu đã đổi)."
+  ]
+ },
+ "outcome": {
+  "m": [
+   [
+    "the outcome of + N",
+    "The outcome of the vote will be announced today.",
+    "Kết quả cuộc bỏ phiếu sẽ được công bố hôm nay."
+   ],
+   [
+    "a positive outcome",
+    "We hope for a positive outcome.",
+    "Chúng tôi hy vọng có kết quả tốt."
+   ]
+  ],
+  "b": [
+   "Gần nghĩa: result. Outcome nhấn kết cục cuối cùng của một quá trình.",
+   "Đếm được: outcome(s)."
+  ]
+ },
+ "parallel": {
+  "m": [
+   [
+    "parallel to + N",
+    "The road runs parallel to the river.",
+    "Con đường chạy song song với dòng sông."
+   ],
+   [
+    "a parallel between A and B",
+    "There is a parallel between the two cases.",
+    "Có điểm tương đồng giữa hai trường hợp."
+   ]
+  ],
+  "b": [
+   "Giới từ: parallel to / with. Part 1: parallel lines (đường song song).",
+   "Cụm: in parallel (đồng thời)."
+  ]
+ },
+ "perfectly": {
+  "m": [
+   [
+    "perfectly + adj",
+    "The plan is perfectly clear.",
+    "Kế hoạch hoàn toàn rõ ràng."
+   ],
+   [
+    "V + perfectly",
+    "The new printer works perfectly.",
+    "Máy in mới chạy hoàn hảo."
+   ]
+  ],
+  "b": [
+   "Tính từ: perfect; danh từ: perfection. Động từ: perfect (hoàn thiện).",
+   "Perfectly + adj = hoàn toàn: perfectly normal."
+  ]
+ },
+ "personally": {
+  "m": [
+   [
+    "personally + V",
+    "I personally checked every invoice.",
+    "Chính tôi đã kiểm tra từng hóa đơn."
+   ],
+   [
+    "Personally, + mệnh đề",
+    "Personally, I prefer the first design.",
+    "Cá nhân tôi thích mẫu đầu hơn."
+   ]
+  ],
+  "b": [
+   "Hai nghĩa: đích thân (personally deliver) và theo ý riêng.",
+   "Họ từ: personal (adj), personnel (n, nhân sự: khác nghĩa, khác chính tả)."
+  ]
+ },
+ "pollution": {
+  "m": [
+   [
+    "air / water pollution",
+    "The city is trying to reduce air pollution.",
+    "Thành phố đang cố giảm ô nhiễm không khí."
+   ],
+   [
+    "pollution from + N",
+    "Pollution from factories has dropped.",
+    "Ô nhiễm từ các nhà máy đã giảm."
+   ]
+  ],
+  "b": [
+   "Không đếm được. Động từ: pollute; tính từ: polluted.",
+   "Cụm: noise pollution (ô nhiễm tiếng ồn)."
+  ]
+ },
+ "pop": {
+  "m": [
+   [
+    "pop up",
+    "A message popped up on the screen.",
+    "Một thông báo bật lên trên màn hình."
+   ],
+   [
+    "a pop + N",
+    "He loves pop music.",
+    "Anh ấy mê nhạc pop."
+   ]
+  ],
+  "b": [
+   "Cụm: pop-up window (cửa sổ bật lên), pop in (ghé qua nhanh).",
+   "Nghĩa nhạc: pop music."
+  ]
+ },
+ "potentially": {
+  "m": [
+   [
+    "potentially + adj",
+    "This is a potentially serious problem.",
+    "Đây là vấn đề có thể nghiêm trọng."
+   ],
+   [
+    "potentially + V",
+    "The change could potentially save money.",
+    "Thay đổi này có thể tiết kiệm tiền."
+   ]
+  ],
+  "b": [
+   "Họ từ: potential (adj: có tiềm năng; n: tiềm năng).",
+   "Thường đi với could / may: could potentially."
+  ]
+ },
+ "poverty": {
+  "m": [
+   [
+    "live in poverty",
+    "Many families live in poverty.",
+    "Nhiều gia đình sống trong cảnh nghèo."
+   ],
+   [
+    "reduce poverty",
+    "The program aims to reduce poverty.",
+    "Chương trình nhằm giảm nghèo."
+   ]
+  ],
+  "b": [
+   "Không đếm được. Tính từ: poor; trái nghĩa: wealth.",
+   "Cụm: poverty line (ngưỡng nghèo)."
+  ]
+ },
+ "pretend": {
+  "m": [
+   [
+    "pretend to V",
+    "He pretended to read the report.",
+    "Anh ta giả vờ đọc báo cáo."
+   ],
+   [
+    "pretend (that) + mệnh đề",
+    "Don't pretend that nothing happened.",
+    "Đừng giả vờ như không có chuyện gì."
+   ]
+  ],
+  "b": [
+   "Sau pretend dùng to V hoặc that + mệnh đề.",
+   "Danh từ: pretense / pretence (sự giả vờ)."
+  ]
+ },
+ "pretty": {
+  "m": [
+   [
+    "pretty + adj",
+    "The results were pretty good.",
+    "Kết quả khá tốt."
+   ],
+   [
+    "a pretty + N",
+    "She wore a pretty dress.",
+    "Cô mặc một chiếc váy xinh."
+   ]
+  ],
+  "b": [
+   "Pretty + adj (nghĩa khá) hay dùng nói chuyện thân mật; bài thi trang trọng hay dùng fairly / quite.",
+   "Nghĩa xinh chỉ nói về người, vật nhỏ."
+  ]
+ },
+ "primarily": {
+  "m": [
+   [
+    "primarily + adj / N",
+    "The office is used primarily for meetings.",
+    "Văn phòng chủ yếu dùng để họp."
+   ],
+   [
+    "primarily + V",
+    "The group primarily serves local firms.",
+    "Nhóm chủ yếu phục vụ các công ty địa phương."
+   ]
+  ],
+  "b": [
+   "= mainly. Tính từ: primary (chính: primary goal).",
+   "Part 5: primarily (adv) khác primary (adj)."
+  ]
+ },
+ "principle": {
+  "m": [
+   [
+    "in principle",
+    "In principle, the plan is acceptable.",
+    "Về nguyên tắc, kế hoạch chấp nhận được."
+   ],
+   [
+    "on principle",
+    "He refused the gift on principle.",
+    "Anh từ chối món quà vì nguyên tắc."
+   ]
+  ],
+  "b": [
+   "Dễ nhầm chính tả: principle (nguyên tắc) và principal (hiệu trưởng; chính, chủ yếu).",
+   "Đếm được: principle(s)."
+  ]
+ },
+ "pro": {
+  "m": [
+   [
+    "pros and cons",
+    "We listed the pros and cons of each plan.",
+    "Chúng tôi liệt kê ưu và nhược điểm của từng kế hoạch."
+   ],
+   [
+    "a pro (chuyên nghiệp)",
+    "She is a pro at negotiating prices.",
+    "Cô ấy là tay chuyên mặc cả giá."
+   ]
+  ],
+  "b": [
+   "Cụm cố định: pros and cons (ưu và nhược). Nghĩa người chuyên nghiệp: nói tắt của professional.",
+   "Tiền tố pro-: pro-business (ủng hộ kinh doanh)."
+  ]
+ },
+ "probability": {
+  "m": [
+   [
+    "the probability of + N",
+    "The probability of rain is low today.",
+    "Khả năng có mưa hôm nay thấp."
+   ],
+   [
+    "a high / low probability",
+    "There is a high probability of delay.",
+    "Khả năng bị chậm là cao."
+   ]
+  ],
+  "b": [
+   "Tính từ: probable; trạng từ: probably.",
+   "Giới từ: probability of."
+  ]
+ },
+ "protein": {
+  "m": [
+   [
+    "rich in protein",
+    "Beans are rich in protein.",
+    "Đậu giàu chất đạm."
+   ],
+   [
+    "protein + N",
+    "The cafe sells protein snacks.",
+    "Quán bán đồ ăn nhẹ giàu đạm."
+   ]
+  ],
+  "b": [
+   "Không đếm được: protein.",
+   "Cụm: high-protein diet (chế độ nhiều đạm)."
+  ]
+ },
+ "provision": {
+  "m": [
+   [
+    "the provision of + N",
+    "The provision of free meals is part of the deal.",
+    "Việc cung cấp bữa ăn miễn phí nằm trong thỏa thuận."
+   ],
+   [
+    "a provision for + N",
+    "The contract has a provision for late payments.",
+    "Hợp đồng có điều khoản về thanh toán trễ."
+   ]
+  ],
+  "b": [
+   "Hai nghĩa: sự cung cấp (không đếm được) và điều khoản (đếm được: provisions).",
+   "Động từ: provide (provide sb with sth)."
+  ]
+ },
+ "psychological": {
+  "m": [
+   [
+    "psychological + N",
+    "The study looks at psychological effects of stress.",
+    "Nghiên cứu xem xét tác động tâm lý của căng thẳng."
+   ],
+   [
+    "be psychological",
+    "The problem is partly psychological.",
+    "Vấn đề một phần là do tâm lý."
+   ]
+  ],
+  "b": [
+   "Họ từ: psychology (n), psychologist (n), psychologically (adv).",
+   "Gần nghĩa: mental."
+  ]
+ },
+ "pure": {
+  "m": [
+   [
+    "pure + N",
+    "The label says it is pure cotton.",
+    "Nhãn ghi đây là cotton nguyên chất."
+   ],
+   [
+    "be pure",
+    "The water in the lake is very pure.",
+    "Nước trong hồ rất tinh khiết."
+   ]
+  ],
+  "b": [
+   "Danh từ: purity; trạng từ: purely (hoàn toàn: purely a matter of cost).",
+   "Động từ: purify (làm sạch)."
+  ]
+ },
+ "random": {
+  "m": [
+   [
+    "a random + N",
+    "We called a random sample of customers.",
+    "Chúng tôi gọi cho một mẫu khách hàng ngẫu nhiên."
+   ],
+   [
+    "at random",
+    "Winners are chosen at random.",
+    "Người thắng được chọn ngẫu nhiên."
+   ]
+  ],
+  "b": [
+   "Cụm: at random (ngẫu nhiên), random sample (mẫu ngẫu nhiên).",
+   "Trạng từ: randomly."
+  ]
+ },
+ "rapidly": {
+  "m": [
+   [
+    "V + rapidly",
+    "The company is growing rapidly.",
+    "Công ty đang phát triển nhanh."
+   ],
+   [
+    "rapidly + V3 / adj",
+    "The market is rapidly changing.",
+    "Thị trường đang thay đổi nhanh."
+   ]
+  ],
+  "b": [
+   "Tính từ: rapid (a rapid increase). Part 5: bổ nghĩa động từ chọn rapidly.",
+   "= quickly (nhưng rapidly hay đi với tăng trưởng, thay đổi)."
+  ]
+ },
+ "ratio": {
+  "m": [
+   [
+    "the ratio of A to B",
+    "The ratio of staff to clients is one to ten.",
+    "Tỉ lệ nhân viên trên khách là một trên mười."
+   ],
+   [
+    "in a ratio of + số",
+    "The two are mixed in a ratio of two to one.",
+    "Hai loại được pha theo tỉ lệ hai trên một."
+   ]
+  ],
+  "b": [
+   "Giới từ: ratio of A to B; ratio between A and B.",
+   "Đếm được: ratio(s)."
+  ]
+ },
+ "react": {
+  "m": [
+   [
+    "react to + N",
+    "Customers reacted well to the new design.",
+    "Khách hàng phản ứng tốt với thiết kế mới."
+   ],
+   [
+    "react by V-ing",
+    "The firm reacted by lowering its prices.",
+    "Công ty phản ứng bằng cách hạ giá."
+   ]
+  ],
+  "b": [
+   "Giới từ: react to (không phải react on). Danh từ: reaction (reaction to sth).",
+   "Gần nghĩa: respond."
+  ]
+ },
+ "regularly": {
+  "m": [
+   [
+    "V + regularly",
+    "Employees should check their email regularly.",
+    "Nhân viên nên kiểm tra email thường xuyên."
+   ],
+   [
+    "regularly + V3",
+    "The machines are regularly inspected.",
+    "Máy móc được kiểm tra định kỳ."
+   ]
+  ],
+  "b": [
+   "Tính từ: regular (đều đặn; thường xuyên). Trái nghĩa: irregularly.",
+   "Part 5: bổ nghĩa động từ chọn regularly."
+  ]
+ },
+ "relatively": {
+  "m": [
+   [
+    "relatively + adj",
+    "The new model is relatively cheap.",
+    "Mẫu mới tương đối rẻ."
+   ],
+   [
+    "relatively + adv",
+    "The system runs relatively quietly.",
+    "Hệ thống chạy khá êm."
+   ]
+  ],
+  "b": [
+   "= comparatively, fairly. Họ từ: relative (adj), relation (n), relationship (n).",
+   "Trạng từ chỉ mức độ, đứng trước tính từ / trạng từ."
+  ]
+ },
+ "rescue": {
+  "m": [
+   [
+    "rescue + N",
+    "Firefighters rescued two people from the building.",
+    "Lính cứu hỏa cứu hai người khỏi tòa nhà."
+   ],
+   [
+    "a rescue + N",
+    "The rescue team arrived within minutes.",
+    "Đội cứu hộ đến trong vài phút."
+   ]
+  ],
+  "b": [
+   "Danh từ và động từ cùng dạng: rescue. Giới từ: rescue sb from + N.",
+   "Cụm: rescue operation, come to the rescue (đến cứu)."
+  ]
+ },
+ "resistance": {
+  "m": [
+   [
+    "resistance to + N",
+    "There was strong resistance to the new policy.",
+    "Có sự phản đối mạnh với chính sách mới."
+   ],
+   [
+    "air resistance",
+    "Cyclists try to reduce air resistance.",
+    "Người đạp xe cố giảm sức cản không khí."
+   ]
+  ],
+  "b": [
+   "Giới từ: resistance to. Động từ: resist; tính từ: resistant (resistant to heat = chịu nhiệt).",
+   "Không đếm được."
+  ]
+ }
 }

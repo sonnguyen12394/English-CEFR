@@ -1,37 +1,662 @@
-{"abide":{"m":[["abide by + N","Tenants must abide by the building rules.","Người thuê nhà phải tuân thủ nội quy tòa nhà."]],"b":["Giới từ đi kèm là by: abide by a rule / a decision. Cùng nghĩa: comply with, follow."]},
-"accent":{"m":[["have a(n) + adj + accent","She has a slight British accent.","Cô ấy có chút giọng Anh."],["the accent on + N (dấu nhấn)","The accent on the second syllable is stressed.","Dấu nhấn ở âm tiết thứ hai được đọc nhấn."]],"b":["Danh từ đếm được: a strong accent, different accents. Nói giọng của vùng nào: a Southern accent."]},
-"accustom":{"m":[["accustom oneself to + N / V-ing","New staff need time to accustom themselves to the schedule.","Nhân viên mới cần thời gian làm quen với lịch làm việc."],["be accustomed to + V-ing","Our clients are accustomed to receiving quick replies.","Khách hàng của chúng tôi quen nhận được phản hồi nhanh."]],"b":["Sau to là danh từ hoặc V-ing, không phải động từ nguyên mẫu: accustomed to working ✓, accustomed to work ✗.","Cùng nghĩa: be used to + V-ing. Phân biệt: used to + V = ngày trước từng."]},
-"actively":{"m":[["actively + V","We are actively recruiting new designers.","Chúng tôi đang tích cực tuyển nhà thiết kế mới."],["be actively involved in + N","He is actively involved in the community project.","Anh ấy tham gia tích cực vào dự án cộng đồng."]],"b":["Họ từ: active (adj), activity (n), activate (v), inactive (adj).","Trạng từ đứng trước động từ hoặc giữa be và V-ing; Part 5 hay cho chọn adv thay adj."]},
-"actress":{"m":[["a(n) + adj + actress","She is a talented actress from Hanoi.","Cô ấy là một nữ diễn viên tài năng ở Hà Nội."],["the actress who + V","The actress who won the award thanked her director.","Nữ diễn viên giành giải đã cảm ơn đạo diễn."]],"b":["Danh từ đếm được. Nam là actor; nhiều người ghi chung hiện nay hay dùng actor cho cả hai giới.","Họ từ: act (v, diễn), acting (n, nghề diễn)."]},
-"adapter":{"m":[["a power / travel adapter","Please bring a travel adapter for your charger.","Hãy mang theo bộ chuyển đổi du lịch cho cục sạc."],["an adapter for + N","We sell an adapter for older cameras.","Chúng tôi bán đầu nối cho các máy ảnh đời cũ."]],"b":["Họ từ: adapt (v, thích nghi / chuyển đổi), adaptable (adj), adaptation (n). Cũng viết là adaptor.","Phân biệt: adapter (thiết bị) và adopt (v, chọn dùng)."]},
-"additionally":{"m":[["Additionally, + mệnh đề","Additionally, parking is free for all guests.","Ngoài ra, bãi đỗ xe miễn phí cho mọi khách."],["V + additionally (cuối câu)","The hotel offers breakfast and, additionally, a free shuttle.","Khách sạn có bữa sáng và cả xe đưa đón miễn phí."]],"b":["Trạng từ nối câu, tương tự in addition, moreover, furthermore; không đi với mệnh đề phụ.","Họ từ: addition (n), additional (adj). Cụm: in addition to + N (ngoài ... ra)."]},
-"alternatively":{"m":[["Alternatively, + mệnh đề","Alternatively, you can reschedule for next week.","Hoặc bạn có thể dời sang tuần sau."],["or, alternatively, + N","Send an email or, alternatively, call our office.","Hãy gửi email, hoặc gọi đến văn phòng chúng tôi."]],"b":["Họ từ: alternative (n, adj: phương án khác), alternate (v, adj: luân phiên).","Part 5: alternatively (adv) mở đầu câu; an alternative (n) cần mạo từ."]},
-"ambassador":{"m":[["the ambassador to + nước","She was named the ambassador to Japan.","Bà được bổ nhiệm làm đại sứ tại Nhật Bản."],["a brand ambassador","The company hired a brand ambassador for its new line.","Công ty thuê một đại diện thương hiệu cho dòng sản phẩm mới."]],"b":["Giới từ to khi nói nước đến: ambassador to France. Nơi làm việc: embassy (đại sứ quán).","Danh từ đếm được; ghép brand ambassador = người quảng bá thương hiệu."]},
-"amuse":{"m":[["amuse + sb","Her jokes amused the whole audience.","Những câu đùa của cô ấy làm cả khán giả vui."],["be amused by / at + N","The manager was amused by the children's drawings.","Người quản lý thấy vui trước những bức tranh của bọn trẻ."]],"b":["Họ từ: amusing (adj, gây vui: người / vật), amused (adj, cảm thấy vui), amusement (n). Part 5 hay hỏi -ing / -ed.","amusement park = công viên giải trí."]},
-"anew":{"m":[["start / begin + anew","After the fire, the shop began anew in a different street.","Sau vụ cháy, cửa hàng làm lại từ đầu ở một con phố khác."],["V + sth + anew","The artist designed the logo anew.","Họa sĩ thiết kế lại logo từ đầu."]],"b":["Trạng từ trang trọng, đứng cuối câu; thường thay bằng again hoặc from scratch. Cụm: start anew, think anew."]},
-"announcer":{"m":[["a radio / TV announcer","The radio announcer read the traffic report.","Phát thanh viên đọc bản tin giao thông."],["the announcer + V (loa ga, sân bay)","The announcer called passengers to gate five.","Người thông báo gọi hành khách đến cửa số năm."]],"b":["Họ từ: announce (v), announcement (n, thông báo). Part 5: người dùng -er, việc thông báo dùng announcement.","Cụm: make an announcement (thông báo)."]},
-"annoy":{"m":[["annoy + sb","Constant noise can annoy neighbors.","Tiếng ồn liên tục có thể làm hàng xóm khó chịu."],["be annoyed with sb / at sth","The customer was annoyed at the long wait.","Khách hàng bực vì phải chờ lâu."]],"b":["Họ từ: annoying (adj, gây phiền), annoyed (adj, cảm thấy phiền), annoyance (n). Part 5 hay hỏi -ing / -ed.","Giới từ: annoyed with + người, annoyed at / about + việc."]},
-"annually":{"m":[["V + annually","The fee is paid annually.","Phí được trả hằng năm."],["annually + V (giữa câu)","The firm annually donates part of its profits.","Hằng năm công ty đều tặng một phần lợi nhuận."]],"b":["Họ từ: annual (adj), annually (adv), annuity (n, tiền niên kim). Cùng nghĩa: yearly, every year, once a year.","Annual report = báo cáo thường niên; annual fee = phí hằng năm."]},
-"anyhow":{"m":[["…, anyhow, + mệnh đề","Anyhow, we should start the meeting.","Dù sao thì ta cũng nên bắt đầu cuộc họp."],["V + sth + anyhow (cuối câu)","The weather was bad, but we held the event anyhow.","Thời tiết xấu nhưng chúng tôi vẫn tổ chức sự kiện."]],"b":["Văn nói thân mật; cùng nghĩa anyway, in any case. Trong văn bản trang trọng dùng nevertheless, nonetheless."]},
-"appetizer":{"m":[["an appetizer + of / with + N","The menu has an appetizer of grilled shrimp.","Thực đơn có món khai vị là tôm nướng."],["order / serve an appetizer","The waiter will serve an appetizer first.","Người phục vụ sẽ dọn món khai vị trước."]],"b":["Danh từ đếm được: an appetizer. Tiếng Anh Anh hay nói starter. Thứ tự bữa ăn: appetizer, main course, dessert.","Tính từ appetizing = hấp dẫn, ngon miệng."]},
-"appraisal":{"m":[["a performance appraisal","Your performance appraisal is on Friday.","Buổi đánh giá hiệu suất của bạn vào thứ Sáu."],["an appraisal of + N","We asked for an appraisal of the property.","Chúng tôi yêu cầu thẩm định bất động sản."]],"b":["Họ từ: appraise (v, đánh giá / định giá), appraiser (n, người thẩm định). Cụm: performance appraisal (đánh giá nhân viên), property appraisal (thẩm định bất động sản)."]},
-"apprentice":{"m":[["an apprentice + N / to + N","He works as an apprentice electrician.","Anh ấy làm thợ điện học việc."],["be an apprentice to + sb","She is an apprentice to a master baker.","Cô ấy là người học nghề của một thợ làm bánh lành nghề."]],"b":["Họ từ: apprenticeship (n, thời gian học nghề). Phân biệt: intern (thực tập sinh văn phòng) và apprentice (học nghề, thường kỹ thuật).","Danh từ đếm được."]},
-"arc":{"m":[["an arc of + N","A beautiful arc of lights covered the bridge.","Một vòng cung đèn đẹp phủ lên cây cầu."],["form / follow an arc","The path forms an arc around the lake.","Con đường vòng cung quanh hồ."]],"b":["Phân biệt: arc (cung, đường cong) và arch (cổng vòm, mái vòm).","Danh từ đếm được; cụm: in an arc (theo hình cung)."]},
-"architectural":{"m":[["architectural + N","The tour shows the city's architectural history.","Chuyến tham quan giới thiệu lịch sử kiến trúc của thành phố."],["an architectural firm","An architectural firm designed the new library.","Một công ty kiến trúc thiết kế thư viện mới."]],"b":["Họ từ: architecture (n), architect (n, kiến trúc sư), architecturally (adv). Part 5: trước danh từ chọn adj architectural.","Cụm: architectural design / plan / style."]},
-"asleep":{"m":[["be asleep","The baby is asleep in the next room.","Em bé đang ngủ ở phòng bên."],["fall asleep","Many passengers fell asleep during the flight.","Nhiều hành khách ngủ thiếp đi trong chuyến bay."]],"b":["Asleep chỉ đứng sau be / fall, không đứng trước danh từ (a asleep baby ✗; a sleeping baby ✓).","Phân biệt: sleep (v), sleepy (adj, buồn ngủ), asleep (đang ở trạng thái ngủ)."]},
-"attorney":{"m":[["an attorney for + sb","She is an attorney for the software company.","Bà là luật sư của công ty phần mềm."],["a patent / defense attorney","The firm hired a patent attorney.","Công ty thuê một luật sư về bằng sáng chế."]],"b":["Chủ yếu là tiếng Anh Mỹ; Anh gọi lawyer, solicitor, barrister. Cụm: power of attorney = giấy ủy quyền.","Danh từ đếm được. Attorney general = bộ trưởng tư pháp / tổng chưởng lý."]},
-"await":{"m":[["await + N","We await your instructions.","Chúng tôi chờ chỉ dẫn của quý vị."],["N + awaits + sb","A warm welcome awaits all guests.","Sự chào đón nồng nhiệt đang chờ mọi vị khách."]],"b":["Await là ngoại động từ, KHÔNG có giới từ for: await ✓ / wait for ✓, await for ✗.","Trang trọng; văn thư thường: We look forward to your reply / We await your reply."]},
-"bacteria":{"m":[["bacteria + V (số nhiều)","Bacteria grow quickly in warm food.","Vi khuẩn phát triển nhanh trong thức ăn ấm."],["kill / prevent + bacteria","This soap kills most bacteria.","Xà phòng này diệt phần lớn vi khuẩn."]],"b":["Bacteria là số nhiều; số ít là bacterium. Động từ chia số nhiều: bacteria are ✓.","Cụm hay gặp: harmful bacteria, antibacterial (adj, kháng khuẩn)."]},
-"balloon":{"m":[["a balloon (bóng bay)","The children held a red balloon.","Bọn trẻ cầm một quả bóng bay màu đỏ."],["a hot-air balloon","They rode in a hot-air balloon over the valley.","Họ bay khinh khí cầu qua thung lũng."]],"b":["Danh từ đếm được: balloons. Part 1: người đang thổi bóng bay hoặc tay cầm bóng bay.","Động từ balloon (phồng lên nhanh), vd. costs have ballooned (chi phí tăng vọt)."]},
-"ballroom":{"m":[["in the ballroom","The gala will be held in the ballroom.","Buổi dạ tiệc sẽ tổ chức ở sảnh tiệc."],["a hotel ballroom","The conference booked a hotel ballroom for 300 guests.","Hội nghị đặt sảnh tiệc khách sạn cho 300 khách."]],"b":["Danh từ đếm được. Sảnh lớn trong khách sạn dùng cho tiệc cưới, hội nghị.","Cụm hay gặp: grand ballroom, hotel ballroom."]},
-"banker":{"m":[["a banker at + ngân hàng","She works as a banker at a local bank.","Cô ấy làm nhân viên ngân hàng ở một ngân hàng địa phương."],["an investment banker","An investment banker advised us on the merger.","Một chuyên viên ngân hàng đầu tư tư vấn cho chúng tôi về vụ sáp nhập."]],"b":["Danh từ đếm được. Họ từ: bank (n, v), banking (n, ngành ngân hàng). Nhân viên quầy giao dịch thường gọi là teller."]},
-"bankrupt":{"m":[["go / be bankrupt","The airline went bankrupt last year.","Hãng bay đã phá sản năm ngoái."],["declare sb bankrupt","The court declared the firm bankrupt.","Tòa tuyên bố công ty phá sản."]],"b":["Họ từ: bankruptcy (n), bankrupt (adj, v). Cụm: go bankrupt (adj) và file for bankruptcy (n).","Part 5: sau go / be / become chọn adj bankrupt; sau of / for chọn n bankruptcy."]},
-"bankruptcy":{"m":[["file for bankruptcy","The retailer filed for bankruptcy in March.","Nhà bán lẻ nộp đơn phá sản vào tháng Ba."],["be on the verge of bankruptcy","The factory is on the verge of bankruptcy.","Nhà máy đang bên bờ vực phá sản."]],"b":["Danh từ đếm được và không đếm được: go into bankruptcy; many bankruptcies. Tính từ là bankrupt.","Cụm hay gặp: avoid bankruptcy, declare bankruptcy, bankruptcy protection."]},
-"barbecue":{"m":[["have / hold a barbecue","We will hold a barbecue in the garden.","Chúng tôi sẽ tổ chức tiệc nướng trong vườn."],["a barbecue for + N","The firm planned a barbecue for its employees.","Công ty lên kế hoạch tiệc nướng cho nhân viên."]],"b":["Viết tắt BBQ. Danh từ đếm được; cũng là động từ (to barbecue). Part 1: thường mô tả người đứng cạnh vỉ nướng.","Phân biệt: barbecue (tiệc / lò nướng ngoài trời) và grill (vỉ nướng, nướng)."]},
-"bargain":{"m":[["a bargain at + giá","This coat is a bargain at twenty dollars.","Chiếc áo này là món hời ở giá 20 đô."],["bargain with sb over + N","We bargained with the supplier over the price.","Chúng tôi mặc cả giá với nhà cung cấp."]],"b":["Nghĩa danh từ phổ biến nhất ở TOEIC là hàng giá hời; cụm: bargain price, bargain hunter. Động từ: bargain with sb over / for sth.","Phân biệt: bargain (món hời) và discount (khoản giảm giá)."]},
-"biology":{"m":[["study / teach + biology","He teaches biology at a high school.","Anh ấy dạy sinh học ở một trường trung học."],["a biology + N","The biology lab is on the second floor.","Phòng thí nghiệm sinh học ở tầng hai."]],"b":["Danh từ không đếm được. Họ từ: biologist (n), biological (adj), biologically (adv).","Môn học viết thường: biology, chemistry, physics."]},
-"blueprint":{"m":[["a blueprint for + N","The team drew a blueprint for the new factory.","Nhóm vẽ bản thiết kế cho nhà máy mới."],["according to the blueprint","The walls were built according to the blueprint.","Các bức tường được xây theo bản vẽ."]],"b":["Nghĩa bóng: a blueprint for success (kế hoạch chi tiết để thành công). Danh từ đếm được.","Cùng nghĩa: plan, design, drawing."]},
-"briefcase":{"m":[["carry a briefcase","He carried a briefcase to the meeting.","Anh ấy xách một chiếc cặp tài liệu đến cuộc họp."],["in / inside the briefcase","The contract is in the briefcase.","Hợp đồng ở trong cặp."]],"b":["Danh từ đếm được. Part 1: a man holding a briefcase. Nhầm với brief (ngắn gọn; bản tóm tắt) khi đọc.","Cùng loại: suitcase (va li), handbag (túi xách)."]},
-"broaden":{"m":[["broaden + N","The course will broaden your knowledge of marketing.","Khóa học sẽ mở rộng kiến thức marketing của bạn."],["broaden + one's + N","We want to broaden our customer base.","Chúng tôi muốn mở rộng tệp khách hàng."]],"b":["Họ từ: broad (adj, rộng), broadly (adv), breadth (n, bề rộng). Cùng nghĩa: expand, widen.","Phân biệt: broaden thường nói về kiến thức, tầm nhìn, thị trường; widen thường nói về chiều rộng vật lý."]},
-"broom":{"m":[["a broom and + N","He swept the floor with a broom.","Anh ấy quét sàn bằng chổi."],["sweep with a broom","She is sweeping the steps with a broom.","Cô ấy đang quét bậc thang bằng chổi."]],"b":["Part 1: người cầm chổi quét: sweep (v) the floor. Danh từ đếm được.","Cụm hay gặp: broom closet (tủ để chổi), a broom and dustpan (chổi và hốt rác)."]},
-"bug":{"m":[["a bug in + N (lỗi)","We found a bug in the app.","Chúng tôi tìm thấy một lỗi trong ứng dụng."],["fix / report a bug","Please report the bug to IT support.","Hãy báo lỗi cho bộ phận hỗ trợ IT."],["bug + sb (làm phiền)","Don't bug the manager before her meeting.","Đừng làm phiền quản lý trước buổi họp của cô ấy."]],"b":["Nghĩa lỗi phần mềm là nghĩa hay gặp ở công sở: bug fix, bug report. Động từ làm phiền là văn nói.","Cùng nghĩa lỗi: glitch, error. Con bọ: insect."]}}
+{
+ "abide": {
+  "m": [
+   [
+    "abide by + N",
+    "Tenants must abide by the building rules.",
+    "Người thuê nhà phải tuân thủ nội quy tòa nhà."
+   ]
+  ],
+  "b": [
+   "Giới từ đi kèm là by: abide by a rule / a decision. Cùng nghĩa: comply with, follow."
+  ]
+ },
+ "accent": {
+  "m": [
+   [
+    "have a(n) + adj + accent",
+    "She has a slight British accent.",
+    "Cô ấy có chút giọng Anh."
+   ],
+   [
+    "the accent on + N (dấu nhấn)",
+    "The accent on the second syllable is stressed.",
+    "Dấu nhấn ở âm tiết thứ hai được đọc nhấn."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được: a strong accent, different accents. Nói giọng của vùng nào: a Southern accent."
+  ]
+ },
+ "accustom": {
+  "m": [
+   [
+    "accustom oneself to + N / V-ing",
+    "New staff need time to accustom themselves to the schedule.",
+    "Nhân viên mới cần thời gian làm quen với lịch làm việc."
+   ],
+   [
+    "be accustomed to + V-ing",
+    "Our clients are accustomed to receiving quick replies.",
+    "Khách hàng của chúng tôi quen nhận được phản hồi nhanh."
+   ]
+  ],
+  "b": [
+   "Sau to là danh từ hoặc V-ing, không phải động từ nguyên mẫu: accustomed to working ✓, accustomed to work ✗.",
+   "Cùng nghĩa: be used to + V-ing. Phân biệt: used to + V = ngày trước từng."
+  ]
+ },
+ "actively": {
+  "m": [
+   [
+    "actively + V",
+    "We are actively recruiting new designers.",
+    "Chúng tôi đang tích cực tuyển nhà thiết kế mới."
+   ],
+   [
+    "be actively involved in + N",
+    "He is actively involved in the community project.",
+    "Anh ấy tham gia tích cực vào dự án cộng đồng."
+   ]
+  ],
+  "b": [
+   "Họ từ: active (adj), activity (n), activate (v), inactive (adj).",
+   "Trạng từ đứng trước động từ hoặc giữa be và V-ing; Part 5 hay cho chọn adv thay adj."
+  ]
+ },
+ "actress": {
+  "m": [
+   [
+    "a(n) + adj + actress",
+    "She is a talented actress from Hanoi.",
+    "Cô ấy là một nữ diễn viên tài năng ở Hà Nội."
+   ],
+   [
+    "the actress who + V",
+    "The actress who won the award thanked her director.",
+    "Nữ diễn viên giành giải đã cảm ơn đạo diễn."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Nam là actor; nhiều người ghi chung hiện nay hay dùng actor cho cả hai giới.",
+   "Họ từ: act (v, diễn), acting (n, nghề diễn)."
+  ]
+ },
+ "adapter": {
+  "m": [
+   [
+    "a power / travel adapter",
+    "Please bring a travel adapter for your charger.",
+    "Hãy mang theo bộ chuyển đổi du lịch cho cục sạc."
+   ],
+   [
+    "an adapter for + N",
+    "We sell adapters for older cameras.",
+    "Chúng tôi bán đầu nối cho các máy ảnh đời cũ."
+   ]
+  ],
+  "b": [
+   "Họ từ: adapt (v, thích nghi / chuyển đổi), adaptable (adj), adaptation (n). Cũng viết là adaptor.",
+   "Dễ nhầm: adapt (điều chỉnh, thích nghi) và adopt (chọn dùng, nhận nuôi)."
+  ]
+ },
+ "additionally": {
+  "m": [
+   [
+    "Additionally, + mệnh đề",
+    "Additionally, parking is free for all guests.",
+    "Ngoài ra, bãi đỗ xe miễn phí cho mọi khách."
+   ],
+   [
+    "V + additionally (cuối câu)",
+    "The hotel offers breakfast and, additionally, a free shuttle.",
+    "Khách sạn có bữa sáng và cả xe đưa đón miễn phí."
+   ]
+  ],
+  "b": [
+   "Trạng từ nối câu, tương tự in addition, moreover, furthermore; không đi với mệnh đề phụ.",
+   "Họ từ: addition (n), additional (adj). Cụm: in addition to + N (ngoài ... ra)."
+  ]
+ },
+ "alternatively": {
+  "m": [
+   [
+    "Alternatively, + mệnh đề",
+    "Alternatively, you can reschedule for next week.",
+    "Hoặc bạn có thể dời sang tuần sau."
+   ],
+   [
+    "or, alternatively, + N",
+    "Send an email or, alternatively, call our office.",
+    "Hãy gửi email, hoặc gọi đến văn phòng chúng tôi."
+   ]
+  ],
+  "b": [
+   "Họ từ: alternative (n, adj: phương án khác), alternate (v, adj: luân phiên).",
+   "Part 5: alternatively (adv) mở đầu câu; an alternative (n) cần mạo từ."
+  ]
+ },
+ "ambassador": {
+  "m": [
+   [
+    "the ambassador to + nước",
+    "She was named the ambassador to Japan.",
+    "Bà được bổ nhiệm làm đại sứ tại Nhật Bản."
+   ],
+   [
+    "a brand ambassador",
+    "The company hired a brand ambassador for its new line.",
+    "Công ty thuê một đại diện thương hiệu cho dòng sản phẩm mới."
+   ]
+  ],
+  "b": [
+   "Giới từ to khi nói nước đến: ambassador to France. Nơi làm việc: embassy (đại sứ quán).",
+   "Danh từ đếm được; ghép brand ambassador = người quảng bá thương hiệu."
+  ]
+ },
+ "amuse": {
+  "m": [
+   [
+    "amuse + sb",
+    "Her jokes amused the whole audience.",
+    "Những câu đùa của cô ấy làm cả khán giả vui."
+   ],
+   [
+    "be amused by / at + N",
+    "The manager was amused by the children's drawings.",
+    "Người quản lý thấy vui trước những bức tranh của bọn trẻ."
+   ]
+  ],
+  "b": [
+   "Họ từ: amusing (adj, gây vui: người / vật), amused (adj, cảm thấy vui), amusement (n). Part 5 hay hỏi -ing / -ed.",
+   "amusement park = công viên giải trí."
+  ]
+ },
+ "anew": {
+  "m": [
+   [
+    "start / begin + anew",
+    "After the fire, the shop began anew in a different street.",
+    "Sau vụ cháy, cửa hàng làm lại từ đầu ở một con phố khác."
+   ],
+   [
+    "V + sth + anew",
+    "The artist designed the logo anew.",
+    "Họa sĩ thiết kế lại logo từ đầu."
+   ]
+  ],
+  "b": [
+   "Trạng từ trang trọng, đứng cuối câu; thường thay bằng again hoặc from scratch. Cụm: start anew, think anew."
+  ]
+ },
+ "announcer": {
+  "m": [
+   [
+    "a radio / TV announcer",
+    "The radio announcer read the traffic report.",
+    "Phát thanh viên đọc bản tin giao thông."
+   ],
+   [
+    "the announcer + V (loa ga, sân bay)",
+    "The announcer called passengers to gate five.",
+    "Người thông báo gọi hành khách đến cửa số năm."
+   ]
+  ],
+  "b": [
+   "Họ từ: announce (v), announcement (n, thông báo). Part 5: người dùng -er, việc thông báo dùng announcement.",
+   "Cụm: make an announcement (thông báo)."
+  ]
+ },
+ "annoy": {
+  "m": [
+   [
+    "annoy + sb",
+    "Constant noise can annoy neighbors.",
+    "Tiếng ồn liên tục có thể làm hàng xóm khó chịu."
+   ],
+   [
+    "be annoyed with sb / at sth",
+    "The customer was annoyed at the long wait.",
+    "Khách hàng bực vì phải chờ lâu."
+   ]
+  ],
+  "b": [
+   "Họ từ: annoying (adj, gây phiền), annoyed (adj, cảm thấy phiền), annoyance (n). Part 5 hay hỏi -ing / -ed.",
+   "Giới từ: annoyed with + người, annoyed at / about + việc."
+  ]
+ },
+ "annually": {
+  "m": [
+   [
+    "V + annually",
+    "The fee is paid annually.",
+    "Phí được trả hằng năm."
+   ],
+   [
+    "annually + V (giữa câu)",
+    "The firm annually donates part of its profits.",
+    "Hằng năm công ty đều tặng một phần lợi nhuận."
+   ]
+  ],
+  "b": [
+   "Họ từ: annual (adj), annually (adv), annuity (n, tiền niên kim). Cùng nghĩa: yearly, every year, once a year.",
+   "Annual report = báo cáo thường niên; annual fee = phí hằng năm."
+  ]
+ },
+ "anyhow": {
+  "m": [
+   [
+    "…, anyhow, + mệnh đề",
+    "Anyhow, we should start the meeting.",
+    "Dù sao thì ta cũng nên bắt đầu cuộc họp."
+   ],
+   [
+    "V + sth + anyhow (cuối câu)",
+    "The weather was bad, but we held the event anyhow.",
+    "Thời tiết xấu nhưng chúng tôi vẫn tổ chức sự kiện."
+   ]
+  ],
+  "b": [
+   "Văn nói thân mật; cùng nghĩa anyway, in any case. Trong văn bản trang trọng dùng nevertheless, nonetheless."
+  ]
+ },
+ "appetizer": {
+  "m": [
+   [
+    "an appetizer + of / with + N",
+    "The menu has an appetizer of grilled shrimp.",
+    "Thực đơn có món khai vị là tôm nướng."
+   ],
+   [
+    "order / serve an appetizer",
+    "The waiter will serve an appetizer first.",
+    "Người phục vụ sẽ dọn món khai vị trước."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được: an appetizer. Tiếng Anh Anh hay nói starter. Thứ tự bữa ăn: appetizer, main course, dessert.",
+   "Tính từ appetizing = hấp dẫn, ngon miệng."
+  ]
+ },
+ "appraisal": {
+  "m": [
+   [
+    "a performance appraisal",
+    "Your performance appraisal is on Friday.",
+    "Buổi đánh giá hiệu suất của bạn vào thứ Sáu."
+   ],
+   [
+    "an appraisal of + N",
+    "We asked for an appraisal of the property.",
+    "Chúng tôi yêu cầu thẩm định bất động sản."
+   ]
+  ],
+  "b": [
+   "Họ từ: appraise (v, đánh giá / định giá), appraiser (n, người thẩm định). Cụm: performance appraisal (đánh giá nhân viên), property appraisal (thẩm định bất động sản)."
+  ]
+ },
+ "apprentice": {
+  "m": [
+   [
+    "an apprentice + N / to + N",
+    "He works as an apprentice electrician.",
+    "Anh ấy làm thợ điện học việc."
+   ],
+   [
+    "be an apprentice to + sb",
+    "She is an apprentice to a master baker.",
+    "Cô ấy là người học nghề của một thợ làm bánh lành nghề."
+   ]
+  ],
+  "b": [
+   "Họ từ: apprenticeship (n, thời gian học nghề). Phân biệt: intern (thực tập sinh văn phòng) và apprentice (học nghề, thường kỹ thuật).",
+   "Danh từ đếm được."
+  ]
+ },
+ "arc": {
+  "m": [
+   [
+    "an arc of + N",
+    "A beautiful arc of lights covered the bridge.",
+    "Một vòng cung đèn đẹp phủ lên cây cầu."
+   ],
+   [
+    "form / follow an arc",
+    "The path forms an arc around the lake.",
+    "Con đường vòng cung quanh hồ."
+   ]
+  ],
+  "b": [
+   "Phân biệt: arc (cung, đường cong) và arch (cổng vòm, mái vòm).",
+   "Danh từ đếm được; cụm: in an arc (theo hình cung)."
+  ]
+ },
+ "architectural": {
+  "m": [
+   [
+    "architectural + N",
+    "The tour shows the city's architectural history.",
+    "Chuyến tham quan giới thiệu lịch sử kiến trúc của thành phố."
+   ],
+   [
+    "an architectural firm",
+    "An architectural firm designed the new library.",
+    "Một công ty kiến trúc thiết kế thư viện mới."
+   ]
+  ],
+  "b": [
+   "Họ từ: architecture (n), architect (n, kiến trúc sư), architecturally (adv). Part 5: trước danh từ chọn adj architectural.",
+   "Cụm: architectural design / plan / style."
+  ]
+ },
+ "asleep": {
+  "m": [
+   [
+    "be asleep",
+    "The baby is asleep in the next room.",
+    "Em bé đang ngủ ở phòng bên."
+   ],
+   [
+    "fall asleep",
+    "Many passengers fell asleep during the flight.",
+    "Nhiều hành khách ngủ thiếp đi trong chuyến bay."
+   ]
+  ],
+  "b": [
+   "Asleep chỉ đứng sau be / fall, không đứng trước danh từ (a asleep baby ✗; a sleeping baby ✓).",
+   "Phân biệt: sleep (v), sleepy (adj, buồn ngủ), asleep (đang ở trạng thái ngủ)."
+  ]
+ },
+ "attorney": {
+  "m": [
+   [
+    "an attorney for + sb",
+    "She is an attorney for the software company.",
+    "Bà là luật sư của công ty phần mềm."
+   ],
+   [
+    "a patent / defense attorney",
+    "The firm hired a patent attorney.",
+    "Công ty thuê một luật sư về bằng sáng chế."
+   ]
+  ],
+  "b": [
+   "Chủ yếu là tiếng Anh Mỹ; Anh gọi lawyer, solicitor, barrister. Cụm: power of attorney = giấy ủy quyền.",
+   "Danh từ đếm được. Attorney general = bộ trưởng tư pháp / tổng chưởng lý."
+  ]
+ },
+ "await": {
+  "m": [
+   [
+    "await + N",
+    "We await your instructions.",
+    "Chúng tôi chờ chỉ dẫn của quý vị."
+   ],
+   [
+    "N + awaits + sb",
+    "A warm welcome awaits all guests.",
+    "Sự chào đón nồng nhiệt đang chờ mọi vị khách."
+   ]
+  ],
+  "b": [
+   "Await là ngoại động từ, KHÔNG có giới từ for: await ✓ / wait for ✓, await for ✗.",
+   "Trang trọng; văn thư thường: We look forward to your reply / We await your reply."
+  ]
+ },
+ "bacteria": {
+  "m": [
+   [
+    "bacteria + V (số nhiều)",
+    "Bacteria grow quickly in warm food.",
+    "Vi khuẩn phát triển nhanh trong thức ăn ấm."
+   ],
+   [
+    "kill / remove + bacteria",
+    "This soap kills most bacteria.",
+    "Xà phòng này diệt phần lớn vi khuẩn."
+   ]
+  ],
+  "b": [
+   "Bacteria là số nhiều; số ít là bacterium. Động từ chia số nhiều: bacteria are ✓.",
+   "Cụm hay gặp: harmful bacteria, antibacterial (adj, kháng khuẩn)."
+  ]
+ },
+ "balloon": {
+  "m": [
+   [
+    "a balloon (bóng bay)",
+    "The children held a red balloon.",
+    "Bọn trẻ cầm một quả bóng bay màu đỏ."
+   ],
+   [
+    "a hot-air balloon",
+    "They rode in a hot-air balloon over the valley.",
+    "Họ bay khinh khí cầu qua thung lũng."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được: balloons. Part 1: người đang thổi bóng bay hoặc tay cầm bóng bay.",
+   "Động từ balloon (phồng lên nhanh), vd. costs have ballooned (chi phí tăng vọt)."
+  ]
+ },
+ "ballroom": {
+  "m": [
+   [
+    "in the ballroom",
+    "The gala will be held in the ballroom.",
+    "Buổi dạ tiệc sẽ tổ chức ở sảnh tiệc."
+   ],
+   [
+    "a hotel ballroom",
+    "The conference booked a hotel ballroom for 300 guests.",
+    "Hội nghị đặt sảnh tiệc khách sạn cho 300 khách."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Sảnh lớn trong khách sạn dùng cho tiệc cưới, hội nghị.",
+   "Cụm hay gặp: grand ballroom, hotel ballroom."
+  ]
+ },
+ "banker": {
+  "m": [
+   [
+    "a banker at + ngân hàng",
+    "She works as a banker at a local bank.",
+    "Cô ấy làm nhân viên ngân hàng ở một ngân hàng địa phương."
+   ],
+   [
+    "an investment banker",
+    "An investment banker advised us on the merger.",
+    "Một chuyên viên ngân hàng đầu tư tư vấn cho chúng tôi về vụ sáp nhập."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Họ từ: bank (n, v), banking (n, ngành ngân hàng). Nhân viên quầy giao dịch thường gọi là teller."
+  ]
+ },
+ "bankrupt": {
+  "m": [
+   [
+    "go / be bankrupt",
+    "The airline went bankrupt last year.",
+    "Hãng bay đã phá sản năm ngoái."
+   ],
+   [
+    "declare sb bankrupt",
+    "The court declared the firm bankrupt.",
+    "Tòa tuyên bố công ty phá sản."
+   ]
+  ],
+  "b": [
+   "Họ từ: bankruptcy (n), bankrupt (adj, v). Cụm: go bankrupt (adj) và file for bankruptcy (n).",
+   "Part 5: sau go / be / become chọn adj bankrupt; sau of / for chọn n bankruptcy."
+  ]
+ },
+ "bankruptcy": {
+  "m": [
+   [
+    "file for bankruptcy",
+    "The retailer filed for bankruptcy in March.",
+    "Nhà bán lẻ nộp đơn phá sản vào tháng Ba."
+   ],
+   [
+    "be on the verge of bankruptcy",
+    "The factory is on the verge of bankruptcy.",
+    "Nhà máy đang bên bờ vực phá sản."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được và không đếm được: go into bankruptcy; many bankruptcies. Tính từ là bankrupt.",
+   "Cụm hay gặp: avoid bankruptcy, declare bankruptcy, bankruptcy protection."
+  ]
+ },
+ "barbecue": {
+  "m": [
+   [
+    "have / hold a barbecue",
+    "We will hold a barbecue in the garden.",
+    "Chúng tôi sẽ tổ chức tiệc nướng trong vườn."
+   ],
+   [
+    "a barbecue for + N",
+    "The firm planned a barbecue for its employees.",
+    "Công ty lên kế hoạch tiệc nướng cho nhân viên."
+   ]
+  ],
+  "b": [
+   "Viết tắt BBQ. Danh từ đếm được; cũng là động từ (to barbecue). Part 1: thường mô tả người đứng cạnh vỉ nướng.",
+   "Phân biệt: barbecue (tiệc / lò nướng ngoài trời) và grill (vỉ nướng, nướng)."
+  ]
+ },
+ "bargain": {
+  "m": [
+   [
+    "a bargain at + giá",
+    "This coat is a bargain at twenty dollars.",
+    "Chiếc áo này là món hời ở giá 20 đô."
+   ],
+   [
+    "bargain with sb over + N",
+    "We bargained with the supplier over the price.",
+    "Chúng tôi mặc cả giá với nhà cung cấp."
+   ]
+  ],
+  "b": [
+   "Nghĩa danh từ phổ biến nhất ở TOEIC là hàng giá hời; cụm: bargain price, bargain hunter. Động từ: bargain with sb over / for sth.",
+   "Phân biệt: bargain (món hời) và discount (khoản giảm giá)."
+  ]
+ },
+ "biology": {
+  "m": [
+   [
+    "study / teach + biology",
+    "He teaches biology at a high school.",
+    "Anh ấy dạy sinh học ở một trường trung học."
+   ],
+   [
+    "a biology + N",
+    "The biology lab is on the second floor.",
+    "Phòng thí nghiệm sinh học ở tầng hai."
+   ]
+  ],
+  "b": [
+   "Danh từ không đếm được. Họ từ: biologist (n), biological (adj), biologically (adv).",
+   "Môn học viết thường: biology, chemistry, physics."
+  ]
+ },
+ "blueprint": {
+  "m": [
+   [
+    "a blueprint for + N",
+    "The team drew a blueprint for the new factory.",
+    "Nhóm vẽ bản thiết kế cho nhà máy mới."
+   ],
+   [
+    "according to the blueprint",
+    "The walls were built according to the blueprint.",
+    "Các bức tường được xây theo bản vẽ."
+   ]
+  ],
+  "b": [
+   "Nghĩa bóng: a blueprint for success (kế hoạch chi tiết để thành công). Danh từ đếm được.",
+   "Cùng nghĩa: plan, design, drawing."
+  ]
+ },
+ "briefcase": {
+  "m": [
+   [
+    "carry a briefcase",
+    "He carried a briefcase to the meeting.",
+    "Anh ấy xách một chiếc cặp tài liệu đến cuộc họp."
+   ],
+   [
+    "in / inside the briefcase",
+    "The contract is in the briefcase.",
+    "Hợp đồng ở trong cặp."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Part 1: a man holding a briefcase. Nhầm với brief (ngắn gọn; bản tóm tắt) khi đọc.",
+   "Cùng loại: suitcase (va li), handbag (túi xách)."
+  ]
+ },
+ "broaden": {
+  "m": [
+   [
+    "broaden + N",
+    "The course will broaden your knowledge of marketing.",
+    "Khóa học sẽ mở rộng kiến thức marketing của bạn."
+   ],
+   [
+    "broaden + one's + N",
+    "We want to broaden our customer base.",
+    "Chúng tôi muốn mở rộng tệp khách hàng."
+   ]
+  ],
+  "b": [
+   "Họ từ: broad (adj, rộng), broadly (adv), breadth (n, bề rộng). Cùng nghĩa: expand, widen.",
+   "Phân biệt: broaden thường nói về kiến thức, tầm nhìn, thị trường; widen thường nói về chiều rộng vật lý."
+  ]
+ },
+ "broom": {
+  "m": [
+   [
+    "a broom and + N",
+    "He swept the floor with a broom.",
+    "Anh ấy quét sàn bằng chổi."
+   ],
+   [
+    "sweep with a broom",
+    "She is sweeping the steps with a broom.",
+    "Cô ấy đang quét bậc thang bằng chổi."
+   ]
+  ],
+  "b": [
+   "Part 1: người cầm chổi quét: sweep (v) the floor. Danh từ đếm được.",
+   "Cụm hay gặp: broom closet (tủ để chổi), a broom and dustpan (chổi và hốt rác)."
+  ]
+ },
+ "bug": {
+  "m": [
+   [
+    "a bug in + N (lỗi)",
+    "We found a bug in the app.",
+    "Chúng tôi tìm thấy một lỗi trong ứng dụng."
+   ],
+   [
+    "fix / report a bug",
+    "Please report the bug to IT support.",
+    "Hãy báo lỗi cho bộ phận hỗ trợ IT."
+   ],
+   [
+    "bug + sb (làm phiền)",
+    "Don't bug the manager before her meeting.",
+    "Đừng làm phiền quản lý trước buổi họp của cô ấy."
+   ]
+  ],
+  "b": [
+   "Nghĩa lỗi phần mềm là nghĩa hay gặp ở công sở: bug fix, bug report. Động từ làm phiền là văn nói.",
+   "Cùng nghĩa lỗi: glitch, error. Con bọ: insect."
+  ]
+ }
+}

@@ -1,44 +1,768 @@
 {
-"differ":{"m":[["differ from + N","Our prices differ from those of our competitors.","Giá của chúng tôi khác giá của đối thủ."],["differ in + N","The two plans differ in cost.","Hai kế hoạch khác nhau về chi phí."]],"b":["Giới từ: differ from (khác với), differ in (khác ở điểm nào).","Họ từ: different (adj), difference (n)."]},
-"differently":{"m":[["V + differently","Each branch handles returns differently.","Mỗi chi nhánh xử lý hàng trả lại một cách khác nhau."],["differently from + N","She thinks differently from her colleagues.","Cô ấy suy nghĩ khác với đồng nghiệp."]],"b":["Trạng từ của different. Sau differently dùng from (Mỹ cũng dùng than).","Part 5: bổ nghĩa động từ chọn differently, không chọn different."]},
-"disagree":{"m":[["disagree with + sb / N","I disagree with the new schedule.","Tôi không đồng ý với lịch mới."],["disagree about / on + N","The partners disagree on the budget.","Các đối tác bất đồng về ngân sách."]],"b":["Giới từ: disagree with (ai / ý kiến), about / on (vấn đề).","Danh từ: disagreement. Trái nghĩa: agree."]},
-"disaster":{"m":[["a natural disaster","The region was hit by a natural disaster.","Vùng này bị thiên tai tàn phá."],["a disaster for + N","The delay was a disaster for the project.","Việc chậm trễ là thảm họa cho dự án."]],"b":["Số nhiều: disasters. Tính từ: disastrous (thảm khốc).","Cụm: disaster relief (cứu trợ thiên tai)."]},
-"discipline":{"m":[["show discipline","Good managers show discipline with spending.","Quản lý giỏi biết kỷ luật trong chi tiêu."],["a discipline (lĩnh vực)","Law is a discipline that requires careful reading.","Luật là lĩnh vực đòi hỏi đọc kỹ."]],"b":["Nghĩa kỷ luật: không đếm được; nghĩa lĩnh vực: đếm được (a discipline).","Tính từ: disciplinary (disciplinary action = hình thức kỷ luật)."]},
-"disk":{"m":[["a hard disk","Back up the files on a hard disk.","Hãy sao lưu tệp vào ổ cứng."],["disk space","The program needs more disk space.","Chương trình cần thêm dung lượng đĩa."]],"b":["Đĩa máy tính viết disk (hard disk); CD / DVD thường viết disc.","Cụm: disk space (dung lượng đĩa)."]},
-"disorder":{"m":[["in disorder","The files were left in disorder.","Các tập hồ sơ bị bỏ lộn xộn."],["a sleep disorder","Many workers suffer from a sleep disorder.","Nhiều người lao động bị rối loạn giấc ngủ."]],"b":["Nghĩa lộn xộn: không đếm được; nghĩa bệnh rối loạn: đếm được (a sleep disorder).","Trái nghĩa: order (trật tự)."]},
-"distant":{"m":[["in the distant future","We plan to expand in the distant future.","Chúng tôi dự định mở rộng trong tương lai xa."],["be distant from + N","The hotel is distant from the city center.","Khách sạn cách xa trung tâm thành phố."]],"b":["Họ từ: distance (n: in the distance, a short distance).","Distant là tính từ đứng trước danh từ (distant countries); nói xa ở vị ngữ thường dùng far."]},
-"distinct":{"m":[["a distinct + N","The two products have distinct features.","Hai sản phẩm có đặc điểm riêng biệt."],["be distinct from + N","This model is distinct from the older one.","Mẫu này khác hẳn mẫu cũ."]],"b":["Phân biệt: distinct (rõ rệt, riêng biệt) và distinctive (đặc trưng, dễ nhận ra).","Trạng từ: distinctly."]},
-"diversity":{"m":[["diversity in + N","The company values diversity in the workplace.","Công ty coi trọng sự đa dạng ở nơi làm việc."],["a diversity of + N","The market offers a diversity of products.","Thị trường có nhiều loại sản phẩm đa dạng."]],"b":["Thường không đếm được. Tính từ: diverse; động từ: diversify (đa dạng hóa).","Cụm: cultural diversity."]},
-"dominate":{"m":[["dominate + N","Two firms dominate the local market.","Hai công ty chiếm ưu thế trên thị trường địa phương."],["be dominated by + N","The sector is dominated by large companies.","Lĩnh vực này do các công ty lớn chi phối."]],"b":["Họ từ: dominant (adj), dominance (n).","Dominate là ngoại động từ: dominate the market (không cần giới từ)."]},
-"drama":{"m":[["a drama about + N","They watched a drama about a family business.","Họ xem một bộ phim truyền hình về doanh nghiệp gia đình."],["a TV drama","She writes scripts for a TV drama.","Cô viết kịch bản cho một phim truyền hình."]],"b":["Tính từ: dramatic (đáng kể, kịch tính): a dramatic increase = tăng mạnh. Hay gặp ở Part 5.","Phim hài: comedy."]},
-"drug":{"m":[["a prescription drug","You need a prescription for this drug.","Bạn cần đơn thuốc để mua loại thuốc này."],["a drug for + N","This drug is for treating headaches.","Thuốc này dùng để chữa đau đầu."]],"b":["Phân biệt: medicine (thuốc nói chung) và drug (một loại thuốc cụ thể; cũng có nghĩa ma túy).","Hiệu thuốc: drugstore / pharmacy (Mỹ), chemist's (Anh)."]},
-"earth":{"m":[["the Earth","The Earth takes a year to orbit the sun.","Trái Đất mất một năm để quay quanh mặt trời."],["on earth","What on earth is causing the delay?","Rốt cuộc điều gì đang gây ra chậm trễ?"],["earth (đất)","Fill the pot with fresh earth.","Hãy đổ đất mới vào chậu."]],"b":["Trái Đất viết hoa Earth; nghĩa đất trồng viết thường earth (gần nghĩa soil).","Cụm on earth dùng để nhấn mạnh trong câu hỏi."]},
-"easily":{"m":[["V + easily","Customers can easily find the store online.","Khách dễ dàng tìm thấy cửa hàng trên mạng."],["easily + adj","The app is easily accessible from any phone.","Ứng dụng dễ dàng truy cập từ mọi điện thoại."]],"b":["Part 5: bổ nghĩa động từ / tính từ chọn easily (adv); sau be chọn easy (adj).","Cụm: easy to use / easily accessible."]},
-"economic":{"m":[["economic + N","The economic outlook looks positive.","Triển vọng kinh tế có vẻ tích cực."],["economic growth","Economic growth slowed this quarter.","Tăng trưởng kinh tế chậm lại trong quý này."]],"b":["Phân biệt: economic (thuộc kinh tế) và economical (tiết kiệm: an economical car).","Danh từ: economy (nền kinh tế), economics (môn kinh tế học)."]},
-"educate":{"m":[["educate sb about + N","The campaign educates customers about recycling.","Chiến dịch giúp khách hàng hiểu về tái chế."],["be educated at + N","She was educated at a university in Canada.","Cô học đại học ở Canada."]],"b":["Họ từ: education (n), educator (n), educational (adj).","Giới từ: educate sb about / on sth."]},
-"elderly":{"m":[["elderly + N","Elderly passengers may board first.","Hành khách lớn tuổi được lên trước."],["the elderly","The clinic offers free checkups for the elderly.","Phòng khám khám miễn phí cho người cao tuổi."]],"b":["The elderly = người cao tuổi (nghĩa số nhiều, không thêm -s).","Lịch sự hơn old; cũng nói senior citizens."]},
-"element":{"m":[["an element of + N","The plan has an element of risk.","Kế hoạch có yếu tố rủi ro."],["a key element","Teamwork is a key element of success.","Làm việc nhóm là yếu tố then chốt của thành công."]],"b":["Danh từ đếm được. Gần nghĩa: component, factor.","Cụm: key element (yếu tố then chốt)."]},
-"email":{"m":[["send an email to + sb","Please send an email to the manager.","Vui lòng gửi email cho quản lý."],["email sb sth","I will email you the schedule today.","Hôm nay tôi sẽ gửi email lịch cho bạn."]],"b":["Danh từ đếm được: an email; hoặc by email. Động từ: email sb (không thêm to).","Cụm: email address (địa chỉ email)."]},
-"emotion":{"m":[["show emotion","He tried not to show emotion.","Anh ấy cố không để lộ cảm xúc."],["mixed emotions","She felt mixed emotions about leaving.","Cô ấy có cảm xúc lẫn lộn khi ra đi."]],"b":["Danh từ đếm được: emotions. Tính từ: emotional; trạng từ: emotionally.","Giới từ: emotion about sth."]},
-"emotional":{"m":[["an emotional + N","She gave an emotional speech at the ceremony.","Cô đọc một bài phát biểu xúc động trong buổi lễ."],["feel emotional","He felt emotional on his last day.","Anh ấy xúc động vào ngày làm việc cuối."]],"b":["Danh từ: emotion. Trạng từ: emotionally.","Emotional (xúc động; thuộc cảm xúc) khác sensitive (nhạy cảm)."]},
-"emphasis":{"m":[["place emphasis on + N","The firm places emphasis on customer service.","Công ty đặt trọng tâm vào dịch vụ khách hàng."],["with emphasis on + N","The course covers marketing, with emphasis on social media.","Khóa học dạy tiếp thị, chú trọng mạng xã hội."]],"b":["Giới từ: emphasis on (không dùng in / at). Số nhiều: emphases.","Động từ: emphasize (nhấn mạnh)."]},
-"enterprise":{"m":[["a small enterprise","The program supports small enterprises.","Chương trình hỗ trợ các doanh nghiệp nhỏ."],["show enterprise","The team showed great enterprise in opening new markets.","Nhóm rất dám nghĩ dám làm khi mở thị trường mới."]],"b":["Nghĩa hay gặp ở TOEIC: doanh nghiệp (small / private enterprise). Người: entrepreneur (doanh nhân).","Tính từ: enterprising (dám nghĩ dám làm)."]},
-"entirely":{"m":[["entirely + adj","The decision was entirely his own.","Quyết định hoàn toàn là của anh ấy."],["entirely + V3","The building was entirely rebuilt.","Tòa nhà được xây lại hoàn toàn."]],"b":["= completely, wholly. Not entirely = chưa hoàn toàn.","Họ từ: entire (adj: the entire staff), entirety (n)."]},
-"evidence":{"m":[["evidence of + N","There is evidence of a data leak.","Có bằng chứng về một vụ rò rỉ dữ liệu."],["evidence that + mệnh đề","We have evidence that the part was faulty.","Chúng tôi có bằng chứng linh kiện bị lỗi."]],"b":["Không đếm được: some evidence / a piece of evidence (không nói evidences ✗).","Tính từ: evident (rõ ràng); trạng từ: evidently."]},
-"existence":{"m":[["come into existence","The company came into existence in 1998.","Công ty ra đời năm 1998."],["in existence","The oldest bank in existence is in Italy.","Ngân hàng lâu đời nhất còn tồn tại nằm ở Ý."]],"b":["Không đếm được. Động từ: exist (tồn tại).","Cụm: in existence (hiện còn tồn tại), come into existence (ra đời)."]},
-"experimental":{"m":[["experimental + N","The firm tested an experimental device.","Công ty thử nghiệm một thiết bị mẫu."],["be experimental","The new program is still experimental.","Chương trình mới vẫn đang thử nghiệm."]],"b":["Họ từ: experiment (n, v: thí nghiệm), experimentation (n).","Gần nghĩa: trial, pilot (chạy thử)."]},
-"expose":{"m":[["expose sth to + N","Do not expose the device to water.","Không để thiết bị tiếp xúc với nước."],["expose + N (phơi bày)","The report exposed several safety problems.","Báo cáo phơi bày nhiều vấn đề an toàn."]],"b":["Giới từ: expose A to B (để A tiếp xúc B).","Họ từ: exposure (n, sự tiếp xúc; sự phơi bày). Part 1: exposed pipes = ống lộ ra."]},
-"expression":{"m":[["an expression of + N","Please accept this gift as an expression of thanks.","Xin nhận món quà này như lời tỏ lòng cảm ơn."],["an expression on sb's face","She had a worried expression on her face.","Cô ấy có vẻ mặt lo lắng."]],"b":["Hai nghĩa: sự biểu đạt và nét mặt. Động từ: express (bày tỏ).","Cụm: facial expression (nét mặt)."]},
-"extent":{"m":[["to some / a large extent","To a large extent, the plan succeeded.","Ở mức độ lớn, kế hoạch đã thành công."],["the extent of + N","We are checking the extent of the damage.","Chúng tôi đang xem xét mức độ thiệt hại."]],"b":["Cụm cố định: to some extent, to a large extent, to what extent. Giới từ là to.","Danh từ không đếm được."]},
-"external":{"m":[["external + N","The firm hired an external auditor.","Công ty thuê một kiểm toán viên bên ngoài."],["an external hard drive","Save a copy on an external hard drive.","Hãy lưu một bản vào ổ cứng ngoài."]],"b":["Trái nghĩa: internal (nội bộ).","Trạng từ: externally."]},
-"extraordinary":{"m":[["an extraordinary + N","The team showed extraordinary skill.","Nhóm thể hiện kỹ năng phi thường."],["an extraordinary meeting","An extraordinary meeting was called for Monday.","Một cuộc họp bất thường được triệu tập vào thứ Hai."]],"b":["Trái nghĩa: ordinary (bình thường).","Cụm: extraordinary general meeting (đại hội cổ đông bất thường)."]},
-"fairly":{"m":[["fairly + adj","The room is fairly quiet at night.","Phòng khá yên tĩnh vào ban đêm."],["treat sb fairly","All employees should be treated fairly.","Mọi nhân viên cần được đối xử công bằng."]],"b":["Hai nghĩa: khá (fairly good, nhẹ hơn very) và công bằng.","Họ từ: fair (adj), unfair (adj, bất công)."]},
-"faithfully":{"m":[["serve + sb + faithfully","He served the company faithfully for twenty years.","Ông tận tụy phục vụ công ty suốt hai mươi năm."],["Yours faithfully (kết thư)","Start with Dear Sir, then end with Yours faithfully.","Mở thư bằng Dear Sir thì kết bằng Yours faithfully."]],"b":["Thư Anh: Dear Sir / Madam → Yours faithfully; Dear Mr. Lee → Yours sincerely.","Họ từ: faithful (adj, trung thành)."]},
-"false":{"m":[["a false + N","The label contained a false claim.","Nhãn có thông tin sai sự thật."],["true or false","Read the text and say true or false.","Đọc bài rồi cho biết đúng hay sai."]],"b":["Trái nghĩa: true (đúng). Cụm: false alarm (báo động giả).","Danh từ: falsehood (điều sai); động từ: falsify (làm giả)."]},
-"fault":{"m":[["be sb's fault","The delay was not my fault.","Việc chậm trễ không phải lỗi của tôi."],["a fault in + N","Engineers found a fault in the wiring.","Các kỹ sư phát hiện lỗi hỏng ở hệ dây điện."],["be at fault","The driver was at fault.","Tài xế là người có lỗi."]],"b":["Cụm: be at fault (có lỗi), find fault with sb (bới móc).","Nghĩa lỗi hỏng đếm được: a fault in the system."]},
-"favorite":{"m":[["a favorite + N","This is my favorite restaurant.","Đây là nhà hàng tôi thích nhất."],["a favorite of + sb","This dish is a favorite of our customers.","Món này được khách hàng của chúng tôi ưa chuộng."]],"b":["Anh viết favourite.","Danh từ: a favorite (món, người được ưa chuộng)."]},
-"federal":{"m":[["federal + N","Federal law requires employers to keep records.","Luật liên bang yêu cầu chủ doanh nghiệp lưu hồ sơ."],["the federal government","The federal government announced new rules.","Chính phủ liên bang công bố quy định mới."]],"b":["Hay gặp ở Mỹ: federal law, federal tax. Trái nghĩa: local, state.","Danh từ: federation (liên đoàn)."]},
-"feed":{"m":[["feed + N","Please feed the cat while I am away.","Làm ơn cho mèo ăn khi tôi đi vắng."],["feed A into B","Feed the paper into the printer tray.","Nạp giấy vào khay máy in."]],"b":["Chia: feed – fed – fed.","Nghĩa kỹ thuật: feed paper (nạp giấy), data feed (nguồn cấp dữ liệu)."]},
-"fiction":{"m":[["a work of fiction","The novel is a work of fiction.","Cuốn tiểu thuyết là một tác phẩm hư cấu."],["science fiction","He reads science fiction on the train.","Anh ấy đọc truyện khoa học viễn tưởng trên tàu."]],"b":["Không đếm được. Trái nghĩa: nonfiction (phi hư cấu).","Tính từ: fictional (hư cấu)."]},
-"finally":{"m":[["Finally, + mệnh đề","Finally, please sign the form.","Cuối cùng, xin ký vào biểu mẫu."],["finally + V3","The new store has finally opened.","Cửa hàng mới cuối cùng đã mở cửa."]],"b":["Phân biệt: finally (adv, sau cùng) và final (adj: the final report).","Gần nghĩa: at last (sau chờ đợi), lastly (liệt kê mục cuối)."]}
+ "differ": {
+  "m": [
+   [
+    "differ from + N",
+    "Our prices differ from those of our competitors.",
+    "Giá của chúng tôi khác giá của đối thủ."
+   ],
+   [
+    "differ in + N",
+    "The two plans differ in cost.",
+    "Hai kế hoạch khác nhau về chi phí."
+   ]
+  ],
+  "b": [
+   "Giới từ: differ from (khác với), differ in (khác ở điểm nào).",
+   "Họ từ: different (adj), difference (n)."
+  ]
+ },
+ "differently": {
+  "m": [
+   [
+    "V + differently",
+    "Each branch handles returns differently.",
+    "Mỗi chi nhánh xử lý hàng trả lại một cách khác nhau."
+   ],
+   [
+    "differently from + N",
+    "She thinks differently from her colleagues.",
+    "Cô ấy suy nghĩ khác với đồng nghiệp."
+   ]
+  ],
+  "b": [
+   "Trạng từ của different. Sau differently dùng from (Mỹ cũng dùng than).",
+   "Part 5: bổ nghĩa động từ chọn differently, không chọn different."
+  ]
+ },
+ "disagree": {
+  "m": [
+   [
+    "disagree with + sb / N",
+    "I disagree with the new schedule.",
+    "Tôi không đồng ý với lịch mới."
+   ],
+   [
+    "disagree about / on + N",
+    "The partners disagree on the budget.",
+    "Các đối tác bất đồng về ngân sách."
+   ]
+  ],
+  "b": [
+   "Giới từ: disagree with (ai / ý kiến), about / on (vấn đề).",
+   "Danh từ: disagreement. Trái nghĩa: agree."
+  ]
+ },
+ "disaster": {
+  "m": [
+   [
+    "a natural disaster",
+    "The region was hit by a natural disaster.",
+    "Vùng này bị thiên tai tàn phá."
+   ],
+   [
+    "a disaster for + N",
+    "The delay was a disaster for the project.",
+    "Việc chậm trễ là thảm họa cho dự án."
+   ]
+  ],
+  "b": [
+   "Số nhiều: disasters. Tính từ: disastrous (thảm khốc).",
+   "Cụm: disaster relief (cứu trợ thiên tai)."
+  ]
+ },
+ "discipline": {
+  "m": [
+   [
+    "show discipline",
+    "Good managers show discipline with spending.",
+    "Quản lý giỏi biết kỷ luật trong chi tiêu."
+   ],
+   [
+    "a discipline (lĩnh vực)",
+    "Law is a discipline that requires careful reading.",
+    "Luật là lĩnh vực đòi hỏi đọc kỹ."
+   ]
+  ],
+  "b": [
+   "Nghĩa kỷ luật: không đếm được; nghĩa lĩnh vực: đếm được (a discipline).",
+   "Tính từ: disciplinary (disciplinary action = hình thức kỷ luật)."
+  ]
+ },
+ "disk": {
+  "m": [
+   [
+    "a hard disk",
+    "Back up the files on a hard disk.",
+    "Hãy sao lưu tệp vào ổ cứng."
+   ],
+   [
+    "disk space",
+    "The program needs more disk space.",
+    "Chương trình cần thêm dung lượng đĩa."
+   ]
+  ],
+  "b": [
+   "Đĩa máy tính viết disk (hard disk); CD / DVD thường viết disc.",
+   "Cụm: disk space (dung lượng đĩa)."
+  ]
+ },
+ "disorder": {
+  "m": [
+   [
+    "in disorder",
+    "The files were left in disorder.",
+    "Các tập hồ sơ bị bỏ lộn xộn."
+   ],
+   [
+    "a sleep disorder",
+    "Many workers suffer from a sleep disorder.",
+    "Nhiều người lao động bị rối loạn giấc ngủ."
+   ]
+  ],
+  "b": [
+   "Nghĩa lộn xộn: không đếm được; nghĩa bệnh rối loạn: đếm được (a sleep disorder).",
+   "Trái nghĩa: order (trật tự)."
+  ]
+ },
+ "distant": {
+  "m": [
+   [
+    "in the distant future",
+    "We plan to expand in the distant future.",
+    "Chúng tôi dự định mở rộng trong tương lai xa."
+   ],
+   [
+    "be distant from + N",
+    "The hotel is distant from the city center.",
+    "Khách sạn cách xa trung tâm thành phố."
+   ]
+  ],
+  "b": [
+   "Họ từ: distance (n: in the distance, a short distance).",
+   "Distant là tính từ đứng trước danh từ (distant countries); nói xa ở vị ngữ thường dùng far."
+  ]
+ },
+ "distinct": {
+  "m": [
+   [
+    "a distinct + N",
+    "The two products have distinct features.",
+    "Hai sản phẩm có đặc điểm riêng biệt."
+   ],
+   [
+    "be distinct from + N",
+    "This model is distinct from the older one.",
+    "Mẫu này khác hẳn mẫu cũ."
+   ]
+  ],
+  "b": [
+   "Phân biệt: distinct (rõ rệt, riêng biệt) và distinctive (đặc trưng, dễ nhận ra).",
+   "Trạng từ: distinctly."
+  ]
+ },
+ "diversity": {
+  "m": [
+   [
+    "diversity in + N",
+    "The company values diversity in the workplace.",
+    "Công ty coi trọng sự đa dạng ở nơi làm việc."
+   ],
+   [
+    "a diversity of + N",
+    "The market offers a diversity of products.",
+    "Thị trường có nhiều loại sản phẩm đa dạng."
+   ]
+  ],
+  "b": [
+   "Thường không đếm được. Tính từ: diverse; động từ: diversify (đa dạng hóa).",
+   "Cụm: cultural diversity."
+  ]
+ },
+ "dominate": {
+  "m": [
+   [
+    "dominate + N",
+    "Two firms dominate the local market.",
+    "Hai công ty chiếm ưu thế trên thị trường địa phương."
+   ],
+   [
+    "be dominated by + N",
+    "The sector is dominated by large companies.",
+    "Lĩnh vực này do các công ty lớn chi phối."
+   ]
+  ],
+  "b": [
+   "Họ từ: dominant (adj), dominance (n).",
+   "Dominate là ngoại động từ: dominate the market (không cần giới từ)."
+  ]
+ },
+ "drama": {
+  "m": [
+   [
+    "a drama about + N",
+    "They watched a drama about a family business.",
+    "Họ xem một bộ phim truyền hình về doanh nghiệp gia đình."
+   ],
+   [
+    "a TV drama",
+    "She writes scripts for a TV drama.",
+    "Cô viết kịch bản cho một phim truyền hình."
+   ]
+  ],
+  "b": [
+   "Tính từ: dramatic (đáng kể, kịch tính): a dramatic increase = tăng mạnh. Hay gặp ở Part 5.",
+   "Phim hài: comedy."
+  ]
+ },
+ "drug": {
+  "m": [
+   [
+    "a prescription drug",
+    "You need a prescription for this drug.",
+    "Bạn cần đơn thuốc để mua loại thuốc này."
+   ],
+   [
+    "a drug for + N",
+    "This drug is for treating headaches.",
+    "Thuốc này dùng để chữa đau đầu."
+   ]
+  ],
+  "b": [
+   "Phân biệt: medicine (thuốc nói chung) và drug (một loại thuốc cụ thể; cũng có nghĩa ma túy).",
+   "Hiệu thuốc: drugstore / pharmacy (Mỹ), chemist's (Anh)."
+  ]
+ },
+ "earth": {
+  "m": [
+   [
+    "the Earth",
+    "The Earth takes a year to orbit the sun.",
+    "Trái Đất mất một năm để quay quanh mặt trời."
+   ],
+   [
+    "on earth",
+    "What on earth is causing the delay?",
+    "Rốt cuộc điều gì đang gây ra chậm trễ?"
+   ],
+   [
+    "earth (đất)",
+    "Fill the pot with fresh earth.",
+    "Hãy đổ đất mới vào chậu."
+   ]
+  ],
+  "b": [
+   "Trái Đất viết hoa Earth; nghĩa đất trồng viết thường earth (gần nghĩa soil).",
+   "Cụm on earth dùng để nhấn mạnh trong câu hỏi."
+  ]
+ },
+ "easily": {
+  "m": [
+   [
+    "V + easily",
+    "Customers can easily find the store online.",
+    "Khách dễ dàng tìm thấy cửa hàng trên mạng."
+   ],
+   [
+    "easily + adj",
+    "The app is easily accessible from any phone.",
+    "Ứng dụng dễ dàng truy cập từ mọi điện thoại."
+   ]
+  ],
+  "b": [
+   "Part 5: bổ nghĩa động từ / tính từ chọn easily (adv); sau be chọn easy (adj).",
+   "Cụm: easy to use / easily accessible."
+  ]
+ },
+ "economic": {
+  "m": [
+   [
+    "economic + N",
+    "The economic outlook looks positive.",
+    "Triển vọng kinh tế có vẻ tích cực."
+   ],
+   [
+    "economic growth",
+    "Economic growth slowed this quarter.",
+    "Tăng trưởng kinh tế chậm lại trong quý này."
+   ]
+  ],
+  "b": [
+   "Phân biệt: economic (thuộc kinh tế) và economical (tiết kiệm: an economical car).",
+   "Danh từ: economy (nền kinh tế), economics (môn kinh tế học)."
+  ]
+ },
+ "educate": {
+  "m": [
+   [
+    "educate sb about + N",
+    "The campaign educates customers about recycling.",
+    "Chiến dịch giúp khách hàng hiểu về tái chế."
+   ],
+   [
+    "be educated at + N",
+    "She was educated at a university in Canada.",
+    "Cô học đại học ở Canada."
+   ]
+  ],
+  "b": [
+   "Họ từ: education (n), educator (n), educational (adj).",
+   "Giới từ: educate sb about / on sth."
+  ]
+ },
+ "elderly": {
+  "m": [
+   [
+    "elderly + N",
+    "Elderly passengers may board first.",
+    "Hành khách lớn tuổi được lên trước."
+   ],
+   [
+    "the elderly",
+    "The clinic offers free checkups for the elderly.",
+    "Phòng khám khám miễn phí cho người cao tuổi."
+   ]
+  ],
+  "b": [
+   "The elderly = người cao tuổi (nghĩa số nhiều, không thêm -s).",
+   "Lịch sự hơn old; cũng nói senior citizens."
+  ]
+ },
+ "element": {
+  "m": [
+   [
+    "an element of + N",
+    "The plan has an element of risk.",
+    "Kế hoạch có yếu tố rủi ro."
+   ],
+   [
+    "a key element",
+    "Teamwork is a key element of success.",
+    "Làm việc nhóm là yếu tố then chốt của thành công."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Gần nghĩa: component, factor.",
+   "Cụm: key element (yếu tố then chốt)."
+  ]
+ },
+ "email": {
+  "m": [
+   [
+    "send an email to + sb",
+    "Please send an email to the manager.",
+    "Vui lòng gửi email cho quản lý."
+   ],
+   [
+    "email sb sth",
+    "I will email you the schedule today.",
+    "Hôm nay tôi sẽ gửi email lịch cho bạn."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được: an email; hoặc by email. Động từ: email sb (không thêm to).",
+   "Cụm: email address (địa chỉ email)."
+  ]
+ },
+ "emotion": {
+  "m": [
+   [
+    "show emotion",
+    "He tried not to show emotion.",
+    "Anh ấy cố không để lộ cảm xúc."
+   ],
+   [
+    "mixed emotions",
+    "She felt mixed emotions about leaving.",
+    "Cô ấy có cảm xúc lẫn lộn khi ra đi."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được: emotions. Tính từ: emotional; trạng từ: emotionally.",
+   "Giới từ: emotion about sth."
+  ]
+ },
+ "emotional": {
+  "m": [
+   [
+    "an emotional + N",
+    "She gave an emotional speech at the ceremony.",
+    "Cô đọc một bài phát biểu xúc động trong buổi lễ."
+   ],
+   [
+    "feel emotional",
+    "He felt emotional on his last day.",
+    "Anh ấy xúc động vào ngày làm việc cuối."
+   ]
+  ],
+  "b": [
+   "Danh từ: emotion. Trạng từ: emotionally.",
+   "Emotional (xúc động; thuộc cảm xúc) khác sensitive (nhạy cảm)."
+  ]
+ },
+ "emphasis": {
+  "m": [
+   [
+    "place emphasis on + N",
+    "The firm places emphasis on customer service.",
+    "Công ty đặt trọng tâm vào dịch vụ khách hàng."
+   ],
+   [
+    "with emphasis on + N",
+    "The course covers marketing, with emphasis on social media.",
+    "Khóa học dạy tiếp thị, chú trọng mạng xã hội."
+   ]
+  ],
+  "b": [
+   "Giới từ: emphasis on (không dùng in / at). Số nhiều: emphases.",
+   "Động từ: emphasize (nhấn mạnh)."
+  ]
+ },
+ "enterprise": {
+  "m": [
+   [
+    "a small enterprise",
+    "The program supports small enterprises.",
+    "Chương trình hỗ trợ các doanh nghiệp nhỏ."
+   ],
+   [
+    "show enterprise",
+    "The team showed great enterprise in opening new markets.",
+    "Nhóm rất dám nghĩ dám làm khi mở thị trường mới."
+   ]
+  ],
+  "b": [
+   "Nghĩa hay gặp ở TOEIC: doanh nghiệp (small / private enterprise). Người: entrepreneur (doanh nhân).",
+   "Tính từ: enterprising (dám nghĩ dám làm)."
+  ]
+ },
+ "entirely": {
+  "m": [
+   [
+    "entirely + adj",
+    "The decision was entirely his own.",
+    "Quyết định hoàn toàn là của anh ấy."
+   ],
+   [
+    "entirely + V3",
+    "The building was entirely rebuilt.",
+    "Tòa nhà được xây lại hoàn toàn."
+   ]
+  ],
+  "b": [
+   "= completely, wholly. Not entirely = chưa hoàn toàn.",
+   "Họ từ: entire (adj: the entire staff), entirety (n)."
+  ]
+ },
+ "evidence": {
+  "m": [
+   [
+    "evidence of + N",
+    "There is evidence of a data leak.",
+    "Có bằng chứng về một vụ rò rỉ dữ liệu."
+   ],
+   [
+    "evidence that + mệnh đề",
+    "We have evidence that the part was faulty.",
+    "Chúng tôi có bằng chứng linh kiện bị lỗi."
+   ]
+  ],
+  "b": [
+   "Không đếm được: some evidence / a piece of evidence (không nói evidences ✗).",
+   "Tính từ: evident (rõ ràng); trạng từ: evidently."
+  ]
+ },
+ "existence": {
+  "m": [
+   [
+    "come into existence",
+    "The company came into existence in 1998.",
+    "Công ty ra đời năm 1998."
+   ],
+   [
+    "in existence",
+    "The oldest bank in existence is in Italy.",
+    "Ngân hàng lâu đời nhất còn tồn tại nằm ở Ý."
+   ]
+  ],
+  "b": [
+   "Không đếm được. Động từ: exist (tồn tại).",
+   "Cụm: in existence (hiện còn tồn tại), come into existence (ra đời)."
+  ]
+ },
+ "experimental": {
+  "m": [
+   [
+    "experimental + N",
+    "The firm tested an experimental device.",
+    "Công ty thử nghiệm một thiết bị mẫu."
+   ],
+   [
+    "be experimental",
+    "The new program is still experimental.",
+    "Chương trình mới vẫn đang thử nghiệm."
+   ]
+  ],
+  "b": [
+   "Họ từ: experiment (n, v: thí nghiệm), experimentation (n).",
+   "Gần nghĩa: trial, pilot (chạy thử)."
+  ]
+ },
+ "expose": {
+  "m": [
+   [
+    "expose sth to + N",
+    "Do not expose the device to water.",
+    "Không để thiết bị tiếp xúc với nước."
+   ],
+   [
+    "expose + N (phơi bày)",
+    "The report exposed several safety problems.",
+    "Báo cáo phơi bày nhiều vấn đề an toàn."
+   ]
+  ],
+  "b": [
+   "Giới từ: expose A to B (để A tiếp xúc B).",
+   "Họ từ: exposure (n, sự tiếp xúc; sự phơi bày). Part 1: exposed pipes = ống lộ ra."
+  ]
+ },
+ "expression": {
+  "m": [
+   [
+    "an expression of + N",
+    "Please accept this gift as an expression of thanks.",
+    "Xin nhận món quà này như lời tỏ lòng cảm ơn."
+   ],
+   [
+    "an expression on sb's face",
+    "She had a worried expression on her face.",
+    "Cô ấy có vẻ mặt lo lắng."
+   ]
+  ],
+  "b": [
+   "Hai nghĩa: sự biểu đạt và nét mặt. Động từ: express (bày tỏ).",
+   "Cụm: facial expression (nét mặt)."
+  ]
+ },
+ "extent": {
+  "m": [
+   [
+    "to some / a large extent",
+    "To a large extent, the plan succeeded.",
+    "Ở mức độ lớn, kế hoạch đã thành công."
+   ],
+   [
+    "the extent of + N",
+    "We are checking the extent of the damage.",
+    "Chúng tôi đang xem xét mức độ thiệt hại."
+   ]
+  ],
+  "b": [
+   "Cụm cố định: to some extent, to a large extent, to what extent. Giới từ là to.",
+   "Danh từ không đếm được."
+  ]
+ },
+ "external": {
+  "m": [
+   [
+    "external + N",
+    "The firm hired an external auditor.",
+    "Công ty thuê một kiểm toán viên bên ngoài."
+   ],
+   [
+    "an external hard drive",
+    "Save a copy on an external hard drive.",
+    "Hãy lưu một bản vào ổ cứng ngoài."
+   ]
+  ],
+  "b": [
+   "Trái nghĩa: internal (nội bộ).",
+   "Trạng từ: externally."
+  ]
+ },
+ "extraordinary": {
+  "m": [
+   [
+    "an extraordinary + N",
+    "The team showed extraordinary skill.",
+    "Nhóm thể hiện kỹ năng phi thường."
+   ],
+   [
+    "an extraordinary meeting",
+    "An extraordinary meeting was called for Monday.",
+    "Một cuộc họp bất thường được triệu tập vào thứ Hai."
+   ]
+  ],
+  "b": [
+   "Trái nghĩa: ordinary (bình thường).",
+   "Cụm: extraordinary general meeting (đại hội cổ đông bất thường)."
+  ]
+ },
+ "fairly": {
+  "m": [
+   [
+    "fairly + adj",
+    "The room is fairly quiet at night.",
+    "Phòng khá yên tĩnh vào ban đêm."
+   ],
+   [
+    "treat sb fairly",
+    "All employees should be treated fairly.",
+    "Mọi nhân viên cần được đối xử công bằng."
+   ]
+  ],
+  "b": [
+   "Hai nghĩa: khá (fairly good, nhẹ hơn very) và công bằng.",
+   "Họ từ: fair (adj), unfair (adj, bất công)."
+  ]
+ },
+ "faithfully": {
+  "m": [
+   [
+    "serve + sb + faithfully",
+    "He served the company faithfully for twenty years.",
+    "Ông tận tụy phục vụ công ty suốt hai mươi năm."
+   ],
+   [
+    "Yours faithfully (kết thư)",
+    "Start with Dear Sir, then end with Yours faithfully.",
+    "Mở thư bằng Dear Sir thì kết bằng Yours faithfully."
+   ]
+  ],
+  "b": [
+   "Thư Anh: Dear Sir / Madam → Yours faithfully; Dear Mr. Lee → Yours sincerely.",
+   "Họ từ: faithful (adj, trung thành)."
+  ]
+ },
+ "false": {
+  "m": [
+   [
+    "a false + N",
+    "The label contained a false claim.",
+    "Nhãn có thông tin sai sự thật."
+   ],
+   [
+    "true or false",
+    "Read the text and say true or false.",
+    "Đọc bài rồi cho biết đúng hay sai."
+   ]
+  ],
+  "b": [
+   "Trái nghĩa: true (đúng). Cụm: false alarm (báo động giả).",
+   "Danh từ: falsehood (điều sai); động từ: falsify (làm giả)."
+  ]
+ },
+ "fault": {
+  "m": [
+   [
+    "be sb's fault",
+    "The delay was not my fault.",
+    "Việc chậm trễ không phải lỗi của tôi."
+   ],
+   [
+    "a fault in + N",
+    "Engineers found a fault in the wiring.",
+    "Các kỹ sư phát hiện lỗi hỏng ở hệ dây điện."
+   ],
+   [
+    "be at fault",
+    "The driver was at fault.",
+    "Tài xế là người có lỗi."
+   ]
+  ],
+  "b": [
+   "Cụm: be at fault (có lỗi), find fault with sb (bới móc).",
+   "Nghĩa lỗi hỏng đếm được: a fault in the system."
+  ]
+ },
+ "favorite": {
+  "m": [
+   [
+    "a favorite + N",
+    "This is my favorite restaurant.",
+    "Đây là nhà hàng tôi thích nhất."
+   ],
+   [
+    "a favorite of + sb",
+    "This dish is a favorite of our customers.",
+    "Món này được khách hàng của chúng tôi ưa chuộng."
+   ]
+  ],
+  "b": [
+   "Anh viết favourite.",
+   "Danh từ: a favorite (món, người được ưa chuộng)."
+  ]
+ },
+ "federal": {
+  "m": [
+   [
+    "federal + N",
+    "Federal law requires employers to keep records.",
+    "Luật liên bang yêu cầu chủ doanh nghiệp lưu hồ sơ."
+   ],
+   [
+    "the federal government",
+    "The federal government announced new rules.",
+    "Chính phủ liên bang công bố quy định mới."
+   ]
+  ],
+  "b": [
+   "Hay gặp ở Mỹ: federal law, federal tax. Trái nghĩa: local, state.",
+   "Danh từ: federation (liên đoàn)."
+  ]
+ },
+ "feed": {
+  "m": [
+   [
+    "feed + N",
+    "Please feed the cat while I am away.",
+    "Làm ơn cho mèo ăn khi tôi đi vắng."
+   ],
+   [
+    "feed A into B",
+    "Feed the paper into the printer tray.",
+    "Nạp giấy vào khay máy in."
+   ]
+  ],
+  "b": [
+   "Chia: feed – fed – fed.",
+   "Nghĩa kỹ thuật: feed paper (nạp giấy), data feed (nguồn cấp dữ liệu)."
+  ]
+ },
+ "fiction": {
+  "m": [
+   [
+    "a work of fiction",
+    "The novel is a work of fiction.",
+    "Cuốn tiểu thuyết là một tác phẩm hư cấu."
+   ],
+   [
+    "science fiction",
+    "He reads science fiction on the train.",
+    "Anh ấy đọc truyện khoa học viễn tưởng trên tàu."
+   ]
+  ],
+  "b": [
+   "Không đếm được. Trái nghĩa: nonfiction (phi hư cấu).",
+   "Tính từ: fictional (hư cấu)."
+  ]
+ },
+ "finally": {
+  "m": [
+   [
+    "Finally, + mệnh đề",
+    "Finally, please sign the form.",
+    "Cuối cùng, xin ký vào biểu mẫu."
+   ],
+   [
+    "finally + V3",
+    "The new store has finally opened.",
+    "Cửa hàng mới cuối cùng đã mở cửa."
+   ]
+  ],
+  "b": [
+   "Phân biệt: finally (adv, sau cùng) và final (adj: the final report).",
+   "Gần nghĩa: at last (sau chờ đợi), lastly (liệt kê mục cuối)."
+  ]
+ }
 }

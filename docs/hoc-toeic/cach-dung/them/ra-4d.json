@@ -1,35 +1,601 @@
 {
-"rich":{"m":[["be rich in + N","The region is rich in natural resources.","Vùng này giàu tài nguyên thiên nhiên."],["a rich + N","She comes from a rich family.","Cô ấy xuất thân từ gia đình giàu có."]],"b":["Giới từ: rich in (giàu về): rich in vitamins. Danh từ: riches (của cải), richness (sự phong phú).","Hai nghĩa: giàu tiền và phong phú."]},
-"roughly":{"m":[["roughly + số","The trip takes roughly two hours.","Chuyến đi mất khoảng hai tiếng."],["roughly + equal / similar","The two offices are roughly the same size.","Hai văn phòng có cỡ xấp xỉ nhau."]],"b":["= approximately, about. Đứng trước con số: roughly 50 people.","Tính từ: rough (gồ ghề; sơ bộ: a rough estimate)."]},
-"scene":{"m":[["at the scene of + N","Police arrived at the scene of the accident.","Cảnh sát đến hiện trường vụ tai nạn."],["a scene from + N","The photo shows a scene from the festival.","Bức ảnh là một cảnh trong lễ hội."]],"b":["Danh từ đếm được. Part 1: a busy street scene = cảnh phố đông đúc.","Cụm: behind the scenes (hậu trường), the scene of the crime."]},
-"scientific":{"m":[["scientific + N","The team published a scientific paper.","Nhóm công bố một bài báo khoa học."],["scientific evidence","There is no scientific evidence for the claim.","Không có bằng chứng khoa học cho tuyên bố đó."]],"b":["Họ từ: science (n), scientist (n), scientifically (adv).","Chỉ đứng trước danh từ hoặc sau be; Part 5: trước danh từ chọn scientific."]},
-"scientist":{"m":[["a scientist + V","The scientist presented her findings.","Nhà khoa học trình bày kết quả nghiên cứu."],["a team of scientists","A team of scientists tested the product.","Một nhóm nhà khoa học đã thử sản phẩm."]],"b":["Danh từ đếm được. Họ từ: science (n), scientific (adj).","Chuyên ngành: research scientist, data scientist."]},
-"scope":{"m":[["the scope of + N","The scope of the project has grown.","Phạm vi dự án đã mở rộng."],["beyond / within the scope of + N","That request is beyond the scope of our contract.","Yêu cầu đó vượt ngoài phạm vi hợp đồng."]],"b":["Cụm: within / beyond the scope of, scope of work (phạm vi công việc).","Không đếm được khi nói phạm vi nói chung."]},
-"secondary":{"m":[["secondary + N","Cost is a secondary concern for us.","Chi phí chỉ là mối quan tâm phụ với chúng tôi."],["secondary school","He teaches at a secondary school.","Anh dạy ở một trường trung học."]],"b":["Trái nghĩa: primary (chính). Cụm: secondary school (trung học), secondary source.","Trạng từ: secondarily (hiếm gặp)."]},
-"secretary":{"m":[["a secretary + V","The secretary booked the meeting room.","Thư ký đã đặt phòng họp."],["Secretary of + N","She is the Secretary of State.","Bà là Ngoại trưởng (Mỹ)."]],"b":["Nghĩa thư ký: gọi tắt assistant (administrative assistant) cũng phổ biến.","Cũng là chức bộ trưởng ở Mỹ: Secretary of State."]},
-"sector":{"m":[["in the + adj + sector","He works in the financial sector.","Anh ấy làm trong lĩnh vực tài chính."],["the sector of + N"," The service sector employs most of the staff.","Khu vực dịch vụ có nhiều nhân viên nhất."]],"b":["Cụm: private / public sector (khu vực tư / công), banking sector.","Giới từ: in the + adj + sector."]},
-"sequence":{"m":[["in sequence","Please complete the steps in sequence.","Vui lòng làm các bước theo trình tự."],["a sequence of + N","A sequence of events led to the delay.","Một chuỗi sự việc dẫn đến chậm trễ."]],"b":["Cụm: in sequence (theo thứ tự), out of sequence (sai thứ tự).","Gần nghĩa: order, series."]},
-"seriously":{"m":[["take sth seriously","We take safety seriously.","Chúng tôi coi trọng an toàn."],["seriously + V3","One worker was seriously injured.","Một công nhân bị thương nặng."]],"b":["Hai nghĩa: nghiêm túc và nghiêm trọng. Tính từ: serious.","Cụm: take sb / sth seriously (coi trọng)."]},
-"servant":{"m":[["a civil servant","My aunt works as a civil servant.","Dì tôi làm công chức."],["a public servant","A public servant must follow the code of conduct.","Công chức phải tuân theo quy tắc ứng xử."]],"b":["Cụm hay gặp: civil servant (công chức nhà nước), public servant.","Họ từ: serve (v), service (n), server (n)."]},
-"settlement":{"m":[["reach a settlement","The two firms reached a settlement last week.","Hai công ty đạt thỏa thuận tuần trước."],["a settlement of + N","The settlement of the dispute took months.","Việc giải quyết tranh chấp mất hàng tháng."]],"b":["Động từ: settle (giải quyết; thanh toán). Cụm: out-of-court settlement (hòa giải ngoài tòa).","Nghĩa khác: khu định cư."]},
-"shock":{"m":[["a shock to + sb","The news came as a shock to everyone.","Tin này làm mọi người bất ngờ."],["shock + sb","The high price shocked customers.","Giá cao làm khách hàng sốc."]],"b":["Danh từ: a shock; động từ: shock. Tính từ: shocking (gây sốc), shocked (bị sốc).","Cụm: come as a shock (gây bất ngờ lớn)."]},
-"shoe":{"m":[["a pair of shoes","He bought a pair of shoes online.","Anh mua một đôi giày trên mạng."],["put on / take off shoes","Please take off your shoes at the door.","Vui lòng cởi giày ở cửa."]],"b":["Thường dùng a pair of shoes (một đôi). Số nhiều: shoes.","Part 1: trying on shoes = thử giày."]},
-"shoulder":{"m":[["on sb's shoulder","She carried a bag on her shoulder.","Cô ấy đeo túi trên vai."],["shoulder + N","He has a shoulder injury.","Anh bị thương ở vai."]],"b":["Đeo túi: shoulder bag. Cụm: shoulder to shoulder (sát cánh).","Danh từ đếm được: shoulders."]},
-"sight":{"m":[["the sights of + N","We saw the sights of the old town.","Chúng tôi tham quan các thắng cảnh của phố cổ."],["in sight","No taxis were in sight.","Không thấy xe taxi nào."]],"b":["Nghĩa nơi tham quan: sights (số nhiều). Nghĩa thị lực: good sight.","Cụm: out of sight (khuất tầm mắt), sightseeing (tham quan)."]},
-"significantly":{"m":[["significantly + adj","Sales were significantly higher this year.","Doanh số năm nay cao hơn đáng kể."],["V + significantly","Costs dropped significantly last quarter.","Chi phí giảm đáng kể trong quý trước."]],"b":["= considerably. Tính từ: significant; danh từ: significance.","Part 5: bổ nghĩa động từ tăng / giảm chọn significantly."]},
-"silence":{"m":[["in silence","They waited in silence.","Họ chờ trong im lặng."],["a moment of silence","The company held a moment of silence.","Công ty dành một phút mặc niệm."]],"b":["Tính từ: silent; trạng từ: silently. Không đếm được.","Cụm: silence is golden (im lặng là vàng)."]},
-"similarly":{"m":[["Similarly, + mệnh đề","Similarly, the second branch reported a profit.","Tương tự, chi nhánh thứ hai báo có lãi."],["similarly + V3","Two similarly priced models are available.","Có hai mẫu giá tương đương."]],"b":["Trạng từ nối ý: similarly, likewise. Tính từ: similar (similar to + N).","Giới từ: similar to (giống với)."]},
-"skin":{"m":[["skin + N","The cream is good for dry skin.","Kem này tốt cho da khô."],["skin care","The shop sells skin care products.","Cửa hàng bán sản phẩm chăm sóc da."]],"b":["Không đếm được khi nói da nói chung: sensitive skin.","Cụm: skin care (chăm sóc da)."]},
-"slice":{"m":[["a slice of + N","She ordered a slice of cake.","Cô gọi một miếng bánh."],["slice + N","Slice the onions thinly.","Hãy thái hành mỏng."]],"b":["Danh từ đếm được: a slice of bread / cake. Nghĩa động từ: cắt lát.","Cụm: a slice of the market (phần thị phần)."]},
-"slowly":{"m":[["V + slowly","Please speak slowly.","Làm ơn nói chậm lại."],["slowly + V","The economy is slowly recovering.","Nền kinh tế đang phục hồi chậm."]],"b":["Tính từ: slow (a slow start); trạng từ: slowly. Slow cũng dùng làm adv trong biển báo (Drive slow).","Trái nghĩa: quickly."]},
-"stake":{"m":[["a stake in + N","He owns a stake in the company.","Ông sở hữu một phần vốn trong công ty."],["at stake","Thousands of jobs are at stake.","Hàng nghìn việc làm đang bị đe dọa."]],"b":["Cụm: at stake (đang bị đặt vào rủi ro), have a stake in sth.","Phân biệt: stake (cổ phần) và steak (bít tết), đọc giống nhau."]},
-"statistic":{"m":[["a statistic","The statistic shows a steady rise in sales.","Số liệu thống kê cho thấy doanh số tăng đều."],["statistics + V","Statistics show that demand is growing.","Số liệu thống kê cho thấy nhu cầu đang tăng."]],"b":["Nghĩa số liệu: statistics (số nhiều). Môn thống kê: statistics (số ít).","Tính từ: statistical."]},
-"stir":{"m":[["stir + N","Stir the soup gently.","Hãy khuấy súp nhẹ tay."],["stir up + N","His speech stirred up interest in the project.","Bài nói của anh khơi dậy sự quan tâm đến dự án."]],"b":["Chia: stir – stirred – stirred. Cụm: stir up (khơi dậy, gây ra).","Danh từ: a stir (sự xôn xao)."]},
-"strain":{"m":[["a strain on + N","The new rules put a strain on small shops.","Quy định mới gây áp lực cho các cửa hàng nhỏ."],["strain + N","Don't strain your eyes in poor light.","Đừng làm mỏi mắt dưới ánh sáng yếu."]],"b":["Giới từ: a strain on. Cụm: under strain (chịu áp lực), muscle strain.","Gần nghĩa: pressure, stress."]},
-"stranger":{"m":[["a stranger to + N","He is a stranger to this city.","Anh ấy lạ lẫm với thành phố này."],["talk to strangers","Never give your password to strangers.","Không bao giờ đưa mật khẩu cho người lạ."]],"b":["Danh từ đếm được. Tính từ: strange (lạ, kỳ lạ).","Be a stranger to sth = chưa quen với điều gì."]},
-"strip":{"m":[["a strip of + N","Cut a strip of tape from the roll.","Cắt một dải băng dính từ cuộn."],["strip + sth + off / from","Workers stripped the old paint from the walls.","Công nhân bóc sơn cũ khỏi tường."]],"b":["Hai nghĩa: danh từ (dải mỏng) và động từ (tước, bóc).","Cụm: strip mall (dãy cửa hàng, Mỹ)."]},
-"structural":{"m":[["structural + N","The bridge needs structural repairs.","Cây cầu cần sửa chữa phần kết cấu."],["structural change","The firm is making structural changes.","Công ty đang thay đổi cơ cấu."]],"b":["Họ từ: structure (n, v), structurally (adv).","Chỉ đứng trước danh từ."]},
-"subsequently":{"m":[["subsequently + V","The firm subsequently moved to a new office.","Sau đó công ty chuyển sang văn phòng mới."],["and subsequently + V","He joined the firm and subsequently became manager.","Ông vào công ty rồi sau đó làm quản lý."]],"b":["= afterwards, later. Tính từ: subsequent (subsequent meetings = các cuộc họp sau).","Văn phong trang trọng, hay dùng ở Part 6 / 7."]},
-"suffer":{"m":[["suffer from + N","Many workers suffer from stress.","Nhiều người lao động chịu căng thẳng."],["suffer + N (thiệt hại)","The firm suffered heavy losses last year.","Công ty chịu thua lỗ nặng năm ngoái."]],"b":["Giới từ: suffer from + bệnh / vấn đề. Suffer + losses (không giới từ).","Danh từ: suffering (sự đau khổ)."]},
-"sufficient":{"m":[["sufficient + N","We have sufficient time to finish.","Chúng tôi có đủ thời gian để hoàn tất."],["be sufficient for + N","Two copies are sufficient for the meeting.","Hai bản là đủ cho cuộc họp."]],"b":["= enough, adequate. Trái nghĩa: insufficient.","Trạng từ: sufficiently; danh từ: sufficiency."]}
+ "rich": {
+  "m": [
+   [
+    "be rich in + N",
+    "The island is rich in natural resources.",
+    "Hòn đảo này giàu tài nguyên thiên nhiên."
+   ],
+   [
+    "a rich + N",
+    "She comes from a rich family.",
+    "Cô ấy xuất thân từ gia đình giàu có."
+   ]
+  ],
+  "b": [
+   "Giới từ: rich in (giàu về): rich in vitamins. Danh từ: riches (của cải), richness (sự phong phú).",
+   "Hai nghĩa: giàu tiền và phong phú."
+  ]
+ },
+ "roughly": {
+  "m": [
+   [
+    "roughly + số",
+    "The trip takes roughly two hours.",
+    "Chuyến đi mất khoảng hai tiếng."
+   ],
+   [
+    "roughly + equal / similar",
+    "The two offices are roughly the same size.",
+    "Hai văn phòng có cỡ xấp xỉ nhau."
+   ]
+  ],
+  "b": [
+   "= approximately, about. Đứng trước con số: roughly 50 people.",
+   "Tính từ: rough (gồ ghề; sơ bộ: a rough estimate)."
+  ]
+ },
+ "scene": {
+  "m": [
+   [
+    "at the scene of + N",
+    "Police arrived at the scene of the accident.",
+    "Cảnh sát đến hiện trường vụ tai nạn."
+   ],
+   [
+    "a scene from + N",
+    "The photo shows a scene from the festival.",
+    "Bức ảnh là một cảnh trong lễ hội."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Part 1: a busy street scene = cảnh phố đông đúc.",
+   "Cụm: behind the scenes (hậu trường), the scene of the crime."
+  ]
+ },
+ "scientific": {
+  "m": [
+   [
+    "scientific + N",
+    "The team published a scientific paper.",
+    "Nhóm công bố một bài báo khoa học."
+   ],
+   [
+    "scientific evidence",
+    "There is no scientific evidence for the claim.",
+    "Không có bằng chứng khoa học cho tuyên bố đó."
+   ]
+  ],
+  "b": [
+   "Họ từ: science (n), scientist (n), scientifically (adv).",
+   "Chỉ đứng trước danh từ hoặc sau be; Part 5: trước danh từ chọn scientific."
+  ]
+ },
+ "scientist": {
+  "m": [
+   [
+    "a scientist + V",
+    "The scientist presented her findings.",
+    "Nhà khoa học trình bày kết quả nghiên cứu."
+   ],
+   [
+    "a team of scientists",
+    "A team of scientists tested the product.",
+    "Một nhóm nhà khoa học đã thử sản phẩm."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Họ từ: science (n), scientific (adj).",
+   "Chuyên ngành: research scientist, data scientist."
+  ]
+ },
+ "scope": {
+  "m": [
+   [
+    "the scope of + N",
+    "The scope of the project has grown.",
+    "Phạm vi dự án đã mở rộng."
+   ],
+   [
+    "beyond / within the scope of + N",
+    "That request is beyond the scope of our contract.",
+    "Yêu cầu đó vượt ngoài phạm vi hợp đồng."
+   ]
+  ],
+  "b": [
+   "Cụm: within / beyond the scope of, scope of work (phạm vi công việc).",
+   "Không đếm được khi nói phạm vi nói chung."
+  ]
+ },
+ "secondary": {
+  "m": [
+   [
+    "secondary + N",
+    "Cost is a secondary concern for us.",
+    "Chi phí chỉ là mối quan tâm phụ với chúng tôi."
+   ],
+   [
+    "secondary school",
+    "He teaches at a secondary school.",
+    "Anh dạy ở một trường trung học."
+   ]
+  ],
+  "b": [
+   "Trái nghĩa: primary (chính). Cụm: secondary school (trung học), secondary source.",
+   "Trạng từ: secondarily (hiếm gặp)."
+  ]
+ },
+ "secretary": {
+  "m": [
+   [
+    "the secretary + V",
+    "The secretary booked the meeting room.",
+    "Thư ký đã đặt phòng họp."
+   ],
+   [
+    "secretary to + sb",
+    "She works as secretary to the director.",
+    "Cô ấy làm thư ký cho giám đốc."
+   ]
+  ],
+  "b": [
+   "Nhiều công ty nay gọi chức này là administrative assistant hoặc assistant.",
+   "Ở Mỹ, Secretary còn là bộ trưởng: Secretary of State = Ngoại trưởng."
+  ]
+ },
+ "sector": {
+  "m": [
+   [
+    "in the + adj + sector",
+    "He works in the financial sector.",
+    "Anh ấy làm trong lĩnh vực tài chính."
+   ],
+   [
+    "the + N + sector",
+    "The service sector employs most of the city's workers.",
+    "Khu vực dịch vụ sử dụng phần lớn lao động của thành phố."
+   ]
+  ],
+  "b": [
+   "Cụm: private / public sector (khu vực tư nhân / nhà nước), banking sector, retail sector.",
+   "Gần nghĩa: industry (ngành), field (lĩnh vực)."
+  ]
+ },
+ "sequence": {
+  "m": [
+   [
+    "in sequence",
+    "Please complete the steps in sequence.",
+    "Vui lòng làm các bước theo trình tự."
+   ],
+   [
+    "a sequence of + N",
+    "A sequence of events led to the delay.",
+    "Một chuỗi sự việc dẫn đến chậm trễ."
+   ]
+  ],
+  "b": [
+   "Cụm: in sequence (theo thứ tự), out of sequence (sai thứ tự).",
+   "Gần nghĩa: order, series."
+  ]
+ },
+ "seriously": {
+  "m": [
+   [
+    "take sth seriously",
+    "We take safety seriously.",
+    "Chúng tôi coi trọng an toàn."
+   ],
+   [
+    "seriously + V3",
+    "One worker was seriously injured.",
+    "Một công nhân bị thương nặng."
+   ]
+  ],
+  "b": [
+   "Hai nghĩa: nghiêm túc và nghiêm trọng. Tính từ: serious.",
+   "Cụm: take sb / sth seriously (coi trọng)."
+  ]
+ },
+ "servant": {
+  "m": [
+   [
+    "a civil servant",
+    "My aunt works as a civil servant.",
+    "Dì tôi làm công chức."
+   ],
+   [
+    "a public servant",
+    "A public servant must follow the code of conduct.",
+    "Công chức phải tuân theo quy tắc ứng xử."
+   ]
+  ],
+  "b": [
+   "Cụm hay gặp: civil servant (công chức nhà nước), public servant.",
+   "Họ từ: serve (v), service (n), server (n)."
+  ]
+ },
+ "settlement": {
+  "m": [
+   [
+    "reach a settlement",
+    "The two firms reached a settlement last week.",
+    "Hai công ty đạt thỏa thuận tuần trước."
+   ],
+   [
+    "a settlement of + N",
+    "The settlement of the dispute took months.",
+    "Việc giải quyết tranh chấp mất hàng tháng."
+   ]
+  ],
+  "b": [
+   "Động từ: settle (giải quyết; thanh toán). Cụm: out-of-court settlement (hòa giải ngoài tòa).",
+   "Nghĩa khác: khu định cư."
+  ]
+ },
+ "shock": {
+  "m": [
+   [
+    "a shock to + sb",
+    "The news came as a shock to everyone.",
+    "Tin này làm mọi người bất ngờ."
+   ],
+   [
+    "shock + sb",
+    "The high price shocked customers.",
+    "Giá cao làm khách hàng sốc."
+   ]
+  ],
+  "b": [
+   "Danh từ: a shock; động từ: shock. Tính từ: shocking (gây sốc), shocked (bị sốc).",
+   "Cụm: come as a shock (gây bất ngờ lớn)."
+  ]
+ },
+ "shoe": {
+  "m": [
+   [
+    "a pair of shoes",
+    "He bought a pair of shoes online.",
+    "Anh mua một đôi giày trên mạng."
+   ],
+   [
+    "put on / take off shoes",
+    "Please take off your shoes at the door.",
+    "Vui lòng cởi giày ở cửa."
+   ]
+  ],
+  "b": [
+   "Thường dùng a pair of shoes (một đôi). Số nhiều: shoes.",
+   "Part 1: trying on shoes = thử giày."
+  ]
+ },
+ "shoulder": {
+  "m": [
+   [
+    "on sb's shoulder",
+    "She carried a bag on her shoulder.",
+    "Cô ấy đeo túi trên vai."
+   ],
+   [
+    "shoulder + N",
+    "He has a shoulder injury.",
+    "Anh bị thương ở vai."
+   ]
+  ],
+  "b": [
+   "Đeo túi: shoulder bag. Cụm: shoulder to shoulder (sát cánh).",
+   "Danh từ đếm được: shoulders."
+  ]
+ },
+ "sight": {
+  "m": [
+   [
+    "the sights of + N",
+    "We saw the sights of the old town.",
+    "Chúng tôi tham quan các thắng cảnh của phố cổ."
+   ],
+   [
+    "in sight",
+    "No taxis were in sight.",
+    "Không thấy chiếc taxi nào."
+   ],
+   [
+    "lose / have poor sight",
+    "He lost the sight in one eye after the accident.",
+    "Sau tai nạn, anh ấy bị mất thị lực một bên mắt."
+   ]
+  ],
+  "b": [
+   "Nghĩa nơi tham quan: dùng số nhiều sights. Nghĩa thị lực: không đếm được (lose one's sight); nói thường ngày hay dùng eyesight.",
+   "Cụm: out of sight (khuất tầm mắt), catch sight of (chợt thấy), sightseeing (tham quan)."
+  ]
+ },
+ "significantly": {
+  "m": [
+   [
+    "significantly + adj",
+    "Sales were significantly higher this year.",
+    "Doanh số năm nay cao hơn đáng kể."
+   ],
+   [
+    "V + significantly",
+    "Costs dropped significantly last quarter.",
+    "Chi phí giảm đáng kể trong quý trước."
+   ]
+  ],
+  "b": [
+   "= considerably. Tính từ: significant; danh từ: significance.",
+   "Part 5: bổ nghĩa động từ tăng / giảm chọn significantly."
+  ]
+ },
+ "silence": {
+  "m": [
+   [
+    "in silence",
+    "They waited in silence.",
+    "Họ chờ trong im lặng."
+   ],
+   [
+    "a moment of silence",
+    "The company held a moment of silence.",
+    "Công ty dành một phút mặc niệm."
+   ]
+  ],
+  "b": [
+   "Tính từ: silent; trạng từ: silently. Không đếm được.",
+   "Cụm: silence is golden (im lặng là vàng)."
+  ]
+ },
+ "similarly": {
+  "m": [
+   [
+    "Similarly, + mệnh đề",
+    "Similarly, the second branch reported a profit.",
+    "Tương tự, chi nhánh thứ hai báo có lãi."
+   ],
+   [
+    "similarly + V3",
+    "Two similarly priced models are available.",
+    "Có hai mẫu giá tương đương."
+   ]
+  ],
+  "b": [
+   "Trạng từ nối ý: similarly, likewise. Tính từ: similar (similar to + N).",
+   "Giới từ: similar to (giống với)."
+  ]
+ },
+ "skin": {
+  "m": [
+   [
+    "adj + skin",
+    "The cream is good for dry skin.",
+    "Kem này tốt cho da khô."
+   ],
+   [
+    "skin care + N",
+    "The shop sells skin care products.",
+    "Cửa hàng bán sản phẩm chăm sóc da."
+   ]
+  ],
+  "b": [
+   "Không đếm được khi nói da nói chung: sensitive skin, dry skin (không nói a dry skin).",
+   "Cụm: skin care (chăm sóc da), skin type (loại da)."
+  ]
+ },
+ "slice": {
+  "m": [
+   [
+    "a slice of + N",
+    "She ordered a slice of cake.",
+    "Cô gọi một miếng bánh."
+   ],
+   [
+    "slice + N",
+    "Slice the onions thinly.",
+    "Hãy thái hành mỏng."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được: a slice of bread / cake. Nghĩa động từ: cắt lát.",
+   "Cụm: a slice of the market (phần thị phần)."
+  ]
+ },
+ "slowly": {
+  "m": [
+   [
+    "V + slowly",
+    "Please speak slowly.",
+    "Làm ơn nói chậm lại."
+   ],
+   [
+    "slowly + V",
+    "The economy is slowly recovering.",
+    "Nền kinh tế đang phục hồi chậm."
+   ]
+  ],
+  "b": [
+   "Tính từ: slow (a slow start); trạng từ: slowly. Slow cũng dùng làm adv trong biển báo (Drive slow).",
+   "Trái nghĩa: quickly."
+  ]
+ },
+ "stake": {
+  "m": [
+   [
+    "a stake in + N",
+    "He owns a stake in the company.",
+    "Ông sở hữu một phần vốn trong công ty."
+   ],
+   [
+    "at stake",
+    "Thousands of jobs are at stake.",
+    "Hàng nghìn việc làm đang bị đe dọa."
+   ]
+  ],
+  "b": [
+   "Cụm: at stake (đang bị đặt vào rủi ro), have a stake in sth.",
+   "Phân biệt: stake (cổ phần) và steak (bít tết), đọc giống nhau."
+  ]
+ },
+ "statistic": {
+  "m": [
+   [
+    "a statistic",
+    "The statistic shows a steady rise in sales.",
+    "Số liệu thống kê cho thấy doanh số tăng đều."
+   ],
+   [
+    "statistics + V",
+    "Statistics show that demand is growing.",
+    "Số liệu thống kê cho thấy nhu cầu đang tăng."
+   ]
+  ],
+  "b": [
+   "Nghĩa số liệu: statistics (số nhiều). Môn thống kê: statistics (số ít).",
+   "Tính từ: statistical."
+  ]
+ },
+ "stir": {
+  "m": [
+   [
+    "stir + N",
+    "Stir the soup gently.",
+    "Hãy khuấy súp nhẹ tay."
+   ],
+   [
+    "stir up + N",
+    "His speech stirred up interest in the project.",
+    "Bài nói của anh khơi dậy sự quan tâm đến dự án."
+   ]
+  ],
+  "b": [
+   "Chia: stir – stirred – stirred. Cụm: stir up (khơi dậy, gây ra).",
+   "Danh từ: a stir (sự xôn xao)."
+  ]
+ },
+ "strain": {
+  "m": [
+   [
+    "a strain on + N",
+    "The new rules put a strain on small shops.",
+    "Quy định mới gây áp lực cho các cửa hàng nhỏ."
+   ],
+   [
+    "strain + N",
+    "Don't strain your eyes in poor light.",
+    "Đừng làm mỏi mắt dưới ánh sáng yếu."
+   ]
+  ],
+  "b": [
+   "Giới từ: a strain on. Cụm: under strain (chịu áp lực), muscle strain.",
+   "Gần nghĩa: pressure, stress."
+  ]
+ },
+ "stranger": {
+  "m": [
+   [
+    "a stranger to + N",
+    "He is a stranger to this city.",
+    "Anh ấy lạ lẫm với thành phố này."
+   ],
+   [
+    "talk to strangers",
+    "Never give your password to strangers.",
+    "Không bao giờ đưa mật khẩu cho người lạ."
+   ]
+  ],
+  "b": [
+   "Danh từ đếm được. Tính từ: strange (lạ, kỳ lạ).",
+   "Be a stranger to sth = chưa quen với điều gì."
+  ]
+ },
+ "strip": {
+  "m": [
+   [
+    "a strip of + N",
+    "Cut a strip of tape from the roll.",
+    "Cắt một dải băng dính từ cuộn."
+   ],
+   [
+    "strip + sth + off / from",
+    "Workers stripped the old paint from the walls.",
+    "Công nhân bóc sơn cũ khỏi tường."
+   ]
+  ],
+  "b": [
+   "Hai nghĩa: danh từ (dải mỏng) và động từ (tước, bóc).",
+   "Cụm: strip mall (dãy cửa hàng, Mỹ)."
+  ]
+ },
+ "structural": {
+  "m": [
+   [
+    "structural + N",
+    "The bridge needs structural repairs.",
+    "Cây cầu cần sửa chữa phần kết cấu."
+   ],
+   [
+    "structural change",
+    "The firm is making structural changes.",
+    "Công ty đang thay đổi cơ cấu."
+   ]
+  ],
+  "b": [
+   "Họ từ: structure (n, v), structurally (adv).",
+   "Chỉ đứng trước danh từ."
+  ]
+ },
+ "subsequently": {
+  "m": [
+   [
+    "subsequently + V",
+    "The firm subsequently moved to a new office.",
+    "Sau đó công ty chuyển sang văn phòng mới."
+   ],
+   [
+    "and subsequently + V",
+    "He joined the firm and subsequently became manager.",
+    "Ông vào công ty rồi sau đó làm quản lý."
+   ]
+  ],
+  "b": [
+   "= afterwards, later. Tính từ: subsequent (subsequent meetings = các cuộc họp sau).",
+   "Văn phong trang trọng, hay dùng ở Part 6 / 7."
+  ]
+ },
+ "suffer": {
+  "m": [
+   [
+    "suffer from + N",
+    "Many workers suffer from stress.",
+    "Nhiều người lao động chịu căng thẳng."
+   ],
+   [
+    "suffer + N (thiệt hại)",
+    "The firm suffered heavy losses last year.",
+    "Công ty chịu thua lỗ nặng năm ngoái."
+   ]
+  ],
+  "b": [
+   "Giới từ: suffer from + bệnh / vấn đề. Suffer + losses (không giới từ).",
+   "Danh từ: suffering (sự đau khổ)."
+  ]
+ },
+ "sufficient": {
+  "m": [
+   [
+    "sufficient + N",
+    "We have sufficient time to finish.",
+    "Chúng tôi có đủ thời gian để hoàn tất."
+   ],
+   [
+    "be sufficient for + N",
+    "Two copies are sufficient for the meeting.",
+    "Hai bản là đủ cho cuộc họp."
+   ]
+  ],
+  "b": [
+   "= enough, adequate. Trái nghĩa: insufficient.",
+   "Trạng từ: sufficiently; danh từ: sufficiency."
+  ]
+ }
 }

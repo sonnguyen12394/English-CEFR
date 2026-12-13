@@ -1,0 +1,5111 @@
+{
+"heater": [
+[
+"heat",
+"verb",
+"làm nóng"
+],
+[
+"heating",
+"noun",
+"việc sưởi ấm"
+]
+],
+"hereby": [],
+"homeless": [
+[
+"home",
+"noun",
+"nhà"
+],
+[
+"homelessness",
+"noun",
+"tình trạng vô gia cư"
+]
+],
+"homework": [],
+"honestly": [
+[
+"honest",
+"adjective",
+"trung thực"
+],
+[
+"honesty",
+"noun",
+"sự trung thực"
+],
+[
+"dishonest",
+"adjective",
+"không trung thực"
+]
+],
+"hotline": [],
+"hourly": [
+[
+"hour",
+"noun",
+"giờ"
+]
+],
+"housekeeper": [],
+"hurricane": [],
+"hygiene": [
+[
+"hygienic",
+"adjective",
+"hợp vệ sinh"
+]
+],
+"icy": [
+[
+"ice",
+"noun",
+"băng"
+]
+],
+"ideally": [
+[
+"ideal",
+"adjective",
+"lý tưởng"
+],
+[
+"idealistic",
+"adjective",
+"lý tưởng hóa"
+]
+],
+"illogical": [
+[
+"logic",
+"noun",
+"logic"
+],
+[
+"logical",
+"adjective",
+"hợp lý"
+],
+[
+"logically",
+"adverb",
+"một cách hợp lý"
+]
+],
+"impatient": [
+[
+"patience",
+"noun",
+"sự kiên nhẫn"
+],
+[
+"impatience",
+"noun",
+"sự thiếu kiên nhẫn"
+],
+[
+"patient",
+"adjective",
+"kiên nhẫn"
+]
+],
+"imperative": [],
+"inappropriate": [
+[
+"appropriate",
+"adjective",
+"phù hợp"
+],
+[
+"appropriately",
+"adverb",
+"một cách phù hợp"
+]
+],
+"inclusive": [
+[
+"include",
+"verb",
+"bao gồm"
+],
+[
+"inclusion",
+"noun",
+"sự bao gồm"
+]
+],
+"incoming": [
+[
+"go",
+"verb",
+"đi"
+],
+[
+"outgoing",
+"adjective",
+"đi ra"
+]
+],
+"incomplete": [
+[
+"complete",
+"adjective",
+"đầy đủ"
+],
+[
+"completely",
+"adverb",
+"hoàn toàn"
+],
+[
+"completion",
+"noun",
+"sự hoàn thành"
+]
+],
+"indirect": [
+[
+"direct",
+"adjective",
+"trực tiếp"
+],
+[
+"directness",
+"noun",
+"sự thẳng thắn"
+],
+[
+"directly",
+"adverb",
+"trực tiếp"
+]
+],
+"individually": [
+[
+"individual",
+"noun",
+"cá nhân"
+]
+],
+"induction": [
+[
+"induct",
+"verb",
+"kết nạp"
+],
+[
+"inductee",
+"noun",
+"người được kết nạp"
+]
+],
+"inefficient": [
+[
+"efficient",
+"adjective",
+"hiệu quả"
+],
+[
+"efficiently",
+"adverb",
+"hiệu quả"
+],
+[
+"efficiency",
+"noun",
+"hiệu suất"
+]
+],
+"inexperience": [
+[
+"experience",
+"noun",
+"kinh nghiệm"
+],
+[
+"experienced",
+"adjective",
+"có kinh nghiệm"
+],
+[
+"inexperienced",
+"adjective",
+"thiếu kinh nghiệm"
+]
+],
+"influential": [
+[
+"influence",
+"noun",
+"ảnh hưởng"
+]
+],
+"informal": [
+[
+"form",
+"noun",
+"biểu mẫu"
+],
+[
+"formal",
+"adjective",
+"trang trọng"
+],
+[
+"formally",
+"adverb",
+"trang trọng"
+],
+[
+"formality",
+"noun",
+"thủ tục"
+]
+],
+"inspiration": [
+[
+"inspire",
+"verb",
+"truyền cảm hứng"
+],
+[
+"inspirational",
+"adjective",
+"truyền cảm hứng"
+]
+],
+"institute": [
+[
+"institution",
+"noun",
+"cơ quan"
+],
+[
+"institutional",
+"adjective",
+"thuộc cơ quan"
+]
+],
+"insufficient": [
+[
+"sufficient",
+"adjective",
+"đủ"
+],
+[
+"sufficiently",
+"adverb",
+"đủ"
+],
+[
+"suffice",
+"verb",
+"đủ"
+]
+],
+"intently": [
+[
+"intent",
+"adjective",
+"chăm chú"
+]
+],
+"internationally": [
+[
+"international",
+"adjective",
+"quốc tế"
+]
+],
+"intersection": [
+[
+"intersect",
+"verb",
+"giao nhau"
+]
+],
+"irregular": [
+[
+"regular",
+"adjective",
+"đều đặn"
+],
+[
+"regularity",
+"noun",
+"tính đều đặn"
+],
+[
+"regularly",
+"adverb",
+"thường xuyên"
+]
+],
+"irrelevant": [
+[
+"relevant",
+"adjective",
+"liên quan"
+],
+[
+"relevance",
+"noun",
+"sự liên quan"
+]
+],
+"irritate": [
+[
+"irritation",
+"noun",
+"sự khó chịu"
+],
+[
+"irritating",
+"adjective",
+"gây khó chịu"
+],
+[
+"irritated",
+"adjective",
+"khó chịu"
+]
+],
+"jog": [
+[
+"jogger",
+"noun",
+"người chạy bộ"
+],
+[
+"jogging",
+"noun",
+"việc chạy bộ"
+]
+],
+"journalism": [
+[
+"journal",
+"noun",
+"tạp chí"
+],
+[
+"journalist",
+"noun",
+"nhà báo"
+]
+],
+"junior": [],
+"lately": [
+[
+"late",
+"adjective",
+"muộn"
+],
+[
+"later",
+"adverb",
+"sau đó"
+]
+],
+"layoff": [
+[
+"lay",
+"verb",
+"đặt"
+]
+],
+"librarian": [
+[
+"library",
+"noun",
+"thư viện"
+]
+],
+"lifestyle": [],
+"lifetime": [],
+"lighter": [],
+"locally": [
+[
+"local",
+"adjective",
+"địa phương"
+],
+[
+"locate",
+"verb",
+"xác định vị trí"
+],
+[
+"location",
+"noun",
+"địa điểm"
+]
+],
+"logical": [
+[
+"logic",
+"noun",
+"logic"
+],
+[
+"illogical",
+"adjective",
+"phi logic"
+],
+[
+"logically",
+"adverb",
+"một cách hợp lý"
+]
+],
+"loudly": [
+[
+"loud",
+"adjective",
+"to"
+],
+[
+"loudness",
+"noun",
+"độ to"
+]
+],
+"ma'am": [],
+"mask": [
+[
+"masked",
+"adjective",
+"che mặt"
+]
+],
+"massage": [],
+"meaningful": [
+[
+"meaning",
+"noun",
+"ý nghĩa"
+],
+[
+"meaningless",
+"adjective",
+"vô nghĩa"
+],
+[
+"mean",
+"verb",
+"có nghĩa là"
+]
+],
+"memorandum": [
+[
+"memo",
+"noun",
+"bản ghi nhớ"
+]
+],
+"memorize": [
+[
+"memory",
+"noun",
+"trí nhớ"
+],
+[
+"memorable",
+"adjective",
+"đáng nhớ"
+],
+[
+"memorial",
+"noun",
+"đài tưởng niệm"
+]
+],
+"merchant": [
+[
+"merchandise",
+"noun",
+"hàng hóa"
+]
+],
+"merit": [
+[
+"meritorious",
+"adjective",
+"đáng khen"
+]
+],
+"messenger": [
+[
+"message",
+"noun",
+"tin nhắn"
+]
+],
+"microscope": [
+[
+"microscopic",
+"adjective",
+"cực nhỏ"
+]
+],
+"mild": [
+[
+"mildly",
+"adverb",
+"nhẹ nhàng"
+]
+],
+"mini": [],
+"mislead": [
+[
+"lead",
+"verb",
+"dẫn"
+],
+[
+"misleading",
+"adjective",
+"gây hiểu lầm"
+],
+[
+"leader",
+"noun",
+"người lãnh đạo"
+]
+],
+"mister": [],
+"modem": [],
+"modification": [
+[
+"modify",
+"verb",
+"sửa đổi"
+]
+],
+"monument": [
+[
+"monumental",
+"adjective",
+"đồ sộ"
+]
+],
+"mosquito": [],
+"motorcycle": [
+[
+"motorist",
+"noun",
+"người lái xe"
+],
+[
+"motor",
+"noun",
+"động cơ"
+]
+],
+"mower": [
+[
+"mow",
+"verb",
+"cắt cỏ"
+]
+],
+"nap": [],
+"necessity": [
+[
+"necessary",
+"adjective",
+"cần thiết"
+],
+[
+"necessarily",
+"adverb",
+"nhất thiết"
+],
+[
+"unnecessary",
+"adjective",
+"không cần thiết"
+]
+],
+"necklace": [],
+"needy": [
+[
+"need",
+"verb",
+"cần"
+],
+[
+"needs",
+"noun",
+"nhu cầu"
+]
+],
+"newsstand": [],
+"nutrition": [
+[
+"nutritious",
+"adjective",
+"bổ dưỡng"
+],
+[
+"nutritional",
+"adjective",
+"thuộc dinh dưỡng"
+],
+[
+"nutrient",
+"noun",
+"chất dinh dưỡng"
+]
+],
+"obligate": [
+[
+"oblige",
+"verb",
+"bắt buộc"
+],
+[
+"obligation",
+"noun",
+"nghĩa vụ"
+],
+[
+"obligatory",
+"adjective",
+"bắt buộc"
+]
+],
+"occupant": [
+[
+"occupy",
+"verb",
+"chiếm"
+],
+[
+"occupation",
+"noun",
+"nghề nghiệp"
+],
+[
+"occupancy",
+"noun",
+"việc sử dụng"
+],
+[
+"occupied",
+"adjective",
+"có người"
+]
+],
+"occurrence": [
+[
+"occur",
+"verb",
+"xảy ra"
+],
+[
+"recur",
+"verb",
+"tái diễn"
+]
+],
+"officially": [
+[
+"office",
+"noun",
+"văn phòng"
+],
+[
+"official",
+"adjective",
+"chính thức"
+],
+[
+"officer",
+"noun",
+"viên chức"
+]
+],
+"outage": [
+[
+"out",
+"adverb",
+"ra ngoài"
+]
+],
+"oval": [],
+"overpay": [
+[
+"pay",
+"verb",
+"trả"
+],
+[
+"underpay",
+"verb",
+"trả quá ít"
+],
+[
+"overpayment",
+"noun",
+"khoản trả dư"
+]
+],
+"overview": [
+[
+"view",
+"noun",
+"quang cảnh"
+],
+[
+"review",
+"noun",
+"bài đánh giá"
+]
+],
+"pamphlet": [
+[
+"pamphleteer",
+"noun",
+"người viết tờ rơi"
+]
+],
+"pants": [
+[
+"pant",
+"verb",
+"thở hổn hển"
+]
+],
+"paralegal": [
+[
+"legal",
+"adjective",
+"hợp pháp"
+],
+[
+"illegal",
+"adjective",
+"bất hợp pháp"
+],
+[
+"legally",
+"adverb",
+"hợp pháp"
+]
+],
+"parcel": [],
+"partially": [
+[
+"part",
+"noun",
+"phần"
+],
+[
+"partial",
+"adjective",
+"một phần"
+],
+[
+"partly",
+"adverb",
+"một phần"
+]
+],
+"penalize": [
+[
+"penalty",
+"noun",
+"hình phạt"
+]
+],
+"periodical": [
+[
+"period",
+"noun",
+"giai đoạn"
+],
+[
+"periodically",
+"adverb",
+"định kỳ"
+],
+[
+"periodic",
+"adjective",
+"định kỳ"
+]
+],
+"periodically": [
+[
+"period",
+"noun",
+"giai đoạn"
+],
+[
+"periodical",
+"noun",
+"ấn phẩm định kỳ"
+],
+[
+"periodic",
+"adjective",
+"định kỳ"
+]
+],
+"permanently": [
+[
+"permanent",
+"adjective",
+"vĩnh viễn"
+],
+[
+"permanence",
+"noun",
+"tính lâu dài"
+]
+],
+"photocopy": [
+[
+"copy",
+"noun",
+"bản sao"
+],
+[
+"copyright",
+"noun",
+"bản quyền"
+],
+[
+"copier",
+"noun",
+"máy photocopy"
+]
+],
+"physics": [
+[
+"physicist",
+"noun",
+"nhà vật lý"
+],
+[
+"physical",
+"adjective",
+"thể chất"
+]
+],
+"pillow": [],
+"plausible": [
+[
+"plausibly",
+"adverb",
+"có lý"
+],
+[
+"implausible",
+"adjective",
+"khó tin"
+]
+],
+"plow": [],
+"plumber": [
+[
+"plumbing",
+"noun",
+"hệ thống ống nước"
+]
+],
+"pole": [],
+"pollute": [
+[
+"pollution",
+"noun",
+"sự ô nhiễm"
+],
+[
+"pollutant",
+"noun",
+"chất ô nhiễm"
+],
+[
+"polluted",
+"adjective",
+"bị ô nhiễm"
+]
+],
+"poorly": [
+[
+"poor",
+"adjective",
+"nghèo"
+],
+[
+"poverty",
+"noun",
+"sự nghèo đói"
+]
+],
+"popcorn": [],
+"postage": [
+[
+"post",
+"verb",
+"đăng"
+],
+[
+"postal",
+"adjective",
+"thuộc bưu điện"
+],
+[
+"postcard",
+"noun",
+"bưu thiếp"
+],
+[
+"poster",
+"noun",
+"áp phích"
+]
+],
+"postal": [
+[
+"post",
+"verb",
+"đăng"
+],
+[
+"postage",
+"noun",
+"bưu phí"
+],
+[
+"postcard",
+"noun",
+"bưu thiếp"
+],
+[
+"poster",
+"noun",
+"áp phích"
+]
+],
+"postcard": [
+[
+"post",
+"verb",
+"đăng"
+],
+[
+"postage",
+"noun",
+"bưu phí"
+],
+[
+"postal",
+"adjective",
+"thuộc bưu điện"
+],
+[
+"poster",
+"noun",
+"áp phích"
+]
+],
+"prediction": [
+[
+"predict",
+"verb",
+"dự đoán"
+],
+[
+"predictable",
+"adjective",
+"có thể đoán trước"
+],
+[
+"unpredictable",
+"adjective",
+"khó đoán"
+]
+],
+"preliminary": [
+[
+"preliminarily",
+"adverb",
+"sơ bộ"
+]
+],
+"prescribe": [
+[
+"prescription",
+"noun",
+"đơn thuốc"
+]
+],
+"presenter": [
+[
+"present",
+"verb",
+"trình bày"
+],
+[
+"presentation",
+"noun",
+"bài thuyết trình"
+]
+],
+"probable": [
+[
+"probably",
+"adverb",
+"có lẽ"
+],
+[
+"probability",
+"noun",
+"xác suất"
+],
+[
+"improbable",
+"adjective",
+"khó xảy ra"
+]
+],
+"professionally": [
+[
+"profession",
+"noun",
+"nghề nghiệp"
+],
+[
+"professional",
+"adjective",
+"chuyên nghiệp"
+],
+[
+"professionalism",
+"noun",
+"tính chuyên nghiệp"
+]
+],
+"programmer": [
+[
+"program",
+"noun",
+"chương trình"
+],
+[
+"programming",
+"noun",
+"lập trình"
+]
+],
+"prominent": [
+[
+"prominence",
+"noun",
+"sự nổi bật"
+],
+[
+"prominently",
+"adverb",
+"nổi bật"
+]
+],
+"promptly": [
+[
+"prompt",
+"adjective",
+"nhanh chóng"
+],
+[
+"promptness",
+"noun",
+"sự nhanh chóng"
+]
+],
+"purchaser": [
+[
+"purchase",
+"verb",
+"mua"
+]
+],
+"purser": [],
+"quarterly": [
+[
+"quarter",
+"noun",
+"quý"
+]
+],
+"query": [],
+"raincoat": [],
+"rainfall": [],
+"ray": [],
+"realtor": [
+[
+"real",
+"adjective",
+"thật"
+],
+[
+"realty",
+"noun",
+"bất động sản"
+]
+],
+"rebate": [],
+"recession": [
+[
+"recede",
+"verb",
+"rút đi"
+],
+[
+"recessionary",
+"adjective",
+"suy thoái"
+]
+],
+"reconsider": [
+[
+"consider",
+"verb",
+"cân nhắc"
+],
+[
+"considerably",
+"adverb",
+"đáng kể"
+],
+[
+"considerable",
+"adjective",
+"đáng kể"
+],
+[
+"consideration",
+"noun",
+"sự cân nhắc"
+]
+],
+"redecorate": [
+[
+"decorate",
+"verb",
+"trang trí"
+],
+[
+"decoration",
+"noun",
+"đồ trang trí"
+],
+[
+"decorative",
+"adjective",
+"để trang trí"
+]
+],
+"referee": [
+[
+"refer",
+"verb",
+"đề cập"
+],
+[
+"reference",
+"noun",
+"tham chiếu"
+],
+[
+"referral",
+"noun",
+"sự giới thiệu"
+]
+],
+"refinery": [
+[
+"refine",
+"verb",
+"tinh chế"
+],
+[
+"refined",
+"adjective",
+"tinh tế"
+],
+[
+"refinement",
+"noun",
+"sự tinh chỉnh"
+]
+],
+"refresh": [
+[
+"refreshment",
+"noun",
+"đồ ăn nhẹ"
+],
+[
+"refreshing",
+"adjective",
+"sảng khoái"
+]
+],
+"reinforce": [
+[
+"reinforcement",
+"noun",
+"sự củng cố"
+]
+],
+"remodel": [
+[
+"model",
+"noun",
+"mẫu"
+],
+[
+"remodeling",
+"noun",
+"việc cải tạo"
+]
+],
+"renter": [
+[
+"rent",
+"verb",
+"thuê"
+],
+[
+"rental",
+"noun",
+"việc cho thuê"
+]
+],
+"repairperson": [
+[
+"repair",
+"verb",
+"sửa chữa"
+],
+[
+"repairman",
+"noun",
+"thợ sửa chữa"
+]
+],
+"repeatedly": [
+[
+"repeat",
+"verb",
+"lặp lại"
+],
+[
+"repetition",
+"noun",
+"sự lặp lại"
+],
+[
+"repetitive",
+"adjective",
+"lặp đi lặp lại"
+]
+],
+"reunion": [
+[
+"reunite",
+"verb",
+"đoàn tụ"
+]
+],
+"revolutionize": [
+[
+"revolution",
+"noun",
+"cuộc cách mạng"
+],
+[
+"revolutionary",
+"adjective",
+"mang tính cách mạng"
+]
+],
+"rumor": [
+[
+"rumored",
+"adjective",
+"được đồn đại"
+]
+],
+"safely": [
+[
+"safe",
+"adjective",
+"an toàn"
+],
+[
+"safety",
+"noun",
+"sự an toàn"
+],
+[
+"unsafe",
+"adjective",
+"không an toàn"
+]
+],
+"salesman": [
+[
+"sale",
+"noun",
+"việc bán"
+],
+[
+"salespeople",
+"noun",
+"nhân viên bán hàng"
+],
+[
+"saleswoman",
+"noun",
+"nữ bán hàng"
+],
+[
+"salesperson",
+"noun",
+"nhân viên bán hàng"
+]
+],
+"salespeople": [
+[
+"sale",
+"noun",
+"việc bán"
+],
+[
+"salesman",
+"noun",
+"nhân viên bán hàng"
+],
+[
+"saleswoman",
+"noun",
+"nữ bán hàng"
+],
+[
+"salesperson",
+"noun",
+"nhân viên bán hàng"
+]
+],
+"salon": [],
+"sauna": [],
+"scenery": [
+[
+"scene",
+"noun",
+"cảnh"
+],
+[
+"scenic",
+"adjective",
+"đẹp cảnh quan"
+]
+],
+"seller": [
+[
+"sell",
+"verb",
+"bán"
+],
+[
+"bestseller",
+"noun",
+"sách bán chạy"
+],
+[
+"resell",
+"verb",
+"bán lại"
+]
+],
+"separately": [
+[
+"separate",
+"verb",
+"tách"
+],
+[
+"separation",
+"noun",
+"sự tách rời"
+]
+],
+"sewer": [
+[
+"sew",
+"verb",
+"may"
+],
+[
+"sewing",
+"noun",
+"nghề may"
+]
+],
+"sharply": [
+[
+"sharp",
+"adjective",
+"sắc"
+],
+[
+"sharpen",
+"verb",
+"mài sắc"
+],
+[
+"sharpener",
+"noun",
+"đồ gọt"
+]
+],
+"shortly": [
+[
+"short",
+"adjective",
+"ngắn"
+],
+[
+"shorten",
+"verb",
+"rút ngắn"
+],
+[
+"shortage",
+"noun",
+"sự thiếu hụt"
+]
+],
+"sidewalk": [],
+"silently": [
+[
+"silent",
+"adjective",
+"im lặng"
+],
+[
+"silence",
+"noun",
+"sự im lặng"
+]
+],
+"sincerely": [
+[
+"sincere",
+"adjective",
+"chân thành"
+],
+[
+"sincerity",
+"noun",
+"sự chân thành"
+]
+],
+"skateboard": [
+[
+"skate",
+"verb",
+"trượt"
+],
+[
+"skater",
+"noun",
+"người trượt"
+]
+],
+"skim": [
+[
+"skimming",
+"noun",
+"việc đọc lướt"
+]
+],
+"sleepy": [
+[
+"sleep",
+"verb",
+"ngủ"
+],
+[
+"asleep",
+"adjective",
+"đang ngủ"
+],
+[
+"sleeper",
+"noun",
+"người ngủ"
+]
+],
+"smoothly": [
+[
+"smooth",
+"adjective",
+"trơn tru"
+],
+[
+"smoothness",
+"noun",
+"sự mượt mà"
+]
+],
+"snowy": [
+[
+"snow",
+"noun",
+"tuyết"
+],
+[
+"snowfall",
+"noun",
+"lượng tuyết rơi"
+]
+],
+"soar": [
+[
+"soaring",
+"adjective",
+"tăng vọt"
+]
+],
+"soccer": [],
+"someday": [],
+"spa": [],
+"spam": [
+[
+"spammer",
+"noun",
+"người gửi thư rác"
+]
+],
+"specially": [
+[
+"special",
+"adjective",
+"đặc biệt"
+],
+[
+"specialize",
+"verb",
+"chuyên về"
+],
+[
+"specialist",
+"noun",
+"chuyên gia"
+],
+[
+"specialty",
+"noun",
+"đặc sản"
+]
+],
+"spectator": [
+[
+"spectacle",
+"noun",
+"cảnh tượng"
+],
+[
+"spectacular",
+"adjective",
+"ngoạn mục"
+]
+],
+"spill": [
+[
+"spillage",
+"noun",
+"sự tràn đổ"
+]
+],
+"statistics": [
+[
+"statistic",
+"noun",
+"số liệu thống kê"
+],
+[
+"statistical",
+"adjective",
+"thuộc thống kê"
+],
+[
+"statistician",
+"noun",
+"nhà thống kê"
+]
+],
+"steadily": [
+[
+"steady",
+"adjective",
+"đều đặn"
+],
+[
+"steadiness",
+"noun",
+"sự ổn định"
+]
+],
+"steak": [],
+"steer": [
+[
+"steering",
+"noun",
+"việc lái"
+]
+],
+"stimulus": [
+[
+"stimulate",
+"verb",
+"kích thích"
+],
+[
+"stimulation",
+"noun",
+"sự kích thích"
+],
+[
+"stimulating",
+"adjective",
+"kích thích"
+]
+],
+"stockbroker": [
+[
+"stock",
+"noun",
+"cổ phiếu"
+],
+[
+"stockholder",
+"noun",
+"cổ đông"
+]
+],
+"stockholder": [
+[
+"stock",
+"noun",
+"cổ phiếu"
+],
+[
+"stockbroker",
+"noun",
+"người môi giới chứng khoán"
+]
+],
+"storeroom": [
+[
+"store",
+"noun",
+"cửa hàng"
+],
+[
+"storage",
+"noun",
+"kho"
+]
+],
+"strictly": [
+[
+"strict",
+"adjective",
+"nghiêm ngặt"
+],
+[
+"strictness",
+"noun",
+"sự nghiêm ngặt"
+]
+],
+"subsidize": [
+[
+"subsidy",
+"noun",
+"trợ cấp"
+],
+[
+"subsidiary",
+"noun",
+"công ty con"
+]
+],
+"substantially": [
+[
+"substantiate",
+"verb",
+"chứng minh"
+],
+[
+"substantial",
+"adjective",
+"đáng kể"
+],
+[
+"substance",
+"noun",
+"chất"
+]
+],
+"subtract": [
+[
+"subtraction",
+"noun",
+"phép trừ"
+]
+],
+"sue": [
+[
+"suit",
+"noun",
+"vụ kiện"
+]
+],
+"sunscreen": [],
+"sunshine": [],
+"superb": [
+[
+"superbly",
+"adverb",
+"tuyệt vời"
+]
+],
+"surf": [
+[
+"surfer",
+"noun",
+"người lướt sóng"
+]
+],
+"tablecloth": [],
+"tactic": [
+[
+"tactical",
+"adjective",
+"thuộc chiến thuật"
+],
+[
+"tactically",
+"adverb",
+"về mặt chiến thuật"
+]
+],
+"takeover": [
+[
+"take",
+"verb",
+"tiếp quản"
+]
+],
+"tech": [
+[
+"technology",
+"noun",
+"công nghệ"
+],
+[
+"technical",
+"adjective",
+"kỹ thuật"
+],
+[
+"technician",
+"noun",
+"kỹ thuật viên"
+]
+],
+"teen": [
+[
+"teenager",
+"noun",
+"thiếu niên"
+],
+[
+"teenage",
+"adjective",
+"thuộc tuổi teen"
+]
+],
+"telecommunication": [
+[
+"communicate",
+"verb",
+"giao tiếp"
+]
+],
+"teller": [
+[
+"tell",
+"verb",
+"nói"
+]
+],
+"temporarily": [
+[
+"temporary",
+"adjective",
+"tạm thời"
+]
+],
+"tempt": [
+[
+"temptation",
+"noun",
+"sự cám dỗ"
+],
+[
+"tempting",
+"adjective",
+"hấp dẫn"
+]
+],
+"termination": [
+[
+"terminate",
+"verb",
+"chấm dứt"
+],
+[
+"terminal",
+"noun",
+"nhà ga"
+]
+],
+"thirsty": [
+[
+"thirst",
+"noun",
+"cơn khát"
+]
+],
+"thoroughly": [
+[
+"thorough",
+"adjective",
+"kỹ lưỡng"
+],
+[
+"thoroughness",
+"noun",
+"sự kỹ lưỡng"
+]
+],
+"thunderstorm": [
+[
+"thunder",
+"noun",
+"sấm"
+]
+],
+"timely": [
+[
+"time",
+"noun",
+"thời gian"
+],
+[
+"timeliness",
+"noun",
+"tính kịp thời"
+]
+],
+"toiletry": [
+[
+"toilet",
+"noun",
+"nhà vệ sinh"
+],
+[
+"toiletries",
+"noun",
+"đồ vệ sinh cá nhân"
+]
+],
+"toll": [],
+"toner": [],
+"trademark": [
+[
+"trade",
+"noun",
+"thương mại"
+],
+[
+"trader",
+"noun",
+"thương nhân"
+]
+],
+"translator": [
+[
+"translate",
+"verb",
+"dịch"
+],
+[
+"translation",
+"noun",
+"bản dịch"
+]
+],
+"tuna": [],
+"tunnel": [],
+"turnover": [],
+"unattended": [
+[
+"attend",
+"verb",
+"có mặt"
+]
+],
+"underline": [
+[
+"line",
+"noun",
+"đường"
+],
+[
+"underlying",
+"adjective",
+"cơ bản"
+]
+],
+"underway": [
+[
+"way",
+"noun",
+"đường"
+]
+],
+"unemployed": [
+[
+"employ",
+"verb",
+"thuê"
+],
+[
+"unemployment",
+"noun",
+"tình trạng thất nghiệp"
+],
+[
+"employee",
+"noun",
+"nhân viên"
+],
+[
+"employer",
+"noun",
+"người sử dụng lao động"
+],
+[
+"employment",
+"noun",
+"việc làm"
+]
+],
+"unpleasant": [
+[
+"please",
+"verb",
+"làm hài lòng"
+],
+[
+"pleasant",
+"adjective",
+"dễ chịu"
+],
+[
+"pleasure",
+"noun",
+"niềm vui"
+],
+[
+"pleased",
+"adjective",
+"hài lòng"
+]
+],
+"unreal": [
+[
+"reality",
+"noun",
+"thực tế"
+],
+[
+"unrealistic",
+"adjective",
+"phi thực tế"
+]
+],
+"unspecified": [
+[
+"specify",
+"verb",
+"nêu rõ"
+],
+[
+"specific",
+"adjective",
+"cụ thể"
+],
+[
+"specification",
+"noun",
+"thông số"
+],
+[
+"specifically",
+"adverb",
+"cụ thể"
+]
+],
+"unusually": [
+[
+"usual",
+"adjective",
+"thường lệ"
+],
+[
+"unusual",
+"adjective",
+"bất thường"
+],
+[
+"usually",
+"adverb",
+"thường thường"
+]
+],
+"urgently": [
+[
+"urgent",
+"adjective",
+"khẩn cấp"
+],
+[
+"urgency",
+"noun",
+"sự khẩn cấp"
+]
+],
+"vanilla": [],
+"videoconference": [
+[
+"conference",
+"noun",
+"hội nghị"
+],
+[
+"videoconferencing",
+"noun",
+"họp video"
+]
+],
+"violation": [
+[
+"violate",
+"verb",
+"vi phạm"
+],
+[
+"violator",
+"noun",
+"người vi phạm"
+]
+],
+"volleyball": [
+[
+"volley",
+"noun",
+"loạt"
+]
+],
+"waitress": [
+[
+"wait",
+"verb",
+"chờ"
+],
+[
+"waiter",
+"noun",
+"nam phục vụ"
+]
+],
+"webpage": [
+[
+"web",
+"noun",
+"mạng"
+],
+[
+"webinar",
+"noun",
+"hội thảo trực tuyến"
+]
+],
+"wisely": [
+[
+"wise",
+"adjective",
+"khôn ngoan"
+],
+[
+"wisdom",
+"noun",
+"sự khôn ngoan"
+]
+],
+"withdrawal": [
+[
+"withdraw",
+"verb",
+"rút"
+]
+],
+"workbook": [],
+"worthwhile": [
+[
+"worth",
+"adjective",
+"đáng giá"
+],
+[
+"worthy",
+"adjective",
+"xứng đáng"
+]
+],
+"wrinkle": [
+[
+"wrinkled",
+"adjective",
+"nhăn"
+]
+],
+"wristwatch": [],
+"yearly": [
+[
+"year",
+"noun",
+"năm"
+],
+[
+"annually",
+"adverb",
+"hằng năm"
+],
+[
+"annual",
+"adjective",
+"hằng năm"
+]
+],
+"yen": [],
+"absolutely": [
+[
+"absolute",
+"adjective",
+"tuyệt đối"
+]
+],
+"advocate": [
+[
+"advocacy",
+"noun",
+"sự ủng hộ"
+]
+],
+"affair": [],
+"altogether": [
+[
+"together",
+"adverb",
+"cùng nhau"
+]
+],
+"amendment": [
+[
+"amend",
+"verb",
+"sửa đổi"
+]
+],
+"ancient": [],
+"anger": [
+[
+"angry",
+"adjective",
+"tức giận"
+],
+[
+"angrily",
+"adverb",
+"giận dữ"
+]
+],
+"angle": [
+[
+"angled",
+"adjective",
+"có góc"
+]
+],
+"anxiety": [
+[
+"anxious",
+"adjective",
+"lo lắng"
+],
+[
+"anxiously",
+"adverb",
+"lo lắng"
+]
+],
+"apparent": [
+[
+"apparently",
+"adverb",
+"có vẻ như"
+]
+],
+"atmosphere": [
+[
+"atmospheric",
+"adjective",
+"thuộc khí quyển"
+]
+],
+"barrier": [],
+"basically": [
+[
+"basic",
+"adjective",
+"cơ bản"
+],
+[
+"basis",
+"noun",
+"cơ sở"
+],
+[
+"basics",
+"noun",
+"điều cơ bản"
+]
+],
+"bite": [],
+"blame": [],
+"blind": [
+[
+"blindly",
+"adverb",
+"mù quáng"
+],
+[
+"blindness",
+"noun",
+"chứng mù"
+]
+],
+"bond": [],
+"boss": [
+[
+"bossy",
+"adjective",
+"hách dịch"
+]
+],
+"bother": [
+[
+"bothersome",
+"adjective",
+"phiền phức"
+]
+],
+"boundary": [
+[
+"bound",
+"verb",
+"giới hạn"
+]
+],
+"breathe": [
+[
+"breath",
+"noun",
+"hơi thở"
+],
+[
+"breathing",
+"noun",
+"hơi thở"
+]
+],
+"briefly": [
+[
+"brief",
+"adjective",
+"ngắn gọn"
+],
+[
+"briefing",
+"noun",
+"buổi tóm tắt"
+]
+],
+"brilliant": [
+[
+"brilliantly",
+"adverb",
+"xuất sắc"
+],
+[
+"brilliance",
+"noun",
+"sự xuất sắc"
+]
+],
+"broad": [
+[
+"broaden",
+"verb",
+"mở rộng"
+],
+[
+"broadly",
+"adverb",
+"nói chung"
+]
+],
+"burden": [
+[
+"burdensome",
+"adjective",
+"nặng nề"
+]
+],
+"carbon": [],
+"castle": [],
+"cell": [
+[
+"cellphone",
+"noun",
+"điện thoại di động"
+]
+],
+"chairman": [
+[
+"chair",
+"noun",
+"ghế"
+],
+[
+"chairperson",
+"noun",
+"chủ tịch"
+]
+],
+"chamber": [],
+"champion": [
+[
+"championship",
+"noun",
+"giải vô địch"
+]
+],
+"championship": [
+[
+"champion",
+"noun",
+"nhà vô địch"
+]
+],
+"channel": [],
+"characteristic": [
+[
+"character",
+"noun",
+"tính cách"
+],
+[
+"characterize",
+"verb",
+"mô tả đặc điểm"
+],
+[
+"characteristically",
+"adverb",
+"đặc trưng"
+]
+],
+"circle": [
+[
+"circular",
+"adjective",
+"hình tròn"
+],
+[
+"circulate",
+"verb",
+"lưu hành"
+]
+],
+"clinical": [
+[
+"clinic",
+"noun",
+"phòng khám"
+],
+[
+"clinician",
+"noun",
+"bác sĩ lâm sàng"
+]
+],
+"closely": [
+[
+"close",
+"adjective",
+"chặt chẽ"
+],
+[
+"closeness",
+"noun",
+"sự gần gũi"
+]
+],
+"coal": [],
+"collapse": [],
+"comedy": [
+[
+"comedian",
+"noun",
+"diễn viên hài"
+],
+[
+"comic",
+"adjective",
+"hài hước"
+]
+],
+"completely": [
+[
+"complete",
+"adjective",
+"đầy đủ"
+],
+[
+"incomplete",
+"adjective",
+"chưa đầy đủ"
+],
+[
+"completion",
+"noun",
+"sự hoàn thành"
+]
+],
+"complexity": [
+[
+"complex",
+"adjective",
+"phức tạp"
+]
+],
+"compromise": [],
+"consequence": [
+[
+"consequently",
+"adverb",
+"do đó"
+],
+[
+"consequent",
+"adjective",
+"do đó"
+],
+[
+"sequence",
+"noun",
+"trình tự"
+],
+[
+"sequential",
+"adjective",
+"tuần tự"
+]
+],
+"consistent": [
+[
+"consist",
+"verb",
+"gồm"
+],
+[
+"consistently",
+"adverb",
+"nhất quán"
+],
+[
+"consistency",
+"noun",
+"sự nhất quán"
+],
+[
+"inconsistent",
+"adjective",
+"không nhất quán"
+]
+],
+"context": [
+[
+"contextual",
+"adjective",
+"thuộc bối cảnh"
+]
+],
+"conventional": [
+[
+"convention",
+"noun",
+"quy ước"
+],
+[
+"conventionally",
+"adverb",
+"theo thông lệ"
+],
+[
+"unconventional",
+"adjective",
+"khác thường"
+]
+],
+"cope": [
+[
+"coping",
+"noun",
+"việc đối phó"
+]
+],
+"counsel": [
+[
+"counselor",
+"noun",
+"cố vấn"
+],
+[
+"counseling",
+"noun",
+"việc tư vấn"
+]
+],
+"crisis": [
+[
+"crises",
+"noun",
+"các cuộc khủng hoảng"
+]
+],
+"criteria": [
+[
+"criterion",
+"noun",
+"tiêu chí"
+]
+],
+"criticize": [
+[
+"critic",
+"noun",
+"nhà phê bình"
+],
+[
+"criticism",
+"noun",
+"sự phê bình"
+],
+[
+"critical",
+"adjective",
+"quan trọng; phê phán"
+]
+],
+"cultural": [
+[
+"culture",
+"noun",
+"văn hóa"
+],
+[
+"culturally",
+"adverb",
+"về mặt văn hóa"
+]
+],
+"currency": [
+[
+"current",
+"adjective",
+"hiện tại"
+],
+[
+"currently",
+"adverb",
+"hiện nay"
+]
+],
+"curve": [
+[
+"curved",
+"adjective",
+"cong"
+]
+],
+"danger": [
+[
+"dangerous",
+"adjective",
+"nguy hiểm"
+],
+[
+"dangerously",
+"adverb",
+"nguy hiểm"
+],
+[
+"endanger",
+"verb",
+"gây nguy hiểm"
+]
+],
+"dangerous": [
+[
+"danger",
+"noun",
+"sự nguy hiểm"
+],
+[
+"dangerously",
+"adverb",
+"nguy hiểm"
+],
+[
+"endanger",
+"verb",
+"gây nguy hiểm"
+]
+],
+"dealer": [
+[
+"deal",
+"verb",
+"giao dịch"
+],
+[
+"dealing",
+"noun",
+"giao dịch"
+]
+],
+"declare": [
+[
+"declaration",
+"noun",
+"bản khai"
+]
+],
+"deficit": [],
+"definition": [
+[
+"definite",
+"adjective",
+"rõ ràng"
+],
+[
+"definitely",
+"adverb",
+"chắc chắn"
+],
+[
+"indefinite",
+"adjective",
+"vô thời hạn"
+],
+[
+"define",
+"verb",
+"định nghĩa"
+]
+],
+"deny": [
+[
+"denial",
+"noun",
+"sự phủ nhận"
+],
+[
+"undeniable",
+"adjective",
+"không thể chối cãi"
+]
+],
+"desert": [],
+"determination": [
+[
+"determine",
+"verb",
+"xác định"
+],
+[
+"determined",
+"adjective",
+"quyết tâm"
+]
+],
+"dialog": [
+[
+"dialogue",
+"noun",
+"cuộc đối thoại"
+]
+],
+"diet": [
+[
+"dietary",
+"adjective",
+"thuộc chế độ ăn"
+],
+[
+"dietitian",
+"noun",
+"chuyên gia dinh dưỡng"
+]
+],
+"differ": [
+[
+"differently",
+"adverb",
+"khác nhau"
+],
+[
+"different",
+"adjective",
+"khác"
+],
+[
+"difference",
+"noun",
+"sự khác biệt"
+],
+[
+"differential",
+"noun",
+"sự chênh lệch"
+]
+],
+"differently": [
+[
+"differ",
+"verb",
+"khác nhau"
+],
+[
+"different",
+"adjective",
+"khác"
+],
+[
+"difference",
+"noun",
+"sự khác biệt"
+],
+[
+"differential",
+"noun",
+"sự chênh lệch"
+]
+],
+"disagree": [
+[
+"agree",
+"verb",
+"đồng ý"
+],
+[
+"disagreement",
+"noun",
+"sự bất đồng"
+],
+[
+"agreement",
+"noun",
+"thỏa thuận"
+]
+],
+"disaster": [
+[
+"disastrous",
+"adjective",
+"thảm khốc"
+],
+[
+"disastrously",
+"adverb",
+"thảm khốc"
+]
+],
+"discipline": [
+[
+"disciplined",
+"adjective",
+"có kỷ luật"
+],
+[
+"disciplinary",
+"adjective",
+"thuộc kỷ luật"
+]
+],
+"disk": [
+[
+"diskette",
+"noun",
+"đĩa mềm"
+]
+],
+"disorder": [
+[
+"order",
+"noun",
+"trật tự"
+],
+[
+"orderly",
+"adjective",
+"ngăn nắp"
+],
+[
+"disorderly",
+"adjective",
+"lộn xộn"
+]
+],
+"distant": [
+[
+"distance",
+"noun",
+"khoảng cách"
+]
+],
+"distinct": [
+[
+"distinction",
+"noun",
+"sự khác biệt"
+],
+[
+"distinctive",
+"adjective",
+"đặc trưng"
+],
+[
+"distinctly",
+"adverb",
+"rõ ràng"
+]
+],
+"diversity": [
+[
+"diverse",
+"adjective",
+"đa dạng"
+],
+[
+"diversify",
+"verb",
+"đa dạng hóa"
+],
+[
+"diversification",
+"noun",
+"sự đa dạng hóa"
+]
+],
+"dominate": [
+[
+"dominant",
+"adjective",
+"chiếm ưu thế"
+],
+[
+"domination",
+"noun",
+"sự thống trị"
+],
+[
+"dominance",
+"noun",
+"sự thống trị"
+]
+],
+"drama": [
+[
+"dramatic",
+"adjective",
+"kịch tính"
+],
+[
+"dramatically",
+"adverb",
+"đáng kể"
+]
+],
+"drug": [
+[
+"drugstore",
+"noun",
+"hiệu thuốc"
+]
+],
+"earth": [
+[
+"earthly",
+"adjective",
+"thuộc trần thế"
+]
+],
+"easily": [
+[
+"ease",
+"noun",
+"sự dễ dàng"
+],
+[
+"easy",
+"adjective",
+"dễ"
+],
+[
+"easier",
+"adjective",
+"dễ hơn"
+]
+],
+"economic": [
+[
+"economy",
+"noun",
+"nền kinh tế"
+],
+[
+"economical",
+"adjective",
+"tiết kiệm"
+],
+[
+"economically",
+"adverb",
+"về mặt kinh tế"
+],
+[
+"economize",
+"verb",
+"tiết kiệm"
+],
+[
+"economist",
+"noun",
+"nhà kinh tế"
+]
+],
+"educate": [
+[
+"education",
+"noun",
+"giáo dục"
+],
+[
+"educator",
+"noun",
+"nhà giáo dục"
+],
+[
+"educational",
+"adjective",
+"mang tính giáo dục"
+]
+],
+"elderly": [
+[
+"elder",
+"noun",
+"người lớn tuổi"
+]
+],
+"element": [
+[
+"elementary",
+"adjective",
+"cơ bản"
+]
+],
+"email": [],
+"emotion": [
+[
+"emotional",
+"adjective",
+"xúc động"
+],
+[
+"emotionally",
+"adverb",
+"về mặt cảm xúc"
+]
+],
+"emotional": [
+[
+"emotion",
+"noun",
+"cảm xúc"
+],
+[
+"emotionally",
+"adverb",
+"về mặt cảm xúc"
+]
+],
+"emphasis": [
+[
+"emphasize",
+"verb",
+"nhấn mạnh"
+],
+[
+"emphatic",
+"adjective",
+"dứt khoát"
+]
+],
+"enterprise": [
+[
+"enterprising",
+"adjective",
+"có óc kinh doanh"
+],
+[
+"entrepreneur",
+"noun",
+"doanh nhân"
+]
+],
+"entirely": [
+[
+"entire",
+"adjective",
+"toàn bộ"
+],
+[
+"entirety",
+"noun",
+"toàn bộ"
+]
+],
+"evidence": [
+[
+"evident",
+"adjective",
+"rõ ràng"
+],
+[
+"evidently",
+"adverb",
+"rõ ràng"
+]
+],
+"existence": [
+[
+"exist",
+"verb",
+"tồn tại"
+],
+[
+"existing",
+"adjective",
+"hiện có"
+],
+[
+"nonexistent",
+"adjective",
+"không tồn tại"
+]
+],
+"experimental": [
+[
+"experiment",
+"noun",
+"thí nghiệm"
+],
+[
+"experimentation",
+"noun",
+"việc thử nghiệm"
+]
+],
+"expose": [
+[
+"exposure",
+"noun",
+"sự tiếp xúc"
+],
+[
+"exposed",
+"adjective",
+"bị phơi bày"
+]
+],
+"expression": [
+[
+"express",
+"verb",
+"diễn đạt"
+],
+[
+"expressive",
+"adjective",
+"giàu biểu cảm"
+]
+],
+"extent": [
+[
+"extend",
+"verb",
+"kéo dài"
+],
+[
+"extension",
+"noun",
+"phần mở rộng"
+],
+[
+"extensive",
+"adjective",
+"rộng rãi"
+]
+],
+"external": [
+[
+"externally",
+"adverb",
+"từ bên ngoài"
+],
+[
+"internal",
+"adjective",
+"bên trong"
+]
+],
+"extraordinary": [
+[
+"ordinary",
+"adjective",
+"bình thường"
+]
+],
+"fairly": [
+[
+"fair",
+"adjective",
+"công bằng"
+],
+[
+"fairness",
+"noun",
+"sự công bằng"
+],
+[
+"unfair",
+"adjective",
+"không công bằng"
+]
+],
+"faithfully": [
+[
+"faith",
+"noun",
+"niềm tin"
+],
+[
+"faithful",
+"adjective",
+"trung thành"
+]
+],
+"false": [
+[
+"falsify",
+"verb",
+"làm giả"
+],
+[
+"falsehood",
+"noun",
+"điều sai trái"
+]
+],
+"fault": [
+[
+"faulty",
+"adjective",
+"bị lỗi"
+],
+[
+"faultless",
+"adjective",
+"hoàn hảo"
+]
+],
+"favorite": [
+[
+"favor",
+"noun",
+"sự giúp đỡ"
+],
+[
+"favorable",
+"adjective",
+"thuận lợi"
+],
+[
+"favorably",
+"adverb",
+"thuận lợi"
+]
+],
+"federal": [
+[
+"federation",
+"noun",
+"liên đoàn"
+]
+],
+"feed": [
+[
+"feedback",
+"noun",
+"phản hồi"
+],
+[
+"food",
+"noun",
+"thức ăn"
+]
+],
+"fiction": [
+[
+"fictional",
+"adjective",
+"hư cấu"
+]
+],
+"finally": [
+[
+"final",
+"adjective",
+"cuối cùng"
+],
+[
+"finalize",
+"verb",
+"hoàn tất"
+],
+[
+"finale",
+"noun",
+"màn kết"
+]
+],
+"firmly": [
+[
+"firm",
+"adjective",
+"chắc chắn"
+],
+[
+"firmness",
+"noun",
+"sự vững chắc"
+]
+],
+"forever": [
+[
+"ever",
+"adverb",
+"từng"
+]
+],
+"formation": [
+[
+"form",
+"verb",
+"hình thành"
+],
+[
+"former",
+"adjective",
+"trước đây"
+]
+],
+"frequency": [
+[
+"frequent",
+"adjective",
+"thường xuyên"
+],
+[
+"frequently",
+"adverb",
+"thường xuyên"
+],
+[
+"infrequent",
+"adjective",
+"không thường xuyên"
+]
+],
+"friendship": [
+[
+"friend",
+"noun",
+"bạn"
+],
+[
+"friendly",
+"adjective",
+"thân thiện"
+],
+[
+"unfriendly",
+"adjective",
+"không thân thiện"
+]
+],
+"frighten": [
+[
+"fright",
+"noun",
+"nỗi sợ"
+],
+[
+"frightening",
+"adjective",
+"đáng sợ"
+],
+[
+"frightened",
+"adjective",
+"sợ hãi"
+]
+],
+"gap": [],
+"generally": [
+[
+"general",
+"adjective",
+"chung"
+],
+[
+"generalize",
+"verb",
+"khái quát hóa"
+],
+[
+"generalization",
+"noun",
+"sự khái quát hóa"
+]
+],
+"gentle": [
+[
+"gently",
+"adverb",
+"nhẹ nhàng"
+]
+],
+"glance": [],
+"golf": [
+[
+"golfer",
+"noun",
+"người chơi gôn"
+]
+],
+"govern": [
+[
+"government",
+"noun",
+"chính phủ"
+],
+[
+"governor",
+"noun",
+"thống đốc"
+],
+[
+"governance",
+"noun",
+"sự quản trị"
+]
+],
+"grade": [],
+"greatly": [
+[
+"great",
+"adjective",
+"tuyệt vời"
+],
+[
+"greatness",
+"noun",
+"sự vĩ đại"
+]
+],
+"guess": [],
+"habit": [
+[
+"habitual",
+"adjective",
+"theo thói quen"
+],
+[
+"habitually",
+"adverb",
+"theo thói quen"
+]
+],
+"happiness": [
+[
+"happy",
+"adjective",
+"vui"
+],
+[
+"unhappy",
+"adjective",
+"không vui"
+],
+[
+"happily",
+"adverb",
+"vui vẻ"
+]
+],
+"heavily": [
+[
+"heavy",
+"adjective",
+"nặng"
+]
+],
+"highly": [
+[
+"high",
+"adjective",
+"cao"
+],
+[
+"height",
+"noun",
+"chiều cao"
+],
+[
+"heighten",
+"verb",
+"nâng cao"
+]
+],
+"hole": [],
+"hook": [],
+"illegal": [
+[
+"legal",
+"adjective",
+"hợp pháp"
+],
+[
+"paralegal",
+"noun",
+"trợ lý pháp lý"
+],
+[
+"legally",
+"adverb",
+"hợp pháp"
+]
+],
+"illustration": [
+[
+"illustrate",
+"verb",
+"minh họa"
+],
+[
+"illustrator",
+"noun",
+"họa sĩ minh họa"
+],
+[
+"illustrative",
+"adjective",
+"mang tính minh họa"
+]
+],
+"index": [],
+"inner": [
+[
+"innermost",
+"adjective",
+"sâu thẳm"
+]
+],
+"insist": [
+[
+"insistence",
+"noun",
+"sự khăng khăng"
+],
+[
+"insistent",
+"adjective",
+"khăng khăng"
+]
+],
+"intelligence": [
+[
+"intelligent",
+"adjective",
+"thông minh"
+],
+[
+"intelligently",
+"adverb",
+"thông minh"
+]
+],
+"intense": [
+[
+"intensely",
+"adverb",
+"mãnh liệt"
+],
+[
+"intensity",
+"noun",
+"cường độ"
+],
+[
+"intensify",
+"verb",
+"tăng cường"
+]
+],
+"interaction": [
+[
+"interact",
+"verb",
+"tương tác"
+],
+[
+"interactive",
+"adjective",
+"tương tác"
+]
+],
+"intervention": [
+[
+"intervene",
+"verb",
+"can thiệp"
+]
+],
+"investigate": [
+[
+"investigation",
+"noun",
+"cuộc điều tra"
+],
+[
+"investigator",
+"noun",
+"điều tra viên"
+]
+],
+"investigation": [
+[
+"investigate",
+"verb",
+"điều tra"
+],
+[
+"investigator",
+"noun",
+"điều tra viên"
+]
+],
+"joy": [
+[
+"enjoy",
+"verb",
+"vui"
+],
+[
+"joyful",
+"adjective",
+"vui mừng"
+],
+[
+"joyfully",
+"adverb",
+"vui sướng"
+]
+],
+"judgment": [
+[
+"judge",
+"verb",
+"đánh giá"
+],
+[
+"judgement",
+"noun",
+"sự đánh giá"
+]
+],
+"knee": [
+[
+"kneel",
+"verb",
+"quỳ"
+]
+],
+"largely": [
+[
+"large",
+"adjective",
+"lớn"
+],
+[
+"enlarge",
+"verb",
+"phóng to"
+],
+[
+"enlargement",
+"noun",
+"sự phóng to"
+]
+],
+"latter": [
+[
+"last",
+"adjective",
+"cuối"
+],
+[
+"lastly",
+"adverb",
+"cuối cùng"
+]
+],
+"lazy": [
+[
+"lazily",
+"adverb",
+"lười biếng"
+],
+[
+"laziness",
+"noun",
+"sự lười biếng"
+]
+],
+"legislation": [
+[
+"legislate",
+"verb",
+"lập pháp"
+],
+[
+"legislature",
+"noun",
+"cơ quan lập pháp"
+],
+[
+"legislative",
+"adjective",
+"thuộc lập pháp"
+]
+],
+"limitation": [
+[
+"limit",
+"verb",
+"hạn chế"
+],
+[
+"limited",
+"adjective",
+"có hạn"
+],
+[
+"unlimited",
+"adjective",
+"không giới hạn"
+]
+],
+"logic": [
+[
+"illogical",
+"adjective",
+"phi logic"
+],
+[
+"logical",
+"adjective",
+"hợp lý"
+],
+[
+"logically",
+"adverb",
+"một cách hợp lý"
+]
+],
+"mainly": [
+[
+"main",
+"adjective",
+"chính"
+],
+[
+"mainstream",
+"noun",
+"xu hướng chính"
+]
+],
+"maker": [
+[
+"make",
+"verb",
+"làm"
+],
+[
+"makeup",
+"noun",
+"thành phần"
+]
+],
+"manufacturer": [
+[
+"manufacture",
+"verb",
+"sản xuất"
+],
+[
+"manufacturing",
+"noun",
+"sản xuất"
+]
+],
+"massive": [
+[
+"mass",
+"noun",
+"khối lượng"
+],
+[
+"massively",
+"adverb",
+"cực lớn"
+]
+],
+"mathematics": [
+[
+"mathematical",
+"adjective",
+"thuộc toán học"
+],
+[
+"mathematician",
+"noun",
+"nhà toán học"
+]
+],
+"mental": [
+[
+"mind",
+"noun",
+"tâm trí"
+],
+[
+"mentally",
+"adverb",
+"về mặt tinh thần"
+],
+[
+"mentality",
+"noun",
+"tâm lý"
+]
+],
+"mess": [
+[
+"messy",
+"adjective",
+"bừa bộn"
+]
+],
+"mixture": [
+[
+"mix",
+"verb",
+"trộn"
+],
+[
+"mixed",
+"adjective",
+"hỗn hợp"
+],
+[
+"mixer",
+"noun",
+"máy trộn"
+]
+],
+"mode": [
+[
+"model",
+"noun",
+"mẫu"
+]
+],
+"moderate": [
+[
+"moderately",
+"adverb",
+"vừa phải"
+],
+[
+"moderation",
+"noun",
+"sự điều độ"
+],
+[
+"moderator",
+"noun",
+"người điều phối"
+]
+],
+"module": [
+[
+"modular",
+"adjective",
+"theo mô-đun"
+]
+],
+"monthly": [
+[
+"month",
+"noun",
+"tháng"
+]
+],
+"mood": [
+[
+"moody",
+"adjective",
+"thất thường"
+]
+],
+"moon": [
+[
+"lunar",
+"adjective",
+"thuộc mặt trăng"
+]
+],
+"mortgage": [],
+"naturally": [
+[
+"nature",
+"noun",
+"thiên nhiên"
+],
+[
+"natural",
+"adjective",
+"tự nhiên"
+],
+[
+"unnatural",
+"adjective",
+"không tự nhiên"
+]
+],
+"necessarily": [
+[
+"necessary",
+"adjective",
+"cần thiết"
+],
+[
+"necessity",
+"noun",
+"sự cần thiết"
+],
+[
+"unnecessary",
+"adjective",
+"không cần thiết"
+]
+],
+"neck": [],
+"nervous": [
+[
+"nerve",
+"noun",
+"dây thần kinh"
+],
+[
+"nervously",
+"adverb",
+"lo lắng"
+],
+[
+"nervousness",
+"noun",
+"sự lo lắng"
+]
+],
+"newly": [
+[
+"new",
+"adjective",
+"mới"
+],
+[
+"novel",
+"adjective",
+"mới lạ"
+]
+],
+"normally": [
+[
+"normal",
+"adjective",
+"bình thường"
+],
+[
+"normality",
+"noun",
+"sự bình thường"
+],
+[
+"abnormal",
+"adjective",
+"bất thường"
+]
+],
+"nowadays": [],
+"nowhere": [
+[
+"somewhere",
+"adverb",
+"đâu đó"
+]
+],
+"observation": [
+[
+"observe",
+"verb",
+"quan sát"
+],
+[
+"observer",
+"noun",
+"người quan sát"
+],
+[
+"observant",
+"adjective",
+"tinh ý"
+]
+],
+"obviously": [
+[
+"obvious",
+"adjective",
+"rõ ràng"
+]
+],
+"opera": [
+[
+"operatic",
+"adjective",
+"thuộc nhạc kịch"
+]
+],
+"originally": [
+[
+"originate",
+"verb",
+"bắt nguồn"
+],
+[
+"origination",
+"noun",
+"sự khởi nguồn"
+],
+[
+"origin",
+"noun",
+"nguồn gốc"
+],
+[
+"original",
+"adjective",
+"ban đầu"
+]
+],
+"outcome": [],
+"parallel": [],
+"perfectly": [
+[
+"perfect",
+"adjective",
+"hoàn hảo"
+],
+[
+"perfection",
+"noun",
+"sự hoàn hảo"
+]
+],
+"personally": [
+[
+"person",
+"noun",
+"người"
+],
+[
+"personality",
+"noun",
+"tính cách"
+],
+[
+"personal",
+"adjective",
+"cá nhân"
+]
+],
+"pollution": [
+[
+"pollute",
+"verb",
+"làm ô nhiễm"
+],
+[
+"pollutant",
+"noun",
+"chất ô nhiễm"
+],
+[
+"polluted",
+"adjective",
+"bị ô nhiễm"
+]
+],
+"pop": [],
+"potentially": [
+[
+"potent",
+"adjective",
+"mạnh"
+],
+[
+"potential",
+"adjective",
+"tiềm năng"
+]
+],
+"poverty": [
+[
+"poor",
+"adjective",
+"nghèo"
+],
+[
+"poorly",
+"adverb",
+"kém"
+]
+],
+"pretend": [
+[
+"pretense",
+"noun",
+"sự giả vờ"
+]
+],
+"pretty": [],
+"primarily": [
+[
+"primary",
+"adjective",
+"chính"
+],
+[
+"primacy",
+"noun",
+"vị trí hàng đầu"
+]
+],
+"principle": [
+[
+"principal",
+"adjective",
+"chính"
+],
+[
+"principally",
+"adverb",
+"chủ yếu"
+],
+[
+"principled",
+"adjective",
+"có nguyên tắc"
+]
+],
+"pro": [
+[
+"pros",
+"noun",
+"ưu điểm"
+],
+[
+"con",
+"noun",
+"nhược điểm"
+]
+],
+"probability": [
+[
+"probable",
+"adjective",
+"có thể xảy ra"
+],
+[
+"probably",
+"adverb",
+"có lẽ"
+],
+[
+"improbable",
+"adjective",
+"khó xảy ra"
+]
+],
+"protein": [],
+"provision": [],
+"psychological": [
+[
+"psychology",
+"noun",
+"tâm lý học"
+],
+[
+"psychologist",
+"noun",
+"nhà tâm lý học"
+]
+],
+"pure": [
+[
+"purify",
+"verb",
+"lọc sạch"
+],
+[
+"purifier",
+"noun",
+"máy lọc"
+],
+[
+"purity",
+"noun",
+"độ tinh khiết"
+],
+[
+"purely",
+"adverb",
+"hoàn toàn"
+]
+],
+"random": [
+[
+"randomly",
+"adverb",
+"ngẫu nhiên"
+],
+[
+"randomness",
+"noun",
+"tính ngẫu nhiên"
+]
+],
+"rapidly": [
+[
+"rapid",
+"adjective",
+"nhanh"
+],
+[
+"rapidity",
+"noun",
+"tốc độ nhanh"
+]
+],
+"ratio": [
+[
+"ration",
+"noun",
+"khẩu phần"
+]
+],
+"react": [
+[
+"reaction",
+"noun",
+"phản ứng"
+],
+[
+"reactive",
+"adjective",
+"phản ứng"
+],
+[
+"reactor",
+"noun",
+"lò phản ứng"
+]
+],
+"regularly": [
+[
+"regular",
+"adjective",
+"đều đặn"
+],
+[
+"regularity",
+"noun",
+"tính đều đặn"
+],
+[
+"irregular",
+"adjective",
+"không đều"
+]
+],
+"relatively": [
+[
+"relative",
+"adjective",
+"tương đối"
+],
+[
+"relativity",
+"noun",
+"thuyết tương đối"
+]
+],
+"rescue": [
+[
+"rescuer",
+"noun",
+"người cứu hộ"
+]
+],
+"resistance": [
+[
+"resist",
+"verb",
+"chống lại"
+],
+[
+"resistant",
+"adjective",
+"chống chịu"
+],
+[
+"irresistible",
+"adjective",
+"không cưỡng nổi"
+]
+],
+"rich": [
+[
+"richness",
+"noun",
+"sự phong phú"
+],
+[
+"riches",
+"noun",
+"của cải"
+]
+],
+"roughly": [
+[
+"rough",
+"adjective",
+"thô"
+],
+[
+"roughness",
+"noun",
+"sự thô ráp"
+]
+],
+"scene": [
+[
+"scenic",
+"adjective",
+"đẹp cảnh quan"
+],
+[
+"scenery",
+"noun",
+"phong cảnh"
+]
+],
+"scientific": [
+[
+"science",
+"noun",
+"khoa học"
+],
+[
+"scientist",
+"noun",
+"nhà khoa học"
+],
+[
+"scientifically",
+"adverb",
+"về mặt khoa học"
+]
+],
+"scientist": [
+[
+"science",
+"noun",
+"khoa học"
+],
+[
+"scientific",
+"adjective",
+"thuộc khoa học"
+],
+[
+"scientifically",
+"adverb",
+"về mặt khoa học"
+]
+],
+"scope": [],
+"secondary": [
+[
+"second",
+"adjective",
+"thứ hai"
+],
+[
+"secondly",
+"adverb",
+"thứ hai"
+]
+],
+"secretary": [
+[
+"secretarial",
+"adjective",
+"thuộc thư ký"
+],
+[
+"secret",
+"noun",
+"bí mật"
+]
+],
+"sector": [],
+"sequence": [
+[
+"sequential",
+"adjective",
+"tuần tự"
+],
+[
+"consequence",
+"noun",
+"hậu quả"
+]
+],
+"seriously": [
+[
+"serious",
+"adjective",
+"nghiêm trọng"
+],
+[
+"seriousness",
+"noun",
+"sự nghiêm trọng"
+]
+],
+"servant": [
+[
+"serve",
+"verb",
+"phục vụ"
+],
+[
+"service",
+"noun",
+"dịch vụ"
+],
+[
+"server",
+"noun",
+"máy chủ"
+]
+],
+"settlement": [
+[
+"settle",
+"verb",
+"giải quyết"
+],
+[
+"settler",
+"noun",
+"người định cư"
+]
+],
+"shock": [
+[
+"shocking",
+"adjective",
+"gây sốc"
+],
+[
+"shocked",
+"adjective",
+"bị sốc"
+]
+],
+"shoe": [
+[
+"shoelace",
+"noun",
+"dây giày"
+]
+],
+"shoulder": [],
+"sight": [
+[
+"sightseeing",
+"noun",
+"việc tham quan"
+],
+[
+"sightseer",
+"noun",
+"khách tham quan"
+]
+],
+"significantly": [
+[
+"significant",
+"adjective",
+"đáng kể"
+],
+[
+"significance",
+"noun",
+"ý nghĩa"
+],
+[
+"insignificant",
+"adjective",
+"không đáng kể"
+]
+],
+"silence": [
+[
+"silent",
+"adjective",
+"im lặng"
+],
+[
+"silently",
+"adverb",
+"lặng lẽ"
+]
+],
+"similarly": [
+[
+"similar",
+"adjective",
+"tương tự"
+],
+[
+"similarity",
+"noun",
+"điểm tương đồng"
+],
+[
+"dissimilar",
+"adjective",
+"khác nhau"
+]
+],
+"skin": [
+[
+"skinny",
+"adjective",
+"gầy"
+]
+],
+"slice": [],
+"slowly": [
+[
+"slow",
+"adjective",
+"chậm"
+],
+[
+"slowdown",
+"noun",
+"sự chậm lại"
+]
+],
+"stake": [
+[
+"stakeholder",
+"noun",
+"bên liên quan"
+]
+],
+"statistic": [
+[
+"statistics",
+"noun",
+"số liệu thống kê"
+],
+[
+"statistical",
+"adjective",
+"thuộc thống kê"
+],
+[
+"statistician",
+"noun",
+"nhà thống kê"
+]
+],
+"stir": [
+[
+"stirring",
+"adjective",
+"xúc động"
+]
+],
+"strain": [
+[
+"strained",
+"adjective",
+"căng thẳng"
+]
+],
+"stranger": [
+[
+"strange",
+"adjective",
+"lạ"
+],
+[
+"strangely",
+"adverb",
+"lạ lùng"
+],
+[
+"strangeness",
+"noun",
+"sự kỳ lạ"
+]
+],
+"strip": [
+[
+"stripe",
+"noun",
+"sọc"
+]
+],
+"structural": [
+[
+"structure",
+"noun",
+"cấu trúc"
+],
+[
+"structurally",
+"adverb",
+"về cấu trúc"
+]
+],
+"subsequently": [
+[
+"subsequent",
+"adjective",
+"tiếp theo"
+]
+],
+"suffer": [
+[
+"suffering",
+"noun",
+"nỗi đau khổ"
+],
+[
+"sufferer",
+"noun",
+"người chịu khổ"
+]
+],
+"sufficient": [
+[
+"insufficient",
+"adjective",
+"không đủ"
+],
+[
+"sufficiently",
+"adverb",
+"đủ"
+],
+[
+"suffice",
+"verb",
+"đủ"
+]
+],
+"supporter": [
+[
+"support",
+"verb",
+"ủng hộ"
+],
+[
+"supportive",
+"adjective",
+"hay ủng hộ"
+]
+],
+"surely": [
+[
+"sure",
+"adjective",
+"chắc chắn"
+],
+[
+"unsure",
+"adjective",
+"không chắc"
+],
+[
+"ensure",
+"verb",
+"đảm bảo"
+]
+],
+"surprisingly": [
+[
+"surprise",
+"noun",
+"sự ngạc nhiên"
+],
+[
+"surprising",
+"adjective",
+"đáng ngạc nhiên"
+],
+[
+"surprised",
+"adjective",
+"ngạc nhiên"
+]
+],
+"survival": [
+[
+"survive",
+"verb",
+"sống sót"
+],
+[
+"survivor",
+"noun",
+"người sống sót"
+]
+],
+"swing": [],
+"teenager": [
+[
+"teen",
+"noun",
+"thiếu niên"
+],
+[
+"teenage",
+"adjective",
+"thuộc tuổi teen"
+]
+],
+"tension": [
+[
+"tense",
+"adjective",
+"căng thẳng"
+],
+[
+"tensely",
+"adverb",
+"căng thẳng"
+]
+],
+"terrible": [
+[
+"terribly",
+"adverb",
+"rất"
+],
+[
+"terrify",
+"verb",
+"làm kinh hãi"
+],
+[
+"terror",
+"noun",
+"nỗi kinh hoàng"
+]
+],
+"thick": [
+[
+"thickly",
+"adverb",
+"dày"
+],
+[
+"thickness",
+"noun",
+"độ dày"
+],
+[
+"thicken",
+"verb",
+"làm đặc"
+]
+],
+"tiny": [],
+"tissue": [],
+"tone": [],
+"totally": [
+[
+"total",
+"adjective",
+"tổng"
+]
+],
+"tournament": [],
+"trace": [],
+"trigger": [],
+"truth": [
+[
+"true",
+"adjective",
+"đúng"
+],
+[
+"truly",
+"adverb",
+"thật sự"
+],
+[
+"truthful",
+"adjective",
+"trung thực"
+],
+[
+"untrue",
+"adjective",
+"sai"
+]
+],
+"typically": [
+[
+"type",
+"noun",
+"loại"
+],
+[
+"typical",
+"adjective",
+"điển hình"
+],
+[
+"typify",
+"verb",
+"tiêu biểu cho"
+]
+],
+"ultimately": [
+[
+"ultimate",
+"adjective",
+"cuối cùng"
+]
+],
+"uncertainty": [
+[
+"certain",
+"adjective",
+"chắc chắn"
+],
+[
+"uncertain",
+"adjective",
+"không chắc chắn"
+]
+],
+"unclear": [
+[
+"clear",
+"adjective",
+"rõ"
+],
+[
+"clearly",
+"adverb",
+"rõ ràng"
+],
+[
+"clarity",
+"noun",
+"sự rõ ràng"
+],
+[
+"clarify",
+"verb",
+"làm rõ"
+]
+],
+"unemployment": [
+[
+"employ",
+"verb",
+"thuê"
+],
+[
+"unemployed",
+"adjective",
+"thất nghiệp"
+],
+[
+"employee",
+"noun",
+"nhân viên"
+],
+[
+"employer",
+"noun",
+"người sử dụng lao động"
+],
+[
+"employment",
+"noun",
+"việc làm"
+]
+],
+"unite": [
+[
+"union",
+"noun",
+"công đoàn"
+],
+[
+"united",
+"adjective",
+"thống nhất"
+],
+[
+"unity",
+"noun",
+"sự thống nhất"
+]
+],
+"universal": [
+[
+"universe",
+"noun",
+"vũ trụ"
+],
+[
+"universally",
+"adverb",
+"một cách phổ biến"
+]
+],
+"unlikely": [
+[
+"likely",
+"adjective",
+"có khả năng"
+],
+[
+"likelihood",
+"noun",
+"khả năng"
+]
+],
+"wake": [
+[
+"awake",
+"adjective",
+"thức"
+],
+[
+"awaken",
+"verb",
+"đánh thức"
+]
+],
+"weakness": [
+[
+"weak",
+"adjective",
+"yếu"
+],
+[
+"weaken",
+"verb",
+"làm yếu đi"
+],
+[
+"weakly",
+"adverb",
+"yếu ớt"
+]
+],
+"wealth": [
+[
+"wealthy",
+"adjective",
+"giàu có"
+]
+],
+"weekly": [
+[
+"week",
+"noun",
+"tuần"
+],
+[
+"weekday",
+"noun",
+"ngày thường"
+],
+[
+"weekend",
+"noun",
+"cuối tuần"
+]
+],
+"whisper": [],
+"widely": [
+[
+"wide",
+"adjective",
+"rộng"
+],
+[
+"widen",
+"verb",
+"mở rộng"
+],
+[
+"width",
+"noun",
+"chiều rộng"
+]
+],
+"wine": [
+[
+"winery",
+"noun",
+"nhà máy rượu"
+]
+],
+"wise": [
+[
+"wisely",
+"adverb",
+"khôn ngoan"
+],
+[
+"wisdom",
+"noun",
+"sự khôn ngoan"
+]
+],
+"witness": [],
+"yard": [],
+"zone": [
+[
+"zoning",
+"noun",
+"quy hoạch khu vực"
+]
+]
+}

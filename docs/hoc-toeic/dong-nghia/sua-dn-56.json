@@ -1,0 +1,594 @@
+[
+ {
+  "w": "saving",
+  "loi": "s 'cut' thay vào g thành 'big cuts to the company' = cắt giảm (nhân sự, ngân sách), đổi nghĩa; 'big reductions to the company' thiếu 'in costs'",
+  "sua": {
+   "s": [
+    "cost reductions",
+    "lower costs"
+   ],
+   "g": "Switching suppliers led to big savings for the company.",
+   "d": "Switching suppliers greatly reduced the company's costs.",
+   "vi": "Việc đổi nhà cung cấp giúp công ty tiết kiệm được nhiều chi phí."
+  }
+ },
+ {
+  "w": "reference",
+  "loi": "'referee' là người, không 'include' được; thay vào g sai",
+  "sua": {
+   "s": [
+    "recommendation",
+    "letter of recommendation"
+   ],
+   "g": "Please include a reference from your previous employer.",
+   "d": "Please include a letter of recommendation from your previous employer.",
+   "vi": "Vui lòng đính kèm thư giới thiệu từ nơi làm việc trước."
+  }
+ },
+ {
+  "w": "release",
+  "loi": "'issue its new phone' gượng (issue dùng cho tài liệu, tem, thẻ)",
+  "sua": {
+   "s": [
+    "launch",
+    "put out",
+    "bring out"
+   ],
+   "g": "The company will release its new phone in May.",
+   "d": "The company will launch its new phone in May.",
+   "vi": "Công ty sẽ phát hành điện thoại mới vào tháng Năm."
+  }
+ },
+ {
+  "w": "parade",
+  "loi": "'march' thường là cuộc tuần hành biểu tình, khác sắc thái lễ hội",
+  "sua": {
+   "s": [
+    "procession",
+    "street procession"
+   ],
+   "g": "The town holds a parade every summer.",
+   "d": "The town holds a procession every summer.",
+   "vi": "Thị trấn tổ chức một cuộc diễu hành vào mỗi mùa hè."
+  }
+ },
+ {
+  "w": "device",
+  "loi": "'electronic machines' trên máy bay không tự nhiên",
+  "sua": {
+   "s": [
+    "gadget",
+    "equipment"
+   ],
+   "g": "Please turn off all electronic devices during the flight.",
+   "d": "Please switch off all electronic equipment during the flight.",
+   "vi": "Vui lòng tắt mọi thiết bị điện tử trong suốt chuyến bay."
+  }
+ },
+ {
+  "w": "raise",
+  "loi": "'boost prices' không tự nhiên (boost sales / profits)",
+  "sua": {
+   "s": [
+    "increase",
+    "put up"
+   ],
+   "g": "The company plans to raise prices next spring.",
+   "d": "The company plans to increase prices next spring.",
+   "vi": "Công ty dự định tăng giá vào mùa xuân tới (nghĩa nâng, tăng)."
+  }
+ },
+ {
+  "w": "decision",
+  "loi": "'made its conclusion' sai kết hợp (phải là reach a conclusion)",
+  "sua": {
+   "s": [
+    "choice",
+    "call"
+   ],
+   "g": "The board made its decision on Monday.",
+   "d": "The board made its choice on Monday.",
+   "vi": "Hội đồng đã đưa ra quyết định vào thứ Hai."
+  }
+ },
+ {
+  "w": "council",
+  "loi": "'city committee' / 'city board' không phải cách gọi thay của city council; đáp án TOEIC hay dùng 'city officials', 'local government'",
+  "sua": {
+   "s": [
+    "local government",
+    "city officials"
+   ],
+   "g": "The city council approved the new parking plan.",
+   "d": "City officials approved the new parking plan.",
+   "vi": "Hội đồng thành phố đã phê duyệt kế hoạch bãi đậu xe mới."
+  }
+ },
+ {
+  "w": "performance",
+  "loi": "'concert' hẹp hơn (chỉ âm nhạc), g không nói là nhạc; luật 1 chỉ cho dùng từ khái quát hơn",
+  "sua": {
+   "s": [
+    "show",
+    "event"
+   ],
+   "g": "The evening performance starts at eight o'clock.",
+   "d": "The evening show starts at eight o'clock.",
+   "vi": "Buổi biểu diễn tối bắt đầu lúc tám giờ."
+  }
+ },
+ {
+  "w": "preview",
+  "loi": "'trailer' chỉ dùng cho phim, 'a trailer of the new exhibit' sai",
+  "sua": {
+   "s": [
+    "sneak peek",
+    "first look",
+    "early look"
+   ],
+   "g": "Guests enjoyed a preview of the new exhibit.",
+   "d": "Guests enjoyed an early look at the new exhibit.",
+   "vi": "Khách được xem trước phần trưng bày mới."
+  }
+ },
+ {
+  "w": "manual",
+  "loi": "'user guidebook' gượng (guidebook = sách du lịch); cách nói tự nhiên là 'user guide'",
+  "sua": {
+   "s": [
+    "guide",
+    "handbook",
+    "instructions"
+   ],
+   "g": "Please read the user manual before using the machine.",
+   "d": "Please read the user guide before using the machine.",
+   "vi": "Vui lòng đọc sách hướng dẫn sử dụng trước khi dùng máy."
+  }
+ },
+ {
+  "w": "digital",
+  "loi": "'computerized copy' không ai nói",
+  "sua": {
+   "s": [
+    "electronic",
+    "soft"
+   ],
+   "g": "Please send a digital copy of the contract.",
+   "d": "Please send an electronic copy of the contract.",
+   "vi": "Vui lòng gửi bản hợp đồng dạng điện tử."
+  }
+ },
+ {
+  "w": "president",
+  "loi": "'chairperson' là chủ tịch hội đồng quản trị, khác chức với company president",
+  "sua": {
+   "s": [
+    "chief executive",
+    "head",
+    "CEO"
+   ],
+   "g": "The company president will give a speech tomorrow.",
+   "d": "The head of the company will give a speech tomorrow.",
+   "vi": "Chủ tịch công ty sẽ phát biểu vào ngày mai."
+  }
+ },
+ {
+  "w": "merger",
+  "loi": "d 'The combination of the two banks' gượng; đáp án TOEIC hay diễn đạt bằng động từ",
+  "sua": {
+   "s": [
+    "consolidation",
+    "combination"
+   ],
+   "g": "The merger of the two banks was announced yesterday.",
+   "d": "It was announced yesterday that the two banks will combine.",
+   "vi": "Việc sáp nhập hai ngân hàng được thông báo hôm qua."
+  }
+ },
+ {
+  "w": "loose",
+  "loi": "'slack shirt' sai (slack dùng cho dây)",
+  "sua": {
+   "s": [
+    "baggy",
+    "big",
+    "large"
+   ],
+   "g": "The shirt was too loose, so I returned it.",
+   "d": "The shirt was too big, so I returned it.",
+   "vi": "Chiếc áo quá rộng nên tôi đã trả lại."
+  }
+ },
+ {
+  "w": "responsive",
+  "loi": "attentive = chu đáo, receptive = cởi mở: đều không phải 'phản hồi nhanh' như vi ghi; d đổi nghĩa",
+  "sua": {
+   "s": [
+    "quick to respond",
+    "prompt"
+   ],
+   "g": "The customer service team is very responsive.",
+   "d": "The customer service team responds very quickly.",
+   "vi": "Đội chăm sóc khách hàng phản hồi rất nhanh."
+  }
+ },
+ {
+  "w": "setup",
+  "loi": "'configuration of the stage' sai (configuration dùng cho máy, phần mềm); 'installation of the stage' gượng",
+  "sua": {
+   "s": [
+    "assembly",
+    "construction"
+   ],
+   "g": "The setup of the stage took four hours.",
+   "d": "Putting up the stage took four hours.",
+   "vi": "Việc dựng sân khấu mất bốn giờ."
+  }
+ },
+ {
+  "w": "estimate",
+  "loi": "'calculate' là tính chính xác, mâu thuẫn với 'about'; sai sắc thái",
+  "sua": {
+   "s": [
+    "expect",
+    "predict",
+    "figure"
+   ],
+   "g": "We estimate that the repairs will cost about two thousand dollars.",
+   "d": "We expect the repairs to cost around two thousand dollars.",
+   "vi": "Chúng tôi ước tính việc sửa chữa tốn khoảng hai nghìn đô la."
+  }
+ },
+ {
+  "w": "hot",
+  "loi": "boiling / scorching = rất nóng, mạnh hơn g; d 'scorching' thêm sắc thái",
+  "sua": {
+   "s": [
+    "very warm",
+    "the heat"
+   ],
+   "g": "It was a hot day, so we canceled the outdoor event.",
+   "d": "Because of the heat that day, we canceled the outdoor event.",
+   "vi": "Hôm đó trời nóng, nên chúng tôi hủy sự kiện ngoài trời."
+  }
+ },
+ {
+  "w": "employ",
+  "loi": "Thay hire / take on vào g ('The factory hires about two hundred workers') thì đổi nghĩa: đang có người làm thành hành động tuyển; s không thay được trong g",
+  "sua": {
+   "s": [
+    "hire",
+    "take on",
+    "recruit"
+   ],
+   "g": "The firm plans to employ ten more engineers next year.",
+   "d": "The firm intends to hire ten additional engineers next year.",
+   "vi": "Công ty dự định tuyển thêm mười kỹ sư vào năm tới."
+  }
+ },
+ {
+  "w": "network",
+  "loi": "null sai: từ TOEIC hay gặp, có từ thay tự nhiên",
+  "sua": {
+   "s": [
+    "system",
+    "computer system"
+   ],
+   "g": "The office network will be down for maintenance tonight.",
+   "d": "The office computer system will be unavailable tonight for maintenance.",
+   "vi": "Mạng máy tính văn phòng sẽ ngừng hoạt động tối nay để bảo trì."
+  }
+ },
+ {
+  "w": "basement",
+  "loi": "null sai",
+  "sua": {
+   "s": [
+    "lower level",
+    "cellar"
+   ],
+   "g": "Extra chairs are stored in the basement.",
+   "d": "Extra chairs are kept on the lower level.",
+   "vi": "Ghế dư được cất ở tầng hầm."
+  }
+ },
+ {
+  "w": "exit",
+  "loi": "null sai",
+  "sua": {
+   "s": [
+    "way out",
+    "door"
+   ],
+   "g": "Please use the rear exit during the renovation.",
+   "d": "Please use the back door during the renovation.",
+   "vi": "Vui lòng dùng lối ra phía sau trong thời gian sửa chữa."
+  }
+ },
+ {
+  "w": "appliance",
+  "loi": "null sai: đáp án TOEIC hay dùng device / machine",
+  "sua": {
+   "s": [
+    "device",
+    "machine"
+   ],
+   "g": "The store sells kitchen appliances at reduced prices.",
+   "d": "The store sells kitchen devices at lower prices.",
+   "vi": "Cửa hàng bán đồ gia dụng nhà bếp với giá giảm."
+  }
+ },
+ {
+  "w": "subscription",
+  "loi": "null sai",
+  "sua": {
+   "s": [
+    "membership",
+    "plan"
+   ],
+   "g": "Your magazine subscription will expire next month.",
+   "d": "Your magazine membership will end next month.",
+   "vi": "Gói đăng ký tạp chí của bạn sẽ hết hạn vào tháng sau."
+  }
+ },
+ {
+  "w": "departure",
+  "loi": "null sai",
+  "sua": {
+   "s": [
+    "leaving",
+    "takeoff"
+   ],
+   "g": "Please arrive two hours before departure.",
+   "d": "Please get there two hours before takeoff.",
+   "vi": "Vui lòng đến trước giờ khởi hành hai tiếng."
+  }
+ },
+ {
+  "w": "impressed",
+  "loi": "null sai",
+  "sua": {
+   "s": [
+    "pleased",
+    "struck"
+   ],
+   "g": "The clients were impressed with our presentation.",
+   "d": "The clients were pleased with our presentation.",
+   "vi": "Khách hàng ấn tượng với bài thuyết trình của chúng tôi."
+  }
+ },
+ {
+  "w": "handling",
+  "loi": "null sai",
+  "sua": {
+   "s": [
+    "processing",
+    "management"
+   ],
+   "g": "There is a small fee for the handling of returns.",
+   "d": "There is a small fee for the processing of returns.",
+   "vi": "Có một khoản phí nhỏ cho việc xử lý hàng trả lại."
+  }
+ },
+ {
+  "w": "communicate",
+  "loi": "null sai",
+  "sua": {
+   "s": [
+    "share",
+    "contact",
+    "talk with"
+   ],
+   "g": "Managers should communicate changes to their teams quickly.",
+   "d": "Managers should share changes with their teams quickly.",
+   "vi": "Quản lý nên truyền đạt các thay đổi cho nhóm mình nhanh chóng."
+  }
+ },
+ {
+  "w": "meantime",
+  "loi": "null sai",
+  "sua": {
+   "s": [
+    "meanwhile",
+    "for now"
+   ],
+   "g": "In the meantime, please use the stairs.",
+   "d": "For now, please use the stairs.",
+   "vi": "Trong lúc chờ đợi, vui lòng đi cầu thang bộ."
+  }
+ },
+ {
+  "w": "waiter",
+  "loi": "null sai",
+  "sua": {
+   "s": [
+    "server",
+    "staff member"
+   ],
+   "g": "The waiter brought us the menu.",
+   "d": "The server brought us the menu.",
+   "vi": "Người phục vụ mang thực đơn cho chúng tôi."
+  }
+ },
+ {
+  "w": "electronics",
+  "loi": "null sai",
+  "sua": {
+   "s": [
+    "electronic devices",
+    "electronic goods"
+   ],
+   "g": "The store has a large section for electronics.",
+   "d": "The store has a large section for electronic goods.",
+   "vi": "Cửa hàng có khu đồ điện tử lớn."
+  }
+ },
+ {
+  "w": "prescription",
+  "loi": "null sai",
+  "sua": {
+   "s": [
+    "medication",
+    "medicine"
+   ],
+   "g": "You can pick up your prescription at the pharmacy counter.",
+   "d": "You can collect your medication at the pharmacy counter.",
+   "vi": "Bạn có thể nhận thuốc theo đơn tại quầy thuốc."
+  }
+ },
+ {
+  "w": "hospital",
+  "loi": "null sai",
+  "sua": {
+   "s": [
+    "medical center",
+    "medical facility"
+   ],
+   "g": "The new hospital will open next spring.",
+   "d": "The new medical center will open next spring.",
+   "vi": "Bệnh viện mới sẽ mở cửa vào mùa xuân tới."
+  }
+ },
+ {
+  "w": "town",
+  "loi": "null sai",
+  "sua": {
+   "s": [
+    "community",
+    "city"
+   ],
+   "g": "The festival attracts visitors from nearby towns.",
+   "d": "The festival attracts visitors from nearby communities.",
+   "vi": "Lễ hội thu hút khách từ các thị trấn lân cận."
+  }
+ },
+ {
+  "w": "balance",
+  "loi": "null sai: nghĩa TOEIC 'số tiền còn lại'",
+  "sua": {
+   "s": [
+    "remaining amount",
+    "rest"
+   ],
+   "g": "The balance is due upon delivery.",
+   "d": "The remaining amount must be paid upon delivery.",
+   "vi": "Số tiền còn lại phải trả khi giao hàng (nghĩa số dư)."
+  }
+ },
+ {
+  "w": "pickup",
+  "loi": "null sai",
+  "sua": {
+   "s": [
+    "collection",
+    "picking up"
+   ],
+   "g": "Your order is ready for pickup at the front desk.",
+   "d": "Your order is ready for collection at the front desk.",
+   "vi": "Đơn hàng của bạn đã sẵn sàng để nhận tại quầy lễ tân."
+  }
+ },
+ {
+  "w": "touch",
+  "loi": "null sai: cụm TOEIC 'get in touch'",
+  "sua": {
+   "s": [
+    "contact",
+    "reach"
+   ],
+   "g": "Please get in touch with our sales team for details.",
+   "d": "Please contact our sales team for details.",
+   "vi": "Vui lòng liên hệ đội bán hàng để biết chi tiết."
+  }
+ },
+ {
+  "w": "spite",
+  "loi": "null sai: cụm 'in spite of'",
+  "sua": {
+   "s": [
+    "despite",
+    "regardless of"
+   ],
+   "g": "In spite of the rain, the outdoor concert went ahead.",
+   "d": "Despite the rain, the outdoor concert went ahead.",
+   "vi": "Dù trời mưa, buổi hòa nhạc ngoài trời vẫn diễn ra."
+  }
+ },
+ {
+  "w": "ingredient",
+  "loi": "null sai",
+  "sua": {
+   "s": [
+    "component",
+    "item"
+   ],
+   "g": "All ingredients are bought from local farms.",
+   "d": "All components are bought from local farms.",
+   "vi": "Mọi nguyên liệu đều mua từ các trang trại địa phương."
+  }
+ },
+ {
+  "w": "estate",
+  "loi": "null sai: nghĩa TOEIC 'bất động sản, khu đất'",
+  "sua": {
+   "s": [
+    "property",
+    "grounds"
+   ],
+   "g": "The wedding will take place on a private estate outside the city.",
+   "d": "The wedding will be held on private property outside the city.",
+   "vi": "Đám cưới sẽ tổ chức tại một khu đất tư nhân ngoài thành phố."
+  }
+ },
+ {
+  "w": "lab",
+  "loi": "null sai",
+  "sua": {
+   "s": [
+    "laboratory",
+    "research facility"
+   ],
+   "g": "The samples were sent to the lab for testing.",
+   "d": "The samples were sent to the laboratory for testing.",
+   "vi": "Các mẫu được gửi đến phòng thí nghiệm để kiểm tra."
+  }
+ },
+ {
+  "w": "autumn",
+  "loi": "null sai",
+  "sua": {
+   "s": [
+    "fall"
+   ],
+   "g": "The new branch will open in the autumn.",
+   "d": "The new branch will open in the fall.",
+   "vi": "Chi nhánh mới sẽ khai trương vào mùa thu."
+  }
+ },
+ {
+  "w": "shelf",
+  "loi": "null sai",
+  "sua": {
+   "s": [
+    "rack",
+    "display"
+   ],
+   "g": "The clerk is stocking the shelves with canned goods.",
+   "d": "The clerk is filling the racks with canned goods.",
+   "vi": "Nhân viên đang xếp đồ hộp lên kệ."
+  }
+ },
+ {
+  "w": "code",
+  "loi": "null sai: nghĩa TOEIC 'mã truy cập'",
+  "sua": {
+   "s": [
+    "password",
+    "PIN"
+   ],
+   "g": "Enter the access code to open the storage room.",
+   "d": "Enter the password to open the storage room.",
+   "vi": "Nhập mã truy cập để mở phòng kho."
+  }
+ }
+]
