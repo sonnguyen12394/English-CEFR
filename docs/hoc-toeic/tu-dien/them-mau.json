@@ -1,0 +1,7 @@
+[
+{"w":"layoff","pos":"noun","ipa":"/ˈleɪɒf/","vi":"đợt cắt giảm nhân sự, sự sa thải","ex":"The factory announced layoffs after sales fell.","exVi":"Nhà máy thông báo cắt giảm nhân sự sau khi doanh số giảm.","form":"layoffs"},
+{"w":"promptly","pos":"adverb","ipa":"/ˈprɒmptli/","vi":"ngay, nhanh chóng; đúng giờ","tv":"ngay lập tức; đúng giờ (promptly at 9 a.m.)","ex":"The meeting will begin promptly at 9 a.m.","exVi":"Cuộc họp sẽ bắt đầu đúng 9 giờ sáng.","form":"promptly"},
+{"w":"duplicate","pos":"verb / noun","ipa":"/ˈdjuːplɪkeɪt/ (v), /ˈdjuːplɪkət/ (n)","vi":"sao chép, làm trùng; bản sao","ex":"Please do not duplicate this document without permission.","exVi":"Vui lòng không sao chép tài liệu này khi chưa được phép.","form":"duplicate",
+ "lt":[{"p":"verb","vi":"sao chép, làm lại trùng","ex":"Please do not duplicate this document without permission.","exVi":"Vui lòng không sao chép tài liệu này khi chưa được phép."},
+       {"p":"noun","vi":"bản sao","ex":"Keep a duplicate of the receipt for your records.","exVi":"Hãy giữ một bản sao biên lai để lưu."}]}
+]
