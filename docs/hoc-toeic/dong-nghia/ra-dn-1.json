@@ -1,39 +1,36 @@
 {
  "work": {
   "s": [
-   "job",
-   "task"
+   "tasks",
+   "assignments"
   ],
   "g": "I have a lot of work to finish before the meeting.",
-  "d": "I have many tasks to complete before the session.",
+  "d": "I have many tasks to finish before the meeting.",
   "vi": "Tôi còn nhiều việc phải xong trước cuộc họp."
  },
  "next": {
   "s": [
-   "following",
    "upcoming"
   ],
   "g": "Our next training session will be held on Tuesday morning.",
-  "d": "The upcoming training session is scheduled for Tuesday morning.",
+  "d": "Our upcoming training session will be held on Tuesday morning.",
   "vi": "Buổi đào tạo tới của chúng tôi sẽ diễn ra vào sáng thứ Ba."
  },
  "office": {
   "s": [
-   "workplace",
-   "work site"
+   "workplace"
   ],
-  "g": "Please leave the package at the front desk of the office.",
-  "d": "Please drop off the parcel at the reception desk of the workplace.",
-  "vi": "Vui lòng để gói hàng ở quầy lễ tân của văn phòng."
+  "g": "Employees must wear a badge when they are in the office.",
+  "d": "Employees must wear a badge when they are in the workplace.",
+  "vi": "Nhân viên phải đeo thẻ khi ở trong văn phòng."
  },
  "call": {
   "s": [
    "phone",
-   "ring",
-   "contact"
+   "ring"
   ],
   "g": "Please call me if the shipment does not arrive today.",
-  "d": "Please phone me if the shipment fails to come today.",
+  "d": "Please phone me if the shipment does not arrive today.",
   "vi": "Vui lòng gọi cho tôi nếu hôm nay lô hàng không đến."
  },
  "free": {
@@ -42,64 +39,54 @@
    "not busy"
   ],
   "g": "I am free on Thursday afternoon if you want to meet.",
-  "d": "I am available on Thursday afternoon if you want to get together.",
+  "d": "I am available on Thursday afternoon if you want to meet.",
   "vi": "Chiều thứ Năm tôi rảnh nếu bạn muốn gặp."
  },
- "time": {
-  "s": [
-   "period",
-   "duration"
-  ],
-  "g": "The manager asked how much time the repair would take.",
-  "d": "The manager asked how long the repair would last.",
-  "vi": "Quản lý hỏi việc sửa chữa sẽ mất bao lâu."
- },
+ "time": null,
  "order": {
   "s": [
-   "request",
+   "buy",
    "purchase"
   ],
-  "g": "We ordered fifty chairs for the new conference room.",
-  "d": "We requested fifty chairs for the new meeting hall.",
-  "vi": "Chúng tôi đã đặt năm mươi chiếc ghế cho phòng hội nghị mới."
+  "g": "We want to order fifty chairs for the new conference room.",
+  "d": "We want to buy fifty chairs for the new conference room.",
+  "vi": "Chúng tôi muốn đặt mua năm mươi chiếc ghế cho phòng hội nghị mới."
  },
  "month": null,
  "week": null,
  "need": {
   "s": [
-   "require",
-   "call for"
+   "require"
   ],
   "g": "Our team needs more time to finish the survey.",
-  "d": "Our team requires additional time to complete the survey.",
+  "d": "Our team requires more time to finish the survey.",
   "vi": "Nhóm chúng tôi cần thêm thời gian để hoàn thành cuộc khảo sát."
  },
  "take": {
   "s": [
    "carry",
-   "bring"
+   "deliver"
   ],
   "g": "Please take this folder to the accounting department.",
-  "d": "Please carry this folder to the accounting division.",
+  "d": "Please carry this folder to the accounting department.",
   "vi": "Vui lòng mang tập hồ sơ này đến phòng kế toán."
  },
  "up": null,
  "mail": {
   "s": [
-   "post",
-   "send"
+   "send",
+   "post"
   ],
   "g": "Please mail the signed contract to our head office.",
-  "d": "Please post the signed agreement to our main office.",
+  "d": "Please send the signed contract to our head office.",
   "vi": "Vui lòng gửi hợp đồng đã ký đến trụ sở chính của chúng tôi."
  },
  "why": {
   "s": [
-   "for what reason",
-   "what is the reason"
+   "for what reason"
   ],
   "g": "Could you tell me why the shipment is late?",
-  "d": "Could you tell me for what reason the shipment is behind schedule?",
+  "d": "Could you tell me for what reason the shipment is late?",
   "vi": "Bạn có thể cho tôi biết vì sao lô hàng bị trễ không?"
  },
  "meeting": {
@@ -107,9 +94,9 @@
    "session",
    "gathering"
   ],
-  "g": "We have a meeting with the sales team at noon.",
-  "d": "We are scheduled to get together with the sales group at midday.",
-  "vi": "Chúng tôi có cuộc họp với nhóm bán hàng vào buổi trưa."
+  "g": "Our weekly meeting will be held in the conference room.",
+  "d": "Our weekly session will be held in the conference room.",
+  "vi": "Cuộc họp hằng tuần của chúng tôi sẽ diễn ra ở phòng hội nghị."
  },
  "being": null,
  "arrive": {
@@ -118,7 +105,7 @@
    "get to"
   ],
   "g": "The visitors will arrive at the main entrance before ten.",
-  "d": "The visitors will reach the principal entrance before ten.",
+  "d": "The visitors will reach the main entrance before ten.",
   "vi": "Khách sẽ đến cổng chính trước mười giờ."
  },
  "customer": {
@@ -127,7 +114,7 @@
    "shopper"
   ],
   "g": "Every customer receives a free gift with a large purchase.",
-  "d": "Every shopper gets a complimentary present with a big purchase.",
+  "d": "Every shopper receives a free gift with a large purchase.",
   "vi": "Mỗi khách hàng đều nhận quà tặng miễn phí khi mua nhiều."
  },
  "company": {
@@ -136,25 +123,23 @@
    "business"
   ],
   "g": "The company plans to open three new stores next year.",
-  "d": "The firm intends to open three additional shops next year.",
+  "d": "The firm plans to open three new stores next year.",
   "vi": "Công ty dự định mở thêm ba cửa hàng mới vào năm tới."
  },
  "sale": {
   "s": [
-   "promotion",
-   "price reduction"
+   "promotion"
   ],
   "g": "The shoe store is having a sale this weekend.",
-  "d": "The shoe shop is offering lower prices this weekend.",
+  "d": "The shoe store is having a promotion this weekend.",
   "vi": "Cửa hàng giày đang có đợt giảm giá vào cuối tuần này."
  },
  "client": {
   "s": [
-   "customer",
-   "buyer"
+   "customer"
   ],
   "g": "Our firm will meet the client at her office tomorrow.",
-  "d": "Our company will see the customer at her workplace tomorrow.",
+  "d": "Our firm will meet the customer at her office tomorrow.",
   "vi": "Công ty chúng tôi sẽ gặp khách hàng tại văn phòng của bà ấy vào ngày mai."
  },
  "move": {
@@ -163,7 +148,7 @@
    "transfer"
   ],
   "g": "The marketing team will move to the second floor next week.",
-  "d": "The marketing staff will relocate to the second floor next week.",
+  "d": "The marketing team will relocate to the second floor next week.",
   "vi": "Nhóm tiếp thị sẽ chuyển lên tầng hai vào tuần tới."
  },
  "change": {
@@ -172,7 +157,7 @@
    "modify"
   ],
   "g": "We had to change the delivery date because of the storm.",
-  "d": "We had to alter the shipment date because of the storm.",
+  "d": "We had to alter the delivery date because of the storm.",
   "vi": "Chúng tôi phải đổi ngày giao hàng vì cơn bão."
  },
  "last": {
@@ -187,110 +172,88 @@
  "hour": null,
  "receive": {
   "s": [
-   "get",
-   "obtain"
+   "get"
   ],
   "g": "Customers will receive a confirmation e-mail within an hour.",
-  "d": "Customers will get a confirmation e-mail in less than sixty minutes.",
+  "d": "Customers will get a confirmation e-mail within an hour.",
   "vi": "Khách hàng sẽ nhận e-mail xác nhận trong vòng một giờ."
  },
  "team": {
   "s": [
-   "group",
-   "unit"
+   "group"
   ],
   "g": "The design team is meeting clients on Wednesday morning.",
-  "d": "The design group is seeing customers on Wednesday morning.",
+  "d": "The design group is meeting clients on Wednesday morning.",
   "vi": "Nhóm thiết kế sẽ gặp khách hàng vào sáng thứ Tư."
  },
  "delivery": {
   "s": [
    "shipment",
-   "consignment"
+   "arrival"
   ],
   "g": "The delivery of the new furniture is scheduled for Monday.",
-  "d": "The new furniture is due to arrive on Monday.",
+  "d": "The arrival of the new furniture is scheduled for Monday.",
   "vi": "Việc giao đồ nội thất mới được lên lịch vào thứ Hai."
  },
  "speak": {
   "s": [
-   "talk",
-   "communicate"
+   "communicate in",
+   "converse in"
   ],
   "g": "Our receptionist can speak three languages fluently.",
-  "d": "Our receptionist is fluent in three languages.",
+  "d": "Our receptionist can communicate in three languages fluently.",
   "vi": "Nhân viên lễ tân của chúng tôi nói trôi chảy ba thứ tiếng."
  },
  "send": {
   "s": [
    "forward",
-   "dispatch"
+   "submit"
   ],
   "g": "Please send the invoice to the accounting department today.",
-  "d": "Please forward the bill to the accounting division today.",
+  "d": "Please forward the invoice to the accounting department today.",
   "vi": "Vui lòng gửi hóa đơn cho phòng kế toán hôm nay."
  },
  "price": {
   "s": [
-   "cost",
-   "charge"
+   "cost"
   ],
   "g": "The price of the tickets will rise next month.",
-  "d": "Tickets will cost more starting next month.",
+  "d": "The cost of the tickets will rise next month.",
   "vi": "Giá vé sẽ tăng từ tháng sau."
  },
  "when": {
   "s": [
-   "at what time",
-   "at which point"
+   "at what time"
   ],
   "g": "Could you tell me when the shuttle leaves the hotel?",
-  "d": "Could you tell me at what time the shuttle departs the hotel?",
+  "d": "Could you tell me at what time the shuttle leaves the hotel?",
   "vi": "Bạn cho tôi biết khi nào xe đưa đón rời khách sạn được không?"
  },
  "service": {
   "s": [
-   "support",
-   "assistance"
+   "support"
   ],
   "g": "Our customer service team answers questions around the clock.",
-  "d": "Our customer support group responds to inquiries day and night.",
+  "d": "Our customer support team answers questions around the clock.",
   "vi": "Nhóm dịch vụ khách hàng của chúng tôi giải đáp thắc mắc suốt ngày đêm."
  },
- "hotel": {
-  "s": [
-   "accommodation",
-   "lodging"
-  ],
-  "g": "The conference attendees will stay at a hotel near the station.",
-  "d": "The conference attendees will be lodged near the station.",
-  "vi": "Những người dự hội nghị sẽ ở khách sạn gần nhà ga."
- },
- "also": {
-  "s": [
-   "too",
-   "as well"
-  ],
-  "g": "The store also sells printers and other office supplies.",
-  "d": "The shop sells printers and other office supplies as well.",
-  "vi": "Cửa hàng cũng bán máy in và các văn phòng phẩm khác."
- },
+ "hotel": null,
+ "also": null,
  "schedule": {
   "s": [
    "arrange",
    "set up"
   ],
   "g": "We scheduled the interviews for Thursday afternoon.",
-  "d": "We arranged the job talks for Thursday afternoon.",
+  "d": "We arranged the interviews for Thursday afternoon.",
   "vi": "Chúng tôi đã xếp các buổi phỏng vấn vào chiều thứ Năm."
  },
  "sign": {
   "s": [
-   "notice",
-   "signboard"
+   "notice"
   ],
   "g": "A large sign near the door shows the opening hours.",
-  "d": "A big notice by the entrance lists the hours when the shop is open.",
+  "d": "A large notice near the door shows the opening hours.",
   "vi": "Một tấm biển lớn gần cửa cho biết giờ mở cửa."
  },
  "staff": {
@@ -299,26 +262,26 @@
    "employees"
   ],
   "g": "All staff must wear a badge inside the building.",
-  "d": "All personnel are required to display a name tag inside the building.",
+  "d": "All personnel must wear a badge inside the building.",
   "vi": "Toàn bộ nhân viên phải đeo thẻ khi ở trong tòa nhà."
  },
  "visit": {
   "s": [
    "drop by",
-   "call on"
+   "stop by"
   ],
   "g": "The director will visit our factory next Friday.",
-  "d": "The director will drop by our factory next Friday.",
+  "d": "The director will stop by our factory next Friday.",
   "vi": "Giám đốc sẽ đến thăm nhà máy của chúng tôi vào thứ Sáu tới."
  },
  "bring": {
   "s": [
-   "carry",
-   "take along"
+   "take along",
+   "carry"
   ],
-  "g": "Please bring your ID card to the front desk.",
-  "d": "Please have your identification card with you at the reception desk.",
-  "vi": "Vui lòng mang thẻ căn cước đến quầy lễ tân."
+  "g": "Please bring your ID card when you come to the front desk.",
+  "d": "Please take along your ID card when you come to the front desk.",
+  "vi": "Vui lòng mang theo thẻ căn cước khi bạn đến quầy lễ tân."
  },
  "offer": {
   "s": [
@@ -326,7 +289,7 @@
    "give"
   ],
   "g": "The gym offers free classes to all new members.",
-  "d": "The gym provides complimentary classes for every new member.",
+  "d": "The gym provides free classes to all new members.",
   "vi": "Phòng tập cung cấp các lớp miễn phí cho mọi hội viên mới."
  },
  "store": {
@@ -335,7 +298,7 @@
    "retail outlet"
   ],
   "g": "The new store opens at nine o'clock on Saturday.",
-  "d": "The new shop starts trading at nine on Saturday.",
+  "d": "The new shop opens at nine o'clock on Saturday.",
   "vi": "Cửa hàng mới mở cửa lúc chín giờ vào thứ Bảy."
  },
  "business": {
@@ -344,35 +307,32 @@
    "firm"
   ],
   "g": "She started a small business after leaving the bank.",
-  "d": "She founded a small firm after quitting the bank.",
+  "d": "She started a small company after leaving the bank.",
   "vi": "Cô ấy lập một doanh nghiệp nhỏ sau khi rời ngân hàng."
  },
  "manager": {
   "s": [
-   "supervisor",
-   "person in charge"
+   "supervisor"
   ],
   "g": "The store manager will meet you in the lobby.",
-  "d": "The shop supervisor will meet you in the lobby.",
+  "d": "The store supervisor will meet you in the lobby.",
   "vi": "Quản lý cửa hàng sẽ gặp bạn ở sảnh."
  },
  "problem": {
   "s": [
-   "issue",
-   "difficulty"
+   "issue"
   ],
   "g": "We found a problem with the new software yesterday.",
-  "d": "We discovered an issue with the new software yesterday.",
+  "d": "We found an issue with the new software yesterday.",
   "vi": "Hôm qua chúng tôi phát hiện một vấn đề với phần mềm mới."
  },
  "Saturday": null,
  "main": {
   "s": [
-   "primary",
-   "principal"
+   "primary"
   ],
   "g": "The main entrance is closed for renovation until June.",
-  "d": "The primary entrance cannot be used until June because of renovation.",
+  "d": "The primary entrance is closed for renovation until June.",
   "vi": "Cổng chính đóng để cải tạo đến hết tháng Sáu."
  },
  "plan": {
@@ -386,11 +346,10 @@
  },
  "date": {
   "s": [
-   "day",
-   "day of the month"
+   "day"
   ],
   "g": "Please confirm the date of the next board meeting.",
-  "d": "Please verify the day of the following board meeting.",
+  "d": "Please confirm the day of the next board meeting.",
   "vi": "Vui lòng xác nhận ngày của cuộc họp hội đồng tiếp theo."
  },
  "place": {
@@ -399,52 +358,48 @@
    "position"
   ],
   "g": "Please place the boxes near the loading dock.",
-  "d": "Please put the boxes by the loading dock.",
+  "d": "Please put the boxes near the loading dock.",
   "vi": "Vui lòng đặt các thùng gần bến bốc hàng."
  },
  "report": {
   "s": [
-   "document",
-   "write-up"
+   "document"
   ],
-  "g": "The annual report shows that profits rose by ten percent.",
-  "d": "The yearly document indicates a ten percent increase in profits.",
-  "vi": "Báo cáo thường niên cho thấy lợi nhuận tăng mười phần trăm."
+  "g": "This report shows that profits rose by ten percent in March.",
+  "d": "This document shows that profits rose by ten percent in March.",
+  "vi": "Báo cáo này cho thấy lợi nhuận tăng mười phần trăm trong tháng Ba."
  },
  "pay": {
   "s": [
-   "settle",
-   "remit"
+   "settle"
   ],
-  "g": "Customers can pay by credit card at the front desk.",
-  "d": "Customers may settle up with a credit card at the reception desk.",
-  "vi": "Khách hàng có thể trả bằng thẻ tín dụng tại quầy lễ tân."
+  "g": "Customers can pay the bill by credit card at the front desk.",
+  "d": "Customers can settle the bill by credit card at the front desk.",
+  "vi": "Khách hàng có thể thanh toán hóa đơn bằng thẻ tín dụng tại quầy lễ tân."
  },
  "building": {
   "s": [
-   "structure",
    "facility"
   ],
   "g": "The new building has a large parking lot and a cafeteria.",
-  "d": "The new structure includes a big car park and a cafeteria.",
+  "d": "The new facility has a large parking lot and a cafeteria.",
   "vi": "Tòa nhà mới có bãi đỗ xe rộng và một nhà ăn."
  },
  "likely": {
   "s": [
-   "probable",
-   "anticipated"
+   "probable"
   ],
   "g": "It is likely that the flight will be delayed by the storm.",
-  "d": "The flight will probably be postponed because of the storm.",
+  "d": "It is probable that the flight will be delayed by the storm.",
   "vi": "Chuyến bay có khả năng bị hoãn vì cơn bão."
  },
  "minutes": {
   "s": [
-   "written record",
+   "record",
    "notes"
   ],
   "g": "The secretary will send the minutes of the meeting to everyone.",
-  "d": "The secretary will email a written record of the discussion to all.",
+  "d": "The secretary will send the record of the meeting to everyone.",
   "vi": "Thư ký sẽ gửi biên bản cuộc họp cho mọi người."
  },
  "cost": {
@@ -453,16 +408,16 @@
    "price"
   ],
   "g": "The cost of repairing the roof is higher than expected.",
-  "d": "The expense of fixing the roof is greater than anticipated.",
+  "d": "The expense of repairing the roof is higher than expected.",
   "vi": "Chi phí sửa mái nhà cao hơn dự kiến."
  },
  "only": {
   "s": [
    "solely",
-   "just"
+   "exclusively"
   ],
   "g": "The sale is only available to registered members.",
-  "d": "The promotion is open solely to registered members.",
+  "d": "The sale is solely available to registered members.",
   "vi": "Đợt giảm giá chỉ dành cho hội viên đã đăng ký."
  },
  "Friday": null,
@@ -482,35 +437,32 @@
    "markdown"
   ],
   "g": "Members receive a ten percent discount on all books.",
-  "d": "Members get a ten percent price reduction on every book.",
+  "d": "Members receive a ten percent price reduction on all books.",
   "vi": "Hội viên được giảm mười phần trăm cho mọi cuốn sách."
  },
  "use": {
   "s": [
-   "utilize",
-   "employ"
+   "utilize"
   ],
   "g": "Employees may use the meeting room without a reservation.",
-  "d": "Staff may utilize the conference room without booking.",
+  "d": "Employees may utilize the meeting room without a reservation.",
   "vi": "Nhân viên có thể dùng phòng họp mà không cần đặt trước."
  },
  "repair": {
   "s": [
-   "fix",
-   "mend"
+   "fix"
   ],
   "g": "The technician will repair the copier this afternoon.",
-  "d": "The technician will fix the photocopier this afternoon.",
+  "d": "The technician will fix the copier this afternoon.",
   "vi": "Kỹ thuật viên sẽ sửa máy photocopy vào chiều nay."
  },
  "card": null,
  "product": {
   "s": [
-   "item",
-   "merchandise"
+   "item"
   ],
   "g": "The new product will be available in stores next spring.",
-  "d": "The new item will be sold in shops next spring.",
+  "d": "The new item will be available in stores next spring.",
   "vi": "Sản phẩm mới sẽ có mặt tại các cửa hàng vào mùa xuân tới."
  },
  "design": {
@@ -519,44 +471,40 @@
    "develop"
   ],
   "g": "A local firm will design the new company logo.",
-  "d": "A local business will create the new emblem for the company.",
+  "d": "A local firm will create the new company logo.",
   "vi": "Một công ty địa phương sẽ thiết kế biểu tượng mới cho công ty."
  },
  "conference": {
   "s": [
-   "convention",
-   "forum"
+   "convention"
   ],
   "g": "Over two hundred people attended the sales conference in Chicago.",
-  "d": "More than 200 individuals came to the sales convention in Chicago.",
+  "d": "Over two hundred people attended the sales convention in Chicago.",
   "vi": "Hơn hai trăm người đã dự hội nghị bán hàng ở Chicago."
  },
  "late": {
   "s": [
-   "delayed",
    "behind schedule"
   ],
   "g": "The train was twenty minutes late this morning.",
-  "d": "The train was running twenty minutes behind schedule this morning.",
+  "d": "The train was twenty minutes behind schedule this morning.",
   "vi": "Sáng nay tàu trễ hai mươi phút."
  },
  "available": {
   "s": [
-   "obtainable",
    "on sale"
   ],
   "g": "The new model will be available in stores next month.",
-  "d": "The new model will be on sale in shops next month.",
+  "d": "The new model will be on sale in stores next month.",
   "vi": "Mẫu mới sẽ có bán tại các cửa hàng vào tháng sau."
  },
  "member": {
   "s": [
-   "associate",
    "participant"
   ],
-  "g": "Each member of the committee received a copy of the agenda.",
-  "d": "Every associate on the committee was given a duplicate of the agenda.",
-  "vi": "Mỗi thành viên của ủy ban nhận một bản chương trình họp."
+  "g": "Each member of the program receives a monthly newsletter.",
+  "d": "Each participant in the program receives a monthly newsletter.",
+  "vi": "Mỗi thành viên của chương trình nhận được bản tin hằng tháng."
  },
  "out": null,
  "online": {
@@ -571,31 +519,31 @@
  "Thursday": null,
  "guest": {
   "s": [
-   "visitor",
+   "customer",
    "patron"
   ],
   "g": "Hotel guests may use the swimming pool until ten p.m.",
-  "d": "Hotel patrons may use the pool until ten p.m.",
+  "d": "Hotel customers may use the swimming pool until ten p.m.",
   "vi": "Khách của khách sạn có thể dùng bể bơi đến mười giờ tối."
  },
  "parking": null,
  "check": {
   "s": [
-   "inspect",
-   "verify"
+   "verify",
+   "confirm"
   ],
   "g": "Please check the schedule before you come to the office.",
-  "d": "Please verify the timetable before you come to the workplace.",
+  "d": "Please verify the schedule before you come to the office.",
   "vi": "Vui lòng kiểm tra lịch trước khi bạn đến văn phòng."
  },
  "help": {
   "s": [
    "assist",
-   "aid"
+   "support"
   ],
-  "g": "Volunteers will help guests find their seats.",
-  "d": "Volunteers will assist visitors in locating their chairs.",
-  "vi": "Các tình nguyện viên sẽ giúp khách tìm chỗ ngồi."
+  "g": "Volunteers will help guests at the registration desk.",
+  "d": "Volunteers will assist guests at the registration desk.",
+  "vi": "Tình nguyện viên sẽ hỗ trợ khách tại quầy đăng ký."
  },
  "fee": {
   "s": [
@@ -603,7 +551,7 @@
    "cost"
   ],
   "g": "There is a small fee for using the conference room.",
-  "d": "A small charge applies to use of the meeting room.",
+  "d": "There is a small charge for using the conference room.",
   "vi": "Có một khoản phí nhỏ khi dùng phòng hội nghị."
  },
  "leave": {
@@ -611,35 +559,26 @@
    "depart",
    "set off"
   ],
-  "g": "The bus will leave the station at seven fifteen.",
-  "d": "The bus will depart from the terminal at 7:15.",
-  "vi": "Xe buýt sẽ rời bến lúc bảy giờ mười lăm."
+  "g": "The bus to the airport will leave at seven fifteen.",
+  "d": "The bus to the airport will depart at seven fifteen.",
+  "vi": "Xe buýt đến sân bay sẽ rời bến lúc bảy giờ mười lăm."
  },
  "tour": {
   "s": [
-   "excursion",
    "guided visit"
   ],
   "g": "Visitors can join a tour of the factory on Fridays.",
-  "d": "Visitors can go on a guided visit of the plant on Fridays.",
+  "d": "Visitors can join a guided visit of the factory on Fridays.",
   "vi": "Du khách có thể tham gia chuyến tham quan nhà máy vào các ngày thứ Sáu."
  },
- "city": {
-  "s": [
-   "town",
-   "urban area"
-  ],
-  "g": "The company is moving its headquarters to a larger city.",
-  "d": "The firm is relocating its main office to a bigger town.",
-  "vi": "Công ty đang dời trụ sở sang một thành phố lớn hơn."
- },
+ "city": null,
  "deliver": {
   "s": [
    "ship",
    "drop off"
   ],
   "g": "We can deliver your furniture within three business days.",
-  "d": "We can drop off your furniture within three working days.",
+  "d": "We can ship your furniture within three business days.",
   "vi": "Chúng tôi có thể giao đồ nội thất của bạn trong ba ngày làm việc."
  },
  "request": {
@@ -648,53 +587,50 @@
    "seek"
   ],
   "g": "Customers may request a refund within thirty days.",
-  "d": "Customers can ask for their money back within one month.",
+  "d": "Customers may ask for a refund within thirty days.",
   "vi": "Khách hàng có thể yêu cầu hoàn tiền trong vòng ba mươi ngày."
  },
  "include": {
   "s": [
    "cover",
-   "contain"
+   "come with"
   ],
   "g": "The price includes breakfast and airport transportation.",
-  "d": "The fee covers breakfast and transport to the airport.",
+  "d": "The price covers breakfast and airport transportation.",
   "vi": "Giá đã bao gồm bữa sáng và xe đưa đón sân bay."
  },
  "item": {
   "s": [
-   "article",
    "product"
   ],
   "g": "Each item in the catalog can be shipped overseas.",
-  "d": "Every product in the catalog can be sent abroad.",
+  "d": "Each product in the catalog can be shipped overseas.",
   "vi": "Mỗi món hàng trong danh mục đều có thể gửi ra nước ngoài."
  },
  "ticket": {
   "s": [
-   "pass",
-   "admission"
+   "pass"
   ],
   "g": "Please keep your ticket until you reach the exit.",
-  "d": "Please hold on to your pass until you leave.",
+  "d": "Please keep your pass until you reach the exit.",
   "vi": "Vui lòng giữ vé cho đến khi ra đến cửa thoát."
  },
  "cent": null,
  "event": {
   "s": [
-   "occasion",
-   "function"
+   "function",
+   "gathering"
   ],
   "g": "The company holds an annual event for its staff.",
-  "d": "The firm has a yearly occasion for its employees.",
+  "d": "The company holds an annual gathering for its staff.",
   "vi": "Công ty tổ chức một sự kiện thường niên cho nhân viên."
  },
  "print": {
   "s": [
-   "make copies of",
-   "run off"
+   "make hard copies of"
   ],
   "g": "Please print the agenda before the meeting begins.",
-  "d": "Please make paper copies of the agenda before the session starts.",
+  "d": "Please make hard copies of the agenda before the meeting begins.",
   "vi": "Vui lòng in chương trình họp trước khi cuộc họp bắt đầu."
  },
  "workshop": {
@@ -703,18 +639,18 @@
    "training session"
   ],
   "g": "The workshop on customer relations starts at nine.",
-  "d": "The seminar on client relations begins at 9:00.",
+  "d": "The seminar on customer relations starts at nine.",
   "vi": "Buổi hội thảo về quan hệ khách hàng bắt đầu lúc chín giờ."
  },
  "March": null,
  "just": {
   "s": [
    "recently",
-   "a moment ago"
+   "only now"
   ],
-  "g": "The manager just left for the airport.",
-  "d": "The manager departed for the airport a moment ago.",
-  "vi": "Quản lý vừa rời đi sân bay."
+  "g": "The shipment has just arrived at the warehouse.",
+  "d": "The shipment has recently arrived at the warehouse.",
+  "vi": "Lô hàng vừa mới đến kho."
  },
  "cancel": {
   "s": [
@@ -722,16 +658,16 @@
    "scrap"
   ],
   "g": "The airline had to cancel the flight because of fog.",
-  "d": "The airline had to call off the flight due to fog.",
+  "d": "The airline had to call off the flight because of fog.",
   "vi": "Hãng hàng không phải hủy chuyến bay vì sương mù."
  },
  "announce": {
   "s": [
-   "reveal",
-   "declare"
+   "name",
+   "reveal"
   ],
   "g": "The company will announce its new CEO on Friday.",
-  "d": "The firm will reveal its new chief executive on Friday.",
+  "d": "The company will name its new CEO on Friday.",
   "vi": "Công ty sẽ thông báo tổng giám đốc mới vào thứ Sáu."
  },
  "second": null,
@@ -741,34 +677,33 @@
    "wrap up"
   ],
   "g": "Please finish the report before the end of the day.",
-  "d": "Please complete the document before the close of the workday.",
+  "d": "Please complete the report before the end of the day.",
   "vi": "Vui lòng hoàn thành báo cáo trước khi hết ngày."
  },
  "opening": {
   "s": [
-   "vacancy",
-   "open position"
+   "vacancies",
+   "open positions"
   ],
-  "g": "There is an opening in the accounting department.",
-  "d": "A job is vacant in the accounting department.",
-  "vi": "Phòng kế toán đang có một vị trí còn trống."
+  "g": "The company has several openings in the accounting department.",
+  "d": "The company has several vacancies in the accounting department.",
+  "vi": "Công ty có nhiều vị trí còn trống ở phòng kế toán."
  },
  "session": {
   "s": [
-   "meeting",
-   "class"
+   "class",
+   "meeting"
   ],
   "g": "The training session will last about two hours.",
-  "d": "The training class will go on for approximately 120 minutes.",
+  "d": "The training class will last about two hours.",
   "vi": "Buổi đào tạo sẽ kéo dài khoảng hai giờ."
  },
  "flight": {
   "s": [
-   "plane trip",
-   "air trip"
+   "plane"
   ],
   "g": "Our flight to Singapore leaves at six in the morning.",
-  "d": "Our plane trip to Singapore departs at 6 a.m.",
+  "d": "Our plane to Singapore leaves at six in the morning.",
   "vi": "Chuyến bay đi Singapore của chúng tôi cất cánh lúc sáu giờ sáng."
  },
  "buy": {
@@ -777,35 +712,27 @@
    "get"
   ],
   "g": "You can buy tickets at the station or online.",
-  "d": "You can purchase tickets at the station or on the web.",
+  "d": "You can purchase tickets at the station or online.",
   "vi": "Bạn có thể mua vé tại nhà ga hoặc trực tuyến."
  },
- "still": {
-  "s": [
-   "even now",
-   "up to now"
-  ],
-  "g": "The printer is still not working after the repair.",
-  "d": "The printer does not work even now, after being fixed.",
-  "vi": "Máy in vẫn chưa hoạt động sau khi sửa."
- },
+ "still": null,
  "review": {
   "s": [
    "go over",
    "examine"
   ],
   "g": "Please review the contract carefully before you sign it.",
-  "d": "Please go over the agreement carefully before you put your name on it.",
+  "d": "Please go over the contract carefully before you sign it.",
   "vi": "Vui lòng xem kỹ hợp đồng trước khi ký."
  },
  "budget": {
   "s": [
    "funds",
-   "allocation"
+   "money"
   ],
-  "g": "The department has a limited budget for new equipment.",
-  "d": "The department has restricted funds for new machinery.",
-  "vi": "Phòng có ngân sách hạn chế cho thiết bị mới."
+  "g": "The department has no budget for new equipment.",
+  "d": "The department has no funds for new equipment.",
+  "vi": "Phòng này không có ngân sách mua thiết bị mới."
  },
  "best": {
   "s": [
@@ -813,7 +740,7 @@
    "top"
   ],
   "g": "This is the best hotel in the city for business travelers.",
-  "d": "This is the finest hotel in the city for people traveling on company trips.",
+  "d": "This is the finest hotel in the city for business travelers.",
   "vi": "Đây là khách sạn tốt nhất thành phố cho khách đi công tác."
  },
  "meet": {
@@ -822,7 +749,7 @@
    "fulfill"
   ],
   "g": "The new software must meet all of our security requirements.",
-  "d": "The new program has to satisfy all of our safety needs.",
+  "d": "The new software must satisfy all of our security requirements.",
   "vi": "Phần mềm mới phải đáp ứng mọi yêu cầu bảo mật của chúng tôi."
  },
  "department": {
@@ -831,7 +758,7 @@
    "section"
   ],
   "g": "She works in the human resources department at the bank.",
-  "d": "She is employed in the human resources division of the bank.",
+  "d": "She works in the human resources division at the bank.",
   "vi": "Cô ấy làm ở phòng nhân sự của ngân hàng."
  },
  "June": null,
@@ -841,7 +768,7 @@
    "take part in"
   ],
   "g": "Over fifty people attended the product launch yesterday.",
-  "d": "More than fifty people went to the product launch yesterday.",
+  "d": "Over fifty people went to the product launch yesterday.",
   "vi": "Hơn năm mươi người đã dự buổi ra mắt sản phẩm hôm qua."
  },
  "early": {
@@ -850,7 +777,7 @@
    "ahead of schedule"
   ],
   "g": "The train arrived early, so we waited at the station.",
-  "d": "The train came ahead of time, so we waited at the station.",
+  "d": "The train arrived ahead of time, so we waited at the station.",
   "vi": "Tàu đến sớm nên chúng tôi đợi ở nhà ga."
  },
  "type": {
@@ -859,16 +786,16 @@
    "enter"
   ],
   "g": "Please type your name in the box at the top of the page.",
-  "d": "Please enter your name in the field at the top of the page.",
+  "d": "Please enter your name in the box at the top of the page.",
   "vi": "Vui lòng gõ tên của bạn vào ô ở đầu trang."
  },
  "large": {
   "s": [
-   "big",
-   "sizable"
+   "sizable",
+   "considerable"
   ],
   "g": "The company bought a large number of laptops for the new office.",
-  "d": "The firm purchased a sizable quantity of laptops for the new office.",
+  "d": "The company bought a sizable number of laptops for the new office.",
   "vi": "Công ty đã mua một số lượng lớn máy tính xách tay cho văn phòng mới."
  },
  "restaurant": {
@@ -882,31 +809,29 @@
  },
  "visitor": {
   "s": [
-   "guest",
-   "caller"
+   "guest"
   ],
   "g": "All visitors must sign in at the front desk.",
-  "d": "Every guest is required to register at the reception desk.",
+  "d": "All guests must sign in at the front desk.",
   "vi": "Mọi khách đến thăm phải đăng ký tại quầy lễ tân."
  },
  "charge": {
   "s": [
    "bill",
-   "invoice"
+   "ask for"
   ],
   "g": "The company charges forty dollars for each repair visit.",
-  "d": "The company bills forty dollars for every repair visit.",
+  "d": "The company bills forty dollars for each repair visit.",
   "vi": "Công ty tính bốn mươi đô la cho mỗi lần đến sửa."
  },
  "front": null,
  "back": null,
  "sure": {
   "s": [
-   "certain",
-   "positive"
+   "certain"
   ],
   "g": "I am not sure whether the shipment has arrived.",
-  "d": "I am not certain whether the shipment has come.",
+  "d": "I am not certain whether the shipment has arrived.",
   "vi": "Tôi không chắc lô hàng đã đến chưa."
  },
  "station": {
@@ -914,9 +839,9 @@
    "terminal",
    "depot"
   ],
-  "g": "The hotel is a five-minute walk from the train station.",
-  "d": "The hotel is five minutes on foot from the rail terminal.",
-  "vi": "Khách sạn cách ga tàu năm phút đi bộ."
+  "g": "The shuttle bus leaves from the bus station at nine.",
+  "d": "The shuttle bus leaves from the bus terminal at nine.",
+  "vi": "Xe đưa đón khởi hành từ bến xe buýt lúc chín giờ."
  },
  "contact": {
   "s": [
@@ -924,7 +849,7 @@
    "get in touch with"
   ],
   "g": "Customers can contact our support team by phone or e-mail.",
-  "d": "Customers can get in touch with our assistance group by phone or e-mail.",
+  "d": "Customers can get in touch with our support team by phone or e-mail.",
   "vi": "Khách hàng có thể liên hệ nhóm hỗ trợ của chúng tôi qua điện thoại hoặc e-mail."
  },
  "form": {
@@ -937,58 +862,40 @@
   "vi": "Vui lòng điền mẫu đơn này rồi nộp lại cho văn phòng."
  },
  "October": null,
- "tomorrow": {
-  "s": [
-   "the next day",
-   "the day after today"
-  ],
-  "g": "The meeting has been rescheduled for tomorrow afternoon.",
-  "d": "The meeting is now on the day after today, in the afternoon.",
-  "vi": "Cuộc họp đã được dời sang chiều mai."
- },
- "weekend": {
-  "s": [
-   "Saturday and Sunday",
-   "end of the week"
-  ],
-  "g": "The store is open until eight on the weekend.",
-  "d": "The shop stays open until 8 p.m. on Saturday and Sunday.",
-  "vi": "Cuối tuần cửa hàng mở cửa đến tám giờ."
- },
+ "tomorrow": null,
+ "weekend": null,
  "list": {
   "s": [
    "roster",
    "register"
   ],
   "g": "Please check the list of attendees before the session starts.",
-  "d": "Please verify the roster of participants before the meeting begins.",
+  "d": "Please check the roster of attendees before the session starts.",
   "vi": "Vui lòng kiểm tra danh sách người dự trước khi buổi họp bắt đầu."
  },
  "contract": {
   "s": [
-   "agreement",
-   "deal"
+   "agreement"
   ],
   "g": "Both companies signed the contract on Thursday morning.",
-  "d": "Both firms put their names on the agreement on Thursday morning.",
+  "d": "Both companies signed the agreement on Thursday morning.",
   "vi": "Hai công ty đã ký hợp đồng vào sáng thứ Năm."
  },
  "volunteer": {
   "s": [
-   "offer to help",
+   "offer",
    "step forward"
   ],
   "g": "Several employees volunteered to organize the charity event.",
-  "d": "Several workers offered to help arrange the charity function.",
+  "d": "Several employees offered to organize the charity event.",
   "vi": "Một số nhân viên tình nguyện tổ chức sự kiện từ thiện."
  },
  "job": {
   "s": [
-   "position",
-   "occupation"
+   "position"
   ],
   "g": "She got a new job at a law firm in Boston.",
-  "d": "She obtained a new position at a legal firm in Boston.",
+  "d": "She got a new position at a law firm in Boston.",
   "vi": "Cô ấy có công việc mới tại một văn phòng luật ở Boston."
  },
  "return": {
@@ -997,53 +904,28 @@
    "give back"
   ],
   "g": "Customers may return any item within thirty days.",
-  "d": "Customers can send back any product within thirty days.",
+  "d": "Customers may send back any item within thirty days.",
   "vi": "Khách hàng có thể trả lại bất kỳ món hàng nào trong vòng ba mươi ngày."
  },
- "already": {
-  "s": [
-   "by now",
-   "before now"
-  ],
-  "g": "The report has already been sent to the director.",
-  "d": "By now the document has been sent to the director.",
-  "vi": "Báo cáo đã được gửi cho giám đốc rồi."
- },
- "let": {
-  "s": [
-   "permit",
-   "allow"
-  ],
-  "g": "The manager let employees leave early on Friday.",
-  "d": "The manager permitted staff to depart early on Friday.",
-  "vi": "Quản lý cho nhân viên về sớm vào thứ Sáu."
- },
+ "already": null,
+ "let": null,
  "factory": {
   "s": [
    "plant",
    "manufacturing site"
   ],
   "g": "The factory produces about five hundred bicycles every day.",
-  "d": "The plant makes around 500 bikes per day.",
+  "d": "The plant produces about five hundred bicycles every day.",
   "vi": "Nhà máy sản xuất khoảng năm trăm chiếc xe đạp mỗi ngày."
  },
  "printer": null,
- "seat": {
-  "s": [
-   "chair",
-   "place"
-  ],
-  "g": "All seats on the evening flight have been reserved.",
-  "d": "Every place on the night flight is booked.",
-  "vi": "Mọi chỗ ngồi trên chuyến bay buổi tối đã được đặt hết."
- },
+ "seat": null,
  "package": {
   "s": [
-   "parcel",
-   "bundle"
+   "parcel"
   ],
   "g": "A package was left at the front desk this morning.",
-  "d": "A parcel was dropped off at reception this morning.",
+  "d": "A parcel was left at the front desk this morning.",
   "vi": "Sáng nay có một gói hàng được để lại ở quầy lễ tân."
  },
  "hire": {
@@ -1052,7 +934,7 @@
    "take on"
   ],
   "g": "The firm plans to hire ten new engineers this year.",
-  "d": "The company intends to recruit ten additional engineers this year.",
+  "d": "The firm plans to recruit ten new engineers this year.",
   "vi": "Công ty dự định tuyển mười kỹ sư mới trong năm nay."
  },
  "travel": {
@@ -1068,30 +950,27 @@
  "library": null,
  "local": {
   "s": [
-   "nearby",
-   "regional"
+   "nearby"
   ],
   "g": "We buy our vegetables from a local farm.",
-  "d": "We get our vegetables from a nearby farm.",
+  "d": "We buy our vegetables from a nearby farm.",
   "vi": "Chúng tôi mua rau từ một trang trại địa phương."
  },
  "delay": {
   "s": [
-   "holdup",
-   "postponement"
+   "holdup"
   ],
   "g": "There was a delay in the delivery of the new printers.",
-  "d": "The arrival of the new printers was held up.",
+  "d": "There was a holdup in the delivery of the new printers.",
   "vi": "Việc giao máy in mới đã bị chậm trễ."
  },
  "Tuesday": null,
  "group": {
   "s": [
-   "party",
-   "team"
+   "party"
   ],
   "g": "A group of tourists is waiting in the lobby.",
-  "d": "A party of travelers is waiting in the lobby.",
+  "d": "A party of tourists is waiting in the lobby.",
   "vi": "Một nhóm du khách đang chờ ở sảnh."
  },
  "April": null,
@@ -1101,7 +980,7 @@
    "up to now"
   ],
   "g": "The new employees have not received their badges yet.",
-  "d": "So far, the new staff have not been given their name tags.",
+  "d": "The new employees have not received their badges so far.",
   "vi": "Các nhân viên mới vẫn chưa nhận được thẻ tên."
  },
  "mention": {
@@ -1110,7 +989,7 @@
    "bring up"
   ],
   "g": "She mentioned the budget problem during the meeting.",
-  "d": "She referred to the budget issue during the meeting.",
+  "d": "She brought up the budget problem during the meeting.",
   "vi": "Cô ấy đã nhắc đến vấn đề ngân sách trong cuộc họp."
  },
  "payment": {
@@ -1119,45 +998,43 @@
    "remittance"
   ],
   "g": "Payment must be made within thirty days of the invoice date.",
-  "d": "The settlement is required within a month of the billing date.",
+  "d": "Settlement must be made within thirty days of the invoice date.",
   "vi": "Việc thanh toán phải được thực hiện trong vòng ba mươi ngày kể từ ngày lập hóa đơn."
  },
  "machine": {
   "s": [
-   "device",
-   "appliance"
+   "device"
   ],
   "g": "The machine on the third floor makes copies in color.",
-  "d": "The device on the third floor produces color copies.",
+  "d": "The device on the third floor makes copies in color.",
   "vi": "Chiếc máy ở tầng ba sao chụp được bản màu."
  },
  "dear": null,
  "extra": {
   "s": [
    "additional",
-   "added"
+   "more"
   ],
   "g": "We need extra chairs for the conference on Friday.",
-  "d": "We require additional chairs for the convention on Friday.",
+  "d": "We need additional chairs for the conference on Friday.",
   "vi": "Chúng tôi cần thêm ghế cho hội nghị vào thứ Sáu."
  },
  "dollar": null,
  "reserve": {
   "s": [
-   "book",
-   "hold"
+   "book"
   ],
   "g": "I would like to reserve a table for six at seven o'clock.",
-  "d": "I would like to book a table for six at seven.",
+  "d": "I would like to book a table for six at seven o'clock.",
   "vi": "Tôi muốn đặt trước một bàn sáu người lúc bảy giờ."
  },
  "wait": {
   "s": [
    "remain",
-   "hold on"
+   "stay"
   ],
   "g": "Please wait in the lobby until your name is called.",
-  "d": "Please remain in the lobby until they say your name.",
+  "d": "Please remain in the lobby until your name is called.",
   "vi": "Vui lòng chờ ở sảnh cho đến khi tên bạn được gọi."
  },
  "copy": {
@@ -1166,71 +1043,59 @@
    "photocopy"
   ],
   "g": "Please make a copy of the receipt for your records.",
-  "d": "Please produce a duplicate of the receipt for your records.",
+  "d": "Please make a duplicate of the receipt for your records.",
   "vi": "Vui lòng sao một bản biên lai để lưu hồ sơ."
  },
  "Wednesday": null,
  "replace": {
   "s": [
-   "substitute",
-   "swap"
+   "swap out"
   ],
   "g": "The company will replace all old computers this year.",
-  "d": "The company will swap out every outdated computer this year.",
+  "d": "The company will swap out all old computers this year.",
   "vi": "Công ty sẽ thay toàn bộ máy tính cũ trong năm nay."
  },
  "web": {
   "s": [
-   "Internet",
-   "online network"
+   "Internet"
   ],
-  "g": "You can find the schedule on the company web page.",
-  "d": "You can find the timetable on the firm's page on the Internet.",
-  "vi": "Bạn có thể xem lịch trên trang web của công ty."
+  "g": "You can order our products on the web at any time.",
+  "d": "You can order our products on the Internet at any time.",
+  "vi": "Bạn có thể đặt sản phẩm của chúng tôi trên mạng bất cứ lúc nào."
  },
  "space": {
   "s": [
-   "room",
-   "area"
+   "room"
   ],
   "g": "There is enough space in the garage for ten cars.",
-  "d": "The garage has sufficient room for ten vehicles.",
+  "d": "There is enough room in the garage for ten cars.",
   "vi": "Nhà để xe đủ chỗ cho mười chiếc xe."
  },
  "subject": {
   "s": [
-   "topic",
-   "heading"
+   "topic"
   ],
   "g": "The subject of her e-mail was the new parking policy.",
-  "d": "Her e-mail was about the new policy on leaving cars.",
+  "d": "The topic of her e-mail was the new parking policy.",
   "vi": "Chủ đề e-mail của cô ấy là chính sách đỗ xe mới."
  },
- "system": {
-  "s": [
-   "setup",
-   "framework"
-  ],
-  "g": "The new computer system will be installed next weekend.",
-  "d": "The new computer setup will be put in place next weekend.",
-  "vi": "Hệ thống máy tính mới sẽ được cài đặt vào cuối tuần tới."
- },
+ "system": null,
  "full": {
   "s": [
    "packed",
    "at capacity"
   ],
   "g": "The parking lot is full, so please use the street.",
-  "d": "The car park is at capacity, so please use the street.",
+  "d": "The parking lot is at capacity, so please use the street.",
   "vi": "Bãi đỗ xe đã đầy nên vui lòng đỗ ngoài đường."
  },
  "require": {
   "s": [
    "need",
-   "demand"
+   "call for"
   ],
   "g": "This position requires at least two years of experience.",
-  "d": "This job needs a minimum of two years of experience.",
+  "d": "This position needs at least two years of experience.",
   "vi": "Vị trí này đòi hỏi ít nhất hai năm kinh nghiệm."
  },
  "ready": {
@@ -1248,25 +1113,23 @@
    "commence"
   ],
   "g": "The training session will begin at nine o'clock sharp.",
-  "d": "The training class will start promptly at nine.",
+  "d": "The training session will start at nine o'clock sharp.",
   "vi": "Buổi đào tạo sẽ bắt đầu đúng chín giờ."
  },
  "used": {
   "s": [
-   "accustomed",
-   "familiar"
+   "accustomed"
   ],
   "g": "New employees quickly get used to the schedule.",
-  "d": "New workers soon become accustomed to the timetable.",
+  "d": "New employees quickly get accustomed to the schedule.",
   "vi": "Nhân viên mới nhanh chóng quen với lịch làm việc."
  },
  "same": {
   "s": [
-   "identical",
-   "equivalent"
+   "identical"
   ],
   "g": "Both offices offer the same benefits to new employees.",
-  "d": "The two offices give identical benefits to new staff.",
+  "d": "Both offices offer identical benefits to new employees.",
   "vi": "Cả hai văn phòng đều dành quyền lợi giống nhau cho nhân viên mới."
  },
  "survey": {
@@ -1275,25 +1138,23 @@
    "questionnaire"
   ],
   "g": "The survey shows that most customers prefer online shopping.",
-  "d": "The poll indicates that a majority of buyers favor shopping on the Internet.",
+  "d": "The poll shows that most customers prefer online shopping.",
   "vi": "Cuộc khảo sát cho thấy hầu hết khách hàng thích mua sắm trực tuyến."
  },
  "bicycle": {
   "s": [
-   "bike",
-   "cycle"
+   "bike"
   ],
   "g": "Many employees ride a bicycle to the office.",
-  "d": "Many staff members go to the workplace by bike.",
+  "d": "Many employees ride a bike to the office.",
   "vi": "Nhiều nhân viên đạp xe đến văn phòng."
  },
  "update": {
   "s": [
-   "upgrade",
-   "revise"
+   "upgrade"
   ],
   "g": "The IT department will update the software this weekend.",
-  "d": "The IT division will upgrade the software this weekend.",
+  "d": "The IT department will upgrade the software this weekend.",
   "vi": "Phòng IT sẽ cập nhật phần mềm vào cuối tuần này."
  },
  "happen": {
@@ -1311,26 +1172,25 @@
    "remain"
   ],
   "g": "We will stay at a hotel near the airport for two nights.",
-  "d": "We will lodge at a hotel close to the airport for two nights.",
+  "d": "We will lodge at a hotel near the airport for two nights.",
   "vi": "Chúng tôi sẽ ở khách sạn gần sân bay hai đêm."
  },
  "think": {
   "s": [
    "believe",
-   "consider"
+   "feel"
   ],
   "g": "I think we should hire another person for the project.",
-  "d": "I believe we ought to recruit one more person for the project.",
+  "d": "I believe we should hire another person for the project.",
   "vi": "Tôi nghĩ chúng ta nên tuyển thêm một người cho dự án."
  },
  "instead": {
   "s": [
-   "as an alternative",
-   "in its place"
+   "as an alternative"
   ],
-  "g": "The store was closed, so we ate at a restaurant instead.",
-  "d": "The shop was shut, so a restaurant was our alternative.",
-  "vi": "Cửa hàng đã đóng nên chúng tôi ăn ở nhà hàng thay vào đó."
+  "g": "The cafeteria was closed, so we ate at a restaurant instead.",
+  "d": "The cafeteria was closed, so we ate at a restaurant as an alternative.",
+  "vi": "Căng-tin đóng cửa, nên chúng tôi đi ăn ở một nhà hàng."
  },
  "software": {
   "s": [
@@ -1338,16 +1198,15 @@
    "application"
   ],
   "g": "The company's new software saves hours of work every week.",
-  "d": "The firm's new program saves many hours of labor each week.",
+  "d": "The company's new program saves hours of work every week.",
   "vi": "Phần mềm mới của công ty tiết kiệm nhiều giờ làm việc mỗi tuần."
  },
  "project": {
   "s": [
-   "assignment",
-   "undertaking"
+   "assignment"
   ],
   "g": "The project will be completed by the end of March.",
-  "d": "The assignment will be finished by the close of March.",
+  "d": "The assignment will be completed by the end of March.",
   "vi": "Dự án sẽ hoàn thành trước cuối tháng Ba."
  },
  "install": {
@@ -1377,7 +1236,7 @@
    "participate in"
   ],
   "g": "Many staff members joined the training program last week.",
-  "d": "Many employees took part in the training course last week.",
+  "d": "Many staff members took part in the training program last week.",
   "vi": "Nhiều nhân viên đã tham gia chương trình đào tạo tuần trước."
  },
  "board": {
@@ -1396,16 +1255,15 @@
    "recommend"
   ],
   "g": "I suggest that we reschedule the meeting for Wednesday.",
-  "d": "I propose moving the meeting to Wednesday.",
+  "d": "I propose that we reschedule the meeting for Wednesday.",
   "vi": "Tôi đề nghị dời cuộc họp sang thứ Tư."
  },
  "program": {
   "s": [
-   "course",
-   "initiative"
+   "course"
   ],
   "g": "The company offers a training program for new managers.",
-  "d": "The firm provides a training course for new supervisors.",
+  "d": "The company offers a training course for new managers.",
   "vi": "Công ty có chương trình đào tạo dành cho quản lý mới."
  },
  "registration": {
@@ -1414,7 +1272,7 @@
    "enrollment"
   ],
   "g": "Online registration for the workshop closes on Friday.",
-  "d": "Online sign-up for the seminar ends on Friday.",
+  "d": "Online sign-up for the workshop closes on Friday.",
   "vi": "Việc đăng ký trực tuyến cho buổi hội thảo kết thúc vào thứ Sáu."
  },
  "notice": {
@@ -1423,7 +1281,7 @@
    "bulletin"
   ],
   "g": "A notice about the schedule change was posted in the lobby.",
-  "d": "An announcement about the timetable modification was displayed in the lobby.",
+  "d": "An announcement about the schedule change was posted in the lobby.",
   "vi": "Một thông báo về việc đổi lịch đã được dán ở sảnh."
  },
  "result": {
@@ -1432,7 +1290,7 @@
    "finding"
   ],
   "g": "The test results will be available on Monday morning.",
-  "d": "The outcomes of the exam will be known on Monday morning.",
+  "d": "The test outcomes will be available on Monday morning.",
   "vi": "Kết quả bài kiểm tra sẽ có vào sáng thứ Hai."
  },
  "lot": {
@@ -1441,7 +1299,7 @@
    "car park"
   ],
   "g": "Employees can park in the lot behind the building.",
-  "d": "Staff can leave their cars in the car park behind the building.",
+  "d": "Employees can park in the parking area behind the building.",
   "vi": "Nhân viên có thể đỗ xe ở bãi phía sau tòa nhà."
  },
  "gift": {
@@ -1450,16 +1308,15 @@
    "souvenir"
   ],
   "g": "Every guest will receive a gift at the end of the event.",
-  "d": "Each visitor will be handed a present when the function concludes.",
+  "d": "Every guest will receive a present at the end of the event.",
   "vi": "Mỗi khách sẽ nhận một món quà vào cuối sự kiện."
  },
  "market": {
   "s": [
-   "marketplace",
-   "sector"
+   "marketplace"
   ],
   "g": "The company plans to enter the Asian market next year.",
-  "d": "The firm intends to start selling in Asia next year.",
+  "d": "The company plans to enter the Asian marketplace next year.",
   "vi": "Công ty dự định thâm nhập thị trường châu Á vào năm tới."
  },
  "position": {
@@ -1468,7 +1325,7 @@
    "job"
   ],
   "g": "She applied for a position in the sales department.",
-  "d": "She applied for a job in the sales division.",
+  "d": "She applied for a job in the sales department.",
   "vi": "Cô ấy đã nộp đơn cho một vị trí ở phòng bán hàng."
  }
 }
