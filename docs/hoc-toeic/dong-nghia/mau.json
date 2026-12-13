@@ -1,0 +1,10 @@
+{"dn":{
+ "postpone":{"s":["delay","put off","push back"],"g":"The product launch has been postponed until March.","d":"The product launch has been pushed back to March.","vi":"Buổi ra mắt sản phẩm bị dời đến tháng Ba."},
+ "affordable":{"s":["reasonably priced","inexpensive","budget-friendly"],"g":"The hotel offers affordable rooms just five minutes from the station.","d":"The hotel near the station has reasonably priced rooms.","vi":"Khách sạn có phòng giá phải chăng, cách nhà ga chỉ năm phút."},
+ "employee":{"s":["staff member","worker"],"g":"All employees must attend the safety training on Friday.","d":"Every staff member is required to take part in Friday's safety session.","vi":"Mọi nhân viên phải dự buổi đào tạo an toàn vào thứ Sáu."}
+},
+"ht":{
+ "require":[["requirement","noun","yêu cầu, điều kiện"],["required","adjective","bắt buộc"]],
+ "employ":[["employee","noun","nhân viên"],["employer","noun","người sử dụng lao động"],["employment","noun","việc làm"],["unemployed","adjective","thất nghiệp"]],
+ "efficient":[["efficiency","noun","hiệu quả, năng suất"],["efficiently","adverb","một cách hiệu quả"],["inefficient","adjective","kém hiệu quả"]]
+}}
