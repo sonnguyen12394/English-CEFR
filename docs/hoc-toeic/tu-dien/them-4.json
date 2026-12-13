@@ -1,0 +1,1714 @@
+[
+ {
+  "w": "firmly",
+  "pos": "adverb",
+  "ipa": "/ˈfɜːmli/",
+  "vi": "chắc chắn, vững vàng, kiên quyết",
+  "ex": "The manager firmly refused to change the deadline.",
+  "exVi": "Quản lý kiên quyết từ chối thay đổi hạn chót.",
+  "form": "firmly"
+ },
+ {
+  "w": "forever",
+  "pos": "adverb",
+  "ipa": "/fərˈevə(r)/",
+  "vi": "mãi mãi, vĩnh viễn",
+  "ex": "This offer will not last forever, so please order soon.",
+  "exVi": "Ưu đãi này sẽ không kéo dài mãi, nên hãy đặt hàng sớm.",
+  "form": "forever"
+ },
+ {
+  "w": "formation",
+  "pos": "noun",
+  "ipa": "/fɔːˈmeɪʃn/",
+  "vi": "sự hình thành, sự thành lập",
+  "ex": "The formation of the new committee took two weeks.",
+  "exVi": "Việc thành lập ủy ban mới mất hai tuần.",
+  "form": "formation"
+ },
+ {
+  "w": "frequency",
+  "pos": "noun",
+  "ipa": "/ˈfriːkwənsi/",
+  "vi": "tần suất, mức độ thường xuyên",
+  "ex": "The frequency of train service increases during rush hour.",
+  "exVi": "Tần suất các chuyến tàu tăng lên vào giờ cao điểm.",
+  "form": "frequency"
+ },
+ {
+  "w": "friendship",
+  "pos": "noun",
+  "ipa": "/ˈfrendʃɪp/",
+  "vi": "tình bạn, mối quan hệ thân thiết",
+  "ex": "Their friendship began when they worked in the same office.",
+  "exVi": "Tình bạn của họ bắt đầu khi làm chung một văn phòng.",
+  "form": "friendship"
+ },
+ {
+  "w": "frighten",
+  "pos": "verb",
+  "ipa": "/ˈfraɪtn/",
+  "vi": "làm sợ, làm hoảng",
+  "ex": "The loud alarm may frighten small children in the lobby.",
+  "exVi": "Tiếng chuông báo động lớn có thể làm trẻ nhỏ ở sảnh sợ hãi.",
+  "form": "frighten"
+ },
+ {
+  "w": "gap",
+  "pos": "noun",
+  "ipa": "/ɡæp/",
+  "vi": "khoảng trống, khoảng cách, chỗ thiếu hụt",
+  "ex": "There is a gap between our sales goals and our results.",
+  "exVi": "Có một khoảng cách giữa mục tiêu doanh số và kết quả của chúng ta.",
+  "form": "gap"
+ },
+ {
+  "w": "generally",
+  "pos": "adverb",
+  "ipa": "/ˈdʒenrəli/",
+  "vi": "nói chung, thường thì",
+  "ex": "Our stores are generally open from nine to six.",
+  "exVi": "Các cửa hàng của chúng tôi thường mở cửa từ chín đến sáu giờ.",
+  "form": "generally"
+ },
+ {
+  "w": "gentle",
+  "pos": "adjective",
+  "ipa": "/ˈdʒentl/",
+  "vi": "nhẹ nhàng, dịu dàng",
+  "ex": "Please give the package gentle handling during delivery.",
+  "exVi": "Vui lòng xử lý gói hàng nhẹ tay khi giao.",
+  "form": "gentle"
+ },
+ {
+  "w": "glance",
+  "pos": "noun / verb",
+  "ipa": "/ɡlɑːns/",
+  "vi": "cái nhìn thoáng qua; liếc nhìn",
+  "ex": "A quick glance at the schedule showed a conflict.",
+  "exVi": "Chỉ liếc nhanh lịch trình là thấy có xung đột.",
+  "form": "glance",
+  "lt": [
+   {
+    "p": "noun",
+    "vi": "cái nhìn thoáng qua",
+    "ex": "A quick glance at the schedule showed a conflict.",
+    "exVi": "Chỉ liếc nhanh lịch trình là thấy có xung đột."
+   },
+   {
+    "p": "verb",
+    "vi": "liếc nhìn",
+    "ex": "She glanced at her watch during the presentation.",
+    "exVi": "Cô ấy liếc nhìn đồng hồ trong lúc thuyết trình."
+   }
+  ]
+ },
+ {
+  "w": "golf",
+  "pos": "noun",
+  "ipa": "/ɡɒlf/",
+  "vi": "môn gôn",
+  "ex": "The company holds a golf tournament for clients every spring.",
+  "exVi": "Công ty tổ chức giải gôn cho khách hàng vào mỗi mùa xuân.",
+  "form": "golf"
+ },
+ {
+  "w": "govern",
+  "pos": "verb",
+  "ipa": "/ˈɡʌvn/",
+  "vi": "quản lý, điều hành, chi phối",
+  "ex": "Strict rules govern how employees may use company data.",
+  "exVi": "Các quy định chặt chẽ chi phối cách nhân viên dùng dữ liệu công ty.",
+  "form": "govern"
+ },
+ {
+  "w": "grade",
+  "pos": "noun / verb",
+  "ipa": "/ɡreɪd/",
+  "vi": "cấp bậc, loại, điểm; chấm điểm, phân loại",
+  "ex": "We only sell the highest grade of coffee beans.",
+  "exVi": "Chúng tôi chỉ bán hạt cà phê loại cao cấp nhất.",
+  "form": "grade",
+  "lt": [
+   {
+    "p": "noun",
+    "vi": "cấp bậc, loại, điểm",
+    "ex": "We only sell the highest grade of coffee beans.",
+    "exVi": "Chúng tôi chỉ bán hạt cà phê loại cao cấp nhất."
+   },
+   {
+    "p": "verb",
+    "vi": "chấm điểm, phân loại",
+    "ex": "Inspectors grade the fruit before it is shipped.",
+    "exVi": "Các kiểm định viên phân loại trái cây trước khi vận chuyển."
+   }
+  ]
+ },
+ {
+  "w": "greatly",
+  "pos": "adverb",
+  "ipa": "/ˈɡreɪtli/",
+  "vi": "rất nhiều, đáng kể",
+  "ex": "We greatly appreciate your quick reply to our request.",
+  "exVi": "Chúng tôi rất cảm kích sự phản hồi nhanh của bạn.",
+  "form": "greatly"
+ },
+ {
+  "w": "guess",
+  "pos": "verb / noun",
+  "ipa": "/ɡes/",
+  "vi": "đoán; sự phỏng đoán",
+  "ex": "I guess the delivery will arrive on Friday.",
+  "exVi": "Tôi đoán hàng sẽ được giao vào thứ Sáu.",
+  "form": "guess",
+  "lt": [
+   {
+    "p": "verb",
+    "vi": "đoán, phỏng đoán",
+    "ex": "I guess the delivery will arrive on Friday.",
+    "exVi": "Tôi đoán hàng sẽ được giao vào thứ Sáu."
+   },
+   {
+    "p": "noun",
+    "vi": "sự phỏng đoán",
+    "ex": "My best guess is that the report will be ready tomorrow.",
+    "exVi": "Theo phỏng đoán của tôi, báo cáo sẽ xong vào ngày mai."
+   }
+  ]
+ },
+ {
+  "w": "habit",
+  "pos": "noun",
+  "ipa": "/ˈhæbɪt/",
+  "vi": "thói quen",
+  "ex": "Checking email first thing is a common work habit.",
+  "exVi": "Kiểm tra email ngay đầu giờ là thói quen làm việc phổ biến.",
+  "form": "habit"
+ },
+ {
+  "w": "happiness",
+  "pos": "noun",
+  "ipa": "/ˈhæpinəs/",
+  "vi": "niềm hạnh phúc, sự vui vẻ",
+  "ex": "Employee happiness often leads to better customer service.",
+  "exVi": "Sự hài lòng của nhân viên thường dẫn đến dịch vụ khách hàng tốt hơn.",
+  "form": "happiness"
+ },
+ {
+  "w": "heavily",
+  "pos": "adverb",
+  "ipa": "/ˈhevɪli/",
+  "vi": "nhiều, nặng nề, dày đặc",
+  "ex": "The company relies heavily on online sales.",
+  "exVi": "Công ty phụ thuộc nhiều vào doanh số bán hàng trực tuyến.",
+  "form": "heavily"
+ },
+ {
+  "w": "highly",
+  "pos": "adverb",
+  "ipa": "/ˈhaɪli/",
+  "vi": "rất, ở mức cao",
+  "tv": "rất (highly recommended, highly skilled)",
+  "ex": "Ms. Kim is a highly skilled project manager.",
+  "exVi": "Cô Kim là một quản lý dự án có kỹ năng rất cao.",
+  "form": "highly"
+ },
+ {
+  "w": "hole",
+  "pos": "noun",
+  "ipa": "/həʊl/",
+  "vi": "cái lỗ, chỗ thủng",
+  "ex": "Please report any hole in the carpet to the front desk.",
+  "exVi": "Vui lòng báo cho quầy lễ tân nếu có chỗ thủng trên thảm.",
+  "form": "hole"
+ },
+ {
+  "w": "hook",
+  "pos": "noun",
+  "ipa": "/hʊk/",
+  "vi": "cái móc, cái treo",
+  "ex": "Hang your coat on the hook behind the door.",
+  "exVi": "Hãy treo áo khoác lên cái móc sau cánh cửa.",
+  "form": "hook"
+ },
+ {
+  "w": "illegal",
+  "pos": "adjective",
+  "ipa": "/ɪˈliːɡl/",
+  "vi": "bất hợp pháp, trái luật",
+  "ex": "It is illegal to park in front of the loading entrance.",
+  "exVi": "Đỗ xe trước lối bốc dỡ hàng là trái luật.",
+  "form": "illegal"
+ },
+ {
+  "w": "illustration",
+  "pos": "noun",
+  "ipa": "/ˌɪləˈstreɪʃn/",
+  "vi": "hình minh họa, ví dụ minh họa",
+  "ex": "The manual includes an illustration of each assembly step.",
+  "exVi": "Sách hướng dẫn có hình minh họa cho từng bước lắp ráp.",
+  "form": "illustration"
+ },
+ {
+  "w": "index",
+  "pos": "noun",
+  "ipa": "/ˈɪndeks/",
+  "vi": "bảng mục lục, chỉ số",
+  "ex": "Look up the product name in the index at the back.",
+  "exVi": "Hãy tra tên sản phẩm trong bảng mục lục ở cuối sách.",
+  "form": "index"
+ },
+ {
+  "w": "inner",
+  "pos": "adjective",
+  "ipa": "/ˈɪnə(r)/",
+  "vi": "bên trong, nội bộ",
+  "ex": "The hotel has a quiet inner courtyard for guests.",
+  "exVi": "Khách sạn có một sân trong yên tĩnh dành cho khách.",
+  "form": "inner"
+ },
+ {
+  "w": "insist",
+  "pos": "verb",
+  "ipa": "/ɪnˈsɪst/",
+  "vi": "khăng khăng, nhất quyết yêu cầu",
+  "ex": "The client insists on a full refund for the order.",
+  "exVi": "Khách hàng nhất quyết đòi hoàn lại toàn bộ tiền đơn hàng.",
+  "form": "insists"
+ },
+ {
+  "w": "intelligence",
+  "pos": "noun",
+  "ipa": "/ɪnˈtelɪdʒəns/",
+  "vi": "trí thông minh, trí tuệ",
+  "tv": "trí tuệ (artificial intelligence: trí tuệ nhân tạo)",
+  "ex": "Many firms now use artificial intelligence to answer customer questions.",
+  "exVi": "Nhiều công ty nay dùng trí tuệ nhân tạo để trả lời câu hỏi của khách.",
+  "form": "intelligence"
+ },
+ {
+  "w": "intense",
+  "pos": "adjective",
+  "ipa": "/ɪnˈtens/",
+  "vi": "mạnh, gay gắt, căng thẳng",
+  "ex": "There is intense competition in the mobile phone market.",
+  "exVi": "Thị trường điện thoại di động có sự cạnh tranh gay gắt.",
+  "form": "intense"
+ },
+ {
+  "w": "interaction",
+  "pos": "noun",
+  "ipa": "/ˌɪntərˈækʃn/",
+  "vi": "sự tương tác, giao tiếp",
+  "ex": "Good customer interaction builds trust with the brand.",
+  "exVi": "Tương tác tốt với khách hàng giúp xây dựng niềm tin vào thương hiệu.",
+  "form": "interaction"
+ },
+ {
+  "w": "intervention",
+  "pos": "noun",
+  "ipa": "/ˌɪntəˈvenʃn/",
+  "vi": "sự can thiệp",
+  "ex": "The problem was solved without any outside intervention.",
+  "exVi": "Vấn đề được giải quyết mà không cần sự can thiệp từ bên ngoài.",
+  "form": "intervention"
+ },
+ {
+  "w": "investigate",
+  "pos": "verb",
+  "ipa": "/ɪnˈvestɪɡeɪt/",
+  "vi": "điều tra, xem xét kỹ",
+  "ex": "The team will investigate why the shipment was delayed.",
+  "exVi": "Nhóm sẽ điều tra lý do lô hàng bị chậm.",
+  "form": "investigate"
+ },
+ {
+  "w": "investigation",
+  "pos": "noun",
+  "ipa": "/ɪnˌvestɪˈɡeɪʃn/",
+  "vi": "cuộc điều tra, sự xem xét kỹ",
+  "ex": "An investigation into the billing error is under way.",
+  "exVi": "Một cuộc điều tra về lỗi thanh toán đang được tiến hành.",
+  "form": "investigation"
+ },
+ {
+  "w": "joy",
+  "pos": "noun",
+  "ipa": "/dʒɔɪ/",
+  "vi": "niềm vui",
+  "ex": "It was a joy to work with such a helpful team.",
+  "exVi": "Làm việc với một nhóm nhiệt tình như vậy thật là một niềm vui.",
+  "form": "joy"
+ },
+ {
+  "w": "judgment",
+  "pos": "noun",
+  "ipa": "/ˈdʒʌdʒmənt/",
+  "vi": "sự đánh giá, óc phán đoán",
+  "ex": "Use your best judgment when you approve small expenses.",
+  "exVi": "Hãy dùng óc phán đoán tốt nhất của bạn khi duyệt các khoản chi nhỏ.",
+  "form": "judgment"
+ },
+ {
+  "w": "knee",
+  "pos": "noun",
+  "ipa": "/niː/",
+  "vi": "đầu gối",
+  "ex": "The fitness center offers classes for people with knee problems.",
+  "exVi": "Trung tâm thể dục có các lớp dành cho người có vấn đề về đầu gối.",
+  "form": "knee"
+ },
+ {
+  "w": "largely",
+  "pos": "adverb",
+  "ipa": "/ˈlɑːdʒli/",
+  "vi": "phần lớn, chủ yếu",
+  "ex": "The delay was largely caused by bad weather.",
+  "exVi": "Sự chậm trễ phần lớn là do thời tiết xấu.",
+  "form": "largely"
+ },
+ {
+  "w": "latter",
+  "pos": "adjective",
+  "ipa": "/ˈlætə(r)/",
+  "vi": "sau, thứ hai (trong hai)",
+  "tv": "cái sau (the latter: cái thứ hai trong hai)",
+  "ex": "Of the two plans, I prefer the latter option.",
+  "exVi": "Trong hai kế hoạch, tôi thích phương án sau hơn.",
+  "form": "latter"
+ },
+ {
+  "w": "lazy",
+  "pos": "adjective",
+  "ipa": "/ˈleɪzi/",
+  "vi": "lười biếng",
+  "ex": "A lazy approach to customer service can hurt our reputation.",
+  "exVi": "Thái độ lười biếng trong chăm sóc khách hàng có thể làm hại uy tín của chúng ta.",
+  "form": "lazy"
+ },
+ {
+  "w": "legislation",
+  "pos": "noun",
+  "ipa": "/ˌledʒɪsˈleɪʃn/",
+  "vi": "luật pháp, các văn bản luật",
+  "ex": "New legislation requires companies to protect customer data.",
+  "exVi": "Luật mới yêu cầu các công ty bảo vệ dữ liệu khách hàng.",
+  "form": "legislation"
+ },
+ {
+  "w": "limitation",
+  "pos": "noun",
+  "ipa": "/ˌlɪmɪˈteɪʃn/",
+  "vi": "sự hạn chế, giới hạn",
+  "ex": "The software has one major limitation: it works only online.",
+  "exVi": "Phần mềm có một hạn chế lớn: chỉ dùng được khi có mạng.",
+  "form": "limitation"
+ },
+ {
+  "w": "logic",
+  "pos": "noun",
+  "ipa": "/ˈlɒdʒɪk/",
+  "vi": "logic, lập luận hợp lý",
+  "ex": "There is clear logic behind the new pricing plan.",
+  "exVi": "Kế hoạch giá mới có lập luận rất rõ ràng phía sau.",
+  "form": "logic"
+ },
+ {
+  "w": "mainly",
+  "pos": "adverb",
+  "ipa": "/ˈmeɪnli/",
+  "vi": "chủ yếu, phần lớn",
+  "ex": "Our customers are mainly small businesses in the region.",
+  "exVi": "Khách hàng của chúng tôi chủ yếu là các doanh nghiệp nhỏ trong khu vực.",
+  "form": "mainly"
+ },
+ {
+  "w": "maker",
+  "pos": "noun",
+  "ipa": "/ˈmeɪkə(r)/",
+  "vi": "nhà sản xuất, người làm ra",
+  "ex": "The maker of this printer offers a two-year warranty.",
+  "exVi": "Nhà sản xuất máy in này bảo hành hai năm.",
+  "form": "maker"
+ },
+ {
+  "w": "manufacturer",
+  "pos": "noun",
+  "ipa": "/ˌmænjuˈfæktʃərə(r)/",
+  "vi": "nhà sản xuất, hãng sản xuất",
+  "ex": "Contact the manufacturer if the device stops working.",
+  "exVi": "Hãy liên hệ nhà sản xuất nếu thiết bị ngừng hoạt động.",
+  "form": "manufacturer"
+ },
+ {
+  "w": "massive",
+  "pos": "adjective",
+  "ipa": "/ˈmæsɪv/",
+  "vi": "khổng lồ, rất lớn",
+  "ex": "The store held a massive sale before the holidays.",
+  "exVi": "Cửa hàng tổ chức đợt giảm giá lớn trước kỳ nghỉ lễ.",
+  "form": "massive"
+ },
+ {
+  "w": "mathematics",
+  "pos": "noun",
+  "ipa": "/ˌmæθəˈmætɪks/",
+  "vi": "toán học",
+  "ex": "She has a degree in mathematics and works as an analyst.",
+  "exVi": "Cô ấy có bằng toán học và làm chuyên viên phân tích.",
+  "form": "mathematics"
+ },
+ {
+  "w": "mental",
+  "pos": "adjective",
+  "ipa": "/ˈmentl/",
+  "vi": "thuộc tinh thần, trí óc",
+  "ex": "Taking short breaks can improve your mental focus at work.",
+  "exVi": "Nghỉ giải lao ngắn có thể cải thiện sự tập trung tinh thần khi làm việc.",
+  "form": "mental"
+ },
+ {
+  "w": "mess",
+  "pos": "noun",
+  "ipa": "/mes/",
+  "vi": "sự bừa bộn, mớ hỗn độn",
+  "ex": "Please clean up the mess in the break room.",
+  "exVi": "Vui lòng dọn đống bừa bộn trong phòng nghỉ.",
+  "form": "mess"
+ },
+ {
+  "w": "mixture",
+  "pos": "noun",
+  "ipa": "/ˈmɪkstʃə(r)/",
+  "vi": "hỗn hợp, sự pha trộn",
+  "ex": "The audience was a mixture of buyers and suppliers.",
+  "exVi": "Khán giả gồm cả người mua lẫn nhà cung cấp.",
+  "form": "mixture"
+ },
+ {
+  "w": "mode",
+  "pos": "noun",
+  "ipa": "/məʊd/",
+  "vi": "chế độ, phương thức",
+  "ex": "Switch the printer to quiet mode during meetings.",
+  "exVi": "Hãy chuyển máy in sang chế độ yên lặng khi họp.",
+  "form": "mode"
+ },
+ {
+  "w": "moderate",
+  "pos": "adjective",
+  "ipa": "/ˈmɒdərət/",
+  "vi": "vừa phải, ở mức trung bình",
+  "ex": "The restaurant offers good food at moderate prices.",
+  "exVi": "Nhà hàng có món ăn ngon với giá vừa phải.",
+  "form": "moderate"
+ },
+ {
+  "w": "module",
+  "pos": "noun",
+  "ipa": "/ˈmɒdjuːl/",
+  "vi": "học phần, mô-đun",
+  "ex": "Employees must finish the safety module by Friday.",
+  "exVi": "Nhân viên phải hoàn thành học phần an toàn trước thứ Sáu.",
+  "form": "module"
+ },
+ {
+  "w": "monthly",
+  "pos": "adjective / adverb",
+  "ipa": "/ˈmʌnθli/",
+  "vi": "hằng tháng; mỗi tháng một lần",
+  "ex": "The monthly report is due on the last day of the month.",
+  "exVi": "Báo cáo hằng tháng phải nộp vào ngày cuối tháng.",
+  "form": "monthly",
+  "lt": [
+   {
+    "p": "adjective",
+    "vi": "hằng tháng",
+    "ex": "The monthly report is due on the last day of the month.",
+    "exVi": "Báo cáo hằng tháng phải nộp vào ngày cuối tháng."
+   },
+   {
+    "p": "adverb",
+    "vi": "mỗi tháng một lần",
+    "ex": "The magazine is published monthly.",
+    "exVi": "Tạp chí được phát hành mỗi tháng một lần."
+   }
+  ]
+ },
+ {
+  "w": "mood",
+  "pos": "noun",
+  "ipa": "/muːd/",
+  "vi": "tâm trạng, không khí",
+  "ex": "The good news improved the mood in the office.",
+  "exVi": "Tin tốt làm không khí trong văn phòng vui hơn.",
+  "form": "mood"
+ },
+ {
+  "w": "moon",
+  "pos": "noun",
+  "ipa": "/muːn/",
+  "vi": "mặt trăng",
+  "ex": "The hotel balcony has a lovely view of the moon over the bay.",
+  "exVi": "Ban công khách sạn có tầm nhìn đẹp ra mặt trăng trên vịnh.",
+  "form": "moon"
+ },
+ {
+  "w": "mortgage",
+  "pos": "noun",
+  "ipa": "/ˈmɔːɡɪdʒ/",
+  "vi": "khoản vay thế chấp mua nhà",
+  "ex": "The bank offers a low-interest mortgage for first-time buyers.",
+  "exVi": "Ngân hàng cho vay thế chấp lãi thấp với người mua nhà lần đầu.",
+  "form": "mortgage"
+ },
+ {
+  "w": "naturally",
+  "pos": "adverb",
+  "ipa": "/ˈnætʃrəli/",
+  "vi": "một cách tự nhiên; tất nhiên",
+  "ex": "Naturally, we will refund you if the item is damaged.",
+  "exVi": "Tất nhiên chúng tôi sẽ hoàn tiền nếu hàng bị hư hỏng.",
+  "form": "Naturally"
+ },
+ {
+  "w": "necessarily",
+  "pos": "adverb",
+  "ipa": "/ˌnesəˈserəli/",
+  "vi": "nhất thiết, tất yếu",
+  "tv": "nhất thiết (not necessarily: chưa chắc)",
+  "ex": "A higher price does not necessarily mean better quality.",
+  "exVi": "Giá cao hơn chưa chắc có nghĩa là chất lượng tốt hơn.",
+  "form": "necessarily"
+ },
+ {
+  "w": "neck",
+  "pos": "noun",
+  "ipa": "/nek/",
+  "vi": "cái cổ",
+  "ex": "This chair has a support for your neck and back.",
+  "exVi": "Chiếc ghế này có phần đỡ cổ và lưng.",
+  "form": "neck"
+ },
+ {
+  "w": "nervous",
+  "pos": "adjective",
+  "ipa": "/ˈnɜːvəs/",
+  "vi": "lo lắng, hồi hộp",
+  "ex": "I felt nervous before my first job interview.",
+  "exVi": "Tôi thấy hồi hộp trước buổi phỏng vấn xin việc đầu tiên.",
+  "form": "nervous"
+ },
+ {
+  "w": "newly",
+  "pos": "adverb",
+  "ipa": "/ˈnjuːli/",
+  "vi": "mới, vừa mới",
+  "ex": "The newly renovated lobby opens to guests on Monday.",
+  "exVi": "Sảnh vừa được cải tạo sẽ mở cửa đón khách vào thứ Hai.",
+  "form": "newly"
+ },
+ {
+  "w": "normally",
+  "pos": "adverb",
+  "ipa": "/ˈnɔːməli/",
+  "vi": "thông thường, bình thường",
+  "ex": "The office normally closes at six o'clock.",
+  "exVi": "Văn phòng thường đóng cửa lúc sáu giờ.",
+  "form": "normally"
+ },
+ {
+  "w": "nowadays",
+  "pos": "adverb",
+  "ipa": "/ˈnaʊədeɪz/",
+  "vi": "ngày nay, hiện nay",
+  "ex": "Nowadays, most customers prefer to pay by card.",
+  "exVi": "Ngày nay, hầu hết khách hàng thích thanh toán bằng thẻ.",
+  "form": "Nowadays"
+ },
+ {
+  "w": "nowhere",
+  "pos": "adverb",
+  "ipa": "/ˈnəʊweə(r)/",
+  "vi": "không nơi nào",
+  "ex": "There is nowhere to park near the conference hall.",
+  "exVi": "Gần hội trường không có chỗ nào để đỗ xe.",
+  "form": "nowhere"
+ },
+ {
+  "w": "observation",
+  "pos": "noun",
+  "ipa": "/ˌɒbzəˈveɪʃn/",
+  "vi": "sự quan sát, nhận xét",
+  "ex": "Her observation helped us find the cause of the problem.",
+  "exVi": "Nhận xét của cô ấy giúp chúng tôi tìm ra nguyên nhân sự cố.",
+  "form": "observation"
+ },
+ {
+  "w": "obviously",
+  "pos": "adverb",
+  "ipa": "/ˈɒbviəsli/",
+  "vi": "rõ ràng, hiển nhiên",
+  "ex": "Obviously, the schedule needs to change before the launch.",
+  "exVi": "Rõ ràng là lịch trình cần thay đổi trước buổi ra mắt.",
+  "form": "Obviously"
+ },
+ {
+  "w": "opera",
+  "pos": "noun",
+  "ipa": "/ˈɒprə/",
+  "vi": "nhạc kịch opera",
+  "ex": "The hotel can arrange tickets to the opera for guests.",
+  "exVi": "Khách sạn có thể sắp xếp vé xem opera cho khách.",
+  "form": "opera"
+ },
+ {
+  "w": "originally",
+  "pos": "adverb",
+  "ipa": "/əˈrɪdʒənəli/",
+  "vi": "ban đầu, vốn dĩ",
+  "ex": "The event was originally planned for March.",
+  "exVi": "Sự kiện ban đầu được lên kế hoạch vào tháng Ba.",
+  "form": "originally"
+ },
+ {
+  "w": "outcome",
+  "pos": "noun",
+  "ipa": "/ˈaʊtkʌm/",
+  "vi": "kết quả",
+  "ex": "We are pleased with the outcome of the negotiation.",
+  "exVi": "Chúng tôi hài lòng với kết quả của cuộc đàm phán.",
+  "form": "outcome"
+ },
+ {
+  "w": "parallel",
+  "pos": "adjective",
+  "ipa": "/ˈpærəlel/",
+  "vi": "song song; tương tự",
+  "ex": "The two teams ran parallel tests to save time.",
+  "exVi": "Hai nhóm chạy các bài kiểm tra song song để tiết kiệm thời gian.",
+  "form": "parallel"
+ },
+ {
+  "w": "perfectly",
+  "pos": "adverb",
+  "ipa": "/ˈpɜːfɪktli/",
+  "vi": "hoàn hảo, hoàn toàn",
+  "ex": "The new printer works perfectly after the repair.",
+  "exVi": "Máy in mới hoạt động hoàn hảo sau khi sửa.",
+  "form": "perfectly"
+ },
+ {
+  "w": "personally",
+  "pos": "adverb",
+  "ipa": "/ˈpɜːsənəli/",
+  "vi": "đích thân; theo ý cá nhân",
+  "ex": "The director personally thanked each member of the team.",
+  "exVi": "Giám đốc đích thân cảm ơn từng thành viên trong nhóm.",
+  "form": "personally"
+ },
+ {
+  "w": "pollution",
+  "pos": "noun",
+  "ipa": "/pəˈluːʃn/",
+  "vi": "sự ô nhiễm",
+  "ex": "The city is trying to reduce air pollution downtown.",
+  "exVi": "Thành phố đang cố giảm ô nhiễm không khí ở trung tâm.",
+  "form": "pollution"
+ },
+ {
+  "w": "pop",
+  "pos": "verb / noun",
+  "ipa": "/pɒp/",
+  "vi": "bật ra, hiện ra; tiếng nổ nhỏ",
+  "tv": "hiện ra (pop up: cửa sổ bật lên)",
+  "ex": "A message will pop up when the file is saved.",
+  "exVi": "Một thông báo sẽ hiện ra khi tệp được lưu.",
+  "form": "pop",
+  "lt": [
+   {
+    "p": "verb",
+    "vi": "bật ra, hiện ra",
+    "ex": "A message will pop up when the file is saved.",
+    "exVi": "Một thông báo sẽ hiện ra khi tệp được lưu."
+   },
+   {
+    "p": "noun",
+    "vi": "tiếng nổ nhỏ",
+    "ex": "We heard a loud pop when the cork came out.",
+    "exVi": "Chúng tôi nghe một tiếng nổ lớn khi nút chai bật ra."
+   }
+  ]
+ },
+ {
+  "w": "potentially",
+  "pos": "adverb",
+  "ipa": "/pəˈtenʃəli/",
+  "vi": "có khả năng, tiềm tàng",
+  "ex": "This deal could potentially double our annual revenue.",
+  "exVi": "Thương vụ này có khả năng làm doanh thu hằng năm tăng gấp đôi.",
+  "form": "potentially"
+ },
+ {
+  "w": "poverty",
+  "pos": "noun",
+  "ipa": "/ˈpɒvəti/",
+  "vi": "sự nghèo đói",
+  "ex": "The charity runs programs to reduce poverty in rural areas.",
+  "exVi": "Tổ chức từ thiện có các chương trình giảm nghèo ở vùng nông thôn.",
+  "form": "poverty"
+ },
+ {
+  "w": "pretend",
+  "pos": "verb",
+  "ipa": "/prɪˈtend/",
+  "vi": "giả vờ",
+  "ex": "Please do not pretend that the problem does not exist.",
+  "exVi": "Xin đừng giả vờ như vấn đề không tồn tại.",
+  "form": "pretend"
+ },
+ {
+  "w": "pretty",
+  "pos": "adverb / adjective",
+  "ipa": "/ˈprɪti/",
+  "vi": "khá, tương đối; xinh đẹp",
+  "ex": "The training session was pretty useful for new staff.",
+  "exVi": "Buổi đào tạo khá hữu ích cho nhân viên mới.",
+  "form": "pretty",
+  "lt": [
+   {
+    "p": "adverb",
+    "vi": "khá, tương đối",
+    "ex": "The training session was pretty useful for new staff.",
+    "exVi": "Buổi đào tạo khá hữu ích cho nhân viên mới."
+   },
+   {
+    "p": "adjective",
+    "vi": "xinh đẹp, dễ thương",
+    "ex": "The lobby has a pretty garden with a small fountain.",
+    "exVi": "Sảnh có một khu vườn xinh xắn với đài phun nước nhỏ."
+   }
+  ]
+ },
+ {
+  "w": "primarily",
+  "pos": "adverb",
+  "ipa": "/praɪˈmerəli/",
+  "vi": "chủ yếu, trước hết",
+  "ex": "This course is designed primarily for new managers.",
+  "exVi": "Khóa học này được thiết kế chủ yếu cho quản lý mới.",
+  "form": "primarily"
+ },
+ {
+  "w": "principle",
+  "pos": "noun",
+  "ipa": "/ˈprɪnsəpl/",
+  "vi": "nguyên tắc",
+  "ex": "Honesty is a basic principle of our company.",
+  "exVi": "Trung thực là nguyên tắc cơ bản của công ty chúng tôi.",
+  "form": "principle"
+ },
+ {
+  "w": "pro",
+  "pos": "noun",
+  "ipa": "/prəʊ/",
+  "vi": "ưu điểm, mặt lợi; dân chuyên nghiệp",
+  "tv": "ưu điểm (pros and cons: ưu và nhược điểm)",
+  "ex": "Let's list the pros and cons of the new office location.",
+  "exVi": "Hãy liệt kê ưu và nhược điểm của địa điểm văn phòng mới.",
+  "form": "pros"
+ },
+ {
+  "w": "probability",
+  "pos": "noun",
+  "ipa": "/ˌprɒbəˈbɪləti/",
+  "vi": "xác suất, khả năng xảy ra",
+  "ex": "There is a high probability that the flight will be delayed.",
+  "exVi": "Có khả năng cao là chuyến bay sẽ bị hoãn.",
+  "form": "probability"
+ },
+ {
+  "w": "protein",
+  "pos": "noun",
+  "ipa": "/ˈprəʊtiːn/",
+  "vi": "chất đạm, protein",
+  "ex": "The cafeteria offers meals that are high in protein.",
+  "exVi": "Căng tin phục vụ các bữa ăn giàu chất đạm.",
+  "form": "protein"
+ },
+ {
+  "w": "provision",
+  "pos": "noun",
+  "ipa": "/prəˈvɪʒn/",
+  "vi": "điều khoản; sự cung cấp",
+  "tv": "điều khoản (a provision in the contract)",
+  "ex": "The contract includes a provision for early termination.",
+  "exVi": "Hợp đồng có điều khoản về việc chấm dứt sớm.",
+  "form": "provision"
+ },
+ {
+  "w": "psychological",
+  "pos": "adjective",
+  "ipa": "/ˌsaɪkəˈlɒdʒɪkl/",
+  "vi": "thuộc tâm lý",
+  "ex": "Color can have a psychological effect on shoppers.",
+  "exVi": "Màu sắc có thể tác động đến tâm lý của người mua sắm.",
+  "form": "psychological"
+ },
+ {
+  "w": "pure",
+  "pos": "adjective",
+  "ipa": "/pjʊə(r)/",
+  "vi": "nguyên chất, tinh khiết",
+  "ex": "The shop sells pure olive oil from local farms.",
+  "exVi": "Cửa hàng bán dầu ô liu nguyên chất từ các trang trại địa phương.",
+  "form": "pure"
+ },
+ {
+  "w": "random",
+  "pos": "adjective",
+  "ipa": "/ˈrændəm/",
+  "vi": "ngẫu nhiên",
+  "ex": "Winners will be chosen in a random draw.",
+  "exVi": "Người thắng cuộc sẽ được chọn qua một lần bốc thăm ngẫu nhiên.",
+  "form": "random"
+ },
+ {
+  "w": "rapidly",
+  "pos": "adverb",
+  "ipa": "/ˈræpɪdli/",
+  "vi": "nhanh chóng",
+  "ex": "The company is rapidly expanding into new markets.",
+  "exVi": "Công ty đang nhanh chóng mở rộng sang các thị trường mới.",
+  "form": "rapidly"
+ },
+ {
+  "w": "ratio",
+  "pos": "noun",
+  "ipa": "/ˈreɪʃiəʊ/",
+  "vi": "tỉ lệ",
+  "ex": "The ratio of staff to customers is one to ten.",
+  "exVi": "Tỉ lệ nhân viên trên khách hàng là một trên mười.",
+  "form": "ratio"
+ },
+ {
+  "w": "react",
+  "pos": "verb",
+  "ipa": "/riˈækt/",
+  "vi": "phản ứng",
+  "ex": "Customers react quickly to changes in price.",
+  "exVi": "Khách hàng phản ứng rất nhanh trước sự thay đổi về giá.",
+  "form": "react"
+ },
+ {
+  "w": "regularly",
+  "pos": "adverb",
+  "ipa": "/ˈreɡjələli/",
+  "vi": "thường xuyên, đều đặn",
+  "ex": "Please back up your files regularly.",
+  "exVi": "Vui lòng sao lưu tệp của bạn thường xuyên.",
+  "form": "regularly"
+ },
+ {
+  "w": "relatively",
+  "pos": "adverb",
+  "ipa": "/ˈrelətɪvli/",
+  "vi": "tương đối, khá",
+  "ex": "The new model is relatively cheap compared with others.",
+  "exVi": "Mẫu mới tương đối rẻ so với các mẫu khác.",
+  "form": "relatively"
+ },
+ {
+  "w": "rescue",
+  "pos": "verb / noun",
+  "ipa": "/ˈreskjuː/",
+  "vi": "cứu, giải cứu; sự cứu hộ",
+  "ex": "The new manager helped rescue the failing project.",
+  "exVi": "Quản lý mới đã giúp cứu dự án đang thất bại.",
+  "form": "rescue",
+  "lt": [
+   {
+    "p": "verb",
+    "vi": "cứu, giải cứu",
+    "ex": "The new manager helped rescue the failing project.",
+    "exVi": "Quản lý mới đã giúp cứu dự án đang thất bại."
+   },
+   {
+    "p": "noun",
+    "vi": "sự cứu hộ",
+    "ex": "A rescue team arrived at the building within minutes.",
+    "exVi": "Đội cứu hộ đến tòa nhà chỉ sau vài phút."
+   }
+  ]
+ },
+ {
+  "w": "resistance",
+  "pos": "noun",
+  "ipa": "/rɪˈzɪstəns/",
+  "vi": "sự phản đối, sức cản",
+  "ex": "There was some resistance to the new work schedule.",
+  "exVi": "Có một số phản đối đối với lịch làm việc mới.",
+  "form": "resistance"
+ },
+ {
+  "w": "rich",
+  "pos": "adjective",
+  "ipa": "/rɪtʃ/",
+  "vi": "giàu có; phong phú",
+  "ex": "The region is rich in natural resources.",
+  "exVi": "Khu vực này giàu tài nguyên thiên nhiên.",
+  "form": "rich"
+ },
+ {
+  "w": "roughly",
+  "pos": "adverb",
+  "ipa": "/ˈrʌfli/",
+  "vi": "khoảng, xấp xỉ",
+  "ex": "The trip to the airport takes roughly forty minutes.",
+  "exVi": "Chuyến đi ra sân bay mất khoảng bốn mươi phút.",
+  "form": "roughly"
+ },
+ {
+  "w": "scene",
+  "pos": "noun",
+  "ipa": "/siːn/",
+  "vi": "cảnh, hiện trường",
+  "ex": "The hotel room has a lovely scene of the harbor.",
+  "exVi": "Phòng khách sạn có khung cảnh bến cảng rất đẹp.",
+  "form": "scene"
+ },
+ {
+  "w": "scientific",
+  "pos": "adjective",
+  "ipa": "/ˌsaɪənˈtɪfɪk/",
+  "vi": "thuộc khoa học",
+  "ex": "The lab published a scientific study on the new material.",
+  "exVi": "Phòng thí nghiệm công bố một nghiên cứu khoa học về vật liệu mới.",
+  "form": "scientific"
+ },
+ {
+  "w": "scientist",
+  "pos": "noun",
+  "ipa": "/ˈsaɪəntɪst/",
+  "vi": "nhà khoa học",
+  "ex": "The company hired a scientist to lead its research team.",
+  "exVi": "Công ty thuê một nhà khoa học để dẫn dắt nhóm nghiên cứu.",
+  "form": "scientist"
+ },
+ {
+  "w": "scope",
+  "pos": "noun",
+  "ipa": "/skəʊp/",
+  "vi": "phạm vi",
+  "tv": "phạm vi (scope of work: phạm vi công việc)",
+  "ex": "Please clarify the scope of the project before we begin.",
+  "exVi": "Vui lòng làm rõ phạm vi dự án trước khi chúng ta bắt đầu.",
+  "form": "scope"
+ },
+ {
+  "w": "secondary",
+  "pos": "adjective",
+  "ipa": "/ˈsekəndri/",
+  "vi": "thứ yếu, thứ hai, phụ",
+  "ex": "Price is a secondary concern for most business travelers.",
+  "exVi": "Giá cả là mối quan tâm thứ yếu của hầu hết khách đi công tác.",
+  "form": "secondary"
+ },
+ {
+  "w": "secretary",
+  "pos": "noun",
+  "ipa": "/ˈsekrətri/",
+  "vi": "thư ký",
+  "ex": "Please send the schedule to the secretary by noon.",
+  "exVi": "Vui lòng gửi lịch trình cho thư ký trước buổi trưa.",
+  "form": "secretary"
+ },
+ {
+  "w": "sector",
+  "pos": "noun",
+  "ipa": "/ˈsektə(r)/",
+  "vi": "lĩnh vực, khu vực kinh tế",
+  "ex": "The technology sector has added many new jobs this year.",
+  "exVi": "Lĩnh vực công nghệ đã thêm nhiều việc làm mới trong năm nay.",
+  "form": "sector"
+ },
+ {
+  "w": "sequence",
+  "pos": "noun",
+  "ipa": "/ˈsiːkwəns/",
+  "vi": "trình tự, chuỗi",
+  "ex": "Follow the sequence of steps shown in the manual.",
+  "exVi": "Hãy làm theo trình tự các bước trong sách hướng dẫn.",
+  "form": "sequence"
+ },
+ {
+  "w": "seriously",
+  "pos": "adverb",
+  "ipa": "/ˈsɪəriəsli/",
+  "vi": "nghiêm túc, nghiêm trọng",
+  "ex": "We take every customer complaint seriously.",
+  "exVi": "Chúng tôi xem mọi khiếu nại của khách hàng một cách nghiêm túc.",
+  "form": "seriously"
+ },
+ {
+  "w": "servant",
+  "pos": "noun",
+  "ipa": "/ˈsɜːvənt/",
+  "vi": "công chức (civil servant), người phục vụ",
+  "tv": "công chức (civil servant)",
+  "ex": "A civil servant will review your application next week.",
+  "exVi": "Một công chức sẽ xem xét hồ sơ của bạn vào tuần tới.",
+  "form": "servant"
+ },
+ {
+  "w": "settlement",
+  "pos": "noun",
+  "ipa": "/ˈsetlmənt/",
+  "vi": "sự thỏa thuận, sự giải quyết; khoản thanh toán",
+  "ex": "Both companies reached a settlement after weeks of talks.",
+  "exVi": "Hai công ty đạt được thỏa thuận sau nhiều tuần đàm phán.",
+  "form": "settlement"
+ },
+ {
+  "w": "shock",
+  "pos": "noun / verb",
+  "ipa": "/ʃɒk/",
+  "vi": "cú sốc, sự bất ngờ; gây sốc",
+  "ex": "The sudden price increase came as a shock to customers.",
+  "exVi": "Việc tăng giá đột ngột là một cú sốc với khách hàng.",
+  "form": "shock",
+  "lt": [
+   {
+    "p": "noun",
+    "vi": "cú sốc, sự bất ngờ",
+    "ex": "The sudden price increase came as a shock to customers.",
+    "exVi": "Việc tăng giá đột ngột là một cú sốc với khách hàng."
+   },
+   {
+    "p": "verb",
+    "vi": "gây sốc, làm bàng hoàng",
+    "ex": "The low sales figures shocked the whole department.",
+    "exVi": "Số liệu doanh thu thấp làm cả bộ phận bàng hoàng."
+   }
+  ]
+ },
+ {
+  "w": "shoe",
+  "pos": "noun",
+  "ipa": "/ʃuː/",
+  "vi": "giày",
+  "ex": "The store sells shoe polish and other leather products.",
+  "exVi": "Cửa hàng bán xi đánh giày và các sản phẩm da khác.",
+  "form": "shoe"
+ },
+ {
+  "w": "shoulder",
+  "pos": "noun",
+  "ipa": "/ˈʃəʊldə(r)/",
+  "vi": "vai",
+  "ex": "The bag has a wide strap that fits comfortably on your shoulder.",
+  "exVi": "Chiếc túi có dây rộng, đeo vai rất thoải mái.",
+  "form": "shoulder"
+ },
+ {
+  "w": "sight",
+  "pos": "noun",
+  "ipa": "/saɪt/",
+  "vi": "nơi tham quan, cảnh, thị lực",
+  "tv": "thắng cảnh (sights: các điểm tham quan)",
+  "ex": "The tour covers all the main sights of the old town.",
+  "exVi": "Chuyến tham quan đi qua tất cả các điểm tham quan chính của khu phố cổ.",
+  "form": "sights"
+ },
+ {
+  "w": "significantly",
+  "pos": "adverb",
+  "ipa": "/sɪɡˈnɪfɪkəntli/",
+  "vi": "đáng kể",
+  "ex": "Online orders have increased significantly this quarter.",
+  "exVi": "Đơn hàng trực tuyến đã tăng đáng kể trong quý này.",
+  "form": "significantly"
+ },
+ {
+  "w": "silence",
+  "pos": "noun",
+  "ipa": "/ˈsaɪləns/",
+  "vi": "sự im lặng",
+  "ex": "Please keep silence in the library reading area.",
+  "exVi": "Xin giữ yên lặng trong khu đọc sách của thư viện.",
+  "form": "silence"
+ },
+ {
+  "w": "similarly",
+  "pos": "adverb",
+  "ipa": "/ˈsɪmələli/",
+  "vi": "tương tự, theo cách giống vậy",
+  "ex": "Similarly, all guests must show a photo ID at check-in.",
+  "exVi": "Tương tự, mọi khách đều phải xuất trình giấy tờ có ảnh khi nhận phòng.",
+  "form": "Similarly"
+ },
+ {
+  "w": "skin",
+  "pos": "noun",
+  "ipa": "/skɪn/",
+  "vi": "da",
+  "ex": "This lotion is tested on sensitive skin.",
+  "exVi": "Loại kem dưỡng này đã được thử nghiệm trên da nhạy cảm.",
+  "form": "skin"
+ },
+ {
+  "w": "slice",
+  "pos": "noun",
+  "ipa": "/slaɪs/",
+  "vi": "lát, miếng mỏng",
+  "ex": "Each guest receives a slice of cake after the speech.",
+  "exVi": "Mỗi khách được một miếng bánh sau bài phát biểu.",
+  "form": "slice"
+ },
+ {
+  "w": "slowly",
+  "pos": "adverb",
+  "ipa": "/ˈsləʊli/",
+  "vi": "chậm, từ từ",
+  "ex": "Sales are slowly recovering after the winter season.",
+  "exVi": "Doanh số đang dần hồi phục sau mùa đông.",
+  "form": "slowly"
+ },
+ {
+  "w": "stake",
+  "pos": "noun",
+  "ipa": "/steɪk/",
+  "vi": "cổ phần, phần góp vốn, quyền lợi liên quan",
+  "tv": "cổ phần (a stake in the company); quyền lợi liên quan",
+  "ex": "The investor bought a ten percent stake in the company.",
+  "exVi": "Nhà đầu tư đã mua mười phần trăm cổ phần của công ty.",
+  "form": "stake"
+ },
+ {
+  "w": "statistic",
+  "pos": "noun",
+  "ipa": "/stəˈtɪstɪk/",
+  "vi": "số liệu thống kê",
+  "ex": "This statistic shows a rise in customer satisfaction.",
+  "exVi": "Số liệu thống kê này cho thấy mức hài lòng của khách hàng tăng.",
+  "form": "statistic"
+ },
+ {
+  "w": "stir",
+  "pos": "verb",
+  "ipa": "/stɜː(r)/",
+  "vi": "khuấy, trộn; khuấy động",
+  "ex": "Stir the mixture well before you pour it into the mold.",
+  "exVi": "Khuấy đều hỗn hợp trước khi đổ vào khuôn.",
+  "form": "Stir"
+ },
+ {
+  "w": "strain",
+  "pos": "noun / verb",
+  "ipa": "/streɪn/",
+  "vi": "sự căng thẳng, áp lực; làm căng",
+  "ex": "Long hours at a screen can cause eye strain.",
+  "exVi": "Nhìn màn hình nhiều giờ có thể gây mỏi mắt.",
+  "form": "strain",
+  "lt": [
+   {
+    "p": "noun",
+    "vi": "sự căng thẳng, áp lực",
+    "ex": "Long hours at a screen can cause eye strain.",
+    "exVi": "Nhìn màn hình nhiều giờ có thể gây mỏi mắt."
+   },
+   {
+    "p": "verb",
+    "vi": "làm căng, gây áp lực",
+    "ex": "Rising costs have strained the company's budget.",
+    "exVi": "Chi phí tăng đã gây áp lực lên ngân sách công ty."
+   }
+  ]
+ },
+ {
+  "w": "stranger",
+  "pos": "noun",
+  "ipa": "/ˈstreɪndʒə(r)/",
+  "vi": "người lạ",
+  "ex": "Staff should not give keys to a stranger.",
+  "exVi": "Nhân viên không được đưa chìa khóa cho người lạ.",
+  "form": "stranger"
+ },
+ {
+  "w": "strip",
+  "pos": "noun / verb",
+  "ipa": "/strɪp/",
+  "vi": "dải, mảnh dài; tước, bóc",
+  "ex": "Peel the paper strip off the back of the label.",
+  "exVi": "Bóc dải giấy ở mặt sau của nhãn ra.",
+  "form": "strip",
+  "lt": [
+   {
+    "p": "noun",
+    "vi": "dải, mảnh dài",
+    "ex": "Peel the paper strip off the back of the label.",
+    "exVi": "Bóc dải giấy ở mặt sau của nhãn ra."
+   },
+   {
+    "p": "verb",
+    "vi": "tước, bóc đi",
+    "ex": "Workers will strip the old paint before the wall is repainted.",
+    "exVi": "Công nhân sẽ bóc lớp sơn cũ trước khi sơn lại tường."
+   }
+  ]
+ },
+ {
+  "w": "structural",
+  "pos": "adjective",
+  "ipa": "/ˈstrʌktʃərəl/",
+  "vi": "thuộc kết cấu, cấu trúc",
+  "ex": "Engineers found no structural problems in the old warehouse.",
+  "exVi": "Các kỹ sư không thấy vấn đề kết cấu nào ở nhà kho cũ.",
+  "form": "structural"
+ },
+ {
+  "w": "subsequently",
+  "pos": "adverb",
+  "ipa": "/ˈsʌbsɪkwəntli/",
+  "vi": "sau đó, về sau",
+  "ex": "The software was subsequently updated to fix the error.",
+  "exVi": "Sau đó, phần mềm được cập nhật để sửa lỗi.",
+  "form": "subsequently"
+ },
+ {
+  "w": "suffer",
+  "pos": "verb",
+  "ipa": "/ˈsʌfə(r)/",
+  "vi": "chịu đựng, bị thiệt hại",
+  "ex": "Small shops may suffer when the new mall opens.",
+  "exVi": "Các cửa hàng nhỏ có thể bị thiệt hại khi trung tâm mua sắm mới mở.",
+  "form": "suffer"
+ },
+ {
+  "w": "sufficient",
+  "pos": "adjective",
+  "ipa": "/səˈfɪʃnt/",
+  "vi": "đủ, đầy đủ",
+  "ex": "We do not have sufficient funds for the project.",
+  "exVi": "Chúng tôi không có đủ kinh phí cho dự án.",
+  "form": "sufficient"
+ },
+ {
+  "w": "supporter",
+  "pos": "noun",
+  "ipa": "/səˈpɔːtə(r)/",
+  "vi": "người ủng hộ, người hỗ trợ",
+  "ex": "Many supporters donated to the museum this year.",
+  "exVi": "Nhiều người ủng hộ đã quyên góp cho bảo tàng trong năm nay.",
+  "form": "supporters"
+ },
+ {
+  "w": "surely",
+  "pos": "adverb",
+  "ipa": "/ˈʃɔːli/",
+  "vi": "chắc chắn, hẳn là",
+  "ex": "Surely the supplier can deliver the order by Friday.",
+  "exVi": "Chắc chắn nhà cung cấp có thể giao đơn hàng trước thứ Sáu.",
+  "form": "Surely"
+ },
+ {
+  "w": "surprisingly",
+  "pos": "adverb",
+  "ipa": "/səˈpraɪzɪŋli/",
+  "vi": "một cách đáng ngạc nhiên",
+  "ex": "The repair was surprisingly quick and inexpensive.",
+  "exVi": "Việc sửa chữa nhanh và rẻ một cách đáng ngạc nhiên.",
+  "form": "surprisingly"
+ },
+ {
+  "w": "survival",
+  "pos": "noun",
+  "ipa": "/səˈvaɪvl/",
+  "vi": "sự tồn tại, sự sống sót",
+  "ex": "Cutting costs was necessary for the survival of the business.",
+  "exVi": "Cắt giảm chi phí là cần thiết để doanh nghiệp tồn tại.",
+  "form": "survival"
+ },
+ {
+  "w": "swing",
+  "pos": "verb / noun",
+  "ipa": "/swɪŋ/",
+  "vi": "đu đưa, dao động; sự dao động",
+  "ex": "Prices tend to swing sharply during the holiday season.",
+  "exVi": "Giá có xu hướng dao động mạnh trong mùa lễ.",
+  "form": "swing",
+  "lt": [
+   {
+    "p": "verb",
+    "vi": "đu đưa, dao động",
+    "ex": "Prices tend to swing sharply during the holiday season.",
+    "exVi": "Giá có xu hướng dao động mạnh trong mùa lễ."
+   },
+   {
+    "p": "noun",
+    "vi": "sự dao động, bước chuyển",
+    "ex": "The report shows a swing in consumer spending.",
+    "exVi": "Báo cáo cho thấy sự thay đổi trong chi tiêu của người tiêu dùng."
+   }
+  ]
+ },
+ {
+  "w": "teenager",
+  "pos": "noun",
+  "ipa": "/ˈtiːneɪdʒə(r)/",
+  "vi": "thiếu niên",
+  "ex": "The store has a special section for teenagers.",
+  "exVi": "Cửa hàng có một khu dành riêng cho thiếu niên.",
+  "form": "teenagers"
+ },
+ {
+  "w": "tension",
+  "pos": "noun",
+  "ipa": "/ˈtenʃn/",
+  "vi": "sự căng thẳng",
+  "ex": "Clear communication reduces tension within a team.",
+  "exVi": "Giao tiếp rõ ràng giúp giảm căng thẳng trong nhóm.",
+  "form": "tension"
+ },
+ {
+  "w": "terrible",
+  "pos": "adjective",
+  "ipa": "/ˈterəbl/",
+  "vi": "tồi tệ, kinh khủng",
+  "ex": "The traffic this morning was terrible, so I arrived late.",
+  "exVi": "Sáng nay kẹt xe kinh khủng nên tôi đến muộn.",
+  "form": "terrible"
+ },
+ {
+  "w": "thick",
+  "pos": "adjective",
+  "ipa": "/θɪk/",
+  "vi": "dày, đặc",
+  "ex": "Use thick paper for the cover of the brochure.",
+  "exVi": "Hãy dùng giấy dày cho bìa tờ rơi.",
+  "form": "thick"
+ },
+ {
+  "w": "tiny",
+  "pos": "adjective",
+  "ipa": "/ˈtaɪni/",
+  "vi": "rất nhỏ, tí hon",
+  "ex": "The hotel room was tiny but very clean.",
+  "exVi": "Phòng khách sạn rất nhỏ nhưng rất sạch.",
+  "form": "tiny"
+ },
+ {
+  "w": "tissue",
+  "pos": "noun",
+  "ipa": "/ˈtɪʃuː/",
+  "vi": "khăn giấy; mô",
+  "ex": "There is a box of tissues on every meeting room table.",
+  "exVi": "Mỗi bàn phòng họp đều có một hộp khăn giấy.",
+  "form": "tissues"
+ },
+ {
+  "w": "tone",
+  "pos": "noun",
+  "ipa": "/təʊn/",
+  "vi": "giọng điệu, âm điệu",
+  "ex": "Please use a polite tone in your emails to clients.",
+  "exVi": "Vui lòng dùng giọng điệu lịch sự trong email gửi khách hàng.",
+  "form": "tone"
+ },
+ {
+  "w": "totally",
+  "pos": "adverb",
+  "ipa": "/ˈtəʊtəli/",
+  "vi": "hoàn toàn",
+  "ex": "The old system was totally replaced last month.",
+  "exVi": "Hệ thống cũ đã được thay thế hoàn toàn vào tháng trước.",
+  "form": "totally"
+ },
+ {
+  "w": "tournament",
+  "pos": "noun",
+  "ipa": "/ˈtʊənəmənt/",
+  "vi": "giải đấu",
+  "ex": "The company sponsors a tennis tournament every summer.",
+  "exVi": "Công ty tài trợ một giải quần vợt vào mỗi mùa hè.",
+  "form": "tournament"
+ },
+ {
+  "w": "trace",
+  "pos": "verb / noun",
+  "ipa": "/treɪs/",
+  "vi": "truy tìm, lần theo; dấu vết",
+  "ex": "We can trace your package using the tracking number.",
+  "exVi": "Chúng tôi có thể truy tìm gói hàng của bạn bằng mã theo dõi.",
+  "form": "trace",
+  "lt": [
+   {
+    "p": "verb",
+    "vi": "truy tìm, lần theo",
+    "ex": "We can trace your package using the tracking number.",
+    "exVi": "Chúng tôi có thể truy tìm gói hàng của bạn bằng mã theo dõi."
+   },
+   {
+    "p": "noun",
+    "vi": "dấu vết",
+    "ex": "The technician found no trace of damage on the device.",
+    "exVi": "Kỹ thuật viên không thấy dấu vết hư hỏng nào trên thiết bị."
+   }
+  ]
+ },
+ {
+  "w": "trigger",
+  "pos": "verb / noun",
+  "ipa": "/ˈtrɪɡə(r)/",
+  "vi": "gây ra, kích hoạt; nguyên nhân kích hoạt",
+  "ex": "A low stock level will trigger an automatic reorder.",
+  "exVi": "Mức tồn kho thấp sẽ kích hoạt việc đặt hàng lại tự động.",
+  "form": "trigger",
+  "lt": [
+   {
+    "p": "verb",
+    "vi": "gây ra, kích hoạt",
+    "ex": "A low stock level will trigger an automatic reorder.",
+    "exVi": "Mức tồn kho thấp sẽ kích hoạt việc đặt hàng lại tự động."
+   },
+   {
+    "p": "noun",
+    "vi": "nguyên nhân kích hoạt",
+    "ex": "The price cut was the trigger for the sales increase.",
+    "exVi": "Việc giảm giá là nguyên nhân kích hoạt đợt tăng doanh số."
+   }
+  ]
+ },
+ {
+  "w": "truth",
+  "pos": "noun",
+  "ipa": "/truːθ/",
+  "vi": "sự thật",
+  "ex": "The truth is that we need more staff.",
+  "exVi": "Sự thật là chúng ta cần thêm nhân viên.",
+  "form": "truth"
+ },
+ {
+  "w": "typically",
+  "pos": "adverb",
+  "ipa": "/ˈtɪpɪkli/",
+  "vi": "thường thì, điển hình",
+  "ex": "Orders are typically shipped within two business days.",
+  "exVi": "Đơn hàng thường được gửi đi trong vòng hai ngày làm việc.",
+  "form": "typically"
+ },
+ {
+  "w": "ultimately",
+  "pos": "adverb",
+  "ipa": "/ˈʌltɪmətli/",
+  "vi": "cuối cùng, rốt cuộc",
+  "ex": "Ultimately, the board must approve the final budget.",
+  "exVi": "Cuối cùng, hội đồng quản trị phải duyệt ngân sách chốt.",
+  "form": "Ultimately"
+ },
+ {
+  "w": "uncertainty",
+  "pos": "noun",
+  "ipa": "/ʌnˈsɜːtnti/",
+  "vi": "sự không chắc chắn",
+  "ex": "Economic uncertainty has slowed down hiring this year.",
+  "exVi": "Sự bất ổn kinh tế làm chậm việc tuyển dụng trong năm nay.",
+  "form": "uncertainty"
+ },
+ {
+  "w": "unclear",
+  "pos": "adjective",
+  "ipa": "/ʌnˈklɪə(r)/",
+  "vi": "không rõ ràng",
+  "ex": "The instructions in the manual are unclear.",
+  "exVi": "Hướng dẫn trong sổ tay sử dụng chưa rõ ràng.",
+  "form": "unclear"
+ },
+ {
+  "w": "unemployment",
+  "pos": "noun",
+  "ipa": "/ˌʌnɪmˈplɔɪmənt/",
+  "vi": "tình trạng thất nghiệp",
+  "ex": "The unemployment rate fell for the third month in a row.",
+  "exVi": "Tỉ lệ thất nghiệp giảm trong tháng thứ ba liên tiếp.",
+  "form": "unemployment"
+ },
+ {
+  "w": "unite",
+  "pos": "verb",
+  "ipa": "/juˈnaɪt/",
+  "vi": "hợp nhất, đoàn kết",
+  "ex": "The two firms plan to unite under one brand.",
+  "exVi": "Hai công ty dự định hợp nhất dưới một thương hiệu.",
+  "form": "unite"
+ },
+ {
+  "w": "universal",
+  "pos": "adjective",
+  "ipa": "/ˌjuːnɪˈvɜːsl/",
+  "vi": "phổ biến, chung cho mọi người",
+  "ex": "This charger has a universal plug that fits most outlets.",
+  "exVi": "Bộ sạc này có đầu cắm đa năng, vừa với hầu hết ổ điện.",
+  "form": "universal"
+ },
+ {
+  "w": "unlikely",
+  "pos": "adjective",
+  "ipa": "/ʌnˈlaɪkli/",
+  "vi": "không chắc xảy ra",
+  "ex": "It is unlikely that the shipment will arrive today.",
+  "exVi": "Lô hàng khó có khả năng đến trong hôm nay.",
+  "form": "unlikely"
+ },
+ {
+  "w": "wake",
+  "pos": "verb",
+  "ipa": "/weɪk/",
+  "vi": "thức dậy, đánh thức",
+  "ex": "Please wake me at six for my early flight.",
+  "exVi": "Vui lòng gọi tôi dậy lúc sáu giờ cho chuyến bay sớm.",
+  "form": "wake"
+ },
+ {
+  "w": "weakness",
+  "pos": "noun",
+  "ipa": "/ˈwiːknəs/",
+  "vi": "điểm yếu",
+  "ex": "The report lists the strengths and weaknesses of each plan.",
+  "exVi": "Báo cáo liệt kê điểm mạnh và điểm yếu của từng kế hoạch.",
+  "form": "weaknesses"
+ },
+ {
+  "w": "wealth",
+  "pos": "noun",
+  "ipa": "/welθ/",
+  "vi": "sự giàu có, của cải; vô số",
+  "tv": "vô số (a wealth of information)",
+  "ex": "The website offers a wealth of information for new investors.",
+  "exVi": "Trang web cung cấp vô số thông tin cho nhà đầu tư mới.",
+  "form": "wealth"
+ },
+ {
+  "w": "weekly",
+  "pos": "adjective / adverb",
+  "ipa": "/ˈwiːkli/",
+  "vi": "hằng tuần; mỗi tuần một lần",
+  "ex": "We hold a weekly meeting on Monday mornings.",
+  "exVi": "Chúng tôi họp hằng tuần vào sáng thứ Hai.",
+  "form": "weekly",
+  "lt": [
+   {
+    "p": "adjective",
+    "vi": "hằng tuần",
+    "ex": "We hold a weekly meeting on Monday mornings.",
+    "exVi": "Chúng tôi họp hằng tuần vào sáng thứ Hai."
+   },
+   {
+    "p": "adverb",
+    "vi": "mỗi tuần một lần",
+    "ex": "The newsletter is sent out weekly.",
+    "exVi": "Bản tin được gửi đi mỗi tuần một lần."
+   }
+  ]
+ },
+ {
+  "w": "wherever",
+  "pos": "conjunction",
+  "ipa": "/weərˈevə(r)/",
+  "vi": "bất cứ nơi nào",
+  "ex": "You can work wherever you have a stable internet connection.",
+  "exVi": "Bạn có thể làm việc ở bất cứ đâu có kết nối mạng ổn định.",
+  "form": "wherever"
+ },
+ {
+  "w": "whisper",
+  "pos": "verb / noun",
+  "ipa": "/ˈwɪspə(r)/",
+  "vi": "thì thầm; lời thì thầm",
+  "ex": "Please whisper when you speak in the quiet reading room.",
+  "exVi": "Vui lòng nói thì thầm khi ở trong phòng đọc yên tĩnh.",
+  "form": "whisper",
+  "lt": [
+   {
+    "p": "verb",
+    "vi": "thì thầm",
+    "ex": "Please whisper when you speak in the quiet reading room.",
+    "exVi": "Vui lòng nói thì thầm khi ở trong phòng đọc yên tĩnh."
+   },
+   {
+    "p": "noun",
+    "vi": "lời thì thầm",
+    "ex": "I heard a whisper behind me during the presentation.",
+    "exVi": "Tôi nghe một tiếng thì thầm phía sau trong lúc thuyết trình."
+   }
+  ]
+ },
+ {
+  "w": "widely",
+  "pos": "adverb",
+  "ipa": "/ˈwaɪdli/",
+  "vi": "rộng rãi, phổ biến",
+  "ex": "This software is widely used in small offices.",
+  "exVi": "Phần mềm này được dùng rộng rãi ở các văn phòng nhỏ.",
+  "form": "widely"
+ },
+ {
+  "w": "wine",
+  "pos": "noun",
+  "ipa": "/waɪn/",
+  "vi": "rượu vang",
+  "ex": "The restaurant has a large wine list for dinner guests.",
+  "exVi": "Nhà hàng có danh sách rượu vang phong phú cho khách ăn tối.",
+  "form": "wine"
+ },
+ {
+  "w": "wise",
+  "pos": "adjective",
+  "ipa": "/waɪz/",
+  "vi": "khôn ngoan, sáng suốt",
+  "ex": "It was wise to book the hotel early.",
+  "exVi": "Đặt khách sạn sớm là quyết định sáng suốt.",
+  "form": "wise"
+ },
+ {
+  "w": "witness",
+  "pos": "noun / verb",
+  "ipa": "/ˈwɪtnəs/",
+  "vi": "nhân chứng; chứng kiến",
+  "ex": "A witness must sign the contract with both parties.",
+  "exVi": "Một người làm chứng phải ký hợp đồng cùng hai bên.",
+  "form": "witness",
+  "lt": [
+   {
+    "p": "noun",
+    "vi": "nhân chứng, người làm chứng",
+    "ex": "A witness must sign the contract with both parties.",
+    "exVi": "Một người làm chứng phải ký hợp đồng cùng hai bên."
+   },
+   {
+    "p": "verb",
+    "vi": "chứng kiến",
+    "ex": "The industry has witnessed rapid growth in recent years.",
+    "exVi": "Ngành này đã chứng kiến sự tăng trưởng nhanh trong những năm gần đây."
+   }
+  ]
+ },
+ {
+  "w": "yard",
+  "pos": "noun",
+  "ipa": "/jɑːd/",
+  "vi": "sân; đơn vị đo yard",
+  "ex": "The delivery truck is waiting in the back yard.",
+  "exVi": "Xe giao hàng đang đợi ở sân sau.",
+  "form": "yard"
+ },
+ {
+  "w": "zone",
+  "pos": "noun",
+  "ipa": "/zəʊn/",
+  "vi": "khu vực, vùng",
+  "ex": "Parking is not allowed in the loading zone.",
+  "exVi": "Không được đỗ xe trong khu vực bốc dỡ hàng.",
+  "form": "zone"
+ }
+]
