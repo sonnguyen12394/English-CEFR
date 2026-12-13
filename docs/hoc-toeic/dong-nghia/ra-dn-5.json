@@ -428,8 +428,8 @@
    "allowed",
    "permitted"
   ],
-  "g": "It is legal to park here after six o'clock.",
-  "d": "It is allowed to park here after six o'clock.",
+  "g": "Parking here is legal after six o'clock.",
+  "d": "Parking here is allowed after six o'clock.",
   "vi": "Đậu xe ở đây sau sáu giờ là hợp pháp."
  },
  "secure": {

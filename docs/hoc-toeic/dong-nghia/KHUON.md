@@ -30,3 +30,7 @@ Mỗi từ: mảng `[[từ, loại, nghĩa], …]` 0–5 mục, hoặc `[]`.
 ### Thêm sau soát dn 5–8 (trượt 30% và 42,5%: lỗi ở mục `s` thứ 2–3)
 9. Với MỖI mục `s` (không chỉ mục dùng trong `d`): viết ra câu `g` đã thay (ghi nháp), đọc to. Gượng, sai kết hợp (boost prices, made its conclusion), sai giới từ (come first the …), hẹp hơn (concert cho performance), mạnh hơn (scorching cho hot), khác chức (chairperson cho president), văn chương (victor) → bỏ. Thà còn 2 mục chắc chắn còn hơn 3 mục có 1 mục gượng; chỉ còn 1 mục tự nhiên thì được giữ 1.
 10. Null chỉ cho đồ vật / món ăn cụ thể không có từ thay hay khái quát tự nhiên (salad, kettle, ladder). Người, chỗ, thời gian, giấy tờ, đồ vật Part 1 có từ khái quát (waiter → server, basement → lower level, plate → dish, autumn → fall) KHÔNG để null.
+
+## Kết quả (13/12/2026)
+- dn: Sonnet medium trượt cả 4 đợt (15–42%), Sonnet high trượt tiếp (12,5–27,5%) → chuyển Opus rà từng mục (luật thợ: trượt ≥ 2 đợt liền thì đổi). Sau Opus: phiên chính đọc 56 mục ngẫu nhiên, 3 lỗi nhẹ. **Lần sau soạn dn: giao Opus ngay.**
+- ht: soát 18% sai (giống chữ khác họ) → `lech-ht.cjs` tìm cặp lệch (1.014 → 168) + Sonnet high sửa. Gắn: `node ap-dn-ht.cjs <tuvung.json>` → dn 1.360, ht 3.500 / 5.117.
