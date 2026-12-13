@@ -1,0 +1,1131 @@
+{
+ "anticipate": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "expect",
+    "predict"
+   ],
+   "g": "We anticipate strong sales during the holiday season.",
+   "d": "We expect strong sales during the holiday season.",
+   "vi": "Chúng tôi dự đoán doanh số sẽ cao trong mùa lễ."
+  }
+ },
+ "summarize": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "sum up"
+   ],
+   "g": "Ms. Ito will summarize the results of the survey.",
+   "d": "Ms. Ito will sum up the results of the survey.",
+   "vi": "Bà Ito sẽ tóm tắt kết quả cuộc khảo sát."
+  },
+  "ex": "Please summarize the main points in one page.",
+  "exVi": "Vui lòng tóm tắt các ý chính trong một trang."
+ },
+ "improvement": {
+  "nh": [],
+  "ex": "We have seen a big improvement in customer service.",
+  "exVi": "Chúng tôi thấy dịch vụ khách hàng cải thiện rõ rệt."
+ },
+ "permission": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "approval",
+    "authorization"
+   ],
+   "g": "You need permission from your manager to work overtime.",
+   "d": "You need approval from your manager to work overtime.",
+   "vi": "Bạn cần quản lý cho phép mới được làm thêm giờ."
+  }
+ },
+ "failure": {
+  "nh": []
+ },
+ "explanation": {
+  "nh": [],
+  "ex": "The manager gave a clear explanation of the new policy.",
+  "exVi": "Quản lý giải thích rõ chính sách mới."
+ },
+ "handout": {
+  "nh": [],
+  "ex": "Please read the handout before the workshop.",
+  "exVi": "Vui lòng đọc tài liệu phát tay trước buổi hội thảo."
+ },
+ "shame": {
+  "nh": [],
+  "ex": "It's a shame the conference was canceled.",
+  "exVi": "Thật đáng tiếc hội nghị đã bị hủy."
+ },
+ "cancellation": {
+  "nh": []
+ },
+ "zero": {
+  "nh": []
+ },
+ "technique": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "method",
+    "approach"
+   ],
+   "g": "The workshop teaches new techniques for managing stress.",
+   "d": "The workshop teaches new methods for managing stress.",
+   "vi": "Buổi hội thảo dạy các phương pháp mới để kiểm soát căng thẳng."
+  },
+  "ex": "The trainer showed us a new sales technique.",
+  "exVi": "Người đào tạo chỉ cho chúng tôi một kỹ thuật bán hàng mới."
+ },
+ "journey": {
+  "nh": []
+ },
+ "economist": {
+  "nh": []
+ },
+ "competition": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "contest"
+   ],
+   "g": "Employees can enter the photo competition until May 5.",
+   "d": "Employees can enter the photo contest until May 5.",
+   "vi": "Nhân viên có thể tham gia cuộc thi ảnh đến ngày 5 tháng Năm."
+  },
+  "ex": "Our bakery won first prize in a regional competition.",
+  "exVi": "Tiệm bánh của chúng tôi đoạt giải nhất một cuộc thi khu vực."
+ },
+ "marathon": {
+  "nh": [],
+  "ex": "The city marathon will close several roads on Sunday.",
+  "exVi": "Cuộc chạy marathon của thành phố sẽ chặn vài con đường vào Chủ nhật."
+ },
+ "snow": {
+  "nh": []
+ },
+ "middle": {
+  "nh": []
+ },
+ "mechanical": {
+  "nh": []
+ },
+ "smart": {
+  "nh": []
+ },
+ "transport": {
+  "nh": []
+ },
+ "forum": {
+  "nh": []
+ },
+ "encouraging": {
+  "nh": [
+   [
+    "encouraged",
+    "ngữ pháp",
+    "encouraging = đáng khích lệ (encouraging results); encouraged = người được khích lệ (employees are encouraged to …)"
+   ]
+  ],
+  "dn": {
+   "s": [
+    "promising",
+    "positive"
+   ],
+   "g": "The first sales figures for the new product are encouraging.",
+   "d": "The first sales figures for the new product are promising.",
+   "vi": "Số liệu bán hàng đầu tiên của sản phẩm mới rất đáng khích lệ."
+  }
+ },
+ "climate": {
+  "nh": []
+ },
+ "pathway": {
+  "nh": []
+ },
+ "native": {
+  "nh": []
+ },
+ "emphasize": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "stress",
+    "highlight"
+   ],
+   "g": "The speaker emphasized the need for better training.",
+   "d": "The speaker stressed the need for better training.",
+   "vi": "Diễn giả nhấn mạnh sự cần thiết của việc đào tạo tốt hơn."
+  },
+  "ex": "The manager emphasized the importance of safety.",
+  "exVi": "Quản lý nhấn mạnh tầm quan trọng của an toàn."
+ },
+ "textbook": {
+  "nh": [],
+  "ex": "Our company publishes textbooks for language schools.",
+  "exVi": "Công ty chúng tôi xuất bản sách giáo khoa cho các trường ngoại ngữ."
+ },
+ "conclude": {
+  "nh": []
+ },
+ "significant": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "considerable",
+    "large"
+   ],
+   "g": "The new machine will save a significant amount of time.",
+   "d": "The new machine will save a considerable amount of time.",
+   "vi": "Chiếc máy mới sẽ tiết kiệm một lượng thời gian đáng kể."
+  }
+ },
+ "financial": {
+  "nh": []
+ },
+ "regulation": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "rule"
+   ],
+   "g": "All staff must follow the new safety regulations.",
+   "d": "All staff must follow the new safety rules.",
+   "vi": "Mọi nhân viên phải tuân theo các quy định an toàn mới."
+  }
+ },
+ "thoroughfare": {
+  "nh": []
+ },
+ "minor": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "small",
+    "slight"
+   ],
+   "g": "The building needs only minor repairs before it opens.",
+   "d": "The building needs only small repairs before it opens.",
+   "vi": "Tòa nhà chỉ cần sửa chữa nhỏ trước khi mở cửa."
+  }
+ },
+ "regulate": {
+  "nh": []
+ },
+ "protection": {
+  "nh": [],
+  "ex": "This case offers protection against water damage.",
+  "exVi": "Chiếc vỏ này bảo vệ khỏi hư hại do nước."
+ },
+ "respect": {
+  "nh": [],
+  "ex": "Please respect the privacy of other guests.",
+  "exVi": "Vui lòng tôn trọng sự riêng tư của khách khác."
+ },
+ "posit": {
+  "nh": []
+ },
+ "inspire": {
+  "nh": [],
+  "ex": "The speaker's talk inspired many young employees.",
+  "exVi": "Bài nói của diễn giả truyền cảm hứng cho nhiều nhân viên trẻ."
+ },
+ "acquire": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "buy",
+    "purchase",
+    "take over"
+   ],
+   "g": "Fenton Foods recently acquired a small bakery chain.",
+   "d": "Fenton Foods recently bought a small bakery chain.",
+   "vi": "Fenton Foods vừa mua lại một chuỗi tiệm bánh nhỏ."
+  }
+ },
+ "enthusiast": {
+  "nh": []
+ },
+ "inquiry": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "question",
+    "request"
+   ],
+   "g": "Please send all inquiries about orders to our sales team.",
+   "d": "Please send all questions about orders to our sales team.",
+   "vi": "Vui lòng gửi mọi câu hỏi về đơn hàng cho nhóm bán hàng."
+  }
+ },
+ "attraction": {
+  "nh": []
+ },
+ "analyst": {
+  "nh": []
+ },
+ "predict": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "forecast",
+    "expect"
+   ],
+   "g": "Analysts predict that fuel prices will rise this summer.",
+   "d": "Analysts expect that fuel prices will rise this summer.",
+   "vi": "Các nhà phân tích dự đoán giá nhiên liệu sẽ tăng mùa hè này."
+  },
+  "ex": "Experts predict that sales will rise next year.",
+  "exVi": "Các chuyên gia dự đoán doanh số sẽ tăng năm sau."
+ },
+ "applicable": {
+  "nh": [],
+  "ex": "Applicable taxes will be added at checkout.",
+  "exVi": "Các khoản thuế áp dụng sẽ được cộng khi thanh toán."
+ },
+ "meanwhile": {
+  "nh": [
+   [
+    "while",
+    "ngữ pháp",
+    "meanwhile là trạng từ, đứng đầu câu sau dấu chấm (Meanwhile, …); while nối hai mệnh đề (while you wait)"
+   ]
+  ],
+  "ex": "The office is closed for repairs. Meanwhile, staff will work from home.",
+  "exVi": "Văn phòng đóng cửa để sửa chữa. Trong khi đó, nhân viên sẽ làm việc ở nhà."
+ },
+ "beside": {
+  "nh": [
+   [
+    "besides",
+    "nghĩa",
+    "beside = bên cạnh (beside the door); besides = ngoài ra, ngoài … còn (besides salary)"
+   ]
+  ]
+ },
+ "moreover": {
+  "nh": [
+   [
+    "however",
+    "nghĩa",
+    "Part 6: moreover = hơn nữa, thêm ý cùng chiều; however = tuy nhiên, ý ngược lại (cheap. However, small)"
+   ]
+  ]
+ },
+ "regain": {
+  "nh": [],
+  "ex": "The company hopes to regain the trust of its customers.",
+  "exVi": "Công ty hy vọng lấy lại niềm tin của khách hàng."
+ },
+ "accomplish": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "achieve",
+    "complete"
+   ],
+   "g": "The team accomplished all of its goals this quarter.",
+   "d": "The team achieved all of its goals this quarter.",
+   "vi": "Nhóm đã hoàn thành mọi mục tiêu trong quý này."
+  }
+ },
+ "accumulate": {
+  "nh": []
+ },
+ "breakthrough": {
+  "nh": []
+ },
+ "incident": {
+  "nh": []
+ },
+ "interference": {
+  "nh": [],
+  "ex": "Mobile phones can cause interference with the equipment.",
+  "exVi": "Điện thoại di động có thể gây nhiễu cho thiết bị."
+ },
+ "reputation": {
+  "nh": []
+ },
+ "crash": {
+  "nh": []
+ },
+ "clause": {
+  "nh": [],
+  "ex": "Please read the cancellation clause in the contract.",
+  "exVi": "Vui lòng đọc điều khoản hủy trong hợp đồng."
+ },
+ "hastily": {
+  "nh": []
+ },
+ "hopefully": {
+  "nh": []
+ },
+ "thin": {
+  "nh": [],
+  "ex": "The walls in this hotel are very thin.",
+  "exVi": "Tường trong khách sạn này rất mỏng."
+ },
+ "vague": {
+  "nh": []
+ },
+ "occasionally": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "sometimes",
+    "from time to time"
+   ],
+   "g": "Our manager occasionally works from home on Fridays.",
+   "d": "Our manager sometimes works from home on Fridays.",
+   "vi": "Quản lý của chúng tôi thỉnh thoảng làm việc ở nhà vào thứ Sáu."
+  },
+  "ex": "The elevator occasionally stops between floors.",
+  "exVi": "Thang máy thỉnh thoảng dừng giữa các tầng."
+ },
+ "seldom": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "rarely",
+    "hardly ever"
+   ],
+   "g": "The CEO seldom attends department meetings.",
+   "d": "The CEO rarely attends department meetings.",
+   "vi": "Tổng giám đốc hiếm khi dự các cuộc họp phòng ban."
+  },
+  "ex": "The store is seldom busy on weekday mornings.",
+  "exVi": "Cửa hàng hiếm khi đông vào sáng các ngày trong tuần."
+ },
+ "deeply": {
+  "nh": []
+ },
+ "calm": {
+  "nh": []
+ },
+ "object": {
+  "nh": [],
+  "ex": "Please do not leave objects in the hallway.",
+  "exVi": "Vui lòng không để đồ vật ở hành lang."
+ },
+ "partial": {
+  "nh": []
+ },
+ "dense": {
+  "nh": []
+ },
+ "spread": {
+  "nh": []
+ },
+ "lift": {
+  "nh": []
+ },
+ "click": {
+  "nh": []
+ },
+ "bend": {
+  "nh": []
+ },
+ "hunt": {
+  "nh": [],
+  "ex": "She is hunting for a new job in marketing.",
+  "exVi": "Cô ấy đang tìm một công việc mới về tiếp thị."
+ },
+ "owe": {
+  "nh": [],
+  "ex": "We still owe the supplier five hundred dollars.",
+  "exVi": "Chúng tôi vẫn còn nợ nhà cung cấp năm trăm đô la."
+ },
+ "melt": {
+  "nh": []
+ },
+ "conclusion": {
+  "nh": []
+ },
+ "mix": {
+  "nh": []
+ },
+ "trivia": {
+  "nh": []
+ },
+ "mingle": {
+  "nh": []
+ },
+ "rehearse": {
+  "nh": []
+ },
+ "escape": {
+  "nh": [],
+  "ex": "Many visitors come to the island to escape the city heat.",
+  "exVi": "Nhiều du khách đến đảo để tránh cái nóng thành phố."
+ },
+ "gutter": {
+  "nh": []
+ },
+ "thermostat": {
+  "nh": []
+ },
+ "overpriced": {
+  "nh": []
+ },
+ "nutritious": {
+  "nh": []
+ },
+ "vintage": {
+  "nh": []
+ },
+ "lateness": {
+  "nh": []
+ },
+ "downtime": {
+  "nh": []
+ },
+ "advice": {
+  "nh": [
+   [
+    "advise",
+    "ngữ pháp",
+    "advice là danh từ không đếm được (some advice); advise là động từ (advise customers to arrive early)"
+   ]
+  ]
+ },
+ "preferable": {
+  "nh": []
+ },
+ "billboard": {
+  "nh": []
+ },
+ "bulletin": {
+  "nh": []
+ },
+ "mural": {
+  "nh": []
+ },
+ "paycheck": {
+  "nh": []
+ },
+ "rear": {
+  "nh": []
+ },
+ "legroom": {
+  "nh": []
+ },
+ "openly": {
+  "nh": [],
+  "ex": "The manager spoke openly about the budget cuts.",
+  "exVi": "Quản lý nói thẳng thắn về việc cắt giảm ngân sách."
+ },
+ "template": {
+  "nh": []
+ },
+ "contributor": {
+  "nh": []
+ },
+ "collaborative": {
+  "nh": []
+ },
+ "collaboration": {
+  "nh": []
+ },
+ "collaborator": {
+  "nh": []
+ },
+ "reliability": {
+  "nh": []
+ },
+ "rely": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "depend on",
+    "count on"
+   ],
+   "g": "Many small shops rely on local customers.",
+   "d": "Many small shops depend on local customers.",
+   "vi": "Nhiều cửa hàng nhỏ dựa vào khách hàng địa phương."
+  }
+ },
+ "previously": {
+  "nh": []
+ },
+ "aware": {
+  "nh": []
+ },
+ "active": {
+  "nh": [],
+  "ex": "Ms. Lee is an active member of the business association.",
+  "exVi": "Bà Lee là thành viên tích cực của hiệp hội doanh nghiệp."
+ },
+ "behalf": {
+  "nh": []
+ },
+ "outstanding": {
+  "nh": []
+ },
+ "regret": {
+  "nh": [],
+  "ex": "We regret to inform you that your flight is canceled.",
+  "exVi": "Chúng tôi rất tiếc phải báo rằng chuyến bay của bạn bị hủy."
+ },
+ "affection": {
+  "nh": [],
+  "ex": "Staff showed great affection for their retiring manager.",
+  "exVi": "Nhân viên dành nhiều tình cảm cho người quản lý sắp nghỉ hưu."
+ },
+ "impressive": {
+  "nh": [
+   [
+    "impressed",
+    "ngữ pháp",
+    "impressive = gây ấn tượng (an impressive lobby); impressed = người thấy ấn tượng (impressed by the results)"
+   ]
+  ],
+  "ex": "The new hotel has an impressive lobby.",
+  "exVi": "Khách sạn mới có sảnh rất ấn tượng."
+ },
+ "impress": {
+  "nh": []
+ },
+ "salt": {
+  "nh": []
+ },
+ "latest": {
+  "nh": [
+   [
+    "last",
+    "nghĩa",
+    "latest = mới nhất (the latest model); last = cuối cùng hoặc vừa qua (last week, the last page)"
+   ]
+  ]
+ },
+ "inclusion": {
+  "nh": [],
+  "ex": "Inclusion in the business directory is free for members.",
+  "exVi": "Hội viên được đưa vào danh bạ doanh nghiệp miễn phí."
+ },
+ "rubbish": {
+  "nh": []
+ },
+ "rare": {
+  "nh": []
+ },
+ "boil": {
+  "nh": []
+ },
+ "removal": {
+  "nh": [],
+  "ex": "Snow removal will begin early tomorrow morning.",
+  "exVi": "Việc dọn tuyết sẽ bắt đầu sáng sớm mai."
+ },
+ "continuous": {
+  "nh": []
+ },
+ "completion": {
+  "nh": []
+ },
+ "properly": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "correctly"
+   ],
+   "g": "Make sure the machine is working properly before you leave.",
+   "d": "Make sure the machine is working correctly before you leave.",
+   "vi": "Hãy chắc rằng máy chạy đúng cách trước khi bạn về."
+  }
+ },
+ "compensation": {
+  "nh": []
+ },
+ "familiar": {
+  "nh": []
+ },
+ "architecture": {
+  "nh": []
+ },
+ "increasingly": {
+  "nh": []
+ },
+ "impact": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "effect",
+    "influence"
+   ],
+   "g": "The new highway will have a big impact on local businesses.",
+   "d": "The new highway will have a big effect on local businesses.",
+   "vi": "Đường cao tốc mới sẽ tác động lớn đến các doanh nghiệp địa phương."
+  }
+ },
+ "sustainability": {
+  "nh": []
+ },
+ "reaction": {
+  "nh": []
+ },
+ "government": {
+  "nh": []
+ },
+ "intended": {
+  "nh": []
+ },
+ "complex": {
+  "nh": []
+ },
+ "candle": {
+  "nh": [],
+  "ex": "Candles were placed on every table in the restaurant.",
+  "exVi": "Nến được đặt trên mọi bàn trong nhà hàng."
+ },
+ "entertain": {
+  "nh": [],
+  "ex": "A band will entertain guests during dinner.",
+  "exVi": "Một ban nhạc sẽ phục vụ khách trong bữa tối."
+ },
+ "refuse": {
+  "nh": []
+ },
+ "thought": {
+  "nh": []
+ },
+ "act": {
+  "nh": []
+ },
+ "movement": {
+  "nh": []
+ },
+ "common": {
+  "nh": []
+ },
+ "divide": {
+  "nh": [],
+  "ex": "The manager divided the staff into three teams.",
+  "exVi": "Quản lý chia nhân viên thành ba nhóm."
+ },
+ "equal": {
+  "nh": []
+ },
+ "fridge": {
+  "nh": []
+ },
+ "assume": {
+  "nh": []
+ },
+ "grind": {
+  "nh": []
+ },
+ "electronic": {
+  "nh": []
+ },
+ "warning": {
+  "nh": []
+ },
+ "chemical": {
+  "nh": []
+ },
+ "absent": {
+  "nh": [],
+  "ex": "Three employees were absent from the meeting today.",
+  "exVi": "Ba nhân viên vắng mặt trong cuộc họp hôm nay."
+ },
+ "crystal": {
+  "nh": []
+ },
+ "husband": {
+  "nh": [],
+  "ex": "Ms. Ray and her husband own a small restaurant.",
+  "exVi": "Bà Ray và chồng sở hữu một nhà hàng nhỏ."
+ },
+ "wonderful": {
+  "nh": []
+ },
+ "dislike": {
+  "nh": [],
+  "ex": "Many customers dislike waiting on hold.",
+  "exVi": "Nhiều khách hàng không thích phải chờ máy."
+ },
+ "ignore": {
+  "nh": []
+ },
+ "mayor": {
+  "nh": []
+ },
+ "cream": {
+  "nh": []
+ },
+ "journal": {
+  "nh": []
+ },
+ "unlock": {
+  "nh": []
+ },
+ "fleet": {
+  "nh": []
+ },
+ "average": {
+  "nh": [],
+  "ex": "The average price of a hotel room rose last year.",
+  "exVi": "Giá phòng khách sạn trung bình đã tăng năm ngoái."
+ },
+ "rank": {
+  "nh": []
+ },
+ "below": {
+  "nh": []
+ },
+ "decorate": {
+  "nh": [],
+  "ex": "Staff decorated the office for the holiday party.",
+  "exVi": "Nhân viên trang trí văn phòng cho tiệc ngày lễ."
+ },
+ "serious": {
+  "nh": []
+ },
+ "coverage": {
+  "nh": []
+ },
+ "relieved": {
+  "nh": []
+ },
+ "split": {
+  "nh": []
+ },
+ "awake": {
+  "nh": []
+ },
+ "tip": {
+  "nh": []
+ },
+ "exclude": {
+  "nh": []
+ },
+ "restriction": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "limit"
+   ],
+   "g": "There is a restriction on the number of guests per room.",
+   "d": "There is a limit on the number of guests per room.",
+   "vi": "Có giới hạn về số khách mỗi phòng."
+  }
+ },
+ "incur": {
+  "nh": []
+ },
+ "core": {
+  "nh": []
+ },
+ "equally": {
+  "nh": []
+ },
+ "audio": {
+  "nh": []
+ },
+ "visual": {
+  "nh": [],
+  "ex": "The presentation used many charts and other visual aids.",
+  "exVi": "Bài thuyết trình dùng nhiều biểu đồ và phương tiện trực quan khác."
+ },
+ "qualification": {
+  "nh": []
+ },
+ "proficiency": {
+  "nh": []
+ },
+ "involve": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "include",
+    "require"
+   ],
+   "g": "The position involves meeting with clients every week.",
+   "d": "The position includes meeting with clients every week.",
+   "vi": "Vị trí này bao gồm việc gặp khách hàng mỗi tuần."
+  }
+ },
+ "memory": {
+  "nh": [],
+  "ex": "This laptop has more memory than the old one.",
+  "exVi": "Máy tính xách tay này có bộ nhớ lớn hơn máy cũ."
+ },
+ "honey": {
+  "nh": []
+ },
+ "entertainment": {
+  "nh": []
+ },
+ "action": {
+  "nh": []
+ },
+ "recovery": {
+  "nh": [],
+  "ex": "The economy is showing signs of recovery.",
+  "exVi": "Nền kinh tế đang có dấu hiệu hồi phục."
+ },
+ "visa": {
+  "nh": []
+ },
+ "ending": {
+  "nh": []
+ },
+ "infer": {
+  "nh": [],
+  "ex": "What can be inferred about Mr. Lee?",
+  "exVi": "Có thể suy ra điều gì về ông Lee?"
+ },
+ "star": {
+  "nh": []
+ },
+ "fade": {
+  "nh": []
+ },
+ "plug": {
+  "nh": []
+ },
+ "sauce": {
+  "nh": []
+ },
+ "inspector": {
+  "nh": []
+ },
+ "swimsuit": {
+  "nh": []
+ },
+ "overtime": {
+  "nh": []
+ },
+ "pad": {
+  "nh": []
+ },
+ "dealership": {
+  "nh": []
+ },
+ "dairy": {
+  "nh": []
+ },
+ "pleasure": {
+  "nh": []
+ },
+ "situation": {
+  "nh": []
+ },
+ "myself": {
+  "nh": []
+ },
+ "windy": {
+  "nh": []
+ },
+ "surprise": {
+  "nh": []
+ },
+ "surprised": {
+  "nh": [
+   [
+    "surprising",
+    "ngữ pháp",
+    "surprised = người thấy ngạc nhiên (surprised by the news); surprising = gây ngạc nhiên (surprising results)"
+   ]
+  ]
+ },
+ "anywhere": {
+  "nh": []
+ },
+ "workplace": {
+  "nh": []
+ },
+ "beauty": {
+  "nh": []
+ },
+ "occupy": {
+  "nh": [],
+  "ex": "Please do not occupy more than one seat.",
+  "exVi": "Vui lòng không chiếm hơn một chỗ ngồi."
+ },
+ "college": {
+  "nh": []
+ },
+ "imaginary": {
+  "nh": [],
+  "ex": "The ad shows an imaginary city of the future.",
+  "exVi": "Quảng cáo cho thấy một thành phố tương lai tưởng tượng."
+ },
+ "wipe": {
+  "nh": []
+ },
+ "pleasant": {
+  "nh": []
+ },
+ "fixture": {
+  "nh": []
+ },
+ "senior": {
+  "nh": []
+ },
+ "citizen": {
+  "nh": []
+ },
+ "cargo": {
+  "nh": []
+ },
+ "spouse": {
+  "nh": []
+ },
+ "feeling": {
+  "nh": []
+ },
+ "landscape": {
+  "nh": []
+ },
+ "correction": {
+  "nh": [],
+  "ex": "Please make the corrections before printing the report.",
+  "exVi": "Vui lòng sửa các lỗi trước khi in báo cáo."
+ },
+ "comparison": {
+  "nh": []
+ },
+ "accommodation": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "lodging",
+    "housing"
+   ],
+   "g": "The conference fee includes meals and accommodation.",
+   "d": "The conference fee includes meals and lodging.",
+   "vi": "Phí hội nghị bao gồm bữa ăn và chỗ ở."
+  }
+ },
+ "orchestra": {
+  "nh": []
+ },
+ "economy": {
+  "nh": []
+ },
+ "baggage": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "luggage"
+   ],
+   "g": "Passengers may bring one piece of carry-on baggage.",
+   "d": "Passengers may bring one piece of carry-on luggage.",
+   "vi": "Hành khách được mang một kiện hành lý xách tay."
+  }
+ },
+ "publishing": {
+  "nh": []
+ },
+ "priority": {
+  "nh": []
+ },
+ "convince": {
+  "nh": [],
+  "ex": "She convinced the client to sign the contract.",
+  "exVi": "Cô ấy thuyết phục khách hàng ký hợp đồng."
+ },
+ "convinced": {
+  "nh": []
+ },
+ "crowd": {
+  "nh": []
+ },
+ "century": {
+  "nh": []
+ },
+ "general": {
+  "nh": []
+ },
+ "acceptance": {
+  "nh": [],
+  "ex": "She received a letter of acceptance from the company.",
+  "exVi": "Cô ấy nhận thư chấp nhận từ công ty."
+ },
+ "leaf": {
+  "nh": [],
+  "ex": "Workers are raking leaves in the park.",
+  "exVi": "Công nhân đang cào lá trong công viên."
+ },
+ "aim": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "goal",
+    "objective"
+   ],
+   "g": "The main aim of the meeting is to plan the budget.",
+   "d": "The main goal of the meeting is to plan the budget.",
+   "vi": "Mục tiêu chính của cuộc họp là lập ngân sách."
+  },
+  "ex": "Our aim is to reply to all e-mails within a day.",
+  "exVi": "Mục tiêu của chúng tôi là trả lời mọi e-mail trong một ngày."
+ },
+ "sudden": {
+  "nh": []
+ },
+ "pointed": {
+  "nh": [],
+  "ex": "Be careful with the pointed end of the tool.",
+  "exVi": "Cẩn thận đầu nhọn của dụng cụ."
+ },
+ "clever": {
+  "nh": [],
+  "ex": "That's a clever idea for the new advertisement.",
+  "exVi": "Đó là một ý tưởng thông minh cho quảng cáo mới."
+ },
+ "painful": {
+  "nh": []
+ },
+ "precision": {
+  "nh": []
+ },
+ "beverage": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "drink"
+   ],
+   "g": "Beverages are not allowed in the computer lab.",
+   "d": "Drinks are not allowed in the computer lab.",
+   "vi": "Không được mang đồ uống vào phòng máy tính."
+  }
+ },
+ "overcharge": {
+  "nh": []
+ },
+ "treat": {
+  "nh": []
+ },
+ "series": {
+  "nh": []
+ },
+ "cap": {
+  "nh": []
+ },
+ "quantity": {
+  "nh": []
+ },
+ "marker": {
+  "nh": []
+ },
+ "difference": {
+  "nh": []
+ },
+ "substitution": {
+  "nh": [],
+  "ex": "No substitutions are allowed on the lunch menu.",
+  "exVi": "Thực đơn trưa không cho đổi món."
+ },
+ "involved": {
+  "nh": [],
+  "ex": "She is involved in planning the company picnic.",
+  "exVi": "Cô ấy tham gia lên kế hoạch buổi dã ngoại của công ty."
+ },
+ "movie": {
+  "nh": []
+ }
+}
