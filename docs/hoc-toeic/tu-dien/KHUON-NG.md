@@ -19,3 +19,6 @@ Mẫu đã duyệt: ng-mau.json (charge, cover, party).
 ## Đổi tên tab (12/12/2026, `gan-ten-tab.cjs`, 🏷TT)
 Người sáng lập: bấm tab thấy nội dung khác tên. Gốc: tab "📖 Từ điển" mở khu HỌC, tab "🔍 Tra cứu" mới là từ điển.
 Sửa: 'td' → "🧠 Học từ", 'tra' → "📖 Từ điển"; 18 nút "Đề N" → 1 ô chọn "Lọc theo đề" (cao 44 px, biến CSS). Chạy sau gan-tu-dien.cjs.
+
+## Xếp từ trong Từ điển (13/12/2026, `gan-xep-tu.cjs`, 🔤XT)
+Chạy sau gan-ten-tab.cjs. Xếp theo: A–Z (mặc định, có hàng chữ cái lọc theo vần) · Hay gặp (thứ tự cũ) · Cấp CEFR (A1 → C2, TOEIC cuối). Lọc Tình trạng: Tất cả / Chưa học / Đang ôn / Đã thuộc. Nhớ lựa chọn ở S.tdX, S.tdSt. Không ẩn từ dễ (người sáng lập). Lọc theo đề vẫn xếp theo số lần gặp trong đề.
