@@ -305,8 +305,7 @@
   "nh": [],
   "dn": {
    "s": [
-    "cyclist",
-    "rider"
+    "cyclist"
    ],
    "g": "Bicyclists must wear helmets in the park.",
    "d": "Cyclists must wear helmets in the park.",
@@ -1176,9 +1175,9 @@
     "end",
     "close"
    ],
-   "g": "The meeting was adjourned at 5 p.m.",
-   "d": "The meeting was ended at 5 p.m.",
-   "vi": "Cuộc họp được kết thúc lúc 5 giờ chiều."
+   "g": "The chair adjourned the meeting at 5 p.m.",
+   "d": "The chair ended the meeting at 5 p.m.",
+   "vi": "Chủ tọa kết thúc cuộc họp lúc 5 giờ chiều."
   }
  },
  "furnish": {
@@ -1427,8 +1426,7 @@
   "nh": [],
   "dn": {
    "s": [
-    "set aside",
-    "assign"
+    "set aside"
    ],
    "g": "The city has allocated funds for a new park.",
    "d": "The city has set aside funds for a new park.",
@@ -1543,7 +1541,7 @@
   "dn": {
    "s": [
     "consist of",
-    "include"
+    "be made up of"
    ],
    "g": "The committee comprises five managers.",
    "d": "The committee consists of five managers.",
