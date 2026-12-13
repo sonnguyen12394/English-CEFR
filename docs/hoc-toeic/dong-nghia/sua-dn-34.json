@@ -1,0 +1,19 @@
+[
+{"w":"shut","sua":{"s":["close"],"g":"Please shut all the windows before leaving the office.","d":"Please close every window prior to exiting the workplace.","vi":"Vui lòng đóng tất cả cửa sổ trước khi rời văn phòng."}},
+{"w":"half","sua":{"s":["fifty percent","50%"],"g":"Half of the staff will work from home next week.","d":"Fifty percent of the employees will be working remotely next week.","vi":"Một nửa nhân viên sẽ làm việc tại nhà vào tuần sau."}},
+{"w":"platform","sua":{"s":["track"],"g":"The train to Osaka leaves from platform three.","d":"The Osaka train departs from track three.","vi":"Chuyến tàu đi Osaka khởi hành từ sân ga số ba."}},
+{"w":"outside","sua":{"s":["in front of","out front"],"g":"The delivery truck is waiting outside the main entrance.","d":"The delivery truck is waiting in front of the main door.","vi":"Xe giao hàng đang chờ bên ngoài lối vào chính."}},
+{"w":"suit","sua":{"s":["business suit","formal outfit"],"g":"He wore a dark suit to the job interview.","d":"He dressed in dark formal clothing for the employment interview.","vi":"Anh ấy mặc một bộ com-lê tối màu đến buổi phỏng vấn."}},
+{"w":"build","sua":{"s":["construct","put up"],"g":"The city plans to build a new library next year.","d":"The city intends to construct a new library next year.","vi":"Thành phố dự định xây một thư viện mới vào năm sau."}},
+{"w":"minute","sua":{"s":["notes","record"],"g":"Mr. Chen will send the minutes of the meeting to all attendees.","d":"Mr. Chen will e-mail everyone who attended a written record of the meeting.","vi":"Anh Chen sẽ gửi biên bản cuộc họp cho tất cả người dự."}},
+{"w":"human","sua":{"s":["personnel","HR"],"g":"Please send your application to the human resources department.","d":"Please submit your application to the personnel office.","vi":"Vui lòng gửi đơn ứng tuyển đến phòng nhân sự."}},
+{"w":"payroll","sua":{"s":["salaries","wages","pay"],"g":"Payroll will be processed one day early because of the holiday.","d":"Salaries will be paid a day ahead of schedule due to the holiday.","vi":"Bảng lương sẽ được xử lý sớm một ngày vì ngày lễ."}},
+{"w":"social","sua":{"s":["societal","community"],"g":"Social issues will be discussed at the annual forum.","d":"Issues affecting society will be debated at the yearly forum.","vi":"Các vấn đề xã hội sẽ được thảo luận tại diễn đàn thường niên."}},
+{"w":"air","sua":{"s":["by plane","by flight"],"g":"The samples will be shipped by air to reach Singapore faster.","d":"The samples will be sent on a plane so they arrive in Singapore sooner.","vi":"Mẫu hàng sẽ được gửi bằng đường hàng không để đến Singapore nhanh hơn."}},
+{"w":"grand","sua":{"s":["official","formal"],"g":"The grand opening of the store will be held on Saturday.","d":"The official launch of the shop will take place on Saturday.","vi":"Lễ khai trương cửa hàng sẽ diễn ra vào thứ Bảy."}},
+{"w":"translation","sua":{"s":["translated version","foreign-language edition"],"g":"The translation of the manual will be ready by Friday.","d":"The manual will be available in other languages by Friday.","vi":"Bản dịch sách hướng dẫn sẽ xong trước thứ Sáu."}},
+{"w":"quality","sua":{"s":["standard","grade","condition"],"g":"We guarantee the quality of every product we sell.","d":"We guarantee the standard of all the goods we offer.","vi":"Chúng tôi đảm bảo chất lượng của mọi sản phẩm chúng tôi bán."}},
+{"w":"language","sua":null},{"w":"envelope","sua":null},
+{"w":"light","sua":{"s":["lamp","lighting"],"g":"The light in the conference room stopped working this morning.","d":"The lamp in the meeting room broke down earlier today.","vi":"Đèn trong phòng họp đã ngừng hoạt động sáng nay."}},
+{"w":"bell","sua":{"s":["buzzer","chime"],"g":"Please ring the bell at the front desk for service.","d":"For assistance, press the buzzer at the reception counter.","vi":"Vui lòng bấm chuông ở quầy lễ tân để được phục vụ."}}
+]

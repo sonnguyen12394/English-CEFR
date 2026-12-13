@@ -1,0 +1,1474 @@
+{
+ "work": {
+  "s": [
+   "job",
+   "task"
+  ],
+  "g": "I have a lot of work to finish before the meeting.",
+  "d": "I have many tasks to complete before the session.",
+  "vi": "Tôi còn nhiều việc phải xong trước cuộc họp."
+ },
+ "next": {
+  "s": [
+   "following",
+   "upcoming"
+  ],
+  "g": "Our next training session will be held on Tuesday morning.",
+  "d": "The upcoming training session is scheduled for Tuesday morning.",
+  "vi": "Buổi đào tạo tới của chúng tôi sẽ diễn ra vào sáng thứ Ba."
+ },
+ "office": {
+  "s": [
+   "workplace",
+   "work site"
+  ],
+  "g": "Please leave the package at the front desk of the office.",
+  "d": "Please drop off the parcel at the reception desk of the workplace.",
+  "vi": "Vui lòng để gói hàng ở quầy lễ tân của văn phòng."
+ },
+ "call": {
+  "s": [
+   "phone",
+   "ring",
+   "contact"
+  ],
+  "g": "Please call me if the shipment does not arrive today.",
+  "d": "Please phone me if the shipment fails to come today.",
+  "vi": "Vui lòng gọi cho tôi nếu hôm nay lô hàng không đến."
+ },
+ "free": {
+  "s": [
+   "available",
+   "not busy"
+  ],
+  "g": "I am free on Thursday afternoon if you want to meet.",
+  "d": "I am available on Thursday afternoon if you want to get together.",
+  "vi": "Chiều thứ Năm tôi rảnh nếu bạn muốn gặp."
+ },
+ "time": {
+  "s": [
+   "period",
+   "duration"
+  ],
+  "g": "The manager asked how much time the repair would take.",
+  "d": "The manager asked how long the repair would last.",
+  "vi": "Quản lý hỏi việc sửa chữa sẽ mất bao lâu."
+ },
+ "order": {
+  "s": [
+   "request",
+   "purchase"
+  ],
+  "g": "We ordered fifty chairs for the new conference room.",
+  "d": "We requested fifty chairs for the new meeting hall.",
+  "vi": "Chúng tôi đã đặt năm mươi chiếc ghế cho phòng hội nghị mới."
+ },
+ "month": null,
+ "week": null,
+ "need": {
+  "s": [
+   "require",
+   "call for"
+  ],
+  "g": "Our team needs more time to finish the survey.",
+  "d": "Our team requires additional time to complete the survey.",
+  "vi": "Nhóm chúng tôi cần thêm thời gian để hoàn thành cuộc khảo sát."
+ },
+ "take": {
+  "s": [
+   "carry",
+   "bring"
+  ],
+  "g": "Please take this folder to the accounting department.",
+  "d": "Please carry this folder to the accounting division.",
+  "vi": "Vui lòng mang tập hồ sơ này đến phòng kế toán."
+ },
+ "up": null,
+ "mail": {
+  "s": [
+   "post",
+   "send"
+  ],
+  "g": "Please mail the signed contract to our head office.",
+  "d": "Please post the signed agreement to our main office.",
+  "vi": "Vui lòng gửi hợp đồng đã ký đến trụ sở chính của chúng tôi."
+ },
+ "why": {
+  "s": [
+   "for what reason",
+   "what is the reason"
+  ],
+  "g": "Could you tell me why the shipment is late?",
+  "d": "Could you tell me for what reason the shipment is behind schedule?",
+  "vi": "Bạn có thể cho tôi biết vì sao lô hàng bị trễ không?"
+ },
+ "meeting": {
+  "s": [
+   "session",
+   "gathering"
+  ],
+  "g": "We have a meeting with the sales team at noon.",
+  "d": "We are scheduled to get together with the sales group at midday.",
+  "vi": "Chúng tôi có cuộc họp với nhóm bán hàng vào buổi trưa."
+ },
+ "being": null,
+ "arrive": {
+  "s": [
+   "reach",
+   "get to"
+  ],
+  "g": "The visitors will arrive at the main entrance before ten.",
+  "d": "The visitors will reach the principal entrance before ten.",
+  "vi": "Khách sẽ đến cổng chính trước mười giờ."
+ },
+ "customer": {
+  "s": [
+   "client",
+   "shopper"
+  ],
+  "g": "Every customer receives a free gift with a large purchase.",
+  "d": "Every shopper gets a complimentary present with a big purchase.",
+  "vi": "Mỗi khách hàng đều nhận quà tặng miễn phí khi mua nhiều."
+ },
+ "company": {
+  "s": [
+   "firm",
+   "business"
+  ],
+  "g": "The company plans to open three new stores next year.",
+  "d": "The firm intends to open three additional shops next year.",
+  "vi": "Công ty dự định mở thêm ba cửa hàng mới vào năm tới."
+ },
+ "sale": {
+  "s": [
+   "promotion",
+   "price reduction"
+  ],
+  "g": "The shoe store is having a sale this weekend.",
+  "d": "The shoe shop is offering lower prices this weekend.",
+  "vi": "Cửa hàng giày đang có đợt giảm giá vào cuối tuần này."
+ },
+ "client": {
+  "s": [
+   "customer",
+   "buyer"
+  ],
+  "g": "Our firm will meet the client at her office tomorrow.",
+  "d": "Our company will see the customer at her workplace tomorrow.",
+  "vi": "Công ty chúng tôi sẽ gặp khách hàng tại văn phòng của bà ấy vào ngày mai."
+ },
+ "move": {
+  "s": [
+   "relocate",
+   "transfer"
+  ],
+  "g": "The marketing team will move to the second floor next week.",
+  "d": "The marketing staff will relocate to the second floor next week.",
+  "vi": "Nhóm tiếp thị sẽ chuyển lên tầng hai vào tuần tới."
+ },
+ "change": {
+  "s": [
+   "alter",
+   "modify"
+  ],
+  "g": "We had to change the delivery date because of the storm.",
+  "d": "We had to alter the shipment date because of the storm.",
+  "vi": "Chúng tôi phải đổi ngày giao hàng vì cơn bão."
+ },
+ "last": {
+  "s": [
+   "previous",
+   "most recent"
+  ],
+  "g": "Our sales rose sharply during the last quarter.",
+  "d": "Our sales rose sharply during the previous quarter.",
+  "vi": "Doanh số của chúng tôi tăng mạnh trong quý vừa rồi."
+ },
+ "hour": null,
+ "receive": {
+  "s": [
+   "get",
+   "obtain"
+  ],
+  "g": "Customers will receive a confirmation e-mail within an hour.",
+  "d": "Customers will get a confirmation e-mail in less than sixty minutes.",
+  "vi": "Khách hàng sẽ nhận e-mail xác nhận trong vòng một giờ."
+ },
+ "team": {
+  "s": [
+   "group",
+   "unit"
+  ],
+  "g": "The design team is meeting clients on Wednesday morning.",
+  "d": "The design group is seeing customers on Wednesday morning.",
+  "vi": "Nhóm thiết kế sẽ gặp khách hàng vào sáng thứ Tư."
+ },
+ "delivery": {
+  "s": [
+   "shipment",
+   "consignment"
+  ],
+  "g": "The delivery of the new furniture is scheduled for Monday.",
+  "d": "The new furniture is due to arrive on Monday.",
+  "vi": "Việc giao đồ nội thất mới được lên lịch vào thứ Hai."
+ },
+ "speak": {
+  "s": [
+   "talk",
+   "communicate"
+  ],
+  "g": "Our receptionist can speak three languages fluently.",
+  "d": "Our receptionist is fluent in three languages.",
+  "vi": "Nhân viên lễ tân của chúng tôi nói trôi chảy ba thứ tiếng."
+ },
+ "send": {
+  "s": [
+   "forward",
+   "dispatch"
+  ],
+  "g": "Please send the invoice to the accounting department today.",
+  "d": "Please forward the bill to the accounting division today.",
+  "vi": "Vui lòng gửi hóa đơn cho phòng kế toán hôm nay."
+ },
+ "price": {
+  "s": [
+   "cost",
+   "charge"
+  ],
+  "g": "The price of the tickets will rise next month.",
+  "d": "Tickets will cost more starting next month.",
+  "vi": "Giá vé sẽ tăng từ tháng sau."
+ },
+ "when": {
+  "s": [
+   "at what time",
+   "at which point"
+  ],
+  "g": "Could you tell me when the shuttle leaves the hotel?",
+  "d": "Could you tell me at what time the shuttle departs the hotel?",
+  "vi": "Bạn cho tôi biết khi nào xe đưa đón rời khách sạn được không?"
+ },
+ "service": {
+  "s": [
+   "support",
+   "assistance"
+  ],
+  "g": "Our customer service team answers questions around the clock.",
+  "d": "Our customer support group responds to inquiries day and night.",
+  "vi": "Nhóm dịch vụ khách hàng của chúng tôi giải đáp thắc mắc suốt ngày đêm."
+ },
+ "hotel": {
+  "s": [
+   "accommodation",
+   "lodging"
+  ],
+  "g": "The conference attendees will stay at a hotel near the station.",
+  "d": "The conference attendees will be lodged near the station.",
+  "vi": "Những người dự hội nghị sẽ ở khách sạn gần nhà ga."
+ },
+ "also": {
+  "s": [
+   "too",
+   "as well"
+  ],
+  "g": "The store also sells printers and other office supplies.",
+  "d": "The shop sells printers and other office supplies as well.",
+  "vi": "Cửa hàng cũng bán máy in và các văn phòng phẩm khác."
+ },
+ "schedule": {
+  "s": [
+   "arrange",
+   "set up"
+  ],
+  "g": "We scheduled the interviews for Thursday afternoon.",
+  "d": "We arranged the job talks for Thursday afternoon.",
+  "vi": "Chúng tôi đã xếp các buổi phỏng vấn vào chiều thứ Năm."
+ },
+ "sign": {
+  "s": [
+   "notice",
+   "signboard"
+  ],
+  "g": "A large sign near the door shows the opening hours.",
+  "d": "A big notice by the entrance lists the hours when the shop is open.",
+  "vi": "Một tấm biển lớn gần cửa cho biết giờ mở cửa."
+ },
+ "staff": {
+  "s": [
+   "personnel",
+   "employees"
+  ],
+  "g": "All staff must wear a badge inside the building.",
+  "d": "All personnel are required to display a name tag inside the building.",
+  "vi": "Toàn bộ nhân viên phải đeo thẻ khi ở trong tòa nhà."
+ },
+ "visit": {
+  "s": [
+   "drop by",
+   "call on"
+  ],
+  "g": "The director will visit our factory next Friday.",
+  "d": "The director will drop by our factory next Friday.",
+  "vi": "Giám đốc sẽ đến thăm nhà máy của chúng tôi vào thứ Sáu tới."
+ },
+ "bring": {
+  "s": [
+   "carry",
+   "take along"
+  ],
+  "g": "Please bring your ID card to the front desk.",
+  "d": "Please have your identification card with you at the reception desk.",
+  "vi": "Vui lòng mang thẻ căn cước đến quầy lễ tân."
+ },
+ "offer": {
+  "s": [
+   "provide",
+   "give"
+  ],
+  "g": "The gym offers free classes to all new members.",
+  "d": "The gym provides complimentary classes for every new member.",
+  "vi": "Phòng tập cung cấp các lớp miễn phí cho mọi hội viên mới."
+ },
+ "store": {
+  "s": [
+   "shop",
+   "retail outlet"
+  ],
+  "g": "The new store opens at nine o'clock on Saturday.",
+  "d": "The new shop starts trading at nine on Saturday.",
+  "vi": "Cửa hàng mới mở cửa lúc chín giờ vào thứ Bảy."
+ },
+ "business": {
+  "s": [
+   "company",
+   "firm"
+  ],
+  "g": "She started a small business after leaving the bank.",
+  "d": "She founded a small firm after quitting the bank.",
+  "vi": "Cô ấy lập một doanh nghiệp nhỏ sau khi rời ngân hàng."
+ },
+ "manager": {
+  "s": [
+   "supervisor",
+   "person in charge"
+  ],
+  "g": "The store manager will meet you in the lobby.",
+  "d": "The shop supervisor will meet you in the lobby.",
+  "vi": "Quản lý cửa hàng sẽ gặp bạn ở sảnh."
+ },
+ "problem": {
+  "s": [
+   "issue",
+   "difficulty"
+  ],
+  "g": "We found a problem with the new software yesterday.",
+  "d": "We discovered an issue with the new software yesterday.",
+  "vi": "Hôm qua chúng tôi phát hiện một vấn đề với phần mềm mới."
+ },
+ "Saturday": null,
+ "main": {
+  "s": [
+   "primary",
+   "principal"
+  ],
+  "g": "The main entrance is closed for renovation until June.",
+  "d": "The primary entrance cannot be used until June because of renovation.",
+  "vi": "Cổng chính đóng để cải tạo đến hết tháng Sáu."
+ },
+ "plan": {
+  "s": [
+   "intend",
+   "aim"
+  ],
+  "g": "We plan to open a second branch in the autumn.",
+  "d": "We intend to open a second branch in the autumn.",
+  "vi": "Chúng tôi dự định mở chi nhánh thứ hai vào mùa thu."
+ },
+ "date": {
+  "s": [
+   "day",
+   "day of the month"
+  ],
+  "g": "Please confirm the date of the next board meeting.",
+  "d": "Please verify the day of the following board meeting.",
+  "vi": "Vui lòng xác nhận ngày của cuộc họp hội đồng tiếp theo."
+ },
+ "place": {
+  "s": [
+   "put",
+   "position"
+  ],
+  "g": "Please place the boxes near the loading dock.",
+  "d": "Please put the boxes by the loading dock.",
+  "vi": "Vui lòng đặt các thùng gần bến bốc hàng."
+ },
+ "report": {
+  "s": [
+   "document",
+   "write-up"
+  ],
+  "g": "The annual report shows that profits rose by ten percent.",
+  "d": "The yearly document indicates a ten percent increase in profits.",
+  "vi": "Báo cáo thường niên cho thấy lợi nhuận tăng mười phần trăm."
+ },
+ "pay": {
+  "s": [
+   "settle",
+   "remit"
+  ],
+  "g": "Customers can pay by credit card at the front desk.",
+  "d": "Customers may settle up with a credit card at the reception desk.",
+  "vi": "Khách hàng có thể trả bằng thẻ tín dụng tại quầy lễ tân."
+ },
+ "building": {
+  "s": [
+   "structure",
+   "facility"
+  ],
+  "g": "The new building has a large parking lot and a cafeteria.",
+  "d": "The new structure includes a big car park and a cafeteria.",
+  "vi": "Tòa nhà mới có bãi đỗ xe rộng và một nhà ăn."
+ },
+ "likely": {
+  "s": [
+   "probable",
+   "anticipated"
+  ],
+  "g": "It is likely that the flight will be delayed by the storm.",
+  "d": "The flight will probably be postponed because of the storm.",
+  "vi": "Chuyến bay có khả năng bị hoãn vì cơn bão."
+ },
+ "minutes": {
+  "s": [
+   "written record",
+   "notes"
+  ],
+  "g": "The secretary will send the minutes of the meeting to everyone.",
+  "d": "The secretary will email a written record of the discussion to all.",
+  "vi": "Thư ký sẽ gửi biên bản cuộc họp cho mọi người."
+ },
+ "cost": {
+  "s": [
+   "expense",
+   "price"
+  ],
+  "g": "The cost of repairing the roof is higher than expected.",
+  "d": "The expense of fixing the roof is greater than anticipated.",
+  "vi": "Chi phí sửa mái nhà cao hơn dự kiến."
+ },
+ "only": {
+  "s": [
+   "solely",
+   "just"
+  ],
+  "g": "The sale is only available to registered members.",
+  "d": "The promotion is open solely to registered members.",
+  "vi": "Đợt giảm giá chỉ dành cho hội viên đã đăng ký."
+ },
+ "Friday": null,
+ "thank": {
+  "s": [
+   "show appreciation to",
+   "express gratitude to"
+  ],
+  "g": "I would like to thank everyone for attending today's session.",
+  "d": "I want to express my gratitude to all who took part in today's session.",
+  "vi": "Tôi xin cảm ơn mọi người đã tham dự buổi họp hôm nay."
+ },
+ "Monday": null,
+ "discount": {
+  "s": [
+   "price reduction",
+   "markdown"
+  ],
+  "g": "Members receive a ten percent discount on all books.",
+  "d": "Members get a ten percent price reduction on every book.",
+  "vi": "Hội viên được giảm mười phần trăm cho mọi cuốn sách."
+ },
+ "use": {
+  "s": [
+   "utilize",
+   "employ"
+  ],
+  "g": "Employees may use the meeting room without a reservation.",
+  "d": "Staff may utilize the conference room without booking.",
+  "vi": "Nhân viên có thể dùng phòng họp mà không cần đặt trước."
+ },
+ "repair": {
+  "s": [
+   "fix",
+   "mend"
+  ],
+  "g": "The technician will repair the copier this afternoon.",
+  "d": "The technician will fix the photocopier this afternoon.",
+  "vi": "Kỹ thuật viên sẽ sửa máy photocopy vào chiều nay."
+ },
+ "card": null,
+ "product": {
+  "s": [
+   "item",
+   "merchandise"
+  ],
+  "g": "The new product will be available in stores next spring.",
+  "d": "The new item will be sold in shops next spring.",
+  "vi": "Sản phẩm mới sẽ có mặt tại các cửa hàng vào mùa xuân tới."
+ },
+ "design": {
+  "s": [
+   "create",
+   "develop"
+  ],
+  "g": "A local firm will design the new company logo.",
+  "d": "A local business will create the new emblem for the company.",
+  "vi": "Một công ty địa phương sẽ thiết kế biểu tượng mới cho công ty."
+ },
+ "conference": {
+  "s": [
+   "convention",
+   "forum"
+  ],
+  "g": "Over two hundred people attended the sales conference in Chicago.",
+  "d": "More than 200 individuals came to the sales convention in Chicago.",
+  "vi": "Hơn hai trăm người đã dự hội nghị bán hàng ở Chicago."
+ },
+ "late": {
+  "s": [
+   "delayed",
+   "behind schedule"
+  ],
+  "g": "The train was twenty minutes late this morning.",
+  "d": "The train was running twenty minutes behind schedule this morning.",
+  "vi": "Sáng nay tàu trễ hai mươi phút."
+ },
+ "available": {
+  "s": [
+   "obtainable",
+   "on sale"
+  ],
+  "g": "The new model will be available in stores next month.",
+  "d": "The new model will be on sale in shops next month.",
+  "vi": "Mẫu mới sẽ có bán tại các cửa hàng vào tháng sau."
+ },
+ "member": {
+  "s": [
+   "associate",
+   "participant"
+  ],
+  "g": "Each member of the committee received a copy of the agenda.",
+  "d": "Every associate on the committee was given a duplicate of the agenda.",
+  "vi": "Mỗi thành viên của ủy ban nhận một bản chương trình họp."
+ },
+ "out": null,
+ "online": {
+  "s": [
+   "on the Internet",
+   "via the web"
+  ],
+  "g": "You can renew your library card online in a few minutes.",
+  "d": "You can renew your library card on the Internet in a few minutes.",
+  "vi": "Bạn có thể gia hạn thẻ thư viện trực tuyến trong vài phút."
+ },
+ "Thursday": null,
+ "guest": {
+  "s": [
+   "visitor",
+   "patron"
+  ],
+  "g": "Hotel guests may use the swimming pool until ten p.m.",
+  "d": "Hotel patrons may use the pool until ten p.m.",
+  "vi": "Khách của khách sạn có thể dùng bể bơi đến mười giờ tối."
+ },
+ "parking": null,
+ "check": {
+  "s": [
+   "inspect",
+   "verify"
+  ],
+  "g": "Please check the schedule before you come to the office.",
+  "d": "Please verify the timetable before you come to the workplace.",
+  "vi": "Vui lòng kiểm tra lịch trước khi bạn đến văn phòng."
+ },
+ "help": {
+  "s": [
+   "assist",
+   "aid"
+  ],
+  "g": "Volunteers will help guests find their seats.",
+  "d": "Volunteers will assist visitors in locating their chairs.",
+  "vi": "Các tình nguyện viên sẽ giúp khách tìm chỗ ngồi."
+ },
+ "fee": {
+  "s": [
+   "charge",
+   "cost"
+  ],
+  "g": "There is a small fee for using the conference room.",
+  "d": "A small charge applies to use of the meeting room.",
+  "vi": "Có một khoản phí nhỏ khi dùng phòng hội nghị."
+ },
+ "leave": {
+  "s": [
+   "depart",
+   "set off"
+  ],
+  "g": "The bus will leave the station at seven fifteen.",
+  "d": "The bus will depart from the terminal at 7:15.",
+  "vi": "Xe buýt sẽ rời bến lúc bảy giờ mười lăm."
+ },
+ "tour": {
+  "s": [
+   "excursion",
+   "guided visit"
+  ],
+  "g": "Visitors can join a tour of the factory on Fridays.",
+  "d": "Visitors can go on a guided visit of the plant on Fridays.",
+  "vi": "Du khách có thể tham gia chuyến tham quan nhà máy vào các ngày thứ Sáu."
+ },
+ "city": {
+  "s": [
+   "town",
+   "urban area"
+  ],
+  "g": "The company is moving its headquarters to a larger city.",
+  "d": "The firm is relocating its main office to a bigger town.",
+  "vi": "Công ty đang dời trụ sở sang một thành phố lớn hơn."
+ },
+ "deliver": {
+  "s": [
+   "ship",
+   "drop off"
+  ],
+  "g": "We can deliver your furniture within three business days.",
+  "d": "We can drop off your furniture within three working days.",
+  "vi": "Chúng tôi có thể giao đồ nội thất của bạn trong ba ngày làm việc."
+ },
+ "request": {
+  "s": [
+   "ask for",
+   "seek"
+  ],
+  "g": "Customers may request a refund within thirty days.",
+  "d": "Customers can ask for their money back within one month.",
+  "vi": "Khách hàng có thể yêu cầu hoàn tiền trong vòng ba mươi ngày."
+ },
+ "include": {
+  "s": [
+   "cover",
+   "contain"
+  ],
+  "g": "The price includes breakfast and airport transportation.",
+  "d": "The fee covers breakfast and transport to the airport.",
+  "vi": "Giá đã bao gồm bữa sáng và xe đưa đón sân bay."
+ },
+ "item": {
+  "s": [
+   "article",
+   "product"
+  ],
+  "g": "Each item in the catalog can be shipped overseas.",
+  "d": "Every product in the catalog can be sent abroad.",
+  "vi": "Mỗi món hàng trong danh mục đều có thể gửi ra nước ngoài."
+ },
+ "ticket": {
+  "s": [
+   "pass",
+   "admission"
+  ],
+  "g": "Please keep your ticket until you reach the exit.",
+  "d": "Please hold on to your pass until you leave.",
+  "vi": "Vui lòng giữ vé cho đến khi ra đến cửa thoát."
+ },
+ "cent": null,
+ "event": {
+  "s": [
+   "occasion",
+   "function"
+  ],
+  "g": "The company holds an annual event for its staff.",
+  "d": "The firm has a yearly occasion for its employees.",
+  "vi": "Công ty tổ chức một sự kiện thường niên cho nhân viên."
+ },
+ "print": {
+  "s": [
+   "make copies of",
+   "run off"
+  ],
+  "g": "Please print the agenda before the meeting begins.",
+  "d": "Please make paper copies of the agenda before the session starts.",
+  "vi": "Vui lòng in chương trình họp trước khi cuộc họp bắt đầu."
+ },
+ "workshop": {
+  "s": [
+   "seminar",
+   "training session"
+  ],
+  "g": "The workshop on customer relations starts at nine.",
+  "d": "The seminar on client relations begins at 9:00.",
+  "vi": "Buổi hội thảo về quan hệ khách hàng bắt đầu lúc chín giờ."
+ },
+ "March": null,
+ "just": {
+  "s": [
+   "recently",
+   "a moment ago"
+  ],
+  "g": "The manager just left for the airport.",
+  "d": "The manager departed for the airport a moment ago.",
+  "vi": "Quản lý vừa rời đi sân bay."
+ },
+ "cancel": {
+  "s": [
+   "call off",
+   "scrap"
+  ],
+  "g": "The airline had to cancel the flight because of fog.",
+  "d": "The airline had to call off the flight due to fog.",
+  "vi": "Hãng hàng không phải hủy chuyến bay vì sương mù."
+ },
+ "announce": {
+  "s": [
+   "reveal",
+   "declare"
+  ],
+  "g": "The company will announce its new CEO on Friday.",
+  "d": "The firm will reveal its new chief executive on Friday.",
+  "vi": "Công ty sẽ thông báo tổng giám đốc mới vào thứ Sáu."
+ },
+ "second": null,
+ "finish": {
+  "s": [
+   "complete",
+   "wrap up"
+  ],
+  "g": "Please finish the report before the end of the day.",
+  "d": "Please complete the document before the close of the workday.",
+  "vi": "Vui lòng hoàn thành báo cáo trước khi hết ngày."
+ },
+ "opening": {
+  "s": [
+   "vacancy",
+   "open position"
+  ],
+  "g": "There is an opening in the accounting department.",
+  "d": "A job is vacant in the accounting department.",
+  "vi": "Phòng kế toán đang có một vị trí còn trống."
+ },
+ "session": {
+  "s": [
+   "meeting",
+   "class"
+  ],
+  "g": "The training session will last about two hours.",
+  "d": "The training class will go on for approximately 120 minutes.",
+  "vi": "Buổi đào tạo sẽ kéo dài khoảng hai giờ."
+ },
+ "flight": {
+  "s": [
+   "plane trip",
+   "air trip"
+  ],
+  "g": "Our flight to Singapore leaves at six in the morning.",
+  "d": "Our plane trip to Singapore departs at 6 a.m.",
+  "vi": "Chuyến bay đi Singapore của chúng tôi cất cánh lúc sáu giờ sáng."
+ },
+ "buy": {
+  "s": [
+   "purchase",
+   "get"
+  ],
+  "g": "You can buy tickets at the station or online.",
+  "d": "You can purchase tickets at the station or on the web.",
+  "vi": "Bạn có thể mua vé tại nhà ga hoặc trực tuyến."
+ },
+ "still": {
+  "s": [
+   "even now",
+   "up to now"
+  ],
+  "g": "The printer is still not working after the repair.",
+  "d": "The printer does not work even now, after being fixed.",
+  "vi": "Máy in vẫn chưa hoạt động sau khi sửa."
+ },
+ "review": {
+  "s": [
+   "go over",
+   "examine"
+  ],
+  "g": "Please review the contract carefully before you sign it.",
+  "d": "Please go over the agreement carefully before you put your name on it.",
+  "vi": "Vui lòng xem kỹ hợp đồng trước khi ký."
+ },
+ "budget": {
+  "s": [
+   "funds",
+   "allocation"
+  ],
+  "g": "The department has a limited budget for new equipment.",
+  "d": "The department has restricted funds for new machinery.",
+  "vi": "Phòng có ngân sách hạn chế cho thiết bị mới."
+ },
+ "best": {
+  "s": [
+   "finest",
+   "top"
+  ],
+  "g": "This is the best hotel in the city for business travelers.",
+  "d": "This is the finest hotel in the city for people traveling on company trips.",
+  "vi": "Đây là khách sạn tốt nhất thành phố cho khách đi công tác."
+ },
+ "meet": {
+  "s": [
+   "satisfy",
+   "fulfill"
+  ],
+  "g": "The new software must meet all of our security requirements.",
+  "d": "The new program has to satisfy all of our safety needs.",
+  "vi": "Phần mềm mới phải đáp ứng mọi yêu cầu bảo mật của chúng tôi."
+ },
+ "department": {
+  "s": [
+   "division",
+   "section"
+  ],
+  "g": "She works in the human resources department at the bank.",
+  "d": "She is employed in the human resources division of the bank.",
+  "vi": "Cô ấy làm ở phòng nhân sự của ngân hàng."
+ },
+ "June": null,
+ "attend": {
+  "s": [
+   "go to",
+   "take part in"
+  ],
+  "g": "Over fifty people attended the product launch yesterday.",
+  "d": "More than fifty people went to the product launch yesterday.",
+  "vi": "Hơn năm mươi người đã dự buổi ra mắt sản phẩm hôm qua."
+ },
+ "early": {
+  "s": [
+   "ahead of time",
+   "ahead of schedule"
+  ],
+  "g": "The train arrived early, so we waited at the station.",
+  "d": "The train came ahead of time, so we waited at the station.",
+  "vi": "Tàu đến sớm nên chúng tôi đợi ở nhà ga."
+ },
+ "type": {
+  "s": [
+   "key in",
+   "enter"
+  ],
+  "g": "Please type your name in the box at the top of the page.",
+  "d": "Please enter your name in the field at the top of the page.",
+  "vi": "Vui lòng gõ tên của bạn vào ô ở đầu trang."
+ },
+ "large": {
+  "s": [
+   "big",
+   "sizable"
+  ],
+  "g": "The company bought a large number of laptops for the new office.",
+  "d": "The firm purchased a sizable quantity of laptops for the new office.",
+  "vi": "Công ty đã mua một số lượng lớn máy tính xách tay cho văn phòng mới."
+ },
+ "restaurant": {
+  "s": [
+   "eatery",
+   "place to eat"
+  ],
+  "g": "We booked a table at a restaurant near the convention center.",
+  "d": "We reserved a table at an eatery close to the convention center.",
+  "vi": "Chúng tôi đã đặt bàn ở một nhà hàng gần trung tâm hội nghị."
+ },
+ "visitor": {
+  "s": [
+   "guest",
+   "caller"
+  ],
+  "g": "All visitors must sign in at the front desk.",
+  "d": "Every guest is required to register at the reception desk.",
+  "vi": "Mọi khách đến thăm phải đăng ký tại quầy lễ tân."
+ },
+ "charge": {
+  "s": [
+   "bill",
+   "invoice"
+  ],
+  "g": "The company charges forty dollars for each repair visit.",
+  "d": "The company bills forty dollars for every repair visit.",
+  "vi": "Công ty tính bốn mươi đô la cho mỗi lần đến sửa."
+ },
+ "front": null,
+ "back": null,
+ "sure": {
+  "s": [
+   "certain",
+   "positive"
+  ],
+  "g": "I am not sure whether the shipment has arrived.",
+  "d": "I am not certain whether the shipment has come.",
+  "vi": "Tôi không chắc lô hàng đã đến chưa."
+ },
+ "station": {
+  "s": [
+   "terminal",
+   "depot"
+  ],
+  "g": "The hotel is a five-minute walk from the train station.",
+  "d": "The hotel is five minutes on foot from the rail terminal.",
+  "vi": "Khách sạn cách ga tàu năm phút đi bộ."
+ },
+ "contact": {
+  "s": [
+   "reach",
+   "get in touch with"
+  ],
+  "g": "Customers can contact our support team by phone or e-mail.",
+  "d": "Customers can get in touch with our assistance group by phone or e-mail.",
+  "vi": "Khách hàng có thể liên hệ nhóm hỗ trợ của chúng tôi qua điện thoại hoặc e-mail."
+ },
+ "form": {
+  "s": [
+   "document",
+   "sheet"
+  ],
+  "g": "Please fill out this form and return it to the office.",
+  "d": "Please complete this document and submit it to the office.",
+  "vi": "Vui lòng điền mẫu đơn này rồi nộp lại cho văn phòng."
+ },
+ "October": null,
+ "tomorrow": {
+  "s": [
+   "the next day",
+   "the day after today"
+  ],
+  "g": "The meeting has been rescheduled for tomorrow afternoon.",
+  "d": "The meeting is now on the day after today, in the afternoon.",
+  "vi": "Cuộc họp đã được dời sang chiều mai."
+ },
+ "weekend": {
+  "s": [
+   "Saturday and Sunday",
+   "end of the week"
+  ],
+  "g": "The store is open until eight on the weekend.",
+  "d": "The shop stays open until 8 p.m. on Saturday and Sunday.",
+  "vi": "Cuối tuần cửa hàng mở cửa đến tám giờ."
+ },
+ "list": {
+  "s": [
+   "roster",
+   "register"
+  ],
+  "g": "Please check the list of attendees before the session starts.",
+  "d": "Please verify the roster of participants before the meeting begins.",
+  "vi": "Vui lòng kiểm tra danh sách người dự trước khi buổi họp bắt đầu."
+ },
+ "contract": {
+  "s": [
+   "agreement",
+   "deal"
+  ],
+  "g": "Both companies signed the contract on Thursday morning.",
+  "d": "Both firms put their names on the agreement on Thursday morning.",
+  "vi": "Hai công ty đã ký hợp đồng vào sáng thứ Năm."
+ },
+ "volunteer": {
+  "s": [
+   "offer to help",
+   "step forward"
+  ],
+  "g": "Several employees volunteered to organize the charity event.",
+  "d": "Several workers offered to help arrange the charity function.",
+  "vi": "Một số nhân viên tình nguyện tổ chức sự kiện từ thiện."
+ },
+ "job": {
+  "s": [
+   "position",
+   "occupation"
+  ],
+  "g": "She got a new job at a law firm in Boston.",
+  "d": "She obtained a new position at a legal firm in Boston.",
+  "vi": "Cô ấy có công việc mới tại một văn phòng luật ở Boston."
+ },
+ "return": {
+  "s": [
+   "send back",
+   "give back"
+  ],
+  "g": "Customers may return any item within thirty days.",
+  "d": "Customers can send back any product within thirty days.",
+  "vi": "Khách hàng có thể trả lại bất kỳ món hàng nào trong vòng ba mươi ngày."
+ },
+ "already": {
+  "s": [
+   "by now",
+   "before now"
+  ],
+  "g": "The report has already been sent to the director.",
+  "d": "By now the document has been sent to the director.",
+  "vi": "Báo cáo đã được gửi cho giám đốc rồi."
+ },
+ "let": {
+  "s": [
+   "permit",
+   "allow"
+  ],
+  "g": "The manager let employees leave early on Friday.",
+  "d": "The manager permitted staff to depart early on Friday.",
+  "vi": "Quản lý cho nhân viên về sớm vào thứ Sáu."
+ },
+ "factory": {
+  "s": [
+   "plant",
+   "manufacturing site"
+  ],
+  "g": "The factory produces about five hundred bicycles every day.",
+  "d": "The plant makes around 500 bikes per day.",
+  "vi": "Nhà máy sản xuất khoảng năm trăm chiếc xe đạp mỗi ngày."
+ },
+ "printer": null,
+ "seat": {
+  "s": [
+   "chair",
+   "place"
+  ],
+  "g": "All seats on the evening flight have been reserved.",
+  "d": "Every place on the night flight is booked.",
+  "vi": "Mọi chỗ ngồi trên chuyến bay buổi tối đã được đặt hết."
+ },
+ "package": {
+  "s": [
+   "parcel",
+   "bundle"
+  ],
+  "g": "A package was left at the front desk this morning.",
+  "d": "A parcel was dropped off at reception this morning.",
+  "vi": "Sáng nay có một gói hàng được để lại ở quầy lễ tân."
+ },
+ "hire": {
+  "s": [
+   "recruit",
+   "take on"
+  ],
+  "g": "The firm plans to hire ten new engineers this year.",
+  "d": "The company intends to recruit ten additional engineers this year.",
+  "vi": "Công ty dự định tuyển mười kỹ sư mới trong năm nay."
+ },
+ "travel": {
+  "s": [
+   "make trips",
+   "go",
+   "fly"
+  ],
+  "g": "Our sales staff travel to Asia every month.",
+  "d": "Our sales personnel make trips to Asia each month.",
+  "vi": "Nhân viên bán hàng của chúng tôi đi công tác châu Á mỗi tháng."
+ },
+ "library": null,
+ "local": {
+  "s": [
+   "nearby",
+   "regional"
+  ],
+  "g": "We buy our vegetables from a local farm.",
+  "d": "We get our vegetables from a nearby farm.",
+  "vi": "Chúng tôi mua rau từ một trang trại địa phương."
+ },
+ "delay": {
+  "s": [
+   "holdup",
+   "postponement"
+  ],
+  "g": "There was a delay in the delivery of the new printers.",
+  "d": "The arrival of the new printers was held up.",
+  "vi": "Việc giao máy in mới đã bị chậm trễ."
+ },
+ "Tuesday": null,
+ "group": {
+  "s": [
+   "party",
+   "team"
+  ],
+  "g": "A group of tourists is waiting in the lobby.",
+  "d": "A party of travelers is waiting in the lobby.",
+  "vi": "Một nhóm du khách đang chờ ở sảnh."
+ },
+ "April": null,
+ "yet": {
+  "s": [
+   "so far",
+   "up to now"
+  ],
+  "g": "The new employees have not received their badges yet.",
+  "d": "So far, the new staff have not been given their name tags.",
+  "vi": "Các nhân viên mới vẫn chưa nhận được thẻ tên."
+ },
+ "mention": {
+  "s": [
+   "refer to",
+   "bring up"
+  ],
+  "g": "She mentioned the budget problem during the meeting.",
+  "d": "She referred to the budget issue during the meeting.",
+  "vi": "Cô ấy đã nhắc đến vấn đề ngân sách trong cuộc họp."
+ },
+ "payment": {
+  "s": [
+   "settlement",
+   "remittance"
+  ],
+  "g": "Payment must be made within thirty days of the invoice date.",
+  "d": "The settlement is required within a month of the billing date.",
+  "vi": "Việc thanh toán phải được thực hiện trong vòng ba mươi ngày kể từ ngày lập hóa đơn."
+ },
+ "machine": {
+  "s": [
+   "device",
+   "appliance"
+  ],
+  "g": "The machine on the third floor makes copies in color.",
+  "d": "The device on the third floor produces color copies.",
+  "vi": "Chiếc máy ở tầng ba sao chụp được bản màu."
+ },
+ "dear": null,
+ "extra": {
+  "s": [
+   "additional",
+   "added"
+  ],
+  "g": "We need extra chairs for the conference on Friday.",
+  "d": "We require additional chairs for the convention on Friday.",
+  "vi": "Chúng tôi cần thêm ghế cho hội nghị vào thứ Sáu."
+ },
+ "dollar": null,
+ "reserve": {
+  "s": [
+   "book",
+   "hold"
+  ],
+  "g": "I would like to reserve a table for six at seven o'clock.",
+  "d": "I would like to book a table for six at seven.",
+  "vi": "Tôi muốn đặt trước một bàn sáu người lúc bảy giờ."
+ },
+ "wait": {
+  "s": [
+   "remain",
+   "hold on"
+  ],
+  "g": "Please wait in the lobby until your name is called.",
+  "d": "Please remain in the lobby until they say your name.",
+  "vi": "Vui lòng chờ ở sảnh cho đến khi tên bạn được gọi."
+ },
+ "copy": {
+  "s": [
+   "duplicate",
+   "photocopy"
+  ],
+  "g": "Please make a copy of the receipt for your records.",
+  "d": "Please produce a duplicate of the receipt for your records.",
+  "vi": "Vui lòng sao một bản biên lai để lưu hồ sơ."
+ },
+ "Wednesday": null,
+ "replace": {
+  "s": [
+   "substitute",
+   "swap"
+  ],
+  "g": "The company will replace all old computers this year.",
+  "d": "The company will swap out every outdated computer this year.",
+  "vi": "Công ty sẽ thay toàn bộ máy tính cũ trong năm nay."
+ },
+ "web": {
+  "s": [
+   "Internet",
+   "online network"
+  ],
+  "g": "You can find the schedule on the company web page.",
+  "d": "You can find the timetable on the firm's page on the Internet.",
+  "vi": "Bạn có thể xem lịch trên trang web của công ty."
+ },
+ "space": {
+  "s": [
+   "room",
+   "area"
+  ],
+  "g": "There is enough space in the garage for ten cars.",
+  "d": "The garage has sufficient room for ten vehicles.",
+  "vi": "Nhà để xe đủ chỗ cho mười chiếc xe."
+ },
+ "subject": {
+  "s": [
+   "topic",
+   "heading"
+  ],
+  "g": "The subject of her e-mail was the new parking policy.",
+  "d": "Her e-mail was about the new policy on leaving cars.",
+  "vi": "Chủ đề e-mail của cô ấy là chính sách đỗ xe mới."
+ },
+ "system": {
+  "s": [
+   "setup",
+   "framework"
+  ],
+  "g": "The new computer system will be installed next weekend.",
+  "d": "The new computer setup will be put in place next weekend.",
+  "vi": "Hệ thống máy tính mới sẽ được cài đặt vào cuối tuần tới."
+ },
+ "full": {
+  "s": [
+   "packed",
+   "at capacity"
+  ],
+  "g": "The parking lot is full, so please use the street.",
+  "d": "The car park is at capacity, so please use the street.",
+  "vi": "Bãi đỗ xe đã đầy nên vui lòng đỗ ngoài đường."
+ },
+ "require": {
+  "s": [
+   "need",
+   "demand"
+  ],
+  "g": "This position requires at least two years of experience.",
+  "d": "This job needs a minimum of two years of experience.",
+  "vi": "Vị trí này đòi hỏi ít nhất hai năm kinh nghiệm."
+ },
+ "ready": {
+  "s": [
+   "prepared",
+   "finished"
+  ],
+  "g": "The report will be ready by Friday afternoon.",
+  "d": "The report will be finished by Friday afternoon.",
+  "vi": "Báo cáo sẽ sẵn sàng trước chiều thứ Sáu."
+ },
+ "begin": {
+  "s": [
+   "start",
+   "commence"
+  ],
+  "g": "The training session will begin at nine o'clock sharp.",
+  "d": "The training class will start promptly at nine.",
+  "vi": "Buổi đào tạo sẽ bắt đầu đúng chín giờ."
+ },
+ "used": {
+  "s": [
+   "accustomed",
+   "familiar"
+  ],
+  "g": "New employees quickly get used to the schedule.",
+  "d": "New workers soon become accustomed to the timetable.",
+  "vi": "Nhân viên mới nhanh chóng quen với lịch làm việc."
+ },
+ "same": {
+  "s": [
+   "identical",
+   "equivalent"
+  ],
+  "g": "Both offices offer the same benefits to new employees.",
+  "d": "The two offices give identical benefits to new staff.",
+  "vi": "Cả hai văn phòng đều dành quyền lợi giống nhau cho nhân viên mới."
+ },
+ "survey": {
+  "s": [
+   "poll",
+   "questionnaire"
+  ],
+  "g": "The survey shows that most customers prefer online shopping.",
+  "d": "The poll indicates that a majority of buyers favor shopping on the Internet.",
+  "vi": "Cuộc khảo sát cho thấy hầu hết khách hàng thích mua sắm trực tuyến."
+ },
+ "bicycle": {
+  "s": [
+   "bike",
+   "cycle"
+  ],
+  "g": "Many employees ride a bicycle to the office.",
+  "d": "Many staff members go to the workplace by bike.",
+  "vi": "Nhiều nhân viên đạp xe đến văn phòng."
+ },
+ "update": {
+  "s": [
+   "upgrade",
+   "revise"
+  ],
+  "g": "The IT department will update the software this weekend.",
+  "d": "The IT division will upgrade the software this weekend.",
+  "vi": "Phòng IT sẽ cập nhật phần mềm vào cuối tuần này."
+ },
+ "happen": {
+  "s": [
+   "occur",
+   "take place"
+  ],
+  "g": "The accident happened on the second floor yesterday.",
+  "d": "The accident occurred on the second floor yesterday.",
+  "vi": "Vụ tai nạn xảy ra ở tầng hai hôm qua."
+ },
+ "stay": {
+  "s": [
+   "lodge",
+   "remain"
+  ],
+  "g": "We will stay at a hotel near the airport for two nights.",
+  "d": "We will lodge at a hotel close to the airport for two nights.",
+  "vi": "Chúng tôi sẽ ở khách sạn gần sân bay hai đêm."
+ },
+ "think": {
+  "s": [
+   "believe",
+   "consider"
+  ],
+  "g": "I think we should hire another person for the project.",
+  "d": "I believe we ought to recruit one more person for the project.",
+  "vi": "Tôi nghĩ chúng ta nên tuyển thêm một người cho dự án."
+ },
+ "instead": {
+  "s": [
+   "as an alternative",
+   "in its place"
+  ],
+  "g": "The store was closed, so we ate at a restaurant instead.",
+  "d": "The shop was shut, so a restaurant was our alternative.",
+  "vi": "Cửa hàng đã đóng nên chúng tôi ăn ở nhà hàng thay vào đó."
+ },
+ "software": {
+  "s": [
+   "program",
+   "application"
+  ],
+  "g": "The company's new software saves hours of work every week.",
+  "d": "The firm's new program saves many hours of labor each week.",
+  "vi": "Phần mềm mới của công ty tiết kiệm nhiều giờ làm việc mỗi tuần."
+ },
+ "project": {
+  "s": [
+   "assignment",
+   "undertaking"
+  ],
+  "g": "The project will be completed by the end of March.",
+  "d": "The assignment will be finished by the close of March.",
+  "vi": "Dự án sẽ hoàn thành trước cuối tháng Ba."
+ },
+ "install": {
+  "s": [
+   "set up",
+   "put in"
+  ],
+  "g": "A technician will install the new printer this afternoon.",
+  "d": "A technician will set up the new printer this afternoon.",
+  "vi": "Kỹ thuật viên sẽ lắp đặt máy in mới vào chiều nay."
+ },
+ "later": {
+  "s": [
+   "afterward",
+   "in a while",
+   "subsequently"
+  ],
+  "g": "I will send you the files later this afternoon.",
+  "d": "I will send you the files in a while, sometime this afternoon.",
+  "vi": "Lát nữa trong chiều nay tôi sẽ gửi các tệp cho bạn."
+ },
+ "account": null,
+ "coffee": null,
+ "join": {
+  "s": [
+   "take part in",
+   "participate in"
+  ],
+  "g": "Many staff members joined the training program last week.",
+  "d": "Many employees took part in the training course last week.",
+  "vi": "Nhiều nhân viên đã tham gia chương trình đào tạo tuần trước."
+ },
+ "board": {
+  "s": [
+   "directors",
+   "executives",
+   "board of directors"
+  ],
+  "g": "The board approved the new budget on Monday.",
+  "d": "The company's directors endorsed the new budget on Monday.",
+  "vi": "Hội đồng quản trị đã phê duyệt ngân sách mới vào thứ Hai."
+ },
+ "suggest": {
+  "s": [
+   "propose",
+   "recommend"
+  ],
+  "g": "I suggest that we reschedule the meeting for Wednesday.",
+  "d": "I propose moving the meeting to Wednesday.",
+  "vi": "Tôi đề nghị dời cuộc họp sang thứ Tư."
+ },
+ "program": {
+  "s": [
+   "course",
+   "initiative"
+  ],
+  "g": "The company offers a training program for new managers.",
+  "d": "The firm provides a training course for new supervisors.",
+  "vi": "Công ty có chương trình đào tạo dành cho quản lý mới."
+ },
+ "registration": {
+  "s": [
+   "sign-up",
+   "enrollment"
+  ],
+  "g": "Online registration for the workshop closes on Friday.",
+  "d": "Online sign-up for the seminar ends on Friday.",
+  "vi": "Việc đăng ký trực tuyến cho buổi hội thảo kết thúc vào thứ Sáu."
+ },
+ "notice": {
+  "s": [
+   "announcement",
+   "bulletin"
+  ],
+  "g": "A notice about the schedule change was posted in the lobby.",
+  "d": "An announcement about the timetable modification was displayed in the lobby.",
+  "vi": "Một thông báo về việc đổi lịch đã được dán ở sảnh."
+ },
+ "result": {
+  "s": [
+   "outcome",
+   "finding"
+  ],
+  "g": "The test results will be available on Monday morning.",
+  "d": "The outcomes of the exam will be known on Monday morning.",
+  "vi": "Kết quả bài kiểm tra sẽ có vào sáng thứ Hai."
+ },
+ "lot": {
+  "s": [
+   "parking area",
+   "car park"
+  ],
+  "g": "Employees can park in the lot behind the building.",
+  "d": "Staff can leave their cars in the car park behind the building.",
+  "vi": "Nhân viên có thể đỗ xe ở bãi phía sau tòa nhà."
+ },
+ "gift": {
+  "s": [
+   "present",
+   "souvenir"
+  ],
+  "g": "Every guest will receive a gift at the end of the event.",
+  "d": "Each visitor will be handed a present when the function concludes.",
+  "vi": "Mỗi khách sẽ nhận một món quà vào cuối sự kiện."
+ },
+ "market": {
+  "s": [
+   "marketplace",
+   "sector"
+  ],
+  "g": "The company plans to enter the Asian market next year.",
+  "d": "The firm intends to start selling in Asia next year.",
+  "vi": "Công ty dự định thâm nhập thị trường châu Á vào năm tới."
+ },
+ "position": {
+  "s": [
+   "post",
+   "job"
+  ],
+  "g": "She applied for a position in the sales department.",
+  "d": "She applied for a job in the sales division.",
+  "vi": "Cô ấy đã nộp đơn cho một vị trí ở phòng bán hàng."
+ }
+}

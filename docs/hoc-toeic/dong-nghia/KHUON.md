@@ -12,6 +12,7 @@ Mỗi từ: `{"s":[…], "g":"…", "d":"…", "vi":"…"}` hoặc `null`.
 4. `vi`: dịch `g` sang tiếng Việt tự nhiên (một câu).
 5. `null` khi không có từ thay tự nhiên (tên riêng, chữ số, vật rất cụ thể không có tên khác) — ít dùng.
 6. (thêm sau lô dn 3–4) CẤM tự ghép cụm diễn giải không ai nói ("mailing cover" cho envelope, "tongue" cho language). Mỗi mục `s` phải là từ / cụm người bản ngữ thật sự dùng thay trong câu đó. Không có thì dùng từ khái quát có thật (pharmacy → drugstore) hoặc `null`.
+8. (thêm sau soát dn 1–4: trượt 15% và 25%) Bắt buộc 3 phép thử cho mỗi mục: (a) THAY từng mục `s` vào chỗ từ gốc trong `g`, đọc lại cả câu (cả to / of, mạo từ, loại từ) — gượng thì bỏ; (b) đối chiếu từng chi tiết ai / cái gì / khi nào / số liệu giữa `g` và `d` — không thêm, bớt, đổi; (c) `d` chỉ thay từ đang học, giữ nguyên các chữ khác nếu thay vào thành gượng.
 7. Từ nhiều nghĩa: chọn nghĩa TOEIC hay gặp nhất (minutes = biên bản họp → record, notes); ghi rõ nghĩa đã chọn ở `vi` của câu.
 
 ## `ht` — họ từ (mọi từ nội dung, `vao-ht-N.json`)
@@ -22,5 +23,6 @@ Mỗi từ: mảng `[[từ, loại, nghĩa], …]` 0–5 mục, hoặc `[]`.
 4. `loại`: noun, verb, adjective, adverb. `nghĩa`: tiếng Việt ≤ 6 chữ.
 5. Không ghi lại chính từ đang học.
 6. (thêm sau lô ht 1–2: 50% mảng rỗng, thiếu nhiều) Từ phái sinh thì ghi cả TỪ GỐC và anh em: employee → employ, employer, employment; schedule → reschedule; copy → copier, photocopy; review → reviewer; team → teammate, teamwork; charge → rechargeable. Mảng rỗng CHỈ khi thật sự không có: thứ, tháng, số, từ chức năng (up, also, just), cụm nhiều chữ, danh từ đơn lẻ không có dạng khác hay gặp (coffee, hotel).
+7. (thêm sau lô ht 11) Không ghi số nhiều thường (dishes); chỉ ghi số nhiều có nghĩa riêng TOEIC hay dùng (minutes = biên bản, terms = điều khoản, grounds = khuôn viên). Không ghi từ chỉ giống chữ mà khác gốc / khác họ trong cách dùng (memo ≠ memory, quality ≠ qualify).
 
 ## Mẫu đã duyệt: `mau.json`. Kiểm: `node kiem.cjs <tệp ra…>`.

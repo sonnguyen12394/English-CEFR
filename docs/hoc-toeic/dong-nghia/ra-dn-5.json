@@ -1,0 +1,1411 @@
+{
+ "power": {
+  "s": [
+   "electricity",
+   "electric power"
+  ],
+  "g": "The power went out in the whole building during the storm.",
+  "d": "The electricity went out in the whole building during the storm.",
+  "vi": "Điện (điện năng) bị mất trong cả tòa nhà khi có bão."
+ },
+ "transportation": {
+  "s": [
+   "transport",
+   "transit"
+  ],
+  "g": "The company provides free transportation to the airport for guests.",
+  "d": "The company offers guests free transport to the airport.",
+  "vi": "Công ty cung cấp phương tiện đi lại miễn phí đến sân bay cho khách."
+ },
+ "conversation": {
+  "s": [
+   "talk",
+   "discussion",
+   "chat"
+  ],
+  "g": "I had a short conversation with the manager about my schedule.",
+  "d": "I had a brief talk with the manager about my schedule.",
+  "vi": "Tôi có một cuộc trò chuyện ngắn với quản lý về lịch làm việc của mình."
+ },
+ "code": null,
+ "identification": {
+  "s": [
+   "ID",
+   "proof of identity"
+  ],
+  "g": "Visitors must show identification at the front desk.",
+  "d": "Visitors must show an ID at the front desk.",
+  "vi": "Khách đến thăm phải xuất trình giấy tờ tùy thân tại quầy lễ tân."
+ },
+ "immediately": {
+  "s": [
+   "right away",
+   "at once",
+   "straight away"
+  ],
+  "g": "Please call the customer back immediately.",
+  "d": "Please call the customer back right away.",
+  "vi": "Hãy gọi lại cho khách hàng ngay lập tức."
+ },
+ "fixed": {
+  "s": [
+   "set",
+   "firm"
+  ],
+  "g": "The restaurant offers a fixed menu for lunch.",
+  "d": "The restaurant serves a set menu at midday.",
+  "vi": "Nhà hàng phục vụ thực đơn cố định cho bữa trưa."
+ },
+ "life": null,
+ "retail": null,
+ "leading": {
+  "s": [
+   "top",
+   "major",
+   "main"
+  ],
+  "g": "She works for a leading software company in Seattle.",
+  "d": "She works for a top software company in Seattle.",
+  "vi": "Cô ấy làm cho một công ty phần mềm hàng đầu ở Seattle."
+ },
+ "crew": {
+  "s": [
+   "team",
+   "staff",
+   "workers"
+  ],
+  "g": "The construction crew finished the repairs ahead of schedule.",
+  "d": "The construction team completed the repairs earlier than planned.",
+  "vi": "Đội thi công đã hoàn thành việc sửa chữa sớm hơn kế hoạch."
+ },
+ "hospital": null,
+ "quick": {
+  "s": [
+   "fast",
+   "rapid",
+   "speedy"
+  ],
+  "g": "Thank you for your quick reply to my inquiry.",
+  "d": "Thank you for your fast answer to my inquiry.",
+  "vi": "Cảm ơn bạn đã trả lời nhanh câu hỏi của tôi."
+ },
+ "fix": {
+  "s": [
+   "repair",
+   "sort out"
+  ],
+  "g": "A technician will fix the printer this afternoon.",
+  "d": "A technician will repair the printer this afternoon.",
+  "vi": "Một kỹ thuật viên sẽ sửa máy in vào chiều nay."
+ },
+ "screen": {
+  "s": [
+   "monitor",
+   "display"
+  ],
+  "g": "The screen on my laptop stopped working yesterday.",
+  "d": "The display on my laptop stopped working yesterday.",
+  "vi": "Màn hình máy tính xách tay của tôi hỏng hôm qua."
+ },
+ "efficient": {
+  "s": [
+   "productive",
+   "effective",
+   "well-organized"
+  ],
+  "g": "The new system is more efficient than the old one.",
+  "d": "The new system is more productive than the previous one.",
+  "vi": "Hệ thống mới hiệu quả hơn hệ thống cũ."
+ },
+ "exceed": {
+  "s": [
+   "surpass",
+   "go beyond",
+   "top"
+  ],
+  "g": "Sales this quarter exceeded our expectations.",
+  "d": "Sales this quarter surpassed our expectations.",
+  "vi": "Doanh số quý này vượt quá mong đợi của chúng tôi."
+ },
+ "profit": {
+  "s": [
+   "earnings",
+   "gain",
+   "income"
+  ],
+  "g": "The company reported a large profit last year.",
+  "d": "The company reported high earnings last year.",
+  "vi": "Công ty báo cáo lợi nhuận lớn vào năm ngoái."
+ },
+ "follow": {
+  "s": [
+   "comply with",
+   "adhere to",
+   "obey"
+  ],
+  "g": "All staff must follow the safety instructions.",
+  "d": "All staff must comply with the safety instructions.",
+  "vi": "Mọi nhân viên phải làm theo hướng dẫn an toàn."
+ },
+ "national": {
+  "s": [
+   "countrywide",
+   "nationwide"
+  ],
+  "g": "The company runs a national advertising campaign.",
+  "d": "The company runs a nationwide advertising campaign.",
+  "vi": "Công ty chạy một chiến dịch quảng cáo trên toàn quốc."
+ },
+ "committee": {
+  "s": [
+   "board",
+   "panel"
+  ],
+  "g": "The committee will meet on Tuesday to review the budget.",
+  "d": "The panel will meet on Tuesday to go over the budget.",
+  "vi": "Ủy ban sẽ họp vào thứ Ba để xem xét ngân sách."
+ },
+ "winter": null,
+ "sturdy": {
+  "s": [
+   "strong",
+   "durable",
+   "solid"
+  ],
+  "g": "This sturdy table can hold heavy equipment.",
+  "d": "This strong table can hold heavy equipment.",
+  "vi": "Chiếc bàn chắc chắn này chịu được thiết bị nặng."
+ },
+ "rush": {
+  "s": [
+   "hurry",
+   "dash"
+  ],
+  "g": "Employees rushed to finish the report before noon.",
+  "d": "Employees hurried to complete the report before noon.",
+  "vi": "Nhân viên vội vã hoàn thành báo cáo trước buổi trưa."
+ },
+ "affect": {
+  "s": [
+   "influence",
+   "impact"
+  ],
+  "g": "The bad weather may affect our delivery times.",
+  "d": "The bad weather may influence our delivery times.",
+  "vi": "Thời tiết xấu có thể ảnh hưởng đến thời gian giao hàng của chúng tôi."
+ },
+ "approval": {
+  "s": [
+   "permission",
+   "consent",
+   "authorization"
+  ],
+  "g": "You need approval from your manager before booking travel.",
+  "d": "You need permission from your manager before booking travel.",
+  "vi": "Bạn cần được quản lý chấp thuận trước khi đặt chuyến đi công tác."
+ },
+ "certificate": {
+  "s": [
+   "certification",
+   "credential"
+  ],
+  "g": "She received a certificate after completing the training course.",
+  "d": "She received a certification once she finished the training course.",
+  "vi": "Cô ấy nhận được chứng chỉ sau khi hoàn thành khóa đào tạo."
+ },
+ "network": null,
+ "connection": {
+  "s": [
+   "link",
+   "relationship",
+   "tie"
+  ],
+  "g": "There is a clear connection between training and productivity.",
+  "d": "There is a clear link between training and productivity.",
+  "vi": "Có mối liên hệ rõ ràng giữa đào tạo và năng suất."
+ },
+ "regional": {
+  "s": [
+   "local",
+   "area"
+  ],
+  "g": "The regional office handles all complaints from nearby cities.",
+  "d": "The local office handles all complaints from nearby cities.",
+  "vi": "Văn phòng khu vực xử lý mọi khiếu nại từ các thành phố lân cận."
+ },
+ "artist": null,
+ "device": {
+  "s": [
+   "gadget",
+   "machine"
+  ],
+  "g": "Please turn off all electronic devices during the flight.",
+  "d": "Please switch off all electronic gadgets during the flight.",
+  "vi": "Vui lòng tắt mọi thiết bị điện tử trong suốt chuyến bay."
+ },
+ "friendly": {
+  "s": [
+   "welcoming",
+   "pleasant",
+   "kind"
+  ],
+  "g": "The hotel staff were very friendly and helpful.",
+  "d": "The hotel staff were very welcoming and helpful.",
+  "vi": "Nhân viên khách sạn rất thân thiện và nhiệt tình giúp đỡ."
+ },
+ "estimate": {
+  "s": [
+   "calculate",
+   "work out",
+   "figure"
+  ],
+  "g": "We estimate that the repairs will cost about two thousand dollars.",
+  "d": "We calculate that the repairs will cost around two thousand dollars.",
+  "vi": "Chúng tôi ước tính việc sửa chữa tốn khoảng hai nghìn đô la."
+ },
+ "inn": {
+  "s": [
+   "guesthouse",
+   "small hotel"
+  ],
+  "g": "We stayed at a charming inn near the lake.",
+  "d": "We stayed at a charming guesthouse near the lake.",
+  "vi": "Chúng tôi ở một nhà trọ xinh xắn gần hồ."
+ },
+ "slow": {
+  "s": [
+   "sluggish",
+   "weak"
+  ],
+  "g": "Business was slow during the winter months.",
+  "d": "Business was sluggish during the winter months.",
+  "vi": "Việc kinh doanh ế ẩm trong những tháng mùa đông."
+ },
+ "port": {
+  "s": [
+   "harbor",
+   "seaport"
+  ],
+  "g": "The cargo ship arrived at the port this morning.",
+  "d": "The cargo ship reached the harbor this morning.",
+  "vi": "Tàu chở hàng đã đến cảng sáng nay."
+ },
+ "donation": {
+  "s": [
+   "contribution",
+   "gift"
+  ],
+  "g": "The charity thanked us for our generous donation.",
+  "d": "The charity thanked us for our generous contribution.",
+  "vi": "Tổ chức từ thiện cảm ơn khoản quyên góp hào phóng của chúng tôi."
+ },
+ "assign": {
+  "s": [
+   "allocate",
+   "delegate",
+   "give"
+  ],
+  "g": "The manager assigned the project to a new team.",
+  "d": "The manager gave the project to a new team.",
+  "vi": "Quản lý giao dự án cho một nhóm mới."
+ },
+ "newspaper": {
+  "s": [
+   "paper",
+   "daily"
+  ],
+  "g": "I read about the merger in the newspaper this morning.",
+  "d": "I read about the merger in the paper this morning.",
+  "vi": "Sáng nay tôi đọc về vụ sáp nhập trên báo."
+ },
+ "inside": {
+  "s": [
+   "interior",
+   "indoor"
+  ],
+  "g": "The inside walls of the building need fresh paint.",
+  "d": "The interior walls of the building need fresh paint.",
+  "vi": "Các bức tường bên trong tòa nhà cần sơn mới."
+ },
+ "waste": {
+  "s": [
+   "garbage",
+   "trash"
+  ],
+  "g": "The factory must dispose of its waste safely.",
+  "d": "The factory must get rid of its garbage safely.",
+  "vi": "Nhà máy phải xử lý rác thải một cách an toàn (nghĩa rác thải)."
+ },
+ "town": null,
+ "hard": {
+  "s": [
+   "difficult",
+   "challenging",
+   "tough"
+  ],
+  "g": "It is hard to find parking downtown.",
+  "d": "It is difficult to find parking in the city center.",
+  "vi": "Rất khó tìm chỗ đậu xe ở trung tâm thành phố (nghĩa khó)."
+ },
+ "prescription": null,
+ "balcony": null,
+ "south": null,
+ "ladder": null,
+ "subway": {
+  "s": [
+   "metro",
+   "underground"
+  ],
+  "g": "I take the subway to work every day.",
+  "d": "I take the metro to work every day.",
+  "vi": "Tôi đi tàu điện ngầm đi làm mỗi ngày."
+ },
+ "directly": {
+  "s": [
+   "straight",
+   "right"
+  ],
+  "g": "Please send the invoice directly to the accounting office.",
+  "d": "Please send the invoice straight to the accounting office.",
+  "vi": "Hãy gửi hóa đơn trực tiếp đến phòng kế toán."
+ },
+ "legal": {
+  "s": [
+   "lawful",
+   "legitimate"
+  ],
+  "g": "It is legal to park here after six o'clock.",
+  "d": "It is lawful to park here after six o'clock.",
+  "vi": "Đậu xe ở đây sau sáu giờ là hợp pháp."
+ },
+ "secure": {
+  "s": [
+   "safe",
+   "protected",
+   "stable"
+  ],
+  "g": "Please keep your passwords in a secure place.",
+  "d": "Please keep your passwords in a safe place.",
+  "vi": "Hãy cất mật khẩu của bạn ở nơi an toàn."
+ },
+ "couple": {
+  "s": [
+   "a few",
+   "two or three"
+  ],
+  "g": "I need a couple of days to finish the report.",
+  "d": "I need a few days to finish the report.",
+  "vi": "Tôi cần vài ngày để hoàn thành báo cáo (nghĩa vài)."
+ },
+ "trouble": {
+  "s": [
+   "problem",
+   "difficulty",
+   "issue"
+  ],
+  "g": "We had trouble connecting to the Wi-Fi yesterday.",
+  "d": "We had difficulty connecting to the Wi-Fi yesterday.",
+  "vi": "Hôm qua chúng tôi gặp rắc rối khi kết nối Wi-Fi."
+ },
+ "salad": null,
+ "wing": null,
+ "property": {
+  "s": [
+   "real estate",
+   "premises"
+  ],
+  "g": "The company bought a large property near the harbor.",
+  "d": "The company purchased real estate near the harbor.",
+  "vi": "Công ty đã mua một bất động sản lớn gần bến cảng."
+ },
+ "suppose": {
+  "s": [
+   "assume",
+   "presume",
+   "guess"
+  ],
+  "g": "I suppose the meeting will start late again.",
+  "d": "I assume the meeting will start late again.",
+  "vi": "Tôi cho rằng cuộc họp lại bắt đầu muộn."
+ },
+ "valley": null,
+ "decision": {
+  "s": [
+   "choice",
+   "conclusion"
+  ],
+  "g": "The board made its decision on Monday.",
+  "d": "The board made its choice on Monday.",
+  "vi": "Hội đồng đã đưa ra quyết định vào thứ Hai."
+ },
+ "energy": {
+  "s": [
+   "power",
+   "electricity"
+  ],
+  "g": "The new office uses less energy than the old one.",
+  "d": "The new office uses less power than the old one.",
+  "vi": "Văn phòng mới dùng ít năng lượng hơn văn phòng cũ."
+ },
+ "announcement": {
+  "s": [
+   "notice",
+   "statement"
+  ],
+  "g": "The airline made an announcement about the delay.",
+  "d": "The airline issued a statement about the delay.",
+  "vi": "Hãng hàng không đã thông báo về việc chậm chuyến."
+ },
+ "health": {
+  "s": [
+   "well-being",
+   "fitness"
+  ],
+  "g": "Regular exercise is good for your health.",
+  "d": "Regular exercise is good for your well-being.",
+  "vi": "Tập thể dục đều đặn tốt cho sức khỏe của bạn."
+ },
+ "responsibility": {
+  "s": [
+   "duty",
+   "obligation",
+   "task"
+  ],
+  "g": "Training new staff is her main responsibility.",
+  "d": "Training new staff is her main duty.",
+  "vi": "Đào tạo nhân viên mới là trách nhiệm chính của cô ấy."
+ },
+ "ever": null,
+ "agent": {
+  "s": [
+   "representative",
+   "broker"
+  ],
+  "g": "Our agent will contact you about the contract.",
+  "d": "Our representative will contact you about the contract.",
+  "vi": "Đại lý của chúng tôi sẽ liên hệ với bạn về hợp đồng."
+ },
+ "lighting": {
+  "s": [
+   "illumination",
+   "lights"
+  ],
+  "g": "The lighting in the conference room is too dim.",
+  "d": "The lights in the conference room are too dim.",
+  "vi": "Ánh sáng trong phòng hội nghị quá mờ."
+ },
+ "saving": {
+  "s": [
+   "reduction",
+   "cut"
+  ],
+  "g": "The new policy will bring big savings to the company.",
+  "d": "The new policy will bring a major reduction in costs to the company.",
+  "vi": "Chính sách mới sẽ giúp công ty tiết kiệm được nhiều chi phí."
+ },
+ "hill": null,
+ "kind": {
+  "s": [
+   "generous",
+   "thoughtful",
+   "caring"
+  ],
+  "g": "It was kind of you to help us move.",
+  "d": "It was thoughtful of you to help us move.",
+  "vi": "Bạn thật tốt bụng khi giúp chúng tôi chuyển nhà."
+ },
+ "efficiency": {
+  "s": [
+   "productivity",
+   "effectiveness"
+  ],
+  "g": "The new software will improve efficiency in our office.",
+  "d": "The new software will improve productivity in our office.",
+  "vi": "Phần mềm mới sẽ cải thiện hiệu suất trong văn phòng của chúng tôi."
+ },
+ "supervisor": {
+  "s": [
+   "manager",
+   "boss"
+  ],
+  "g": "Please report the problem to your supervisor.",
+  "d": "Please report the problem to your manager.",
+  "vi": "Hãy báo vấn đề này cho người giám sát của bạn."
+ },
+ "steady": {
+  "s": [
+   "constant",
+   "stable",
+   "consistent"
+  ],
+  "g": "The company has enjoyed steady growth for five years.",
+  "d": "The company has enjoyed stable growth for five years.",
+  "vi": "Công ty tăng trưởng đều đặn suốt năm năm qua."
+ },
+ "seminar": {
+  "s": [
+   "workshop",
+   "training session",
+   "lecture"
+  ],
+  "g": "She will lead a seminar on time management.",
+  "d": "She will lead a workshop on time management.",
+  "vi": "Cô ấy sẽ dẫn dắt một buổi hội thảo về quản lý thời gian."
+ },
+ "appear": {
+  "s": [
+   "show up",
+   "pop up"
+  ],
+  "g": "A new error message appeared on the screen.",
+  "d": "A new error message showed up on the monitor.",
+  "vi": "Một thông báo lỗi mới xuất hiện trên màn hình."
+ },
+ "eager": {
+  "s": [
+   "keen",
+   "enthusiastic"
+  ],
+  "g": "We are eager to hear your feedback on the plan.",
+  "d": "We are keen to hear your feedback on the plan.",
+  "vi": "Chúng tôi háo hức nghe ý kiến của bạn về kế hoạch."
+ },
+ "response": {
+  "s": [
+   "reply",
+   "answer",
+   "feedback"
+  ],
+  "g": "We have not received a response to our proposal.",
+  "d": "We have not received a reply to our proposal.",
+  "vi": "Chúng tôi chưa nhận được phản hồi cho đề xuất của mình."
+ },
+ "merger": {
+  "s": [
+   "consolidation",
+   "combination"
+  ],
+  "g": "The merger of the two banks was announced yesterday.",
+  "d": "The combination of the two banks was announced yesterday.",
+  "vi": "Việc sáp nhập hai ngân hàng được thông báo hôm qua."
+ },
+ "successful": {
+  "s": [
+   "prosperous",
+   "thriving"
+  ],
+  "g": "She runs a successful consulting business downtown.",
+  "d": "She runs a thriving consulting business downtown.",
+  "vi": "Cô ấy điều hành một công ty tư vấn thành công ở trung tâm."
+ },
+ "wish": {
+  "s": [
+   "want",
+   "would like",
+   "desire"
+  ],
+  "g": "We wish to thank all those who attended.",
+  "d": "We would like to thank all those who attended.",
+  "vi": "Chúng tôi xin cảm ơn tất cả những người đã tham dự."
+ },
+ "benefits": {
+  "s": [
+   "perks",
+   "fringe benefits"
+  ],
+  "g": "Full-time employees receive health insurance and other benefits.",
+  "d": "Full-time employees receive health insurance and other perks.",
+  "vi": "Nhân viên toàn thời gian được bảo hiểm y tế và các phúc lợi khác (nghĩa phúc lợi)."
+ },
+ "interest": {
+  "s": [
+   "curiosity",
+   "enthusiasm"
+  ],
+  "g": "Many customers have shown interest in the new model.",
+  "d": "Many customers have shown curiosity about the new model.",
+  "vi": "Nhiều khách hàng đã tỏ ra quan tâm đến mẫu mới."
+ },
+ "ceremony": {
+  "s": [
+   "event",
+   "celebration",
+   "function"
+  ],
+  "g": "The award ceremony will begin at seven o'clock.",
+  "d": "The awards celebration will begin at seven o'clock.",
+  "vi": "Lễ trao giải sẽ bắt đầu lúc bảy giờ."
+ },
+ "courier": {
+  "s": [
+   "messenger",
+   "delivery service"
+  ],
+  "g": "A courier delivered the documents to our office.",
+  "d": "A messenger brought the documents to our office.",
+  "vi": "Một người giao hàng đã chuyển tài liệu đến văn phòng chúng tôi."
+ },
+ "seek": {
+  "s": [
+   "look for",
+   "search for",
+   "pursue"
+  ],
+  "g": "The firm is seeking a new marketing assistant.",
+  "d": "The firm is looking for a new marketing assistant.",
+  "vi": "Công ty đang tìm một trợ lý tiếp thị mới."
+ },
+ "based": {
+  "s": [
+   "located",
+   "headquartered"
+  ],
+  "g": "The company is based in Singapore.",
+  "d": "The company is headquartered in Singapore.",
+  "vi": "Công ty có trụ sở tại Singapore."
+ },
+ "experienced": {
+  "s": [
+   "skilled",
+   "seasoned"
+  ],
+  "g": "We are hiring an experienced accountant.",
+  "d": "We are hiring a skilled accountant.",
+  "vi": "Chúng tôi đang tuyển một kế toán có kinh nghiệm."
+ },
+ "climb": {
+  "s": [
+   "go up",
+   "ascend"
+  ],
+  "g": "Visitors can climb the tower for a view of the city.",
+  "d": "Visitors can go up the tower for a view of the city.",
+  "vi": "Du khách có thể leo lên tháp để ngắm toàn cảnh thành phố."
+ },
+ "attendee": {
+  "s": [
+   "participant",
+   "guest"
+  ],
+  "g": "Each attendee will receive a name badge.",
+  "d": "Each participant will receive a name badge.",
+  "vi": "Mỗi người tham dự sẽ nhận một thẻ tên."
+ },
+ "heat": {
+  "s": [
+   "high temperature",
+   "hot weather"
+  ],
+  "g": "The heat in the warehouse made work difficult.",
+  "d": "The high temperature in the warehouse made work difficult.",
+  "vi": "Cái nóng trong nhà kho khiến công việc khó khăn."
+ },
+ "portal": {
+  "s": [
+   "website",
+   "online platform"
+  ],
+  "g": "Employees can submit leave requests through the online portal.",
+  "d": "Employees can submit leave requests through the website.",
+  "vi": "Nhân viên có thể gửi đơn xin nghỉ qua cổng thông tin trực tuyến."
+ },
+ "closure": {
+  "s": [
+   "shutdown",
+   "closing"
+  ],
+  "g": "The closure of the road caused long delays.",
+  "d": "The closing of the road caused long delays.",
+  "vi": "Việc đóng cửa con đường gây ra chậm trễ kéo dài."
+ },
+ "modern": {
+  "s": [
+   "up-to-date",
+   "contemporary"
+  ],
+  "g": "The office has modern equipment and a bright kitchen.",
+  "d": "The office has up-to-date equipment and a bright kitchen.",
+  "vi": "Văn phòng có thiết bị hiện đại và một khu bếp sáng sủa."
+ },
+ "president": {
+  "s": [
+   "chairperson",
+   "chief executive"
+  ],
+  "g": "The company president will give a speech tomorrow.",
+  "d": "The chief executive will give a speech tomorrow.",
+  "vi": "Chủ tịch công ty sẽ phát biểu vào ngày mai."
+ },
+ "license": {
+  "s": [
+   "permit",
+   "authorization"
+  ],
+  "g": "You need a license to operate this machine.",
+  "d": "You need a permit to operate this machine.",
+  "vi": "Bạn cần có giấy phép để vận hành chiếc máy này."
+ },
+ "expansion": {
+  "s": [
+   "growth",
+   "enlargement"
+  ],
+  "g": "The expansion of the factory will create new jobs.",
+  "d": "The enlargement of the factory will create new jobs.",
+  "vi": "Việc mở rộng nhà máy sẽ tạo thêm việc làm."
+ },
+ "assistance": {
+  "s": [
+   "help",
+   "aid",
+   "support"
+  ],
+  "g": "Please contact us if you need assistance.",
+  "d": "Please contact us if you need help.",
+  "vi": "Vui lòng liên hệ chúng tôi nếu bạn cần được trợ giúp."
+ },
+ "range": {
+  "s": [
+   "variety",
+   "selection",
+   "array"
+  ],
+  "g": "The store offers a wide range of office furniture.",
+  "d": "The store offers a large variety of office furniture.",
+  "vi": "Cửa hàng bán nhiều loại đồ nội thất văn phòng."
+ },
+ "consult": {
+  "s": [
+   "ask",
+   "seek advice from"
+  ],
+  "g": "You should consult a lawyer before signing the contract.",
+  "d": "You should seek advice from a lawyer before signing the contract.",
+  "vi": "Bạn nên hỏi ý kiến luật sư trước khi ký hợp đồng."
+ },
+ "age": null,
+ "lake": null,
+ "side": null,
+ "stage": {
+  "s": [
+   "phase",
+   "step"
+  ],
+  "g": "The project is now in its final stage.",
+  "d": "The project is now in its last phase.",
+  "vi": "Dự án đang ở giai đoạn cuối (nghĩa giai đoạn)."
+ },
+ "operate": {
+  "s": [
+   "run",
+   "manage"
+  ],
+  "g": "The company operates three factories in Vietnam.",
+  "d": "The company runs three factories in Vietnam.",
+  "vi": "Công ty điều hành ba nhà máy ở Việt Nam."
+ },
+ "mechanic": {
+  "s": [
+   "repairman",
+   "technician"
+  ],
+  "g": "The mechanic checked the engine and changed the oil.",
+  "d": "The technician checked the engine and changed the oil.",
+  "vi": "Thợ máy kiểm tra động cơ và thay dầu."
+ },
+ "seed": null,
+ "dessert": null,
+ "brake": null,
+ "goods": {
+  "s": [
+   "merchandise",
+   "products"
+  ],
+  "g": "The store sells goods from all over the world.",
+  "d": "The store sells merchandise from all over the world.",
+  "vi": "Cửa hàng bán hàng hóa từ khắp nơi trên thế giới."
+ },
+ "historic": null,
+ "pickup": null,
+ "block": null,
+ "preview": {
+  "s": [
+   "sneak peek",
+   "trailer"
+  ],
+  "g": "Guests enjoyed a preview of the new exhibit.",
+  "d": "Guests enjoyed a sneak peek of the new exhibit.",
+  "vi": "Khách được xem trước phần trưng bày mới."
+ },
+ "research": {
+  "s": [
+   "study",
+   "investigation"
+  ],
+  "g": "Our research shows that customers prefer online shopping.",
+  "d": "Our study shows that customers prefer online shopping.",
+  "vi": "Nghiên cứu của chúng tôi cho thấy khách hàng thích mua sắm trực tuyến."
+ },
+ "whole": {
+  "s": [
+   "entire",
+   "complete"
+  ],
+  "g": "The whole team worked late on Thursday.",
+  "d": "The entire team worked late on Thursday.",
+  "vi": "Cả đội làm việc muộn vào thứ Năm."
+ },
+ "heel": null,
+ "organization": {
+  "s": [
+   "association",
+   "institution"
+  ],
+  "g": "She works for a nonprofit organization that helps children.",
+  "d": "She works for a nonprofit association that helps children.",
+  "vi": "Cô ấy làm cho một tổ chức phi lợi nhuận hỗ trợ trẻ em."
+ },
+ "path": {
+  "s": [
+   "trail",
+   "walkway"
+  ],
+  "g": "A narrow path leads from the parking lot to the garden.",
+  "d": "A narrow trail leads from the parking lot to the garden.",
+  "vi": "Một lối đi hẹp dẫn từ bãi đậu xe vào khu vườn."
+ },
+ "sick": {
+  "s": [
+   "ill",
+   "unwell"
+  ],
+  "g": "Several employees were sick last week.",
+  "d": "Several employees were ill last week.",
+  "vi": "Tuần trước có vài nhân viên bị ốm."
+ },
+ "plastic": null,
+ "noisy": {
+  "s": [
+   "loud",
+   "rowdy"
+  ],
+  "g": "The restaurant was too noisy for a quiet dinner.",
+  "d": "The restaurant was too loud for a quiet dinner.",
+  "vi": "Nhà hàng quá ồn ào cho một bữa tối yên tĩnh."
+ },
+ "northern": null,
+ "release": {
+  "s": [
+   "launch",
+   "issue",
+   "put out"
+  ],
+  "g": "The company will release its new phone in May.",
+  "d": "The company will launch its new phone in May.",
+  "vi": "Công ty sẽ phát hành điện thoại mới vào tháng Năm."
+ },
+ "actually": {
+  "s": [
+   "in fact",
+   "really",
+   "in reality"
+  ],
+  "g": "The meeting is actually scheduled for Friday.",
+  "d": "The meeting is in fact scheduled for Friday.",
+  "vi": "Thật ra cuộc họp được lên lịch vào thứ Sáu."
+ },
+ "error": {
+  "s": [
+   "mistake",
+   "fault",
+   "bug"
+  ],
+  "g": "There was an error in the invoice.",
+  "d": "There was a mistake in the invoice.",
+  "vi": "Hóa đơn có một lỗi."
+ },
+ "signal": {
+  "s": [
+   "sign",
+   "indication"
+  ],
+  "g": "The red light is a signal that the machine is on.",
+  "d": "The red light is a sign that the machine is on.",
+  "vi": "Đèn đỏ là tín hiệu cho biết máy đang bật."
+ },
+ "link": {
+  "s": [
+   "hyperlink",
+   "web address"
+  ],
+  "g": "Click the link in the email to confirm your order.",
+  "d": "Click the hyperlink in the email to confirm your order.",
+  "vi": "Hãy bấm vào đường dẫn trong email để xác nhận đơn hàng."
+ },
+ "supermarket": {
+  "s": [
+   "grocery store",
+   "grocer"
+  ],
+  "g": "The supermarket opens at seven every morning.",
+  "d": "The grocery store opens at seven every morning.",
+  "vi": "Siêu thị mở cửa lúc bảy giờ mỗi sáng."
+ },
+ "certainly": {
+  "s": [
+   "definitely",
+   "absolutely",
+   "of course"
+  ],
+  "g": "We will certainly consider your suggestion.",
+  "d": "We will definitely consider your suggestion.",
+  "vi": "Chúng tôi chắc chắn sẽ xem xét đề nghị của bạn."
+ },
+ "revise": {
+  "s": [
+   "amend",
+   "update"
+  ],
+  "g": "The manager asked us to revise the budget.",
+  "d": "The manager asked us to amend the budget.",
+  "vi": "Quản lý yêu cầu chúng tôi sửa lại ngân sách."
+ },
+ "engineering": null,
+ "rose": {
+  "s": [
+   "increase",
+   "go up",
+   "climb"
+  ],
+  "g": "Sales rose by ten percent in March.",
+  "d": "Sales went up by ten percent in March.",
+  "vi": "Doanh số tăng mười phần trăm trong tháng Ba (nghĩa tăng lên)."
+ },
+ "rule": {
+  "s": [
+   "regulation",
+   "policy",
+   "guideline"
+  ],
+  "g": "Everyone must follow the safety rules.",
+  "d": "Everyone must follow the safety regulations.",
+  "vi": "Mọi người phải tuân theo các quy tắc an toàn."
+ },
+ "photography": null,
+ "topic": {
+  "s": [
+   "subject",
+   "theme",
+   "issue"
+  ],
+  "g": "The main topic of today's meeting is the budget.",
+  "d": "The main subject of today's meeting is the budget.",
+  "vi": "Chủ đề chính của cuộc họp hôm nay là ngân sách."
+ },
+ "cheese": null,
+ "remark": {
+  "s": [
+   "comment",
+   "statement",
+   "observation"
+  ],
+  "g": "Her remark about the schedule surprised everyone.",
+  "d": "Her comment about the schedule surprised everyone.",
+  "vi": "Lời nhận xét của cô ấy về lịch trình làm mọi người ngạc nhiên."
+ },
+ "term": {
+  "s": [
+   "period",
+   "duration"
+  ],
+  "g": "The lease runs for a term of two years.",
+  "d": "The lease runs for a period of two years.",
+  "vi": "Hợp đồng thuê có thời hạn hai năm."
+ },
+ "carefully": {
+  "s": [
+   "thoroughly",
+   "with care"
+  ],
+  "g": "Please read the instructions carefully before you begin.",
+  "d": "Please read the instructions with care before you begin.",
+  "vi": "Hãy đọc kỹ hướng dẫn trước khi bắt đầu."
+ },
+ "convenient": {
+  "s": [
+   "handy",
+   "practical",
+   "easy to reach"
+  ],
+  "g": "The hotel has a convenient location near the airport.",
+  "d": "The hotel is easy to reach, close to the airport.",
+  "vi": "Khách sạn có vị trí thuận tiện gần sân bay."
+ },
+ "salary": {
+  "s": [
+   "pay",
+   "wages",
+   "income"
+  ],
+  "g": "The salary for this position is competitive.",
+  "d": "The pay for this position is competitive.",
+  "vi": "Mức lương cho vị trí này có tính cạnh tranh."
+ },
+ "council": {
+  "s": [
+   "committee",
+   "board"
+  ],
+  "g": "The city council approved the new parking plan.",
+  "d": "The city committee approved the new parking plan.",
+  "vi": "Hội đồng thành phố đã phê duyệt kế hoạch bãi đậu xe mới."
+ },
+ "representative": {
+  "s": [
+   "agent",
+   "delegate"
+  ],
+  "g": "A sales representative will visit your office on Monday.",
+  "d": "A sales agent will visit your office on Monday.",
+  "vi": "Một đại diện bán hàng sẽ đến văn phòng bạn vào thứ Hai."
+ },
+ "midnight": {
+  "s": [
+   "12 a.m.",
+   "twelve at night"
+  ],
+  "g": "The offices close at midnight on weekdays.",
+  "d": "The offices close at 12 a.m. on weekdays.",
+  "vi": "Các văn phòng đóng cửa lúc nửa đêm vào ngày thường."
+ },
+ "towel": null,
+ "nevertheless": {
+  "s": [
+   "however",
+   "nonetheless",
+   "even so"
+  ],
+  "g": "The price is high; nevertheless, customers keep buying.",
+  "d": "The price is high; however, customers keep buying.",
+  "vi": "Giá cao, tuy vậy khách hàng vẫn tiếp tục mua."
+ },
+ "hardly": {
+  "s": [
+   "barely",
+   "scarcely"
+  ],
+  "g": "We had hardly any time to prepare.",
+  "d": "We had barely any time to prepare.",
+  "vi": "Chúng tôi hầu như không có thời gian chuẩn bị."
+ },
+ "deal": {
+  "s": [
+   "agreement",
+   "bargain",
+   "contract"
+  ],
+  "g": "The two companies signed a deal on Friday.",
+  "d": "The two companies signed an agreement on Friday.",
+  "vi": "Hai công ty đã ký một thỏa thuận vào thứ Sáu."
+ },
+ "counter": {
+  "s": [
+   "desk",
+   "checkout"
+  ],
+  "g": "Please pay at the counter on your way out.",
+  "d": "Please pay at the checkout on your way out.",
+  "vi": "Vui lòng thanh toán ở quầy khi bạn đi ra."
+ },
+ "avoid": {
+  "s": [
+   "steer clear of",
+   "stay away from"
+  ],
+  "g": "Try to avoid the downtown area during rush hour.",
+  "d": "Try to steer clear of the downtown area at peak traffic time.",
+  "vi": "Hãy tránh khu trung tâm vào giờ cao điểm."
+ },
+ "describe": {
+  "s": [
+   "explain",
+   "outline"
+  ],
+  "g": "Can you describe the problem you are having?",
+  "d": "Can you explain the problem you are having?",
+  "vi": "Bạn có thể mô tả vấn đề bạn đang gặp không?"
+ },
+ "clear": {
+  "s": [
+   "plain",
+   "easy to understand"
+  ],
+  "g": "The instructions are clear and easy to follow.",
+  "d": "The instructions are plain and simple to follow.",
+  "vi": "Hướng dẫn rất rõ ràng và dễ làm theo."
+ },
+ "responsible": {
+  "s": [
+   "in charge",
+   "accountable"
+  ],
+  "g": "Mr. Lee is responsible for the training program.",
+  "d": "Mr. Lee is in charge of the training program.",
+  "vi": "Ông Lee chịu trách nhiệm về chương trình đào tạo."
+ },
+ "inconvenient": {
+  "s": [
+   "awkward",
+   "troublesome"
+  ],
+  "g": "The meeting time is inconvenient for many people.",
+  "d": "The meeting time is awkward for many people.",
+  "vi": "Giờ họp bất tiện cho nhiều người."
+ },
+ "attendance": {
+  "s": [
+   "turnout",
+   "presence"
+  ],
+  "g": "Attendance at the workshop was higher than expected.",
+  "d": "Turnout at the workshop was higher than expected.",
+  "vi": "Số người tham dự hội thảo cao hơn dự kiến."
+ },
+ "direct": {
+  "s": [
+   "nonstop",
+   "straight"
+  ],
+  "g": "There is a direct flight from Seoul to Chicago.",
+  "d": "There is a nonstop flight from Seoul to Chicago.",
+  "vi": "Có chuyến bay thẳng từ Seoul đến Chicago."
+ },
+ "state": {
+  "s": [
+   "say",
+   "declare",
+   "specify"
+  ],
+  "g": "Please state your name and address clearly.",
+  "d": "Please say your name and address clearly.",
+  "vi": "Vui lòng nêu rõ họ tên và địa chỉ của bạn."
+ },
+ "electricity": {
+  "s": [
+   "power",
+   "electric power"
+  ],
+  "g": "The factory uses a lot of electricity.",
+  "d": "The factory uses a lot of power.",
+  "vi": "Nhà máy dùng rất nhiều điện."
+ },
+ "environmental": {
+  "s": [
+   "ecological",
+   "green"
+  ],
+  "g": "The company is committed to environmental protection.",
+  "d": "The company is committed to ecological protection.",
+  "vi": "Công ty cam kết bảo vệ môi trường."
+ },
+ "pipe": null,
+ "cable": {
+  "s": [
+   "wire",
+   "cord"
+  ],
+  "g": "Please plug the cable into the back of the monitor.",
+  "d": "Please plug the cord into the back of the monitor.",
+  "vi": "Vui lòng cắm dây cáp vào mặt sau của màn hình."
+ },
+ "tower": null,
+ "remote": {
+  "s": [
+   "isolated",
+   "distant",
+   "far-off"
+  ],
+  "g": "The plant is located in a remote area.",
+  "d": "The plant is located in an isolated area.",
+  "vi": "Nhà máy nằm ở một khu vực xa xôi hẻo lánh."
+ },
+ "freight": {
+  "s": [
+   "cargo",
+   "shipment"
+  ],
+  "g": "The freight arrives at the port on Monday.",
+  "d": "The cargo arrives at the harbor on Monday.",
+  "vi": "Hàng vận chuyển sẽ đến cảng vào thứ Hai."
+ },
+ "promote": {
+  "s": [
+   "advertise",
+   "publicize"
+  ],
+  "g": "We will promote the new product at the trade show.",
+  "d": "We will advertise the new product at the trade show.",
+  "vi": "Chúng tôi sẽ quảng bá sản phẩm mới tại hội chợ thương mại."
+ },
+ "distribution": {
+  "s": [
+   "delivery",
+   "handing out"
+  ],
+  "g": "The distribution of the brochures starts next week.",
+  "d": "The handing out of the brochures starts next week.",
+  "vi": "Việc phát tờ rơi bắt đầu vào tuần sau."
+ },
+ "decline": {
+  "s": [
+   "drop",
+   "fall"
+  ],
+  "g": "Sales declined sharply after the price increase.",
+  "d": "Sales dropped sharply after the price increase.",
+  "vi": "Doanh số giảm mạnh sau khi tăng giá (nghĩa giảm)."
+ },
+ "donate": {
+  "s": [
+   "give",
+   "contribute"
+  ],
+  "g": "Several local companies donated computers to the school.",
+  "d": "Several local companies contributed computers to the school.",
+  "vi": "Vài công ty địa phương đã quyên góp máy tính cho trường."
+ },
+ "downstairs": {
+  "s": [
+   "below",
+   "one floor down"
+  ],
+  "g": "The meeting room is downstairs, next to the lobby.",
+  "d": "The meeting room is one floor down, next to the lobby.",
+  "vi": "Phòng họp ở tầng dưới, cạnh sảnh."
+ },
+ "manual": {
+  "s": [
+   "handbook",
+   "guidebook"
+  ],
+  "g": "Please read the user manual before using the machine.",
+  "d": "Please read the user handbook before using the machine.",
+  "vi": "Vui lòng đọc sách hướng dẫn sử dụng trước khi dùng máy."
+ },
+ "somewhere": null,
+ "lounge": {
+  "s": [
+   "waiting area",
+   "break room"
+  ],
+  "g": "Guests can wait in the lounge until the room is ready.",
+  "d": "Guests can wait in the waiting area until the room is ready.",
+  "vi": "Khách có thể chờ ở phòng chờ cho đến khi phòng sẵn sàng."
+ },
+ "worry": {
+  "s": [
+   "be concerned",
+   "be anxious"
+  ],
+  "g": "Please do not worry about the delay.",
+  "d": "Please do not be concerned about the delay.",
+  "vi": "Xin đừng lo lắng về việc chậm trễ."
+ },
+ "corporate": {
+  "s": [
+   "company",
+   "business"
+  ],
+  "g": "The corporate office is on the tenth floor.",
+  "d": "The company office is on the tenth floor.",
+  "vi": "Văn phòng công ty nằm ở tầng mười."
+ },
+ "basement": null,
+ "steep": null,
+ "pair": null,
+ "publish": {
+  "s": [
+   "print",
+   "issue"
+  ],
+  "g": "The magazine will publish the survey results in June.",
+  "d": "The magazine will print the survey results in June.",
+  "vi": "Tạp chí sẽ đăng kết quả khảo sát vào tháng Sáu."
+ },
+ "stuck": {
+  "s": [
+   "trapped",
+   "caught"
+  ],
+  "g": "We were stuck in traffic for two hours.",
+  "d": "We were trapped in traffic for two hours.",
+  "vi": "Chúng tôi bị kẹt xe suốt hai giờ."
+ },
+ "tax": {
+  "s": [
+   "duty",
+   "levy"
+  ],
+  "g": "The government plans to raise the tax on imported goods.",
+  "d": "The government plans to raise the duty on imported goods.",
+  "vi": "Chính phủ dự định tăng thuế hàng nhập khẩu."
+ },
+ "adjust": {
+  "s": [
+   "modify",
+   "alter"
+  ],
+  "g": "You can adjust the seat height with this lever.",
+  "d": "You can modify the seat height with this lever.",
+  "vi": "Bạn có thể điều chỉnh độ cao ghế bằng cần gạt này."
+ },
+ "passport": null,
+ "exhibit": {
+  "s": [
+   "display",
+   "show",
+   "showcase"
+  ],
+  "g": "The gallery will exhibit works by local artists.",
+  "d": "The gallery will display works by local artists.",
+  "vi": "Phòng triển lãm sẽ trưng bày tác phẩm của các nghệ sĩ địa phương."
+ },
+ "oil": {
+  "s": [
+   "petroleum",
+   "crude oil"
+  ],
+  "g": "The company imports oil from several countries.",
+  "d": "The company imports petroleum from several countries.",
+  "vi": "Công ty nhập khẩu dầu từ nhiều nước."
+ },
+ "loud": {
+  "s": [
+   "noisy",
+   "deafening"
+  ],
+  "g": "The music was too loud for a conversation.",
+  "d": "The music was too noisy for a conversation.",
+  "vi": "Âm nhạc quá to để trò chuyện."
+ },
+ "sole": {
+  "s": [
+   "only",
+   "single"
+  ],
+  "g": "She is the sole owner of the company.",
+  "d": "She is the only owner of the company.",
+  "vi": "Cô ấy là chủ sở hữu duy nhất của công ty (nghĩa duy nhất)."
+ },
+ "pour": null,
+ "propose": {
+  "s": [
+   "suggest",
+   "put forward",
+   "recommend"
+  ],
+  "g": "I propose that we postpone the meeting until Friday.",
+  "d": "I suggest that we postpone the meeting until Friday.",
+  "vi": "Tôi đề xuất hoãn cuộc họp đến thứ Sáu."
+ }
+}
