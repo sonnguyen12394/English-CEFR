@@ -9,10 +9,11 @@ const cu=s.slice(i,j);
 const ve=x=>cu.match(x)[0];
 const dnB=ve(/\$\{dn\?`<p class="pm-h">Đồng nghĩa TOEIC<\/p>[\s\S]*?<\/div>`:''\}/),mB=ve(/\$\{e&&e\.m&&e\.m\.length\?[\s\S]*?:''\}/),bB=ve(/\$\{e&&e\.b&&e\.b\.length\?[\s\S]*?:''\}/),
  hB=ve(/\$\{ht&&ht\.length\?`<p class="pm-h">Họ từ[\s\S]*?:''\}\$\{!\(ht&&ht\.length\)&&fam\.length\?[\s\S]*?:''\}/),cB=ve(/\$\{cum\.length\?[\s\S]*?:''\}/);
+const nhB='${nh.length?`<p class="pm-h">Dễ nhầm · Part 2, 5 hay gài</p><ul class="ht-l">${nh.map(n=>`<li><b>${esc(n[0])}</b> <span class="note">(${esc(n[1])})</span> · ${esc(n[2])}</li>`).join(\'\')}</ul>`:\'\'}';
 const dau=cu.slice(0,cu.indexOf('return `'));
 // dựng lại thân bằng cách ghép các khối gốc theo thứ tự mới (giữ nguyên mã từng khối)
-const than='return `<details class="pmore cdung"${cdOpen?\' open\':\'\'}><summary>Xem thêm: ${ten.join(\', \')}</summary>'+cB+'\n'+mB+'\n'+hB+'\n'+bB+'\n'+dnB+'</details>`}';
-const moi2=dau+'/*🧱KT*/const cdM=!!(e&&e.m&&e.m.length),cdB=!!(e&&e.b&&e.b.length),hasH=!!(ht&&ht.length)||fam.length>0;\n const ten=[cum.length?\'cụm từ\':\'\',cdM?\'mẫu câu\':\'\',hasH?\'họ từ\':\'\',cdB?\'lưu ý\':\'\',dn?\'đồng nghĩa\':\'\'].filter(Boolean);if(!ten.length)return \'\';\n '+than;
+const than='return `<details class="pmore cdung"${cdOpen?\' open\':\'\'}><summary>Xem thêm: ${ten.join(\', \')}</summary>'+dnB+'\n'+hB+'\n'+nhB+'\n'+cB+'\n'+mB+'\n'+bB+'</details>`}';
+const moi2=dau+'/*🧱KT*/const cdM=!!(e&&e.m&&e.m.length),cdB=!!(e&&e.b&&e.b.length),hasH=!!(ht&&ht.length)||fam.length>0;\n const nh=Array.isArray(X.nh)?X.nh:[];const ten=[dn?\'đồng nghĩa\':\'\',hasH?\'họ từ\':\'\',nh.length?\'dễ nhầm\':\'\',cum.length?\'cụm từ\':\'\',cdM?\'mẫu câu\':\'\',cdB?\'lưu ý\':\'\'].filter(Boolean);if(!ten.length)return \'\';\n '+than;
 s=s.slice(0,i)+moi2+s.slice(j);
 // 5) Từ điển: "Xem thêm về loại từ" (vị trí, bẫy Part 5) xuống sau phần Xem thêm
 one("${posL(x.pos).map(p=>posMore(x,p)).join('')}${cdHtml(x)}","${cdHtml(x)}${posL(x.pos).map(p=>posMore(x,p)).join('')}");
