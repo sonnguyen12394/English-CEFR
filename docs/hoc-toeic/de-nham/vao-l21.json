@@ -1,0 +1,393 @@
+[
+ {
+  "w": "unclear",
+  "pos": "adjective",
+  "vi": "không rõ ràng",
+  "ex": "The instructions in the manual are unclear.",
+  "exVi": "Hướng dẫn trong sổ tay sử dụng chưa rõ ràng.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "clear",
+    "adjective",
+    "rõ"
+   ],
+   [
+    "clearly",
+    "adverb",
+    "rõ ràng"
+   ]
+  ],
+  "luuY": [
+   "Trái nghĩa: clear. Trạng từ: unclearly (ít dùng).",
+   "Cụm: remain unclear (vẫn chưa rõ)."
+  ]
+ },
+ {
+  "w": "unemployment",
+  "pos": "noun",
+  "vi": "tình trạng thất nghiệp",
+  "ex": "The unemployment rate fell for the third month in a row.",
+  "exVi": "Tỉ lệ thất nghiệp giảm trong tháng thứ ba liên tiếp.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "employ",
+    "verb",
+    "thuê"
+   ],
+   [
+    "unemployed",
+    "adjective",
+    "thất nghiệp"
+   ],
+   [
+    "employee",
+    "noun",
+    "nhân viên"
+   ],
+   [
+    "employer",
+    "noun",
+    "người sử dụng lao động"
+   ],
+   [
+    "employment",
+    "noun",
+    "việc làm"
+   ]
+  ],
+  "luuY": [
+   "Không đếm được. Tính từ: unemployed (thất nghiệp).",
+   "Trái nghĩa: employment (việc làm)."
+  ]
+ },
+ {
+  "w": "unite",
+  "pos": "verb",
+  "vi": "hợp nhất, đoàn kết",
+  "ex": "The two firms plan to unite under one brand.",
+  "exVi": "Hai công ty dự định hợp nhất dưới một thương hiệu.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "union",
+    "noun",
+    "công đoàn"
+   ],
+   [
+    "united",
+    "adjective",
+    "thống nhất"
+   ],
+   [
+    "unity",
+    "noun",
+    "sự thống nhất"
+   ]
+  ],
+  "luuY": [
+   "Họ từ: united (adj), unity (n, sự thống nhất), union (n, liên minh; công đoàn).",
+   "Tên riêng: the United States, the United Kingdom."
+  ]
+ },
+ {
+  "w": "universal",
+  "pos": "adjective",
+  "vi": "phổ biến, chung cho mọi người",
+  "ex": "This charger has a universal plug that fits most outlets.",
+  "exVi": "Bộ sạc này có đầu cắm đa năng, vừa với hầu hết ổ điện.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "universe",
+    "noun",
+    "vũ trụ"
+   ],
+   [
+    "universally",
+    "adverb",
+    "một cách phổ biến"
+   ]
+  ],
+  "luuY": [
+   "Họ từ: universe (n), universally (adv), university (n, khác nghĩa).",
+   "Cụm: universal design, universal access."
+  ]
+ },
+ {
+  "w": "unlikely",
+  "pos": "adjective",
+  "vi": "không chắc xảy ra",
+  "ex": "It is unlikely that the shipment will arrive today.",
+  "exVi": "Lô hàng khó có khả năng đến trong hôm nay.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "likely",
+    "adjective",
+    "có khả năng"
+   ],
+   [
+    "likelihood",
+    "noun",
+    "khả năng"
+   ]
+  ],
+  "luuY": [
+   "Trái nghĩa: likely. Unlikely tận cùng -ly nhưng là tính từ, không phải trạng từ.",
+   "Mẫu: be likely to V ↔ be unlikely to V."
+  ]
+ },
+ {
+  "w": "wake",
+  "pos": "verb",
+  "vi": "thức dậy, đánh thức",
+  "ex": "Please wake me at six for my early flight.",
+  "exVi": "Vui lòng gọi tôi dậy lúc sáu giờ cho chuyến bay sớm.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "awake",
+    "adjective",
+    "thức"
+   ],
+   [
+    "awaken",
+    "verb",
+    "đánh thức"
+   ]
+  ],
+  "luuY": [
+   "Chia: wake – woke – woken. Cụm: wake up (thức dậy), wake-up call (cuộc gọi báo thức).",
+   "Gần nghĩa: awake (tỉnh)."
+  ]
+ },
+ {
+  "w": "weakness",
+  "pos": "noun",
+  "vi": "điểm yếu",
+  "ex": "The report lists the strengths and weaknesses of each plan.",
+  "exVi": "Báo cáo liệt kê điểm mạnh và điểm yếu của từng kế hoạch.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "weak",
+    "adjective",
+    "yếu"
+   ],
+   [
+    "weaken",
+    "verb",
+    "làm yếu đi"
+   ]
+  ],
+  "luuY": [
+   "Trái nghĩa: strength. Tính từ: weak; trạng từ: weakly.",
+   "Đếm được khi nói điểm yếu: weaknesses."
+  ]
+ },
+ {
+  "w": "wealth",
+  "pos": "noun",
+  "vi": "sự giàu có, của cải; vô số",
+  "ex": "The website offers a wealth of information for new investors.",
+  "exVi": "Trang web cung cấp vô số thông tin cho nhà đầu tư mới.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "wealthy",
+    "adjective",
+    "giàu có"
+   ]
+  ],
+  "luuY": [
+   "Họ từ: wealthy (adj, giàu có). Danh từ không đếm được.",
+   "Cụm: a wealth of (rất nhiều)."
+  ]
+ },
+ {
+  "w": "weekly",
+  "pos": "adjective / adverb",
+  "vi": "hằng tuần; mỗi tuần một lần",
+  "ex": "We hold a weekly meeting on Monday mornings.",
+  "exVi": "Chúng tôi họp hằng tuần vào sáng thứ Hai.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "week",
+    "noun",
+    "tuần"
+   ],
+   [
+    "weekday",
+    "noun",
+    "ngày thường"
+   ]
+  ],
+  "luuY": [
+   "Weekly vừa là tính từ vừa là trạng từ. Danh từ: a weekly (tạp chí ra hằng tuần).",
+   "Cùng nhóm: daily, monthly, yearly."
+  ]
+ },
+ {
+  "w": "wherever",
+  "pos": "conjunction",
+  "vi": "bất cứ nơi nào",
+  "ex": "You can work wherever you have a stable internet connection.",
+  "exVi": "Bạn có thể làm việc ở bất cứ đâu có kết nối mạng ổn định.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "= at any place that. Cùng nhóm: whenever (bất cứ khi nào), whoever (bất cứ ai), whatever.",
+   "Đứng đầu mệnh đề phụ."
+  ]
+ },
+ {
+  "w": "whisper",
+  "pos": "verb / noun",
+  "vi": "thì thầm; lời thì thầm",
+  "ex": "Please whisper when you speak in the quiet reading room.",
+  "exVi": "Vui lòng nói thì thầm khi ở trong phòng đọc yên tĩnh.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Danh từ đếm được: a whisper. Gần nghĩa: murmur.",
+   "Trái nghĩa: shout."
+  ]
+ },
+ {
+  "w": "widely",
+  "pos": "adverb",
+  "vi": "rộng rãi, phổ biến",
+  "ex": "This software is widely used in small offices.",
+  "exVi": "Phần mềm này được dùng rộng rãi ở các văn phòng nhỏ.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "wide",
+    "adjective",
+    "rộng"
+   ],
+   [
+    "widen",
+    "verb",
+    "mở rộng"
+   ],
+   [
+    "width",
+    "noun",
+    "chiều rộng"
+   ]
+  ],
+  "luuY": [
+   "Tính từ: wide (rộng). Cụm: widely known, widely used.",
+   "Part 5: widely (adv) đứng trước V3."
+  ]
+ },
+ {
+  "w": "wine",
+  "pos": "noun",
+  "vi": "rượu vang",
+  "ex": "The restaurant has a large wine list for dinner guests.",
+  "exVi": "Nhà hàng có danh sách rượu vang phong phú cho khách ăn tối.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "winery",
+    "noun",
+    "nhà máy rượu"
+   ]
+  ],
+  "luuY": [
+   "Không đếm được khi nói chung; đếm được khi nói loại: a red wine.",
+   "Part 1: wine glasses (ly rượu)."
+  ]
+ },
+ {
+  "w": "wise",
+  "pos": "adjective",
+  "vi": "khôn ngoan, sáng suốt",
+  "ex": "It was wise to book the hotel early.",
+  "exVi": "Đặt khách sạn sớm là quyết định sáng suốt.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "wisely",
+    "adverb",
+    "khôn ngoan"
+   ],
+   [
+    "wisdom",
+    "noun",
+    "sự khôn ngoan"
+   ]
+  ],
+  "luuY": [
+   "Danh từ: wisdom; trạng từ: wisely. Trái nghĩa: unwise.",
+   "Mẫu: It is wise to V."
+  ]
+ },
+ {
+  "w": "witness",
+  "pos": "noun / verb",
+  "vi": "nhân chứng; chứng kiến",
+  "ex": "A witness must sign the contract with both parties.",
+  "exVi": "Một người làm chứng phải ký hợp đồng cùng hai bên.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Danh từ đếm được: a witness. Động từ: witness (chứng kiến).",
+   "Cụm: eyewitness (nhân chứng trực tiếp)."
+  ]
+ },
+ {
+  "w": "yard",
+  "pos": "noun",
+  "vi": "sân; đơn vị đo yard",
+  "ex": "The delivery truck is waiting in the back yard.",
+  "exVi": "Xe giao hàng đang đợi ở sân sau.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Hai nghĩa: sân (nhà, kho) và đơn vị đo yard (khoảng 0,9 mét).",
+   "Cụm: backyard (sân sau), shipyard (xưởng đóng tàu)."
+  ]
+ },
+ {
+  "w": "zone",
+  "pos": "noun",
+  "vi": "khu vực, vùng",
+  "ex": "Parking is not allowed in the loading zone.",
+  "exVi": "Không được đỗ xe trong khu vực bốc dỡ hàng.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "zoning",
+    "noun",
+    "quy hoạch khu vực"
+   ]
+  ],
+  "luuY": [
+   "Cụm: time zone (múi giờ), loading zone, parking zone.",
+   "Gần nghĩa: area, region."
+  ]
+ }
+]

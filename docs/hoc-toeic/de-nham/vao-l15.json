@@ -1,0 +1,5035 @@
+[
+ {
+  "w": "modest",
+  "pos": "adjective",
+  "vi": "vừa phải, khiêm tốn",
+  "ex": "The hotel offers rooms at a modest price.",
+  "exVi": "Khách sạn có phòng với giá vừa phải.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "modesty",
+    "noun",
+    "sự khiêm tốn"
+   ]
+  ],
+  "luuY": [
+   "Hai nghĩa: vừa phải (modest income, price); khiêm tốn (người).",
+   "Họ từ: modesty (n), modestly (adv)."
+  ]
+ },
+ {
+  "w": "browse",
+  "pos": "verb / noun",
+  "vi": "xem lướt, duyệt; sự xem lướt",
+  "ex": "You can browse our full catalog online.",
+  "exVi": "Bạn có thể xem lướt toàn bộ danh mục của chúng tôi trực tuyến.",
+  "coNg": true,
+  "dn": null,
+  "ht": [
+   [
+    "browser",
+    "noun",
+    "trình duyệt"
+   ],
+   [
+    "browsing",
+    "noun",
+    "việc duyệt web"
+   ]
+  ],
+  "luuY": [
+   "Cửa hàng: browse = xem hàng, chưa định mua; Just browsing = chỉ xem thôi.",
+   "Họ từ: browser (n, trình duyệt web)."
+  ]
+ },
+ {
+  "w": "alike",
+  "pos": "adjective / adverb",
+  "vi": "giống nhau; như nhau",
+  "ex": "The twins look so alike that few people can tell them apart.",
+  "exVi": "Hai anh em sinh đôi giống nhau đến mức ít ai phân biệt được.",
+  "coNg": true,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Alike chỉ đứng sau động từ, không đứng trước danh từ (alike twins sai; similar twins đúng).",
+   "Cụm A and B alike = cả A lẫn B."
+  ]
+ },
+ {
+  "w": "shoot",
+  "pos": "verb / noun",
+  "vi": "quay phim, chụp ảnh; bắn; buổi quay, buổi chụp",
+  "ex": "The commercial was shot in a small coastal town.",
+  "exVi": "Quảng cáo được quay ở một thị trấn ven biển nhỏ.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Chia: shoot - shot - shot. Quay phim, chụp ảnh: shoot a film, a commercial. Nghĩa bắn: shoot at sb.",
+   "Danh từ: photo shoot (buổi chụp ảnh)."
+  ]
+ },
+ {
+  "w": "authorization",
+  "pos": "noun",
+  "vi": "sự cho phép, giấy ủy quyền",
+  "ex": "You need written authorization to enter the lab.",
+  "exVi": "Bạn cần giấy cho phép bằng văn bản để vào phòng thí nghiệm.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "authorize",
+    "verb",
+    "ủy quyền"
+   ],
+   [
+    "authorise",
+    "verb",
+    "ủy quyền"
+   ],
+   [
+    "authority",
+    "noun",
+    "thẩm quyền"
+   ],
+   [
+    "unauthorized",
+    "adjective",
+    "trái phép"
+   ]
+  ],
+  "luuY": [
+   "Mỹ: authorization; Anh: authorisation. Cụm: written authorization, authorization form.",
+   "Họ từ: authorize (v), authorized (adj), authority (n)."
+  ]
+ },
+ {
+  "w": "alter",
+  "pos": "verb",
+  "vi": "thay đổi, chỉnh sửa",
+  "ex": "We had to alter the plan after the budget cut.",
+  "exVi": "Chúng tôi phải thay đổi kế hoạch sau khi ngân sách bị cắt.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "alteration",
+    "noun",
+    "sự chỉnh sửa"
+   ]
+  ],
+  "luuY": [
+   "Trang trọng hơn change. Họ từ: alteration (n, sự thay đổi; việc sửa quần áo).",
+   "Dễ nhầm: alter (thay đổi) khác altar (bàn thờ)."
+  ]
+ },
+ {
+  "w": "flag",
+  "pos": "verb / noun",
+  "vi": "đánh dấu để lưu ý; lá cờ",
+  "ex": "Please flag any urgent messages in your inbox.",
+  "exVi": "Hãy đánh dấu mọi tin nhắn khẩn trong hộp thư của bạn.",
+  "coNg": true,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Chia: flag - flagged (gấp đôi g). Động từ: đánh dấu để lưu ý (flag an email); flag down = vẫy dừng.",
+   "Danh từ: lá cờ; cờ đánh dấu trong phần mềm."
+  ]
+ },
+ {
+  "w": "detach",
+  "pos": "verb",
+  "vi": "tháo ra, gỡ ra",
+  "ex": "Detach the form along the dotted line.",
+  "exVi": "Hãy xé tờ mẫu theo đường chấm chấm.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "detachment",
+    "noun",
+    "sự tách rời"
+   ],
+   [
+    "detachable",
+    "adjective",
+    "tháo rời được"
+   ]
+  ],
+  "luuY": [
+   "Trái nghĩa: attach. Họ từ: detachable (adj, tháo rời được), detached (adj, tách rời; xa cách).",
+   "Anh: a detached house = nhà riêng lẻ."
+  ]
+ },
+ {
+  "w": "corresponding",
+  "pos": "adjective",
+  "vi": "tương ứng",
+  "ex": "Match each name with the corresponding photo.",
+  "exVi": "Hãy ghép mỗi cái tên với bức ảnh tương ứng.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "correspond",
+    "verb",
+    "tương ứng"
+   ],
+   [
+    "correspondence",
+    "noun",
+    "thư từ"
+   ],
+   [
+    "correspondent",
+    "noun",
+    "phóng viên"
+   ]
+  ],
+  "luuY": [
+   "Họ từ: correspond (v, tương ứng: correspond to; trao đổi thư từ: correspond with), correspondence (n, thư từ).",
+   "Correspondent (n) = phóng viên thường trú."
+  ]
+ },
+ {
+  "w": "deactivate",
+  "pos": "verb",
+  "vi": "vô hiệu hóa, tắt",
+  "ex": "Call the bank to deactivate a stolen card.",
+  "exVi": "Hãy gọi ngân hàng để vô hiệu hóa thẻ bị mất cắp.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "activate",
+    "verb",
+    "kích hoạt"
+   ],
+   [
+    "active",
+    "adjective",
+    "năng động"
+   ]
+  ],
+  "luuY": [
+   "Trái nghĩa: activate. Gần nghĩa: disable, turn off.",
+   "Họ từ: active (adj), activation (n)."
+  ]
+ },
+ {
+  "w": "uncollected",
+  "pos": "adjective",
+  "vi": "chưa được nhận, chưa thu gom",
+  "ex": "Uncollected parcels are returned after ten days.",
+  "exVi": "Bưu kiện chưa được nhận sẽ bị trả lại sau mười ngày.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "collect",
+    "verb",
+    "thu thập"
+   ],
+   [
+    "collection",
+    "noun",
+    "bộ sưu tập"
+   ],
+   [
+    "collector",
+    "noun",
+    "nhà sưu tập"
+   ]
+  ],
+  "luuY": [
+   "Uncollected = chưa ai đến nhận hoặc chưa được thu gom: uncollected waste (rác chưa thu).",
+   "Họ từ: collect (v), collection (n)."
+  ]
+ },
+ {
+  "w": "span",
+  "pos": "verb / noun",
+  "vi": "bắc ngang, kéo dài; khoảng, nhịp",
+  "ex": "A new footbridge spans the river near the station.",
+  "exVi": "Một cây cầu bộ hành mới bắc qua sông gần nhà ga.",
+  "coNg": true,
+  "dn": null,
+  "ht": [
+   [
+    "spanning",
+    "adjective",
+    "trải dài"
+   ]
+  ],
+  "luuY": [
+   "Danh từ: attention span (khả năng tập trung), life span (tuổi thọ), time span.",
+   "Chia: span - spanned."
+  ]
+ },
+ {
+  "w": "gorge",
+  "pos": "noun",
+  "vi": "hẻm núi",
+  "ex": "A narrow river runs through the gorge.",
+  "exVi": "Một con sông hẹp chảy qua hẻm núi.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Danh từ: hẻm núi hẹp, vách dựng. Động từ gorge on = ăn ngấu nghiến (ít gặp).",
+   "Số nhiều: gorges."
+  ]
+ },
+ {
+  "w": "lookout",
+  "pos": "noun",
+  "vi": "điểm quan sát; người canh gác",
+  "ex": "We climbed to the lookout to enjoy the view.",
+  "exVi": "Chúng tôi leo lên điểm quan sát để ngắm cảnh.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "On the lookout for sth = để mắt tìm. Danh từ: điểm quan sát; người canh gác.",
+   "Viết liền lookout (n); động từ là look out."
+  ]
+ },
+ {
+  "w": "poll",
+  "pos": "verb / noun",
+  "vi": "thăm dò ý kiến; cuộc thăm dò",
+  "ex": "The magazine polled readers about their favorite brands.",
+  "exVi": "Tạp chí đã thăm dò ý kiến độc giả về thương hiệu yêu thích.",
+  "coNg": true,
+  "dn": null,
+  "ht": [
+   [
+    "pollster",
+    "noun",
+    "người thăm dò"
+   ]
+  ],
+  "luuY": [
+   "Poll = cuộc thăm dò; the polls cũng là nơi bỏ phiếu.",
+   "Gần nghĩa: survey (khảo sát rộng, chi tiết hơn)."
+  ]
+ },
+ {
+  "w": "anonymous",
+  "pos": "adjective",
+  "vi": "ẩn danh, giấu tên",
+  "ex": "The survey is anonymous, so please be honest.",
+  "exVi": "Khảo sát này ẩn danh, nên xin hãy trả lời thật lòng.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "anonymity",
+    "noun",
+    "sự ẩn danh"
+   ]
+  ],
+  "luuY": [
+   "Trạng từ: anonymously. Danh từ: anonymity (sự ẩn danh).",
+   "Dễ nhầm: anonymous (giấu tên) khác unanimous (nhất trí)."
+  ]
+ },
+ {
+  "w": "surcharge",
+  "pos": "noun",
+  "vi": "phụ phí",
+  "ex": "A small surcharge applies to late bookings.",
+  "exVi": "Đặt chỗ muộn sẽ chịu một khoản phụ phí nhỏ.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "charge",
+    "noun",
+    "phí"
+   ],
+   [
+    "recharge",
+    "verb",
+    "sạc lại"
+   ],
+   [
+    "rechargeable",
+    "adjective",
+    "sạc lại được"
+   ]
+  ],
+  "luuY": [
+   "Phụ phí thêm ngoài giá chính. Cụm: fuel surcharge, late surcharge.",
+   "Gần nghĩa: additional fee."
+  ]
+ },
+ {
+  "w": "haul",
+  "pos": "verb / noun",
+  "vi": "kéo, vận chuyển; chặng vận chuyển",
+  "ex": "Two trucks will haul the equipment to the new site.",
+  "exVi": "Hai chiếc xe tải sẽ chở thiết bị đến địa điểm mới.",
+  "coNg": true,
+  "dn": null,
+  "ht": [
+   [
+    "haulage",
+    "noun",
+    "việc vận chuyển"
+   ],
+   [
+    "hauler",
+    "noun",
+    "người vận chuyển"
+   ]
+  ],
+  "luuY": [
+   "Danh từ: long-haul flight = chuyến bay đường dài. Động từ: kéo, chở nặng; haul away = chở đi.",
+   "Chia: haul - hauled."
+  ]
+ },
+ {
+  "w": "payable",
+  "pos": "adjective",
+  "vi": "phải trả, có thể thanh toán",
+  "ex": "The fee is payable by bank transfer only.",
+  "exVi": "Khoản phí chỉ được thanh toán bằng chuyển khoản ngân hàng.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "pay",
+    "verb",
+    "trả tiền"
+   ],
+   [
+    "payment",
+    "noun",
+    "khoản thanh toán"
+   ],
+   [
+    "payer",
+    "noun",
+    "người trả tiền"
+   ],
+   [
+    "repay",
+    "verb",
+    "hoàn trả"
+   ]
+  ],
+  "luuY": [
+   "Giới từ: payable by (cách trả), payable to (người nhận), payable within (thời hạn).",
+   "Accounts payable = các khoản phải trả."
+  ]
+ },
+ {
+  "w": "omit",
+  "pos": "verb",
+  "vi": "bỏ sót, lược bỏ",
+  "ex": "Do not omit your phone number from the form.",
+  "exVi": "Đừng bỏ sót số điện thoại trong mẫu đơn.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "omission",
+    "noun",
+    "sự bỏ sót"
+   ]
+  ],
+  "luuY": [
+   "Chia: omit - omitted (gấp đôi t). Danh từ: omission (sự bỏ sót).",
+   "Gần nghĩa: leave out."
+  ]
+ },
+ {
+  "w": "obscure",
+  "pos": "verb / adjective",
+  "vi": "che khuất; ít người biết, khó hiểu",
+  "ex": "The sign was obscured by a tree branch.",
+  "exVi": "Biển báo bị cành cây che khuất.",
+  "coNg": true,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Tính từ: ít người biết, khó hiểu (an obscure writer). Động từ: che khuất.",
+   "Họ từ: obscurity (n, sự mờ mịt; sự vô danh)."
+  ]
+ },
+ {
+  "w": "guardian",
+  "pos": "noun",
+  "vi": "người giám hộ",
+  "ex": "A parent or guardian must sign the permission slip.",
+  "exVi": "Cha mẹ hoặc người giám hộ phải ký giấy cho phép.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "guard",
+    "noun",
+    "người bảo vệ"
+   ],
+   [
+    "guardianship",
+    "noun",
+    "quyền giám hộ"
+   ]
+  ],
+  "luuY": [
+   "Hai nghĩa: người giám hộ (legal guardian); người bảo vệ, gìn giữ. Giới từ: guardian of sth.",
+   "Số nhiều: guardians."
+  ]
+ },
+ {
+  "w": "dependence",
+  "pos": "noun",
+  "vi": "sự phụ thuộc",
+  "ex": "The firm wants to reduce its dependence on one supplier.",
+  "exVi": "Công ty muốn giảm sự phụ thuộc vào một nhà cung cấp.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "depend",
+    "verb",
+    "phụ thuộc"
+   ],
+   [
+    "dependent",
+    "adjective",
+    "phụ thuộc"
+   ],
+   [
+    "independent",
+    "adjective",
+    "độc lập"
+   ]
+  ],
+  "luuY": [
+   "Giới từ: dependence on / upon sth. Trái nghĩa: independence.",
+   "Dễ nhầm: dependence (n, sự phụ thuộc) khác dependent (adj: phụ thuộc; n: người phụ thuộc)."
+  ]
+ },
+ {
+  "w": "applaud",
+  "pos": "verb",
+  "vi": "vỗ tay khen, hoan nghênh",
+  "ex": "Residents applauded the decision to rebuild the library.",
+  "exVi": "Cư dân hoan nghênh quyết định xây lại thư viện.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "applause",
+    "noun",
+    "tràng pháo tay"
+   ]
+  ],
+  "luuY": [
+   "Hai nghĩa: vỗ tay; khen ngợi, hoan nghênh.",
+   "Danh từ: applause (không đếm được: tràng vỗ tay)."
+  ]
+ },
+ {
+  "w": "adore",
+  "pos": "verb",
+  "vi": "rất thích, yêu mến",
+  "ex": "The children adored the puppet show.",
+  "exVi": "Bọn trẻ rất thích buổi diễn múa rối.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "adorable",
+    "adjective",
+    "đáng yêu"
+   ],
+   [
+    "adoration",
+    "noun",
+    "sự yêu mến"
+   ]
+  ],
+  "luuY": [
+   "Mạnh hơn like, love; giọng thân mật.",
+   "Họ từ: adorable (adj, đáng yêu), adoration (n, sự yêu mến)."
+  ]
+ },
+ {
+  "w": "devote",
+  "pos": "verb",
+  "vi": "dành hết cho, cống hiến",
+  "ex": "She devoted her weekends to training new volunteers.",
+  "exVi": "Cô ấy dành các cuối tuần để huấn luyện tình nguyện viên mới.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "devotion",
+    "noun",
+    "sự tận tâm"
+   ],
+   [
+    "devoted",
+    "adjective",
+    "tận tụy"
+   ]
+  ],
+  "luuY": [
+   "Giới từ luôn là to: devote time to V-ing (không dùng devote time to V nguyên mẫu).",
+   "Họ từ: devoted (adj, tận tụy), devotion (n, sự cống hiến)."
+  ]
+ },
+ {
+  "w": "splendid",
+  "pos": "adjective",
+  "vi": "lộng lẫy, tuyệt vời",
+  "ex": "The hotel has a splendid view of the lake.",
+  "exVi": "Khách sạn có tầm nhìn tuyệt đẹp ra hồ.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "splendor",
+    "noun",
+    "vẻ lộng lẫy"
+   ]
+  ],
+  "luuY": [
+   "Trạng từ: splendidly. Gần nghĩa: magnificent, wonderful.",
+   "Họ từ: splendor (Mỹ) / splendour (Anh) (n, vẻ lộng lẫy)."
+  ]
+ },
+ {
+  "w": "splatter",
+  "pos": "verb / noun",
+  "vi": "bắn tung tóe; vệt bắn",
+  "ex": "Paint splatters on the floor when the can tips over.",
+  "exVi": "Sơn bắn tung tóe xuống sàn khi thùng bị đổ.",
+  "coNg": true,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Gần nghĩa: splash, spatter (bắn tung tóe).",
+   "Chia: splatter - splattered."
+  ]
+ },
+ {
+  "w": "noticeable",
+  "pos": "adjective",
+  "vi": "đáng chú ý, rõ rệt",
+  "ex": "There was a noticeable improvement in customer satisfaction after the changes.",
+  "exVi": "Sự hài lòng của khách hàng được cải thiện rõ rệt sau những thay đổi.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "notice",
+    "noun",
+    "thông báo"
+   ],
+   [
+    "noticeably",
+    "adverb",
+    "rõ rệt"
+   ],
+   [
+    "unnoticed",
+    "adjective",
+    "không ai để ý"
+   ]
+  ],
+  "luuY": [
+   "Trạng từ: noticeably. Họ từ: notice (n, v).",
+   "Gần nghĩa: visible, clear."
+  ]
+ },
+ {
+  "w": "noticeably",
+  "pos": "adverb",
+  "vi": "một cách rõ rệt",
+  "ex": "Sales were noticeably higher in the second quarter than in the first.",
+  "exVi": "Doanh số quý hai cao hơn quý một một cách rõ rệt.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "notice",
+    "noun",
+    "thông báo"
+   ],
+   [
+    "noticeable",
+    "adjective",
+    "đáng chú ý"
+   ],
+   [
+    "unnoticed",
+    "adjective",
+    "không ai để ý"
+   ]
+  ],
+  "luuY": [
+   "Part 5: hay đứng trước tính từ so sánh (higher, better): noticeably higher.",
+   "Gần nghĩa: markedly, significantly."
+  ]
+ },
+ {
+  "w": "idle",
+  "pos": "adjective / verb",
+  "vi": "nhàn rỗi, không hoạt động",
+  "ex": "The idle equipment in the warehouse will be sold next month.",
+  "exVi": "Thiết bị không hoạt động trong kho sẽ được bán vào tháng sau.",
+  "coNg": true,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Tính từ: nhàn rỗi, không hoạt động. Động từ: (động cơ) chạy không tải.",
+   "idle đọc giống hệt idol (thần tượng) nhưng khác nghĩa."
+  ]
+ },
+ {
+  "w": "machinist",
+  "pos": "noun",
+  "vi": "thợ vận hành máy",
+  "ex": "The factory is hiring two experienced machinists for the night shift.",
+  "exVi": "Nhà máy đang tuyển hai thợ vận hành máy có kinh nghiệm cho ca đêm.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "machine",
+    "noun",
+    "máy móc"
+   ]
+  ],
+  "luuY": [
+   "Họ từ: machine (n), machinery (n, máy móc nói chung, không đếm được).",
+   "Machinist = thợ vận hành máy công cụ."
+  ]
+ },
+ {
+  "w": "tragically",
+  "pos": "adverb",
+  "vi": "một cách bi thảm, đáng tiếc",
+  "ex": "The plant was tragically destroyed in a fire just weeks after it opened.",
+  "exVi": "Nhà máy bị lửa thiêu rụi một cách bi thảm chỉ vài tuần sau khi khai trương.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "tragic",
+    "adjective",
+    "bi thảm"
+   ],
+   [
+    "tragedy",
+    "noun",
+    "thảm kịch"
+   ]
+  ],
+  "luuY": [
+   "Hay đứng đầu câu như trạng từ bình luận.",
+   "Họ từ: tragedy (n, bi kịch), tragic (adj)."
+  ]
+ },
+ {
+  "w": "fluctuate",
+  "pos": "verb",
+  "vi": "dao động, lên xuống thất thường",
+  "ex": "Fuel prices fluctuate sharply, rising one week and falling the next.",
+  "exVi": "Giá nhiên liệu dao động mạnh, tuần này tăng, tuần sau giảm.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "fluctuation",
+    "noun",
+    "sự dao động"
+   ]
+  ],
+  "luuY": [
+   "Danh từ: fluctuation (sự dao động).",
+   "Gần nghĩa: vary; fluctuate nhấn mạnh lên xuống thất thường."
+  ]
+ },
+ {
+  "w": "accelerate",
+  "pos": "verb",
+  "vi": "tăng tốc, đẩy nhanh",
+  "ex": "The company hopes to accelerate growth by opening a second warehouse.",
+  "exVi": "Công ty hy vọng đẩy nhanh tăng trưởng bằng cách mở kho thứ hai.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "acceleration",
+    "noun",
+    "sự tăng tốc"
+   ],
+   [
+    "accelerator",
+    "noun",
+    "chân ga"
+   ]
+  ],
+  "luuY": [
+   "Họ từ: acceleration (n), accelerator (n, chân ga; máy gia tốc). Trái nghĩa: decelerate.",
+   "Gần nghĩa: speed up."
+  ]
+ },
+ {
+  "w": "raw",
+  "pos": "adjective",
+  "vi": "thô, chưa qua chế biến",
+  "ex": "The factory buys raw cotton directly from farms overseas.",
+  "exVi": "Nhà máy mua bông thô trực tiếp từ các trang trại ở nước ngoài.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Cụm hay gặp: raw materials, raw data, raw cotton.",
+   "Raw cũng nghĩa là sống, chưa nấu: raw vegetables."
+  ]
+ },
+ {
+  "w": "substantiate",
+  "pos": "verb",
+  "vi": "chứng minh, chứng thực",
+  "ex": "You must substantiate your claim with receipts and written records.",
+  "exVi": "Bạn phải chứng minh yêu cầu của mình bằng biên lai và hồ sơ ghi chép.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "substantial",
+    "adjective",
+    "đáng kể"
+   ],
+   [
+    "substantially",
+    "adverb",
+    "đáng kể"
+   ],
+   [
+    "substance",
+    "noun",
+    "chất"
+   ]
+  ],
+  "luuY": [
+   "Trang trọng. Gần nghĩa: prove, back up.",
+   "Họ từ: substance (n, chất; nội dung), substantial (adj, đáng kể), unsubstantiated (adj, chưa có bằng chứng)."
+  ]
+ },
+ {
+  "w": "evacuation",
+  "pos": "noun",
+  "vi": "sự sơ tán",
+  "ex": "Employees practiced the evacuation procedure during the monthly fire drill.",
+  "exVi": "Nhân viên diễn tập quy trình sơ tán trong buổi diễn tập phòng cháy hằng tháng.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "evacuate",
+    "verb",
+    "sơ tán"
+   ],
+   [
+    "evacuee",
+    "noun",
+    "người sơ tán"
+   ]
+  ],
+  "luuY": [
+   "Cụm: evacuation route (lối thoát), evacuation drill (diễn tập), emergency evacuation.",
+   "Họ từ: evacuate (v, sơ tán)."
+  ]
+ },
+ {
+  "w": "comprehensive",
+  "pos": "adjective",
+  "vi": "toàn diện, đầy đủ",
+  "ex": "The insurance plan offers comprehensive coverage for all full-time staff.",
+  "exVi": "Gói bảo hiểm cung cấp phạm vi bảo hiểm toàn diện cho mọi nhân viên toàn thời gian.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "comprehend",
+    "verb",
+    "hiểu"
+   ],
+   [
+    "comprehension",
+    "noun",
+    "sự hiểu"
+   ]
+  ],
+  "luuY": [
+   "Dễ nhầm: comprehensive (toàn diện) khác comprehensible (dễ hiểu).",
+   "Họ từ: comprehend (v, hiểu), comprehension (n, sự hiểu)."
+  ]
+ },
+ {
+  "w": "defensive",
+  "pos": "adjective",
+  "vi": "mang tính phòng thủ, tự vệ",
+  "ex": "The manager became defensive when asked about the missed deadline.",
+  "exVi": "Người quản lý trở nên phòng thủ khi bị hỏi về hạn chót đã trễ.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "defend",
+    "verb",
+    "bảo vệ"
+   ],
+   [
+    "defense",
+    "noun",
+    "sự phòng thủ"
+   ],
+   [
+    "defender",
+    "noun",
+    "người bảo vệ"
+   ]
+  ],
+  "luuY": [
+   "Giới từ: defensive about sth.",
+   "Họ từ: defend (v), defense / defence (n, sự bảo vệ), defensively (adv)."
+  ]
+ },
+ {
+  "w": "elusive",
+  "pos": "adjective",
+  "vi": "khó nắm bắt, khó đạt được",
+  "ex": "A stable profit has remained elusive for the young company.",
+  "exVi": "Lợi nhuận ổn định vẫn khó đạt được đối với công ty non trẻ này.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "elude",
+    "verb",
+    "lẩn tránh"
+   ]
+  ],
+  "luuY": [
+   "Hay đi: elusive goal, profit, answer, success.",
+   "Họ từ: elude (v, lẩn tránh; vuột khỏi tầm)."
+  ]
+ },
+ {
+  "w": "hesitation",
+  "pos": "noun",
+  "vi": "sự do dự",
+  "ex": "After a moment's hesitation, the director agreed to sign the contract.",
+  "exVi": "Sau một thoáng do dự, giám đốc đồng ý ký hợp đồng.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "hesitate",
+    "verb",
+    "do dự"
+   ],
+   [
+    "hesitant",
+    "adjective",
+    "ngập ngừng"
+   ]
+  ],
+  "luuY": [
+   "Không đếm được. Cụm: without hesitation, after a moment's hesitation.",
+   "Họ từ: hesitate (v, do dự: hesitate to V), hesitant (adj)."
+  ]
+ },
+ {
+  "w": "imitation",
+  "pos": "noun",
+  "vi": "sự bắt chước; hàng nhái",
+  "ex": "The store was fined for selling a cheap imitation of the brand's bags.",
+  "exVi": "Cửa hàng bị phạt vì bán hàng nhái rẻ tiền của túi hiệu.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "imitate",
+    "verb",
+    "bắt chước"
+   ],
+   [
+    "imitator",
+    "noun",
+    "người bắt chước"
+   ]
+  ],
+  "luuY": [
+   "Hai nghĩa: sự bắt chước; hàng nhái, giả (imitation leather).",
+   "Họ từ: imitate (v), imitator (n)."
+  ]
+ },
+ {
+  "w": "speculation",
+  "pos": "noun",
+  "vi": "sự suy đoán; sự đầu cơ",
+  "ex": "There is speculation that the two firms will merge next year.",
+  "exVi": "Có đồn đoán rằng hai công ty sẽ sáp nhập vào năm tới.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "speculate",
+    "verb",
+    "suy đoán"
+   ],
+   [
+    "speculative",
+    "adjective",
+    "mang tính đầu cơ"
+   ],
+   [
+    "speculator",
+    "noun",
+    "nhà đầu cơ"
+   ]
+  ],
+  "luuY": [
+   "Không đếm được. Hai nghĩa: sự suy đoán; sự đầu cơ.",
+   "Họ từ: speculate (v), speculative (adj), speculator (n, người đầu cơ)."
+  ]
+ },
+ {
+  "w": "respectable",
+  "pos": "adjective",
+  "vi": "đáng kính; khá tốt, đáng kể",
+  "ex": "The team produced a respectable profit despite the slow season.",
+  "exVi": "Nhóm đã tạo ra khoản lợi nhuận khá tốt dù mùa vắng khách.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "respect",
+    "noun",
+    "sự tôn trọng"
+   ],
+   [
+    "respectfully",
+    "adverb",
+    "kính cẩn"
+   ]
+  ],
+  "luuY": [
+   "Dễ nhầm: respectable (đáng kính; khá tốt) khác respectful (tôn trọng, lễ phép) và respective (tương ứng, riêng).",
+   "Họ từ: respect (n, v)."
+  ]
+ },
+ {
+  "w": "adherence",
+  "pos": "noun",
+  "vi": "sự tuân thủ",
+  "ex": "Strict adherence to the safety rules is required on the factory floor.",
+  "exVi": "Phải tuân thủ nghiêm ngặt các quy tắc an toàn trên sàn nhà máy.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "adhere",
+    "verb",
+    "tuân thủ"
+   ],
+   [
+    "adhesive",
+    "noun",
+    "chất kết dính"
+   ],
+   [
+    "adherent",
+    "noun",
+    "người ủng hộ"
+   ]
+  ],
+  "luuY": [
+   "Giới từ luôn to: adherence to sth.",
+   "Họ từ: adhere (v, tuân thủ; dính), adherent (n, người ủng hộ)."
+  ]
+ },
+ {
+  "w": "minimize",
+  "pos": "verb",
+  "vi": "giảm thiểu",
+  "ex": "A good manager tries to maximize profits and minimize costs.",
+  "exVi": "Người quản lý giỏi cố tối đa hoá lợi nhuận và giảm thiểu chi phí.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "minimum",
+    "noun",
+    "mức tối thiểu"
+   ],
+   [
+    "minimal",
+    "adjective",
+    "tối thiểu"
+   ]
+  ],
+  "luuY": [
+   "Anh viết minimise. Trái nghĩa: maximize.",
+   "Họ từ: minimum (n, adj), minimal (adj, tối thiểu)."
+  ]
+ },
+ {
+  "w": "meticulous",
+  "pos": "adjective",
+  "vi": "tỉ mỉ, kỹ lưỡng",
+  "ex": "She keeps meticulous records and checks every number three times.",
+  "exVi": "Cô ghi chép tỉ mỉ và kiểm mỗi con số ba lần.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "meticulously",
+    "adverb",
+    "tỉ mỉ"
+   ]
+  ],
+  "luuY": [
+   "Trạng từ: meticulously. Hay đi: meticulous planning, records.",
+   "Gần nghĩa: careful, thorough, painstaking."
+  ]
+ },
+ {
+  "w": "ridiculous",
+  "pos": "adjective",
+  "vi": "lố bịch, vô lý",
+  "ex": "It is ridiculous to charge customers for a pen.",
+  "exVi": "Thu tiền khách cho một cây bút thì thật vô lý.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "ridicule",
+    "noun",
+    "sự chế nhạo"
+   ]
+  ],
+  "luuY": [
+   "Từ mạnh, giọng thân mật.",
+   "Họ từ: ridicule (n, v: sự chế nhạo; chế nhạo), ridiculously (adv, cực kỳ)."
+  ]
+ },
+ {
+  "w": "ambiguous",
+  "pos": "adjective",
+  "vi": "mơ hồ, nhập nhằng",
+  "ex": "One clause was ambiguous: it could be read in two different ways.",
+  "exVi": "Một điều khoản mơ hồ: có thể hiểu theo hai cách khác nhau.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "ambiguity",
+    "noun",
+    "sự mơ hồ"
+   ],
+   [
+    "ambiguously",
+    "adverb",
+    "mơ hồ"
+   ]
+  ],
+  "luuY": [
+   "Danh từ: ambiguity (sự mơ hồ). Trái nghĩa: clear, unambiguous.",
+   "Dễ nhầm: ambiguous (mơ hồ) khác ambitious (tham vọng)."
+  ]
+ },
+ {
+  "w": "spontaneous",
+  "pos": "adjective",
+  "vi": "tự phát, ngẫu hứng",
+  "ex": "The audience gave a spontaneous round of applause at the end of the talk.",
+  "exVi": "Khán giả tự phát vỗ tay khi bài nói kết thúc.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "spontaneously",
+    "adverb",
+    "tự phát"
+   ]
+  ],
+  "luuY": [
+   "Trạng từ: spontaneously. Danh từ: spontaneity (tính tự phát).",
+   "Trái nghĩa: planned, scheduled."
+  ]
+ },
+ {
+  "w": "exemption",
+  "pos": "noun",
+  "vi": "sự miễn trừ, được miễn",
+  "ex": "Nonprofit groups may apply for an exemption from the registration fee.",
+  "exVi": "Các tổ chức phi lợi nhuận có thể xin miễn lệ phí đăng ký.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "exempt",
+    "adjective",
+    "được miễn"
+   ]
+  ],
+  "luuY": [
+   "Giới từ from.",
+   "Họ từ: exempt (adj, v: được miễn; miễn cho)."
+  ]
+ },
+ {
+  "w": "exclusion",
+  "pos": "noun",
+  "vi": "sự loại trừ",
+  "ex": "The policy lists several exclusions, such as damage caused by floods.",
+  "exVi": "Hợp đồng liệt kê nhiều trường hợp loại trừ, chẳng hạn thiệt hại do lũ lụt.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "exclude",
+    "verb",
+    "loại trừ"
+   ],
+   [
+    "exclusive",
+    "adjective",
+    "độc quyền"
+   ],
+   [
+    "exclusively",
+    "adverb",
+    "chỉ riêng"
+   ]
+  ],
+  "luuY": [
+   "Bảo hiểm: exclusions = các trường hợp không được bồi thường. Giới từ: exclusion from sth.",
+   "Họ từ: exclude (v), exclusive (adj)."
+  ]
+ },
+ {
+  "w": "solemnly",
+  "pos": "adverb",
+  "vi": "một cách trang nghiêm",
+  "ex": "The chairman solemnly promised to protect the pensions of all workers.",
+  "exVi": "Chủ tịch trang nghiêm hứa sẽ bảo vệ lương hưu của mọi công nhân.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "solemn",
+    "adjective",
+    "trang nghiêm"
+   ]
+  ],
+  "luuY": [
+   "Hay đi: solemnly swear / promise / declare.",
+   "Họ từ: solemn (adj, trang nghiêm), solemnity (n)."
+  ]
+ },
+ {
+  "w": "sparingly",
+  "pos": "adverb",
+  "vi": "một cách dè sẻn, tiết kiệm",
+  "ex": "Please use the printer sparingly because the ink supply is low.",
+  "exVi": "Xin hãy dùng máy in dè sẻn vì mực sắp hết.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Sparingly = ít, dè sẻn.",
+   "Họ từ: spare (v, adj: dành dụm; dự phòng), sparing (adj, tiết kiệm)."
+  ]
+ },
+ {
+  "w": "aggravate",
+  "pos": "verb",
+  "vi": "làm trầm trọng thêm",
+  "ex": "Delays in shipping will only aggravate the shortage of parts.",
+  "exVi": "Sự chậm trễ trong vận chuyển sẽ chỉ làm tình trạng thiếu linh kiện trầm trọng thêm.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "aggravation",
+    "noun",
+    "sự trầm trọng thêm"
+   ]
+  ],
+  "luuY": [
+   "Dùng với problem, injury, pain, situation. Mỹ thân mật: aggravate còn là làm bực mình.",
+   "Họ từ: aggravation (n)."
+  ]
+ },
+ {
+  "w": "alleviate",
+  "pos": "verb",
+  "vi": "làm giảm bớt, xoa dịu",
+  "ex": "The new bus lane is expected to alleviate congestion downtown.",
+  "exVi": "Làn xe buýt mới được kỳ vọng sẽ giảm bớt ùn tắc ở trung tâm.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "alleviation",
+    "noun",
+    "sự giảm bớt"
+   ]
+  ],
+  "luuY": [
+   "Hay đi: alleviate pain, stress, congestion, poverty.",
+   "Gần nghĩa: relieve, ease. Danh từ: alleviation."
+  ]
+ },
+ {
+  "w": "surplus",
+  "pos": "noun / adjective",
+  "vi": "số dư thừa, thặng dư",
+  "ex": "The company sold its surplus stock at half price to clear the warehouse.",
+  "exVi": "Công ty bán hàng tồn dư thừa với nửa giá để dọn kho.",
+  "coNg": true,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Trái nghĩa: shortage, deficit. Hay đi: budget surplus, trade surplus.",
+   "Danh từ: lượng dư; tính từ: dư."
+  ]
+ },
+ {
+  "w": "surrender",
+  "pos": "verb / noun",
+  "vi": "giao nộp; đầu hàng",
+  "ex": "Passengers must surrender any sharp objects at the security checkpoint.",
+  "exVi": "Hành khách phải giao nộp mọi vật sắc nhọn ở điểm kiểm tra an ninh.",
+  "coNg": true,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Nghĩa: giao nộp (giấy tờ, vật dụng); đầu hàng. Giới từ: surrender sth to sb; surrender to sth.",
+   "Danh từ: the surrender of sth."
+  ]
+ },
+ {
+  "w": "refrigerator",
+  "pos": "noun",
+  "vi": "tủ lạnh",
+  "ex": "Keep the milk in the refrigerator so it stays cold.",
+  "exVi": "Giữ sữa trong tủ lạnh để sữa luôn lạnh.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "refrigerate",
+    "verb",
+    "làm lạnh"
+   ],
+   [
+    "refrigeration",
+    "noun",
+    "sự làm lạnh"
+   ],
+   [
+    "fridge",
+    "noun",
+    "tủ lạnh"
+   ]
+  ],
+  "luuY": [
+   "Thân mật: fridge.",
+   "Họ từ: refrigerate (v, bảo quản lạnh), refrigeration (n, sự làm lạnh)."
+  ]
+ },
+ {
+  "w": "variable",
+  "pos": "adjective",
+  "vi": "thay đổi, biến đổi",
+  "ex": "Shipping costs are variable and depend on the weight of the parcel.",
+  "exVi": "Phí vận chuyển thay đổi và phụ thuộc vào cân nặng của kiện hàng.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "vary",
+    "verb",
+    "thay đổi"
+   ],
+   [
+    "variation",
+    "noun",
+    "sự biến động"
+   ],
+   [
+    "variably",
+    "adverb",
+    "một cách thay đổi"
+   ],
+   [
+    "variety",
+    "noun",
+    "sự đa dạng"
+   ]
+  ],
+  "luuY": [
+   "Tính từ: thay đổi (variable cost = chi phí biến đổi). Danh từ: biến số.",
+   "Họ từ: vary (v), variation (n), variety (n)."
+  ]
+ },
+ {
+  "w": "apprenticeship",
+  "pos": "noun",
+  "vi": "chương trình học việc, học nghề",
+  "ex": "She completed a two-year apprenticeship before becoming a licensed electrician.",
+  "exVi": "Cô hoàn thành hai năm học nghề trước khi trở thành thợ điện có giấy phép.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "apprentice",
+    "noun",
+    "người học việc"
+   ]
+  ],
+  "luuY": [
+   "Giới từ: apprenticeship in (nghề) / with (nơi học).",
+   "Họ từ: apprentice (n, người học việc)."
+  ]
+ },
+ {
+  "w": "textile",
+  "pos": "noun",
+  "vi": "vải, hàng dệt",
+  "ex": "The region is known for its textile industry and skilled weavers.",
+  "exVi": "Vùng này nổi tiếng với ngành dệt và những thợ dệt lành nghề.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Số nhiều textiles chỉ các loại vải.",
+   "Gần nghĩa: fabric (vải nói chung), cloth."
+  ]
+ },
+ {
+  "w": "wage",
+  "pos": "noun",
+  "vi": "tiền lương theo giờ, tiền công",
+  "ex": "The minimum wage in this state will rise at the start of the year.",
+  "exVi": "Mức lương tối thiểu ở bang này sẽ tăng vào đầu năm.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "wages",
+    "noun",
+    "tiền công"
+   ]
+  ],
+  "luuY": [
+   "Phân biệt: wage (tiền công theo giờ hoặc tuần) khác salary (lương tháng, năm).",
+   "Cụm: wage increase, wage gap (chênh lệch lương)."
+  ]
+ },
+ {
+  "w": "unravel",
+  "pos": "verb",
+  "vi": "tháo gỡ, sờn rách",
+  "ex": "Pull the loose thread carefully or the whole seam will unravel.",
+  "exVi": "Hãy kéo sợi chỉ lỏng cẩn thận, nếu không cả đường may sẽ sờn tung ra.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Hai nghĩa: tháo rối, bung chỉ; làm sáng tỏ, hoặc sụp đổ (plans unravel).",
+   "Anh viết unravelled, Mỹ viết unraveled."
+  ]
+ },
+ {
+  "w": "unplug",
+  "pos": "verb",
+  "vi": "rút phích cắm",
+  "ex": "Always unplug the machine before you clean the filter.",
+  "exVi": "Luôn rút phích cắm máy trước khi vệ sinh bộ lọc.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "plug",
+    "verb",
+    "cắm điện"
+   ]
+  ],
+  "luuY": [
+   "Trái nghĩa: plug in. Danh từ: plug (phích cắm, ổ cắm).",
+   "Chia: unplug - unplugged (gấp đôi g)."
+  ]
+ },
+ {
+  "w": "weave",
+  "pos": "verb",
+  "vi": "dệt",
+  "ex": "The workers weave cotton into fabric on large wooden looms.",
+  "exVi": "Công nhân dệt sợi bông thành vải trên những khung cửi gỗ lớn.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "woven",
+    "adjective",
+    "được dệt, đan"
+   ]
+  ],
+  "luuY": [
+   "Chia: weave - wove - woven. Nghĩa bóng: weave through traffic = len lách.",
+   "Họ từ: weaver (n, thợ dệt)."
+  ]
+ },
+ {
+  "w": "legible",
+  "pos": "adjective",
+  "vi": "dễ đọc, rõ nét",
+  "ex": "Please make sure your signature is legible on the form.",
+  "exVi": "Xin hãy bảo đảm chữ ký của bạn dễ đọc trên mẫu đơn.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "illegible",
+    "adjective",
+    "khó đọc"
+   ]
+  ],
+  "luuY": [
+   "Trái nghĩa: illegible (không đọc được).",
+   "Dễ nhầm: legible (đọc được) khác eligible (đủ điều kiện)."
+  ]
+ },
+ {
+  "w": "feasible",
+  "pos": "adjective",
+  "vi": "khả thi",
+  "ex": "The engineers believe the new schedule is feasible with the current staff.",
+  "exVi": "Các kỹ sư tin rằng lịch mới khả thi với số nhân viên hiện có.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "feasibility",
+    "noun",
+    "tính khả thi"
+   ]
+  ],
+  "luuY": [
+   "Gần nghĩa: workable, possible.",
+   "Danh từ: feasibility; feasibility study = nghiên cứu khả thi."
+  ]
+ },
+ {
+  "w": "purifier",
+  "pos": "noun",
+  "vi": "máy lọc (không khí, nước)",
+  "ex": "Each meeting room has a purifier that cleans the air quietly.",
+  "exVi": "Mỗi phòng họp có một máy lọc làm sạch không khí rất êm.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "purify",
+    "verb",
+    "lọc sạch"
+   ],
+   [
+    "pure",
+    "adjective",
+    "nguyên chất"
+   ]
+  ],
+  "luuY": [
+   "Họ từ: purify (v, làm sạch), pure (adj, tinh khiết), purity (n).",
+   "Đếm được: purifiers."
+  ]
+ },
+ {
+  "w": "smell",
+  "pos": "verb / noun",
+  "vi": "có mùi; mùi",
+  "ex": "If the refrigerator smells unpleasant, empty it and wipe the shelves.",
+  "exVi": "Nếu tủ lạnh có mùi khó chịu, hãy dọn sạch và lau các kệ.",
+  "coNg": true,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Smell là động từ nối, theo sau là tính từ: smells good, không nói smells well.",
+   "Chia: smell - smelled hoặc smelt (Anh)."
+  ]
+ },
+ {
+  "w": "stale",
+  "pos": "adjective",
+  "vi": "cũ; ngột ngạt, tù đọng (không khí)",
+  "ex": "Open a window if the room feels stuffy and the air is stale.",
+  "exVi": "Hãy mở cửa sổ nếu phòng bí và không khí tù đọng.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Hai nghĩa: đồ ăn không còn tươi; không khí ngột ngạt, tù đọng (stale air).",
+   "Trái nghĩa: fresh."
+  ]
+ },
+ {
+  "w": "dust",
+  "pos": "noun / verb",
+  "vi": "bụi; phủi bụi",
+  "ex": "A thin layer of dust covered the shelves in the storage room.",
+  "exVi": "Một lớp bụi mỏng phủ các kệ trong phòng kho.",
+  "coNg": true,
+  "dn": null,
+  "ht": [
+   [
+    "dusty",
+    "adjective",
+    "đầy bụi"
+   ]
+  ],
+  "luuY": [
+   "Danh từ không đếm được.",
+   "Họ từ: dusty (adj, nhiều bụi)."
+  ]
+ },
+ {
+  "w": "harsh",
+  "pos": "adjective",
+  "vi": "mạnh, gắt, khắc nghiệt",
+  "ex": "Harsh detergents can damage the surface of the table.",
+  "exVi": "Chất tẩy mạnh có thể làm hỏng bề mặt bàn.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Hay đi: harsh weather, harsh criticism, harsh chemicals. Trạng từ: harshly.",
+   "Giới từ: harsh on / with / to."
+  ]
+ },
+ {
+  "w": "spray",
+  "pos": "noun / verb",
+  "vi": "xịt, phun; bình xịt",
+  "ex": "Spray a little cleaner on the screen and wipe it gently.",
+  "exVi": "Xịt một ít chất làm sạch lên màn hình rồi lau nhẹ.",
+  "coNg": true,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Chia: spray - sprayed. Danh từ: bình xịt, dạng xịt.",
+   "Cụm: cleaning spray, spray bottle."
+  ]
+ },
+ {
+  "w": "reconnect",
+  "pos": "verb",
+  "vi": "kết nối lại",
+  "ex": "Please reconnect the cable once the technician finishes the repair.",
+  "exVi": "Xin hãy kết nối lại dây cáp khi kỹ thuật viên sửa xong.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "connect",
+    "verb",
+    "kết nối"
+   ],
+   [
+    "disconnect",
+    "verb",
+    "ngắt kết nối"
+   ],
+   [
+    "connection",
+    "noun",
+    "sự kết nối"
+   ]
+  ],
+  "luuY": [
+   "Re- = lại. Trái nghĩa: disconnect.",
+   "Họ từ: connect (v), connection (n)."
+  ]
+ },
+ {
+  "w": "indicator",
+  "pos": "noun",
+  "vi": "đèn báo, chỉ báo",
+  "ex": "A green indicator on the panel shows that the device is ready.",
+  "exVi": "Đèn báo xanh trên bảng điều khiển cho biết thiết bị đã sẵn sàng.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "indicate",
+    "verb",
+    "chỉ ra"
+   ],
+   [
+    "indication",
+    "noun",
+    "dấu hiệu"
+   ],
+   [
+    "indicative",
+    "adjective",
+    "cho thấy"
+   ]
+  ],
+  "luuY": [
+   "Hai nghĩa: đèn báo trên thiết bị; chỉ số (economic indicator).",
+   "Họ từ: indicate (v, cho thấy), indication (n, dấu hiệu)."
+  ]
+ },
+ {
+  "w": "disperse",
+  "pos": "verb",
+  "vi": "giải tán, phân tán",
+  "ex": "The crowd began to disperse as soon as the event ended.",
+  "exVi": "Đám đông bắt đầu giải tán ngay khi sự kiện kết thúc.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "dispersal",
+    "noun",
+    "sự giải tán"
+   ],
+   [
+    "dispersion",
+    "noun",
+    "sự phân tán"
+   ]
+  ],
+  "luuY": [
+   "Gần nghĩa: scatter. Disperse thường dùng cho đám đông, khói, sương.",
+   "Danh từ: dispersal (sự phân tán)."
+  ]
+ },
+ {
+  "w": "disconnect",
+  "pos": "verb",
+  "vi": "ngắt kết nối",
+  "ex": "You must disconnect the power supply before opening the cover.",
+  "exVi": "Bạn phải ngắt nguồn điện trước khi mở nắp.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "connect",
+    "verb",
+    "kết nối"
+   ],
+   [
+    "reconnect",
+    "verb",
+    "kết nối lại"
+   ],
+   [
+    "connection",
+    "noun",
+    "sự kết nối"
+   ]
+  ],
+  "luuY": [
+   "Trái nghĩa: connect.",
+   "Danh từ: disconnection (sự ngắt kết nối)."
+  ]
+ },
+ {
+  "w": "throw",
+  "pos": "verb",
+  "vi": "ném, vứt",
+  "ex": "Empty bottles should not be thrown into the paper recycling bin.",
+  "exVi": "Chai rỗng không được vứt vào thùng tái chế giấy.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Chia: throw - threw - thrown. Throw away = vứt đi.",
+   "Throw a party (thân mật) = tổ chức tiệc."
+  ]
+ },
+ {
+  "w": "reset",
+  "pos": "noun / verb",
+  "vi": "nút đặt lại; đặt lại",
+  "ex": "Hold the reset switch for ten seconds to restore the factory settings.",
+  "exVi": "Giữ công tắc đặt lại mười giây để khôi phục cài đặt gốc.",
+  "coNg": true,
+  "dn": null,
+  "ht": [
+   [
+    "set",
+    "verb",
+    "đặt"
+   ]
+  ],
+  "luuY": [
+   "Chia không đổi: reset - reset - reset.",
+   "Cụm: reset button / switch (nút đặt lại)."
+  ]
+ },
+ {
+  "w": "sore",
+  "pos": "adjective",
+  "vi": "đau, nhức",
+  "ex": "My shoulders were sore after carrying boxes up the stairs all morning.",
+  "exVi": "Vai tôi đau nhức sau khi bê thùng lên cầu thang cả buổi sáng.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Sore throat = đau họng. Sore thường là đau nhức sau vận động hoặc vết đau rát.",
+   "Dễ nhầm: sore (đau) khác sour (chua)."
+  ]
+ },
+ {
+  "w": "solid",
+  "pos": "adjective",
+  "vi": "rắn chắc, vững chắc",
+  "ex": "The company has a solid reputation for reliable service.",
+  "exVi": "Công ty có danh tiếng vững chắc về dịch vụ đáng tin cậy.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "solidify",
+    "verb",
+    "làm rắn lại"
+   ]
+  ],
+  "luuY": [
+   "Nghĩa: rắn; vững chắc; đặc (solid wood, solid oak). Danh từ: chất rắn.",
+   "Trái nghĩa: liquid (lỏng), hollow (rỗng)."
+  ]
+ },
+ {
+  "w": "kiosk",
+  "pos": "noun",
+  "vi": "ki-ốt, trạm tự phục vụ",
+  "ex": "Check in at the kiosk beside the elevator to get your visitor badge.",
+  "exVi": "Hãy làm thủ tục ở ki-ốt cạnh thang máy để nhận thẻ khách.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Nghĩa: trạm tự phục vụ (check-in kiosk); quầy nhỏ bán báo, đồ ăn.",
+   "Số nhiều: kiosks."
+  ]
+ },
+ {
+  "w": "recital",
+  "pos": "noun",
+  "vi": "buổi biểu diễn (âm nhạc)",
+  "ex": "The students will perform at the spring recital in the music hall.",
+  "exVi": "Các học sinh sẽ biểu diễn trong buổi diễn mùa xuân tại hội trường âm nhạc.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Recital = buổi biểu diễn độc tấu hoặc nhóm nhỏ, ít người hơn concert.",
+   "Họ từ: recite (v, đọc thuộc lòng, ngâm)."
+  ]
+ },
+ {
+  "w": "interfere",
+  "pos": "verb",
+  "vi": "gây cản trở, can thiệp",
+  "ex": "Loud construction work may interfere with the morning conference calls.",
+  "exVi": "Việc thi công ồn ào có thể cản trở các cuộc họp điện thoại buổi sáng.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "interference",
+    "noun",
+    "sự can thiệp"
+   ]
+  ],
+  "luuY": [
+   "Giới từ: interfere with (cản trở); interfere in (can thiệp vào việc của người khác).",
+   "Danh từ: interference."
+  ]
+ },
+ {
+  "w": "warrant",
+  "pos": "verb / noun",
+  "vi": "bảo hành, bảo đảm; lệnh (khám xét), giấy phép",
+  "ex": "The manufacturer warrants every part against defects for twelve months.",
+  "exVi": "Nhà sản xuất bảo hành mọi bộ phận chống lỗi trong mười hai tháng.",
+  "coNg": true,
+  "dn": null,
+  "ht": [
+   [
+    "warranty",
+    "noun",
+    "bảo hành"
+   ]
+  ],
+  "luuY": [
+   "Hai nghĩa: bảo hành, cam kết; đòi hỏi, xứng đáng. Danh từ: lệnh (search warrant).",
+   "Họ từ: warranty (n, giấy bảo hành)."
+  ]
+ },
+ {
+  "w": "blade",
+  "pos": "noun",
+  "vi": "lưỡi dao, lưỡi cắt",
+  "ex": "Replace the blade if it becomes dull or damaged.",
+  "exVi": "Hãy thay lưỡi dao nếu nó bị cùn hoặc hỏng.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Cụm: razor blade (lưỡi dao cạo), saw blade (lưỡi cưa), fan blades (cánh quạt).",
+   "Đếm được: blades."
+  ]
+ },
+ {
+  "w": "lid",
+  "pos": "noun",
+  "vi": "nắp đậy",
+  "ex": "Make sure the lid is tightly closed before you start the machine.",
+  "exVi": "Hãy chắc rằng nắp đã đóng chặt trước khi khởi động máy.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Lid = nắp đậy có thể tháo rời.",
+   "Gần nghĩa: cover, cap (nắp chai), top."
+  ]
+ },
+ {
+  "w": "carton",
+  "pos": "noun",
+  "vi": "thùng giấy, hộp các-tông",
+  "ex": "Each carton holds twelve boxes and weighs about five kilograms.",
+  "exVi": "Mỗi thùng chứa mười hai hộp và nặng khoảng năm ki-lô-gam.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "cartoon",
+    "noun",
+    "phim hoạt hình"
+   ]
+  ],
+  "luuY": [
+   "Carton = thùng, hộp giấy cứng; hộp sữa, nước ép. A carton of eggs, juice.",
+   "Dễ nhầm: cartoon (phim hoạt hình)."
+  ]
+ },
+ {
+  "w": "blender",
+  "pos": "noun",
+  "vi": "máy xay sinh tố",
+  "ex": "The café bought two new blenders for the smoothie counter.",
+  "exVi": "Quán cà phê mua hai máy xay sinh tố mới cho quầy sinh tố.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "blend",
+    "verb",
+    "trộn lẫn"
+   ]
+  ],
+  "luuY": [
+   "Họ từ: blend (v, n: trộn, hòa; hỗn hợp).",
+   "Đếm được: blenders."
+  ]
+ },
+ {
+  "w": "genuine",
+  "pos": "adjective",
+  "vi": "thật, thực sự; chân thành",
+  "ex": "The new scheduling system is a genuine improvement over the old one.",
+  "exVi": "Hệ thống xếp lịch mới thực sự tốt hơn hệ thống cũ.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "genuinely",
+    "adverb",
+    "thật sự"
+   ]
+  ],
+  "luuY": [
+   "Hai nghĩa: thật, không phải đồ giả (genuine leather); chân thành.",
+   "Trái nghĩa: fake, counterfeit. Trạng từ: genuinely."
+  ]
+ },
+ {
+  "w": "booth",
+  "pos": "noun",
+  "vi": "gian hàng; buồng nhỏ",
+  "ex": "Our booth at the trade fair attracted many potential buyers.",
+  "exVi": "Gian hàng của chúng tôi tại hội chợ thu hút nhiều người mua tiềm năng.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Booth = gian hàng (hội chợ); buồng nhỏ (phone booth); chỗ ngồi kín ở nhà hàng.",
+   "Đếm được: booths."
+  ]
+ },
+ {
+  "w": "disturb",
+  "pos": "verb",
+  "vi": "làm phiền, quấy rầy",
+  "ex": "Please keep your voice down so you do not disturb the staff in the library.",
+  "exVi": "Xin nói nhỏ để không làm phiền nhân viên trong thư viện.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "disturbance",
+    "noun",
+    "sự quấy rầy"
+   ],
+   [
+    "disturbing",
+    "adjective",
+    "gây lo ngại"
+   ]
+  ],
+  "luuY": [
+   "Do not disturb = xin đừng làm phiền (biển treo cửa khách sạn).",
+   "Họ từ: disturbance (n, sự quấy rầy), disturbing (adj, gây lo ngại)."
+  ]
+ },
+ {
+  "w": "midafternoon",
+  "pos": "noun",
+  "vi": "giữa buổi chiều",
+  "ex": "The office usually becomes quiet by midafternoon on Fridays.",
+  "exVi": "Văn phòng thường yên ắng vào giữa buổi chiều thứ Sáu.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Viết midafternoon hoặc mid-afternoon. Giới từ: in / by midafternoon.",
+   "Từ cùng kiểu: midmorning, midday."
+  ]
+ },
+ {
+  "w": "justify",
+  "pos": "verb",
+  "vi": "biện minh; chứng tỏ là xứng đáng",
+  "ex": "The sales figures do not justify the cost of a second office.",
+  "exVi": "Số liệu bán hàng không đủ biện minh cho chi phí của văn phòng thứ hai.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "justification",
+    "noun",
+    "lý lẽ biện minh"
+   ],
+   [
+    "justified",
+    "adjective",
+    "chính đáng"
+   ]
+  ],
+  "luuY": [
+   "Họ từ: justification (n, lý do biện hộ), justifiable (adj, chính đáng), just (adj, công bằng).",
+   "Chia: justify - justified."
+  ]
+ },
+ {
+  "w": "depot",
+  "pos": "noun",
+  "vi": "kho hàng, trạm tập kết",
+  "ex": "Trucks leave the depot at six every morning to deliver parcels.",
+  "exVi": "Xe tải rời kho lúc sáu giờ mỗi sáng để giao bưu kiện.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Depot = kho hàng, trạm tập kết xe, tàu. Mỹ còn dùng cho nhà ga nhỏ.",
+   "Đếm được: depots."
+  ]
+ },
+ {
+  "w": "lengthen",
+  "pos": "verb",
+  "vi": "kéo dài",
+  "ex": "Heavy traffic will lengthen the delivery time by about an hour.",
+  "exVi": "Giao thông đông đúc sẽ kéo dài thời gian giao hàng khoảng một giờ.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "length",
+    "noun",
+    "chiều dài"
+   ],
+   [
+    "lengthy",
+    "adjective",
+    "dài dòng"
+   ]
+  ],
+  "luuY": [
+   "Trái nghĩa: shorten.",
+   "Họ từ: length (n), long (adj), lengthy (adj, dài dòng)."
+  ]
+ },
+ {
+  "w": "herb",
+  "pos": "noun",
+  "vi": "rau thơm, thảo mộc",
+  "ex": "The chef grows fresh herbs on the restaurant's roof.",
+  "exVi": "Đầu bếp trồng rau thơm tươi trên mái nhà hàng.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Mỹ: chữ h đầu không đọc; Anh đọc h.",
+   "Họ từ: herbal (adj, thuộc thảo mộc): herbal tea."
+  ]
+ },
+ {
+  "w": "robotic",
+  "pos": "adjective",
+  "vi": "thuộc về rô-bốt, tự động bằng rô-bốt",
+  "ex": "A robotic arm lifts each box onto the conveyor belt.",
+  "exVi": "Một cánh tay rô-bốt nhấc từng thùng lên băng chuyền.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "robot",
+    "noun",
+    "người máy"
+   ],
+   [
+    "robotics",
+    "noun",
+    "ngành robot"
+   ]
+  ],
+  "luuY": [
+   "Họ từ: robot (n), robotics (n, ngành rô-bốt học, đi với động từ số ít).",
+   "Nghĩa bóng: thiếu cảm xúc, như máy."
+  ]
+ },
+ {
+  "w": "polish",
+  "pos": "verb / noun",
+  "vi": "đánh bóng; chất đánh bóng",
+  "ex": "The staff polish the steel counters every evening before closing.",
+  "exVi": "Nhân viên đánh bóng các quầy thép mỗi tối trước khi đóng cửa.",
+  "coNg": true,
+  "dn": null,
+  "ht": [
+   [
+    "polished",
+    "adjective",
+    "bóng loáng"
+   ]
+  ],
+  "luuY": [
+   "Danh từ: chất đánh bóng (shoe polish, furniture polish).",
+   "Dễ nhầm: Polish viết hoa = thuộc Ba Lan."
+  ]
+ },
+ {
+  "w": "stoneware",
+  "pos": "noun",
+  "vi": "đồ gốm sành",
+  "ex": "The shop sells stoneware dishes that are safe for the microwave.",
+  "exVi": "Cửa hàng bán bát đĩa gốm sành an toàn khi dùng lò vi sóng.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Không đếm được. Gốm sành nung nhiệt độ cao, bền.",
+   "Phân biệt: earthenware = đồ gốm đất nung, xốp hơn."
+  ]
+ },
+ {
+  "w": "mug",
+  "pos": "noun",
+  "vi": "cốc có quai",
+  "ex": "Each new employee receives a mug with the company logo.",
+  "exVi": "Mỗi nhân viên mới nhận một chiếc cốc có logo công ty.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Mug (có quai, không đĩa lót) khác cup (thường có đĩa).",
+   "Động từ mug = cướp giữa đường (ít dùng)."
+  ]
+ },
+ {
+  "w": "glazer",
+  "pos": "noun",
+  "vi": "thợ tráng men",
+  "ex": "The pottery studio is looking for two experienced glazers.",
+  "exVi": "Xưởng gốm đang tìm hai thợ tráng men có kinh nghiệm.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "glaze",
+    "verb",
+    "tráng men"
+   ],
+   [
+    "glazed",
+    "adjective",
+    "được tráng men"
+   ]
+  ],
+  "luuY": [
+   "Glazer = người tráng men; họ từ: glaze (v, n: tráng men; lớp men).",
+   "Lưu ý: thợ lắp kính thường viết glazier."
+  ]
+ },
+ {
+  "w": "alumni",
+  "pos": "noun",
+  "vi": "cựu sinh viên, cựu học viên",
+  "ex": "The university invites its alumni to a networking dinner each spring.",
+  "exVi": "Trường đại học mời các cựu sinh viên dự bữa tối kết nối mỗi mùa xuân.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "alumnus",
+    "noun",
+    "cựu sinh viên"
+   ]
+  ],
+  "luuY": [
+   "Alumni là số nhiều; số ít: alumnus (nam), alumna (nữ). Dùng động từ số nhiều: Alumni are invited.",
+   "Hay đi: alumni association, alumni network."
+  ]
+ },
+ {
+  "w": "cordless",
+  "pos": "adjective",
+  "vi": "không dây (chạy bằng pin)",
+  "ex": "The technician arrived with a cordless drill and a toolbox.",
+  "exVi": "Kỹ thuật viên đến với một chiếc khoan không dây và hộp dụng cụ.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "cord",
+    "noun",
+    "dây"
+   ]
+  ],
+  "luuY": [
+   "Cấu tạo: cord (dây điện) + -less. Chạy bằng pin, có thể sạc.",
+   "Phân biệt: wireless = không dây nói chung (mạng, tai nghe); cordless = bỏ dây điện, dùng pin."
+  ]
+ },
+ {
+  "w": "saw",
+  "pos": "noun",
+  "vi": "cái cưa",
+  "ex": "The carpenter keeps three different saws on the workshop wall.",
+  "exVi": "Người thợ mộc treo ba chiếc cưa khác nhau trên tường xưởng.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Saw cũng là quá khứ của see (I saw him). Động từ saw = cưa: saw - sawed - sawn / sawed.",
+   "Cụm: hand saw, power saw, chain saw."
+  ]
+ },
+ {
+  "w": "vacuum",
+  "pos": "noun / verb",
+  "vi": "máy hút bụi; hút bụi",
+  "ex": "The cleaning crew uses industrial vacuums to clean the large carpeted halls.",
+  "exVi": "Đội vệ sinh dùng máy hút bụi công nghiệp để làm sạch các sảnh trải thảm lớn.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Vacuum cleaner = máy hút bụi; vacuum còn là chân không. Chú ý chính tả: hai chữ u liền nhau.",
+   "Động từ: hút bụi."
+  ]
+ },
+ {
+  "w": "sander",
+  "pos": "noun",
+  "vi": "máy chà nhám",
+  "ex": "Rent a floor sander if you plan to refinish the wooden boards.",
+  "exVi": "Hãy thuê máy chà nhám sàn nếu bạn định đánh lại ván gỗ.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Họ từ: sand (v, n: chà nhám; cát), sandpaper (n, giấy nhám).",
+   "Đếm được: sanders."
+  ]
+ },
+ {
+  "w": "refundable",
+  "pos": "adjective",
+  "vi": "được hoàn tiền",
+  "ex": "Tickets are refundable up to forty-eight hours before the event.",
+  "exVi": "Vé được hoàn tiền tới bốn mươi tám giờ trước sự kiện.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "refund",
+    "verb",
+    "hoàn tiền"
+   ],
+   [
+    "nonrefundable",
+    "adjective",
+    "không hoàn tiền"
+   ]
+  ],
+  "luuY": [
+   "Trái nghĩa: non-refundable (không hoàn lại).",
+   "Họ từ: refund (v, n: hoàn tiền)."
+  ]
+ },
+ {
+  "w": "adjoining",
+  "pos": "adjective",
+  "vi": "liền kề, giáp nhau",
+  "ex": "The hotel offered us two adjoining rooms for the team.",
+  "exVi": "Khách sạn cho chúng tôi hai phòng liền kề cho cả nhóm.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "adjoin",
+    "verb",
+    "liền kề"
+   ]
+  ],
+  "luuY": [
+   "Phòng khách sạn: adjoining = ngay cạnh nhau; connecting rooms = có cửa thông nhau.",
+   "Gần nghĩa: neighboring, adjacent."
+  ]
+ },
+ {
+  "w": "belongings",
+  "pos": "noun",
+  "vi": "đồ đạc cá nhân",
+  "ex": "Passengers should keep their belongings with them at all times.",
+  "exVi": "Hành khách nên luôn giữ đồ đạc cá nhân bên mình.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "belong",
+    "verb",
+    "thuộc về"
+   ]
+  ],
+  "luuY": [
+   "Luôn ở số nhiều: belongings. Gần nghĩa: possessions, personal items.",
+   "Động từ: belong (thuộc về: belong to)."
+  ]
+ },
+ {
+  "w": "beforehand",
+  "pos": "adverb",
+  "vi": "trước đó, từ trước",
+  "ex": "Please send us the agenda beforehand so we can prepare.",
+  "exVi": "Xin gửi chương trình họp trước để chúng tôi chuẩn bị.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Trạng từ, đứng cuối câu hoặc sau tân ngữ. Gần nghĩa: in advance.",
+   "Không dùng như giới từ: beforehand the meeting sai; dùng before the meeting."
+  ]
+ },
+ {
+  "w": "sensor",
+  "pos": "noun",
+  "vi": "cảm biến",
+  "ex": "A motion sensor switches on the lights when someone enters the room.",
+  "exVi": "Cảm biến chuyển động bật đèn khi có người bước vào phòng.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Họ từ: sense (n, v: giác quan; cảm nhận), sensitive (adj, nhạy).",
+   "Cụm: motion sensor, smoke sensor, temperature sensor."
+  ]
+ },
+ {
+  "w": "render",
+  "pos": "noun / verb",
+  "vi": "bản dựng (đồ họa); khiến cho, cung cấp (dịch vụ)",
+  "ex": "The designer sent a 3D render of the lobby for the client to review.",
+  "exVi": "Nhà thiết kế gửi bản dựng 3D của sảnh để khách hàng xem lại.",
+  "coNg": true,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Danh từ render = ảnh mô phỏng dựng bằng phần mềm (đồ họa, kiến trúc).",
+   "Động từ: làm cho (render sth useless); cung cấp (render services); dựng hình."
+  ]
+ },
+ {
+  "w": "realistic",
+  "pos": "adjective",
+  "vi": "thực tế, khả thi",
+  "ex": "Setting a realistic budget is the first step of any project.",
+  "exVi": "Đặt ngân sách thực tế là bước đầu tiên của mọi dự án.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "real",
+    "adjective",
+    "thật"
+   ],
+   [
+    "reality",
+    "noun",
+    "thực tế"
+   ]
+  ],
+  "luuY": [
+   "Trái nghĩa: unrealistic.",
+   "Họ từ: real (adj), reality (n), realize (v)."
+  ]
+ },
+ {
+  "w": "afar",
+  "pos": "adverb",
+  "vi": "từ xa",
+  "ex": "The tall sign can be seen clearly from afar.",
+  "exVi": "Bảng hiệu cao có thể nhìn rõ từ xa.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Trạng từ trang trọng, hầu như chỉ gặp trong cụm from afar.",
+   "Gần nghĩa: from a distance (thông dụng hơn)."
+  ]
+ },
+ {
+  "w": "booklet",
+  "pos": "noun",
+  "vi": "tập sách nhỏ, cẩm nang",
+  "ex": "New hires receive a booklet that explains the company's main policies.",
+  "exVi": "Nhân viên mới nhận một cẩm nang giải thích các chính sách chính của công ty.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Hậu tố -let = nhỏ: booklet, leaflet.",
+   "Gần nghĩa: brochure, pamphlet."
+  ]
+ },
+ {
+  "w": "tart",
+  "pos": "noun",
+  "vi": "bánh tart",
+  "ex": "The bakery sells a lemon tart that customers order every weekend.",
+  "exVi": "Tiệm bánh bán loại bánh tart chanh mà khách đặt mỗi cuối tuần.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Tart = bánh có đế giòn, nhân trái cây hoặc kem; pie thường có vỏ phủ trên.",
+   "Tính từ tart = chua gắt."
+  ]
+ },
+ {
+  "w": "herbed",
+  "pos": "adjective",
+  "vi": "nêm rau thơm, tẩm thảo mộc",
+  "ex": "The caterer served herbed potatoes alongside the roasted chicken.",
+  "exVi": "Bên cung cấp suất ăn phục vụ khoai tây nêm rau thơm cùng gà quay.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Hay đi: herbed butter, potatoes, chicken.",
+   "Mỹ: chữ h đầu của herb không đọc. Gần nghĩa: herb-roasted (nướng với thảo mộc)."
+  ]
+ },
+ {
+  "w": "lamb",
+  "pos": "noun",
+  "vi": "thịt cừu non",
+  "ex": "The restaurant is famous for its slow-cooked lamb with garlic.",
+  "exVi": "Nhà hàng nổi tiếng với món cừu non hầm tỏi.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Chữ b cuối không đọc. Lamb = cừu non và thịt của nó (không đếm được khi nói thịt).",
+   "Thịt cừu trưởng thành: mutton."
+  ]
+ },
+ {
+  "w": "crumble",
+  "pos": "noun",
+  "vi": "bánh crumble (nướng phủ vụn bột)",
+  "ex": "Dessert is a warm pear crumble served with vanilla cream.",
+  "exVi": "Món tráng miệng là bánh crumble lê nóng ăn kèm kem vani.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Crumble (món): trái cây nướng phủ lớp vụn bột bơ, phổ biến ở Anh.",
+   "Động từ: vỡ vụn, sụp đổ (the economy crumbled)."
+  ]
+ },
+ {
+  "w": "grilled",
+  "pos": "adjective",
+  "vi": "nướng vỉ",
+  "ex": "The lunch special includes grilled chicken and a small green salad.",
+  "exVi": "Suất trưa đặc biệt gồm gà nướng và một đĩa salad xanh nhỏ.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "grill",
+    "verb",
+    "nướng vỉ"
+   ]
+  ],
+  "luuY": [
+   "Họ từ: grill (v, n: nướng; vỉ nướng).",
+   "Gần nghĩa: roasted (nướng trong lò), baked (nướng bánh)."
+  ]
+ },
+ {
+  "w": "flatbread",
+  "pos": "noun",
+  "vi": "bánh mì dẹt",
+  "ex": "Guests can dip warm flatbread into the spiced olive oil.",
+  "exVi": "Khách có thể chấm bánh mì dẹt nóng vào dầu ô liu có gia vị.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Viết liền flatbread. Ví dụ: naan, pita.",
+   "Không đếm được khi nói chung; đếm được khi nói từng loại: a flatbread."
+  ]
+ },
+ {
+  "w": "citrus",
+  "pos": "noun",
+  "vi": "cam quýt, họ cam chanh",
+  "ex": "The juice bar uses only fresh citrus from nearby orchards.",
+  "exVi": "Quầy nước ép chỉ dùng cam quýt tươi từ các vườn gần đó.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Không đếm được. Họ cam chanh: cam, chanh, bưởi, quýt.",
+   "Hay đi: citrus fruit, citrus juice, citrus flavor."
+  ]
+ },
+ {
+  "w": "stuffed",
+  "pos": "adjective",
+  "vi": "nhồi, có nhân",
+  "ex": "The chef prepared stuffed mushrooms as an appetizer for the party.",
+  "exVi": "Đầu bếp làm nấm nhồi nhân làm món khai vị cho bữa tiệc.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "stuff",
+    "verb",
+    "nhồi"
+   ],
+   [
+    "stuffing",
+    "noun",
+    "nhân nhồi"
+   ]
+  ],
+  "luuY": [
+   "Giới từ: stuffed with. Thân mật: I'm stuffed = no căng.",
+   "Họ từ: stuff (v, n), stuffing (n, nhân nhồi)."
+  ]
+ },
+ {
+  "w": "pepper",
+  "pos": "noun",
+  "vi": "ớt chuông; tiêu",
+  "ex": "The farm sells fresh peppers in red, yellow, and green.",
+  "exVi": "Trang trại bán ớt chuông tươi màu đỏ, vàng và xanh.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Pepper = tiêu (gia vị, không đếm được) hoặc ớt chuông (đếm được: peppers).",
+   "Ớt cay: chili pepper."
+  ]
+ },
+ {
+  "w": "pilaf",
+  "pos": "noun",
+  "vi": "cơm pilaf (cơm nấu kiểu Trung Đông)",
+  "ex": "The caterer served a lemon pilaf with the roasted fish.",
+  "exVi": "Bên cung cấp suất ăn phục vụ cơm pilaf chanh với cá nướng.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Viết pilaf, pilau hoặc pilav. Cơm nấu với nước dùng và gia vị.",
+   "Không đếm được khi nói món."
+  ]
+ },
+ {
+  "w": "sorbet",
+  "pos": "noun",
+  "vi": "kem trái cây không sữa",
+  "ex": "For dessert, the hotel offers a mango sorbet or a fruit plate.",
+  "exVi": "Cho món tráng miệng, khách sạn có kem xoài không sữa hoặc đĩa trái cây.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Sorbet làm từ nước trái cây và đường, không có sữa; ice cream có sữa, kem.",
+   "Đếm được: sorbets."
+  ]
+ },
+ {
+  "w": "draw",
+  "pos": "verb",
+  "vi": "thu hút, lôi cuốn; vẽ",
+  "ex": "Free samples at the entrance draw large crowds to our stand.",
+  "exVi": "Mẫu thử miễn phí ở lối vào thu hút đông khách đến gian hàng của chúng tôi.",
+  "coNg": true,
+  "dn": null,
+  "ht": [
+   [
+    "drawing",
+    "noun",
+    "bản vẽ"
+   ]
+  ],
+  "luuY": [
+   "Chia: draw - drew - drawn. Cụm: draw a crowd, draw a conclusion (rút ra kết luận), draw up a contract (soạn hợp đồng).",
+   "Danh từ: a draw (trận hòa; sự thu hút)."
+  ]
+ },
+ {
+  "w": "wheat",
+  "pos": "noun",
+  "vi": "lúa mì",
+  "ex": "The bakery sells a wheat bread that has no added sugar.",
+  "exVi": "Tiệm bánh bán loại bánh mì lúa mì không thêm đường.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Không đếm được. Whole wheat = lúa mì nguyên cám.",
+   "Wheat flour = bột mì."
+  ]
+ },
+ {
+  "w": "bazaar",
+  "pos": "noun",
+  "vi": "chợ (phiên chợ lớn)",
+  "ex": "The charity bazaar raised funds for the local children's hospital.",
+  "exVi": "Phiên chợ từ thiện đã gây quỹ cho bệnh viện nhi địa phương.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Bazaar = chợ phiên (Trung Đông, Nam Á) hoặc hội chợ gây quỹ. Hay đi: charity bazaar.",
+   "Dễ nhầm chính tả: bizarre (kỳ quái)."
+  ]
+ },
+ {
+  "w": "guild",
+  "pos": "noun",
+  "vi": "hội, hiệp hội nghề nghiệp",
+  "ex": "The craftsmen's guild meets monthly to set quality standards.",
+  "exVi": "Hiệp hội thợ thủ công họp hằng tháng để đặt ra tiêu chuẩn chất lượng.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Hội nghề nghiệp, thợ thủ công từ thời trung cổ; nay vẫn dùng: writers' guild.",
+   "Số nhiều: guilds."
+  ]
+ },
+ {
+  "w": "leather",
+  "pos": "noun",
+  "vi": "da thuộc",
+  "ex": "The company makes belts and wallets from high-quality leather.",
+  "exVi": "Công ty làm thắt lưng và ví từ da chất lượng cao.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Không đếm được (leather); đồ da: leather goods.",
+   "Cụm: genuine leather, imitation leather."
+  ]
+ },
+ {
+  "w": "skewer",
+  "pos": "noun",
+  "vi": "xiên nướng",
+  "ex": "The food stall sells chicken skewers with a spicy peanut sauce.",
+  "exVi": "Quầy ăn bán xiên gà với nước sốt đậu phộng cay.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Danh từ: que xiên; món xiên nướng. Động từ: xiên.",
+   "Gần nghĩa: kebab (món thịt xiên kiểu Trung Đông)."
+  ]
+ },
+ {
+  "w": "riverbank",
+  "pos": "noun",
+  "vi": "bờ sông",
+  "ex": "The new walking trail follows the riverbank for two kilometers.",
+  "exVi": "Con đường đi bộ mới chạy dọc bờ sông suốt hai ki-lô-mét.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "riverside",
+    "noun",
+    "bờ sông"
+   ]
+  ],
+  "luuY": [
+   "Viết liền riverbank hoặc river bank. Số nhiều: riverbanks.",
+   "Dễ nhầm: bank cũng là ngân hàng; river bank là bờ sông."
+  ]
+ },
+ {
+  "w": "nightlife",
+  "pos": "noun",
+  "vi": "cuộc sống về đêm",
+  "ex": "The area is popular for its restaurants, bars, and lively nightlife.",
+  "exVi": "Khu vực này nổi tiếng với nhà hàng, quán bar và cuộc sống về đêm sôi động.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Không đếm được. Hay thấy trong bài giới thiệu du lịch.",
+   "Cụm: lively nightlife, nightlife district."
+  ]
+ },
+ {
+  "w": "suede",
+  "pos": "noun",
+  "vi": "da lộn",
+  "ex": "The brand is known for its soft suede jackets and boots.",
+  "exVi": "Thương hiệu này nổi tiếng với áo khoác và ủng da lộn mềm.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Không đếm được. Suede = da lộn (mặt da được mài mịn); leather = da thuộc nói chung.",
+   "Hay đi: suede jacket, suede boots."
+  ]
+ },
+ {
+  "w": "greasy",
+  "pos": "adjective",
+  "vi": "dính dầu mỡ",
+  "ex": "Wash your hands after handling food so you do not leave greasy marks on the keyboard.",
+  "exVi": "Hãy rửa tay sau khi cầm thức ăn để không để lại vết dầu mỡ trên bàn phím.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "grease",
+    "noun",
+    "dầu mỡ"
+   ]
+  ],
+  "luuY": [
+   "Họ từ: grease (n, v: mỡ, dầu nhớt; bôi mỡ).",
+   "Greasy food = món nhiều dầu mỡ."
+  ]
+ },
+ {
+  "w": "finger",
+  "pos": "noun",
+  "vi": "ngón tay",
+  "ex": "Please keep your fingers clear of the door while it is closing.",
+  "exVi": "Xin giữ ngón tay tránh xa cửa khi nó đang đóng.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Finger = ngón tay (ngón cái gọi là thumb). Số nhiều: fingers.",
+   "Keep one's fingers crossed = cầu may."
+  ]
+ },
+ {
+  "w": "oblige",
+  "pos": "verb",
+  "vi": "bắt buộc; giúp đỡ, chiều ý",
+  "ex": "The new law will oblige companies to publish their energy use.",
+  "exVi": "Luật mới sẽ buộc các công ty phải công bố mức dùng năng lượng.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "obligation",
+    "noun",
+    "nghĩa vụ"
+   ],
+   [
+    "obligatory",
+    "adjective",
+    "bắt buộc"
+   ],
+   [
+    "obligate",
+    "verb",
+    "buộc phải"
+   ],
+   [
+    "obliged",
+    "adjective",
+    "bắt buộc"
+   ]
+  ],
+  "luuY": [
+   "Trang trọng. Be obliged to V = bị buộc phải.",
+   "Họ từ: obligation (n), obligatory (adj), obliging (adj, hay giúp đỡ)."
+  ]
+ },
+ {
+  "w": "allergen",
+  "pos": "noun",
+  "vi": "chất gây dị ứng",
+  "ex": "The menu clearly lists every allergen found in each dish.",
+  "exVi": "Thực đơn ghi rõ mọi chất gây dị ứng có trong từng món.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "allergy",
+    "noun",
+    "dị ứng"
+   ],
+   [
+    "allergic",
+    "adjective",
+    "bị dị ứng"
+   ]
+  ],
+  "luuY": [
+   "Họ từ: allergy (n, dị ứng), allergic (adj, be allergic to sth).",
+   "Đếm được: allergens."
+  ]
+ },
+ {
+  "w": "recordkeeping",
+  "pos": "noun",
+  "vi": "việc lưu giữ hồ sơ",
+  "ex": "Accurate recordkeeping is essential for passing the annual audit.",
+  "exVi": "Lưu giữ hồ sơ chính xác là điều cần thiết để vượt qua đợt kiểm toán hằng năm.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Viết recordkeeping, record-keeping hoặc record keeping. Không đếm được.",
+   "Họ từ: record (n, v: hồ sơ; ghi lại)."
+  ]
+ },
+ {
+  "w": "sanitize",
+  "pos": "verb",
+  "vi": "khử trùng, vệ sinh",
+  "ex": "Staff must sanitize their hands before entering the kitchen.",
+  "exVi": "Nhân viên phải khử trùng tay trước khi vào bếp.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "sanitary",
+    "adjective",
+    "hợp vệ sinh"
+   ],
+   [
+    "sanitation",
+    "noun",
+    "vệ sinh"
+   ]
+  ],
+  "luuY": [
+   "Anh viết sanitise. Danh từ: sanitizer (hand sanitizer = nước rửa tay khô).",
+   "Họ từ: sanitary (adj, hợp vệ sinh)."
+  ]
+ },
+ {
+  "w": "sprinkler",
+  "pos": "noun",
+  "vi": "vòi phun nước chữa cháy",
+  "ex": "The sprinkler in the stockroom is tested every three months.",
+  "exVi": "Vòi phun nước chữa cháy trong kho được kiểm tra ba tháng một lần.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "sprinkle",
+    "verb",
+    "rắc"
+   ]
+  ],
+  "luuY": [
+   "Hai nghĩa: vòi phun nước chữa cháy trên trần; vòi tưới cỏ.",
+   "Họ từ: sprinkle (v, rắc, phun)."
+  ]
+ },
+ {
+  "w": "keycard",
+  "pos": "noun",
+  "vi": "thẻ từ ra vào",
+  "ex": "Employees must tap their keycard to unlock the main entrance.",
+  "exVi": "Nhân viên phải chạm thẻ từ để mở cửa chính.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Viết keycard hoặc key card.",
+   "Cụm: keycard access, hotel keycard."
+  ]
+ },
+ {
+  "w": "viewing",
+  "pos": "noun",
+  "vi": "buổi xem (nhà, tác phẩm)",
+  "ex": "We scheduled a viewing of the warehouse for Monday morning.",
+  "exVi": "Chúng tôi đã sắp xếp một buổi xem nhà kho vào sáng thứ Hai.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "view",
+    "verb",
+    "xem"
+   ],
+   [
+    "viewer",
+    "noun",
+    "người xem"
+   ]
+  ],
+  "luuY": [
+   "Hai nghĩa: buổi xem nhà, tác phẩm; việc xem phim, chương trình (viewing figures).",
+   "Họ từ: view (n, v), viewer (n, người xem)."
+  ]
+ },
+ {
+  "w": "stick",
+  "pos": "verb",
+  "vi": "kẹt, dính",
+  "ex": "The drawer sticks whenever the weather is humid.",
+  "exVi": "Ngăn kéo bị kẹt mỗi khi thời tiết ẩm.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "sticky",
+    "adjective",
+    "dính"
+   ],
+   [
+    "sticker",
+    "noun",
+    "nhãn dán"
+   ]
+  ],
+  "luuY": [
+   "Chia: stick - stuck - stuck. Stick out = nhô ra.",
+   "Danh từ: que, gậy."
+  ]
+ },
+ {
+  "w": "halfway",
+  "pos": "adverb",
+  "vi": "giữa chừng, nửa đường",
+  "ex": "The bus broke down halfway between the airport and the hotel.",
+  "exVi": "Xe buýt hỏng giữa đường từ sân bay đến khách sạn.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Halfway through + sự kiện = đang giữa chừng. Viết liền halfway.",
+   "Gần nghĩa: midway."
+  ]
+ },
+ {
+  "w": "disappear",
+  "pos": "verb",
+  "vi": "biến mất",
+  "ex": "Several laptops disappeared from the storage room over the weekend.",
+  "exVi": "Nhiều máy tính xách tay biến mất khỏi phòng kho trong cuối tuần.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "appear",
+    "verb",
+    "xuất hiện"
+   ],
+   [
+    "disappearance",
+    "noun",
+    "sự biến mất"
+   ],
+   [
+    "appearance",
+    "noun",
+    "vẻ ngoài"
+   ]
+  ],
+  "luuY": [
+   "Nội động từ, thường không dùng bị động. Trái nghĩa: appear.",
+   "Danh từ: disappearance (sự biến mất)."
+  ]
+ },
+ {
+  "w": "exist",
+  "pos": "verb",
+  "vi": "tồn tại, có sẵn",
+  "ex": "No written policy exists for returning borrowed equipment.",
+  "exVi": "Không có chính sách bằng văn bản nào về việc trả lại thiết bị mượn.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "existence",
+    "noun",
+    "sự tồn tại"
+   ],
+   [
+    "existing",
+    "adjective",
+    "hiện có"
+   ],
+   [
+    "nonexistent",
+    "adjective",
+    "không tồn tại"
+   ]
+  ],
+  "luuY": [
+   "Nội động từ, không dùng bị động.",
+   "Họ từ: existence (n, sự tồn tại), existing (adj, hiện có: existing customers)."
+  ]
+ },
+ {
+  "w": "vector",
+  "pos": "noun",
+  "vi": "ảnh vector (đồ họa)",
+  "ex": "A vector file can be enlarged for a banner without losing quality.",
+  "exVi": "Tệp vector có thể phóng to làm băng-rôn mà không giảm chất lượng.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Vector (đồ họa) = hình tạo từ đường, phóng to không bị vỡ; ngược lại là raster / bitmap.",
+   "Còn nghĩa toán học và y học (vật trung gian truyền bệnh)."
+  ]
+ },
+ {
+  "w": "dot",
+  "pos": "noun",
+  "vi": "điểm ảnh; dấu chấm",
+  "ex": "Print the logo at 300 dots per inch for a sharp result.",
+  "exVi": "In logo ở độ phân giải 300 điểm ảnh mỗi inch để hình sắc nét.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Dot = điểm, chấm. Đọc tên miền: name dot com.",
+   "Cụm: polka dot (họa tiết chấm bi), dot com."
+  ]
+ },
+ {
+  "w": "handwritten",
+  "pos": "adjective",
+  "vi": "viết tay",
+  "ex": "The manager left a handwritten note on the desk.",
+  "exVi": "Người quản lý để lại một mảnh giấy viết tay trên bàn.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "write",
+    "verb",
+    "viết"
+   ],
+   [
+    "rewrite",
+    "verb",
+    "viết lại"
+   ]
+  ],
+  "luuY": [
+   "Trái nghĩa: typed, printed. Viết liền handwritten.",
+   "Họ từ: handwriting (n, chữ viết tay)."
+  ]
+ },
+ {
+  "w": "blurry",
+  "pos": "adjective",
+  "vi": "mờ, nhòe",
+  "ex": "The security camera produced only blurry images at night.",
+  "exVi": "Camera an ninh chỉ cho ra hình ảnh mờ vào ban đêm.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "blur",
+    "verb",
+    "làm mờ"
+   ],
+   [
+    "blurred",
+    "adjective",
+    "bị mờ"
+   ]
+  ],
+  "luuY": [
+   "Gần nghĩa: unclear, fuzzy. Trái nghĩa: sharp, clear.",
+   "Họ từ: blur (v, n: làm mờ; vết mờ)."
+  ]
+ },
+ {
+  "w": "resize",
+  "pos": "verb",
+  "vi": "đổi kích thước",
+  "ex": "Please resize the image so it fits the width of the web page.",
+  "exVi": "Xin đổi kích thước ảnh sao cho vừa với chiều rộng trang web.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "size",
+    "noun",
+    "kích cỡ"
+   ],
+   [
+    "sized",
+    "adjective",
+    "có kích cỡ"
+   ]
+  ],
+  "luuY": [
+   "Re- = lại. Gần nghĩa: scale.",
+   "Chia: resize - resized."
+  ]
+ },
+ {
+  "w": "grainy",
+  "pos": "adjective",
+  "vi": "bị hạt, nhiễu hạt (ảnh)",
+  "ex": "The photo looked grainy when we printed it at poster size.",
+  "exVi": "Bức ảnh trông bị hạt khi chúng tôi in cỡ áp phích.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "grain",
+    "noun",
+    "hạt"
+   ]
+  ],
+  "luuY": [
+   "Grainy = ảnh có hạt, thô (do độ phân giải thấp hoặc chụp thiếu sáng).",
+   "Họ từ: grain (n, hạt: ngũ cốc; hạt ảnh)."
+  ]
+ },
+ {
+  "w": "steam",
+  "pos": "verb / noun",
+  "vi": "hấp (món ăn); hơi nước",
+  "ex": "The chef steams the vegetables so they keep their color.",
+  "exVi": "Đầu bếp hấp rau để rau giữ được màu.",
+  "coNg": true,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Steamed + N: steamed rice, fish, dumplings. Danh từ hơi nước: không đếm được.",
+   "Họ từ: steamer (n, nồi hấp)."
+  ]
+ },
+ {
+  "w": "mussel",
+  "pos": "noun",
+  "vi": "con vẹm (một loại sò)",
+  "ex": "The restaurant serves fresh mussels cooked in white wine.",
+  "exVi": "Nhà hàng phục vụ vẹm tươi nấu với rượu vang trắng.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Thường dùng số nhiều: mussels.",
+   "Dễ nhầm chính tả: mussel (con vẹm) khác muscle (cơ bắp)."
+  ]
+ },
+ {
+  "w": "allergic",
+  "pos": "adjective",
+  "vi": "bị dị ứng",
+  "ex": "Please tell the kitchen if you are allergic to any food.",
+  "exVi": "Vui lòng báo bếp nếu bạn bị dị ứng với món nào.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "allergy",
+    "noun",
+    "dị ứng"
+   ],
+   [
+    "allergen",
+    "noun",
+    "chất gây dị ứng"
+   ]
+  ],
+  "luuY": [
+   "Giới từ luôn là to.",
+   "Họ từ: allergy (n), allergen (n)."
+  ]
+ },
+ {
+  "w": "spreadsheet",
+  "pos": "noun",
+  "vi": "bảng tính",
+  "ex": "Please enter the monthly figures into the spreadsheet before Friday.",
+  "exVi": "Vui lòng nhập số liệu hằng tháng vào bảng tính trước thứ Sáu.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Viết liền spreadsheet. Đếm được: spreadsheets.",
+   "Giới từ hay dùng: in / into a spreadsheet."
+  ]
+ },
+ {
+  "w": "vacate",
+  "pos": "verb",
+  "vi": "rời khỏi, trả lại (phòng, chỗ ở)",
+  "ex": "Guests must vacate their rooms by eleven o'clock on the day of departure.",
+  "exVi": "Khách phải trả phòng trước mười một giờ vào ngày rời đi.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "vacant",
+    "adjective",
+    "còn trống"
+   ],
+   [
+    "vacancy",
+    "noun",
+    "chỗ trống"
+   ],
+   [
+    "vacation",
+    "noun",
+    "kỳ nghỉ"
+   ]
+  ],
+  "luuY": [
+   "Trang trọng. Gần nghĩa: leave, move out of.",
+   "Họ từ: vacant (adj, trống), vacancy (n, chỗ trống; vị trí còn trống)."
+  ]
+ },
+ {
+  "w": "renowned",
+  "pos": "adjective",
+  "vi": "nổi tiếng, có danh tiếng",
+  "ex": "The hotel is renowned for its excellent service and quiet location.",
+  "exVi": "Khách sạn nổi tiếng nhờ dịch vụ tuyệt vời và vị trí yên tĩnh.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "renown",
+    "noun",
+    "danh tiếng"
+   ]
+  ],
+  "luuY": [
+   "Giới từ đi kèm là for (renowned for + điều gì), có thể dùng as + vai trò (renowned as a chef). Đồng nghĩa: famous, well-known."
+  ]
+ },
+ {
+  "w": "professionalism",
+  "pos": "noun",
+  "vi": "tính chuyên nghiệp",
+  "ex": "The manager praised the team for its professionalism during the audit.",
+  "exVi": "Quản lý khen cả nhóm về sự chuyên nghiệp trong đợt kiểm toán.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "profession",
+    "noun",
+    "nghề nghiệp"
+   ],
+   [
+    "professional",
+    "adjective",
+    "chuyên nghiệp"
+   ],
+   [
+    "professionally",
+    "adverb",
+    "một cách chuyên nghiệp"
+   ]
+  ],
+  "luuY": [
+   "Danh từ không đếm được: không thêm -s, không dùng a. Họ từ: professional (adj, n), professionally (adv), profession (n, nghề)."
+  ]
+ },
+ {
+  "w": "compile",
+  "pos": "verb",
+  "vi": "biên soạn, tổng hợp",
+  "ex": "She will compile the survey results into a short report.",
+  "exVi": "Cô ấy sẽ tổng hợp kết quả khảo sát thành một báo cáo ngắn.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "compilation",
+    "noun",
+    "sự biên soạn"
+   ],
+   [
+    "compiler",
+    "noun",
+    "người biên soạn"
+   ]
+  ],
+  "luuY": [
+   "Hay đi với data, list, report, information. Họ từ: compilation (n, bản tổng hợp), compiler (n, người biên soạn)."
+  ]
+ },
+ {
+  "w": "dismiss",
+  "pos": "verb",
+  "vi": "bác bỏ; cho nghỉ việc",
+  "ex": "The committee decided to dismiss the complaint for lack of evidence.",
+  "exVi": "Ủy ban quyết định bác đơn khiếu nại vì thiếu bằng chứng.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "dismissal",
+    "noun",
+    "sự sa thải"
+   ]
+  ],
+  "luuY": [
+   "Sa thải: dismiss trang trọng hơn fire. Họ từ: dismissal (n, việc sa thải; việc bác bỏ). Còn nghĩa cho ra về: The teacher dismissed the class."
+  ]
+ },
+ {
+  "w": "chairperson",
+  "pos": "noun",
+  "vi": "chủ tịch, chủ tọa",
+  "ex": "The chairperson opened the meeting with a brief welcome.",
+  "exVi": "Chủ tọa mở đầu cuộc họp bằng một lời chào ngắn.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "chair",
+    "noun",
+    "ghế"
+   ],
+   [
+    "chairman",
+    "noun",
+    "chủ tịch"
+   ]
+  ],
+  "luuY": [
+   "Từ trung tính về giới, = chair. Cũng gặp chairman, chairwoman. Động từ chair = chủ tọa: She will chair the meeting."
+  ]
+ },
+ {
+  "w": "abandon",
+  "pos": "verb",
+  "vi": "từ bỏ, bỏ dở",
+  "ex": "The company had to abandon its plan to open a second branch.",
+  "exVi": "Công ty phải từ bỏ kế hoạch mở chi nhánh thứ hai.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "abandoned",
+    "adjective",
+    "bị bỏ hoang"
+   ],
+   [
+    "abandonment",
+    "noun",
+    "sự từ bỏ"
+   ]
+  ],
+  "luuY": [
+   "Họ từ: abandonment (n, sự từ bỏ), abandoned (adj, bị bỏ hoang: an abandoned building). Hay đi với plan, project, effort, idea."
+  ]
+ },
+ {
+  "w": "inherit",
+  "pos": "verb",
+  "vi": "thừa kế, kế thừa",
+  "ex": "The new director will inherit several unfinished projects.",
+  "exVi": "Giám đốc mới sẽ kế thừa một số dự án còn dang dở.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "inheritance",
+    "noun",
+    "tài sản thừa kế"
+   ],
+   [
+    "heir",
+    "noun",
+    "người thừa kế"
+   ]
+  ],
+  "luuY": [
+   "Dùng inherit from + người, không dùng inherit of. Họ từ: inheritance (n, tài sản thừa kế), heir (n, người thừa kế)."
+  ]
+ },
+ {
+  "w": "affordability",
+  "pos": "noun",
+  "vi": "khả năng chi trả, mức giá phải chăng",
+  "ex": "Affordability is the main concern for most first-time buyers.",
+  "exVi": "Khả năng chi trả là mối quan tâm chính của hầu hết người mua lần đầu.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "afford",
+    "verb",
+    "có đủ khả năng"
+   ],
+   [
+    "affordable",
+    "adjective",
+    "giá phải chăng"
+   ],
+   [
+    "affordably",
+    "adverb",
+    "với giá phải chăng"
+   ]
+  ],
+  "luuY": [
+   "Danh từ không đếm được. Họ từ: afford (v, đủ khả năng), affordable (adj, giá phải chăng), affordably (adv). Part 5: chọn dạng theo vị trí."
+  ]
+ },
+ {
+  "w": "affordably",
+  "pos": "adverb",
+  "vi": "với giá phải chăng",
+  "ex": "The restaurant serves fresh meals affordably to office workers.",
+  "exVi": "Nhà hàng phục vụ bữa ăn tươi với giá phải chăng cho nhân viên văn phòng.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "afford",
+    "verb",
+    "có đủ khả năng"
+   ],
+   [
+    "affordable",
+    "adjective",
+    "giá phải chăng"
+   ],
+   [
+    "affordability",
+    "noun",
+    "khả năng chi trả"
+   ]
+  ],
+  "luuY": [
+   "Trạng từ, hay đứng trước V3 (affordably priced, affordably built). Họ từ: afford (v), affordable (adj), affordability (n)."
+  ]
+ },
+ {
+  "w": "obstruct",
+  "pos": "verb",
+  "vi": "cản trở, chặn",
+  "ex": "Please do not park where you might obstruct the loading area.",
+  "exVi": "Vui lòng không đỗ xe ở chỗ có thể cản trở khu bốc dỡ hàng.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "obstruction",
+    "noun",
+    "sự cản trở"
+   ]
+  ],
+  "luuY": [
+   "Hay đi với view, traffic, access, entrance, justice. Họ từ: obstruction (n, vật cản; sự cản trở)."
+  ]
+ },
+ {
+  "w": "remarkably",
+  "pos": "adverb",
+  "vi": "một cách đáng kể, đáng chú ý",
+  "ex": "The new printer is remarkably quiet compared with the old one.",
+  "exVi": "Máy in mới êm một cách đáng kể so với máy cũ.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "remark",
+    "noun",
+    "nhận xét"
+   ],
+   [
+    "remarkable",
+    "adjective",
+    "đáng chú ý"
+   ]
+  ],
+  "luuY": [
+   "Part 5: trước tính từ hoặc trạng từ chọn remarkably (adv), không chọn remarkable. Họ từ: remarkable (adj, đáng chú ý), remark (n, v)."
+  ]
+ },
+ {
+  "w": "portfolio",
+  "pos": "noun",
+  "vi": "hồ sơ năng lực, danh mục tác phẩm",
+  "ex": "Designers should bring a portfolio of recent work to the interview.",
+  "exVi": "Các nhà thiết kế nên mang theo hồ sơ năng lực gồm các tác phẩm gần đây đến buổi phỏng vấn.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Danh từ đếm được. Hai nghĩa: tập tác phẩm (nhà thiết kế, nhiếp ảnh gia) và danh mục đầu tư (investment portfolio)."
+  ]
+ },
+ {
+  "w": "persuasively",
+  "pos": "adverb",
+  "vi": "một cách thuyết phục",
+  "ex": "The presenter argued persuasively for a longer trial period.",
+  "exVi": "Người thuyết trình lập luận thuyết phục cho thời gian dùng thử dài hơn.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "persuade",
+    "verb",
+    "thuyết phục"
+   ],
+   [
+    "persuasion",
+    "noun",
+    "sự thuyết phục"
+   ],
+   [
+    "persuasive",
+    "adjective",
+    "có sức thuyết phục"
+   ]
+  ],
+  "luuY": [
+   "Part 5: sau động từ chọn persuasively (adv). Họ từ: persuade (v), persuasion (n), persuasive (adj)."
+  ]
+ },
+ {
+  "w": "persuasive",
+  "pos": "adjective",
+  "vi": "có sức thuyết phục",
+  "ex": "Her persuasive proposal convinced the board to approve the budget.",
+  "exVi": "Đề xuất thuyết phục của cô ấy khiến hội đồng phê duyệt ngân sách.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "persuade",
+    "verb",
+    "thuyết phục"
+   ],
+   [
+    "persuasion",
+    "noun",
+    "sự thuyết phục"
+   ],
+   [
+    "persuasively",
+    "adverb",
+    "một cách thuyết phục"
+   ]
+  ],
+  "luuY": [
+   "Hay đi với argument, presentation, evidence, case. Động từ: persuade sb to V (thuyết phục ai làm gì)."
+  ]
+ },
+ {
+  "w": "persuasion",
+  "pos": "noun",
+  "vi": "sự thuyết phục",
+  "ex": "After some persuasion, the client agreed to extend the contract.",
+  "exVi": "Sau một hồi thuyết phục, khách hàng đồng ý gia hạn hợp đồng.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "persuade",
+    "verb",
+    "thuyết phục"
+   ],
+   [
+    "persuasive",
+    "adjective",
+    "có sức thuyết phục"
+   ],
+   [
+    "persuasively",
+    "adverb",
+    "một cách thuyết phục"
+   ]
+  ],
+  "luuY": [
+   "Danh từ không đếm được. Họ từ: persuade (v: persuade sb to V), persuasive (adj). Part 5: sau the / of chọn persuasion."
+  ]
+ },
+ {
+  "w": "unused",
+  "pos": "adjective",
+  "vi": "chưa dùng, không sử dụng",
+  "ex": "Any unused vouchers will expire at the end of the year.",
+  "exVi": "Mọi phiếu giảm giá chưa dùng sẽ hết hạn vào cuối năm.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "use",
+    "noun",
+    "việc dùng"
+   ]
+  ],
+  "luuY": [
+   "unused = chưa được dùng. Nghĩa khác: unused to + V-ing / N = chưa quen: He is unused to working nights. Họ từ: use, used, useless."
+  ]
+ },
+ {
+  "w": "disposal",
+  "pos": "noun",
+  "vi": "việc vứt bỏ, xử lý (rác, chất thải)",
+  "ex": "Proper disposal of old batteries is required by law.",
+  "exVi": "Việc xử lý pin cũ đúng cách là bắt buộc theo luật.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "disposable",
+    "adjective",
+    "dùng một lần"
+   ],
+   [
+    "dispose",
+    "verb",
+    "vứt bỏ"
+   ]
+  ],
+  "luuY": [
+   "Động từ: dispose of sth (vứt bỏ), không nói dispose sth. at sb's disposal = sẵn để ai sử dụng. Danh từ không đếm được."
+  ]
+ },
+ {
+  "w": "veterinarian",
+  "pos": "noun",
+  "vi": "bác sĩ thú y",
+  "ex": "The veterinarian examined the dog and prescribed some medicine.",
+  "exVi": "Bác sĩ thú y khám con chó và kê một ít thuốc.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "vet",
+    "noun",
+    "bác sĩ thú y"
+   ],
+   [
+    "veterinary",
+    "adjective",
+    "thuộc thú y"
+   ]
+  ],
+  "luuY": [
+   "Danh từ đếm được. Nói tắt: vet. Tính từ: veterinary (veterinary clinic = phòng khám thú y)."
+  ]
+ },
+ {
+  "w": "arrest",
+  "pos": "verb",
+  "vi": "bắt giữ",
+  "ex": "Police arrest a suspect near the station on Tuesday morning.",
+  "exVi": "Cảnh sát bắt giữ một nghi phạm gần nhà ga vào sáng thứ Ba.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Bắt vì lỗi gì: arrest sb for + lỗi. Danh từ: an arrest (vụ bắt giữ); under arrest = đang bị tạm giữ."
+  ]
+ },
+ {
+  "w": "surgery",
+  "pos": "noun",
+  "vi": "phòng khám; ca phẫu thuật",
+  "ex": "My doctor's surgery opens at eight and closes at six.",
+  "exVi": "Phòng khám của bác sĩ tôi mở lúc tám giờ và đóng lúc sáu giờ.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "surgeon",
+    "noun",
+    "bác sĩ phẫu thuật"
+   ],
+   [
+    "surgical",
+    "adjective",
+    "thuộc phẫu thuật"
+   ]
+  ],
+  "luuY": [
+   "Ca mổ nói chung không đếm được (have surgery); đếm được khi nói số ca (two surgeries). Phòng khám: nghĩa Anh Anh, Mỹ nói doctor's office."
+  ]
+ },
+ {
+  "w": "vaccination",
+  "pos": "noun",
+  "vi": "việc tiêm chủng",
+  "ex": "Staff who travel abroad may need extra vaccinations.",
+  "exVi": "Nhân viên đi công tác nước ngoài có thể cần tiêm thêm vắc-xin.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "vaccinate",
+    "verb",
+    "tiêm chủng"
+   ],
+   [
+    "vaccine",
+    "noun",
+    "vắc-xin"
+   ]
+  ],
+  "luuY": [
+   "Họ từ: vaccinate (v: vaccinate sb against + bệnh), vaccine (n, vắc xin). Danh từ đếm được."
+  ]
+ },
+ {
+  "w": "symphony",
+  "pos": "noun",
+  "vi": "dàn nhạc giao hưởng; bản giao hưởng",
+  "ex": "The city symphony will perform in the park this Saturday.",
+  "exVi": "Dàn nhạc giao hưởng thành phố sẽ biểu diễn ở công viên vào thứ Bảy này.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "symphonic",
+    "adjective",
+    "thuộc giao hưởng"
+   ]
+  ],
+  "luuY": [
+   "Bản nhạc: a symphony (đếm được). Dàn nhạc: the symphony = symphony orchestra. Tính từ: symphonic."
+  ]
+ },
+ {
+  "w": "principal",
+  "pos": "adjective / noun",
+  "vi": "chính, chủ yếu; hiệu trưởng; tiền gốc (khoản vay)",
+  "ex": "The principal reason for the delay was a supplier error.",
+  "exVi": "Lý do chính của sự chậm trễ là lỗi của nhà cung cấp.",
+  "coNg": true,
+  "dn": null,
+  "ht": [
+   [
+    "principle",
+    "noun",
+    "nguyên tắc"
+   ]
+  ],
+  "luuY": [
+   "Dễ nhầm: principle (n, nguyên tắc) đọc giống principal. Principal = chính, hiệu trưởng; principle = nguyên tắc: in principle (về nguyên tắc)."
+  ]
+ },
+ {
+  "w": "recipient",
+  "pos": "noun",
+  "vi": "người nhận",
+  "ex": "All recipients of the grant must submit a progress report.",
+  "exVi": "Mọi người nhận khoản tài trợ phải nộp báo cáo tiến độ.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "receive",
+    "verb",
+    "nhận"
+   ],
+   [
+    "receiver",
+    "noun",
+    "người nhận"
+   ]
+  ],
+  "luuY": [
+   "Danh từ đếm được; trái nghĩa: sender (người gửi). Họ từ: receive (v), receipt (n, biên lai; chữ p không đọc)."
+  ]
+ },
+ {
+  "w": "elegant",
+  "pos": "adjective",
+  "vi": "thanh lịch, trang nhã",
+  "ex": "The elegant lobby was decorated with fresh flowers.",
+  "exVi": "Sảnh thanh lịch được trang trí bằng hoa tươi.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "elegance",
+    "noun",
+    "sự thanh lịch"
+   ]
+  ],
+  "luuY": [
+   "Họ từ: elegance (n), elegantly (adv: elegantly dressed). Hay đi với design, dress, solution."
+  ]
+ },
+ {
+  "w": "elastic",
+  "pos": "adjective",
+  "vi": "co giãn",
+  "ex": "The sleeves have an elastic band so they stay in place.",
+  "exVi": "Tay áo có dây thun nên giữ được vị trí.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Còn là danh từ không đếm được: elastic = dây thun. Nghĩa bóng trong kinh tế: elastic demand = cầu co giãn."
+  ]
+ },
+ {
+  "w": "eloquent",
+  "pos": "adjective",
+  "vi": "hùng hồn, lưu loát",
+  "ex": "The guest speaker gave an eloquent talk about teamwork.",
+  "exVi": "Diễn giả khách mời có bài nói hùng hồn về tinh thần làm việc nhóm.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "eloquence",
+    "noun",
+    "tài hùng biện"
+   ]
+  ],
+  "luuY": [
+   "Nói về người hoặc lời nói. Họ từ: eloquence (n, tài hùng biện), eloquently (adv). Hay đi với speech, plea, argument."
+  ]
+ },
+ {
+  "w": "accredited",
+  "pos": "adjective",
+  "vi": "được công nhận, được cấp phép",
+  "ex": "Only accredited institutions can offer this certificate.",
+  "exVi": "Chỉ các cơ sở được công nhận mới được cấp chứng chỉ này.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "accredit",
+    "verb",
+    "công nhận"
+   ],
+   [
+    "accreditation",
+    "noun",
+    "sự công nhận"
+   ]
+  ],
+  "luuY": [
+   "Họ từ: accredit (v, công nhận), accreditation (n, sự công nhận hoặc chứng nhận). Cơ quan công nhận đi sau by."
+  ]
+ },
+ {
+  "w": "scrap",
+  "pos": "noun / verb",
+  "vi": "mẩu thừa, phế liệu; hủy bỏ (kế hoạch)",
+  "ex": "Leftover scraps from the kitchen are used as compost.",
+  "exVi": "Thức ăn thừa từ nhà bếp được dùng làm phân ủ.",
+  "coNg": true,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Nghĩa mẩu thừa thường dùng số nhiều: scraps. Scrap metal = sắt vụn. Còn là động từ: scrap a plan = hủy kế hoạch."
+  ]
+ },
+ {
+  "w": "drain",
+  "pos": "noun / verb",
+  "vi": "cống thoát nước; làm cạn",
+  "ex": "A blocked drain caused water to flood the basement.",
+  "exVi": "Cống bị tắc khiến nước tràn vào tầng hầm.",
+  "coNg": true,
+  "dn": null,
+  "ht": [
+   [
+    "drainage",
+    "noun",
+    "hệ thống thoát nước"
+   ]
+  ],
+  "luuY": [
+   "Nghĩa bóng: a drain on resources = thứ ngốn nhiều nguồn lực. Họ từ: drainage (n, hệ thống thoát nước)."
+  ]
+ },
+ {
+  "w": "pan",
+  "pos": "noun",
+  "vi": "chảo, nồi",
+  "ex": "The cooks hung the clean pans on hooks above the stove.",
+  "exVi": "Các đầu bếp treo những cái chảo sạch lên móc phía trên bếp.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Cụm hay gặp: frying pan (chảo rán), saucepan (nồi nhỏ có cán). Danh từ đếm được: two pans. Pot thường là nồi sâu hơn."
+  ]
+ },
+ {
+  "w": "burn",
+  "pos": "verb",
+  "vi": "đốt cháy, cháy",
+  "ex": "The sauce burned on the bottom of the pot, so we made a fresh batch.",
+  "exVi": "Nước sốt bị cháy ở đáy nồi nên chúng tôi nấu mẻ mới.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Chia: burn, burned (Mỹ) hoặc burnt, burned hoặc burnt. burn down = cháy rụi; burn out = kiệt sức vì làm quá nhiều."
+  ]
+ },
+ {
+  "w": "orbit",
+  "pos": "noun",
+  "vi": "quỹ đạo",
+  "ex": "The satellite stays in orbit for about ten years.",
+  "exVi": "Vệ tinh ở trên quỹ đạo khoảng mười năm.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Danh từ: in orbit, enter orbit. Động từ orbit thường không cần giới từ: The moon orbits the Earth."
+  ]
+ },
+ {
+  "w": "organ",
+  "pos": "noun",
+  "vi": "cơ quan (trong cơ thể); đàn organ",
+  "ex": "The heart is the organ that pumps blood around the body.",
+  "exVi": "Tim là cơ quan bơm máu đi khắp cơ thể.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Họ từ: organic (adj, hữu cơ), organism (n, sinh vật). Dễ nhầm: organization = tổ chức, không phải cơ quan cơ thể."
+  ]
+ },
+ {
+  "w": "twentieth",
+  "pos": "adjective",
+  "vi": "thứ hai mươi",
+  "ex": "The company celebrated its twentieth anniversary last week.",
+  "exVi": "Công ty đã tổ chức kỷ niệm lần thứ hai mươi vào tuần trước.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Số thứ tự có the: the twentieth. Viết ngày: May 20th, đọc là May twentieth. Chính tả: twenty đổi -y thành -ie rồi thêm -th."
+  ]
+ },
+ {
+  "w": "tend",
+  "pos": "verb",
+  "vi": "chăm sóc, trông nom; có xu hướng",
+  "ex": "A gardener tended the flower beds around the main entrance.",
+  "exVi": "Một người làm vườn chăm sóc các luống hoa quanh lối vào chính.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "tendency",
+    "noun",
+    "xu hướng"
+   ],
+   [
+    "tender",
+    "noun",
+    "hồ sơ dự thầu"
+   ]
+  ],
+  "luuY": [
+   "Hay gặp nhất: tend to V = có xu hướng. Danh từ: tendency (have a tendency to V). Nghĩa chăm sóc đi với vườn, vật nuôi, người bệnh."
+  ]
+ },
+ {
+  "w": "voice",
+  "pos": "noun / verb",
+  "vi": "giọng nói; tiếng nói, ý kiến; bày tỏ, nói lên",
+  "ex": "Customers can leave a voice message after the beep.",
+  "exVi": "Khách hàng có thể để lại tin nhắn thoại sau tiếng bíp.",
+  "coNg": true,
+  "dn": null,
+  "ht": [
+   [
+    "voiceover",
+    "noun",
+    "lồng tiếng"
+   ]
+  ],
+  "luuY": [
+   "Động từ: voice a concern, voice an opinion = nói ra mối lo, ý kiến. Danh từ đếm được: a voice, hay đi với loud, quiet, calm."
+  ]
+ },
+ {
+  "w": "anchor",
+  "pos": "noun / verb",
+  "vi": "người dẫn chương trình; mỏ neo",
+  "ex": "The news anchor thanked the guests at the end of the broadcast.",
+  "exVi": "Người dẫn bản tin cảm ơn các khách mời ở cuối chương trình phát sóng.",
+  "coNg": true,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Anchor store = cửa hàng lớn thu hút khách ở trung tâm thương mại. Còn nói anchorperson cho người dẫn chương trình."
+  ]
+ },
+ {
+  "w": "segment",
+  "pos": "noun / verb",
+  "vi": "phần, đoạn; phân khúc",
+  "ex": "The radio segment on local jobs lasts about ten minutes.",
+  "exVi": "Phần chương trình radio về việc làm địa phương kéo dài khoảng mười phút.",
+  "coNg": true,
+  "dn": null,
+  "ht": [
+   [
+    "segmentation",
+    "noun",
+    "sự phân đoạn"
+   ]
+  ],
+  "luuY": [
+   "a segment of the market = một phân khúc thị trường. Họ từ: segmentation (n, sự phân khúc)."
+  ]
+ },
+ {
+  "w": "listener",
+  "pos": "noun",
+  "vi": "thính giả, người nghe",
+  "ex": "Radio listeners can win tickets by answering a simple question.",
+  "exVi": "Thính giả đài có thể trúng vé khi trả lời một câu hỏi đơn giản.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "listen",
+    "verb",
+    "nghe"
+   ]
+  ],
+  "luuY": [
+   "Động từ: listen to + N (không nói listen N). Người nghe radio, podcast: listener; xem TV: viewer; đọc: reader."
+  ]
+ },
+ {
+  "w": "episode",
+  "pos": "noun",
+  "vi": "tập (chương trình); sự kiện",
+  "ex": "New episodes of the podcast are released every Monday.",
+  "exVi": "Các tập mới của podcast được phát hành vào mỗi thứ Hai.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "episodic",
+    "adjective",
+    "theo từng tập"
+   ]
+  ],
+  "luuY": [
+   "Danh từ đếm được. Hay đi với series, season, podcast: season 2, episode 5. Còn nghĩa một sự kiện trong chuỗi sự việc."
+  ]
+ },
+ {
+  "w": "flicker",
+  "pos": "verb",
+  "vi": "nhấp nháy, chập chờn",
+  "ex": "The lights in the corridor keep flickering during storms.",
+  "exVi": "Đèn ở hành lang cứ chập chờn mỗi khi có bão.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "flickering",
+    "adjective",
+    "chập chờn"
+   ]
+  ],
+  "luuY": [
+   "Phân biệt: flicker = chập chờn nhiều lần; flash = lóe lên một lần. Dùng cho đèn, ngọn lửa, màn hình."
+  ]
+ },
+ {
+  "w": "misplace",
+  "pos": "verb",
+  "vi": "để thất lạc, để quên chỗ",
+  "ex": "I seem to have misplaced my access card again.",
+  "exVi": "Hình như tôi lại để thất lạc thẻ ra vào của mình.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "place",
+    "verb",
+    "đặt"
+   ],
+   [
+    "misplaced",
+    "adjective",
+    "thất lạc"
+   ]
+  ],
+  "luuY": [
+   "Phân biệt: misplace = để quên chỗ, vẫn có thể tìm lại; lose = mất, thường không tìm lại được. Tiền tố mis- = sai."
+  ]
+ },
+ {
+  "w": "tire",
+  "pos": "noun / verb",
+  "vi": "lốp xe; làm mệt",
+  "ex": "Check the tire pressure before you borrow the company van.",
+  "exVi": "Hãy kiểm tra áp suất lốp trước khi mượn xe tải của công ty.",
+  "coNg": true,
+  "dn": null,
+  "ht": [
+   [
+    "tired",
+    "adjective",
+    "mệt"
+   ]
+  ],
+  "luuY": [
+   "Lốp: Mỹ tire, Anh tyre. Tính từ: tired (mệt; tired of = chán), tiring (gây mệt: a tiring trip)."
+  ]
+ },
+ {
+  "w": "inflation",
+  "pos": "noun",
+  "vi": "sự bơm hơi; lạm phát",
+  "ex": "Rising inflation has pushed up the price of raw materials.",
+  "exVi": "Lạm phát gia tăng đã đẩy giá nguyên liệu thô lên.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "inflate",
+    "verb",
+    "bơm hơi"
+   ],
+   [
+    "inflated",
+    "adjective",
+    "bị thổi phồng"
+   ],
+   [
+    "deflate",
+    "verb",
+    "xì hơi"
+   ]
+  ],
+  "luuY": [
+   "Lạm phát: không đếm được, không dùng a. Trái nghĩa: deflation. Họ từ: inflate (v), inflated (adj)."
+  ]
+ },
+ {
+  "w": "overhaul",
+  "pos": "noun / verb",
+  "vi": "đại tu, tu sửa toàn diện",
+  "ex": "The airline plans a complete overhaul of its booking system.",
+  "exVi": "Hãng hàng không dự định đại tu toàn bộ hệ thống đặt vé.",
+  "coNg": true,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Hay đi với engine, system, policy. overhaul = tu sửa toàn diện, sâu hơn repair hay fix."
+  ]
+ },
+ {
+  "w": "disassembly",
+  "pos": "noun",
+  "vi": "việc tháo rời",
+  "ex": "Disassembly of the shelves takes about an hour.",
+  "exVi": "Việc tháo rời các kệ mất khoảng một giờ.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "assemble",
+    "verb",
+    "lắp ráp"
+   ],
+   [
+    "disassemble",
+    "verb",
+    "tháo rời"
+   ],
+   [
+    "assembly",
+    "noun",
+    "sự lắp ráp"
+   ]
+  ],
+  "luuY": [
+   "Danh từ không đếm được. Động từ: disassemble (tháo rời); trái nghĩa: assemble, assembly (lắp ráp)."
+  ]
+ },
+ {
+  "w": "puncture",
+  "pos": "verb",
+  "vi": "làm thủng, đâm thủng",
+  "ex": "A sharp nail can easily puncture the rubber seal.",
+  "exVi": "Một cái đinh nhọn có thể dễ dàng làm thủng miếng đệm cao su.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "punctured",
+    "adjective",
+    "bị thủng"
+   ]
+  ],
+  "luuY": [
+   "Cũng là danh từ: a puncture = lỗ thủng nhỏ, hay nói về lốp xe. Anh Anh: get a puncture."
+  ]
+ },
+ {
+  "w": "headshot",
+  "pos": "noun",
+  "vi": "ảnh chân dung (chụp phần đầu và vai)",
+  "ex": "Every speaker must send a professional headshot for the brochure.",
+  "exVi": "Mọi diễn giả phải gửi một ảnh chân dung chuyên nghiệp cho tờ rơi.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Đếm được. Hay dùng cho hồ sơ, trang web công ty, trang cá nhân. Portrait là ảnh chân dung nói chung, rộng hơn."
+  ]
+ },
+ {
+  "w": "retouch",
+  "pos": "verb",
+  "vi": "chỉnh sửa (ảnh)",
+  "ex": "The studio will retouch the photos to remove small marks.",
+  "exVi": "Studio sẽ chỉnh sửa ảnh để xóa các vết nhỏ.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "retouching",
+    "noun",
+    "việc chỉnh ảnh"
+   ]
+  ],
+  "luuY": [
+   "Hay đi với photo, image, portrait; cũng dùng cho sơn: retouch the paint = sơn dặm lại. Cụm gần nghĩa: touch up."
+  ]
+ },
+ {
+  "w": "okay",
+  "pos": "adjective",
+  "vi": "được, ổn",
+  "ex": "Is the new schedule okay with everyone on the team?",
+  "exVi": "Lịch mới có ổn với mọi người trong nhóm không?",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Viết okay, OK hoặc ok đều gặp. Văn bản trang trọng nên dùng acceptable hoặc satisfactory."
+  ]
+ },
+ {
+  "w": "pixel",
+  "pos": "noun",
+  "vi": "điểm ảnh, pixel",
+  "ex": "The logo must be at least five hundred pixels wide.",
+  "exVi": "Logo phải rộng ít nhất năm trăm pixel.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Danh từ đếm được. Hay đi với resolution (độ phân giải), high-resolution image. Tính từ: pixelated (vỡ hạt)."
+  ]
+ },
+ {
+  "w": "interruption",
+  "pos": "noun",
+  "vi": "sự gián đoạn",
+  "ex": "Any interruption to the power supply could damage the data.",
+  "exVi": "Bất kỳ sự gián đoạn nào của nguồn điện cũng có thể làm hỏng dữ liệu.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "interrupt",
+    "verb",
+    "làm gián đoạn"
+   ]
+  ],
+  "luuY": [
+   "Họ từ: interrupt (v: interrupt sb / sth). Phân biệt: disruption = làm đình trệ cả quá trình; interruption = cắt ngang giữa chừng."
+  ]
+ },
+ {
+  "w": "concentration",
+  "pos": "noun",
+  "vi": "sự tập trung",
+  "ex": "Open offices can make concentration difficult for some workers.",
+  "exVi": "Văn phòng mở có thể khiến một số nhân viên khó tập trung.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "concentrate",
+    "verb",
+    "tập trung"
+   ]
+  ],
+  "luuY": [
+   "Giới từ: concentrate on + N (không dùng in). Nghĩa tập trung không đếm được; a concentration of = mật độ, nồng độ."
+  ]
+ },
+ {
+  "w": "vocabulary",
+  "pos": "noun",
+  "vi": "vốn từ vựng",
+  "ex": "The workshop helps staff build business vocabulary in English.",
+  "exVi": "Buổi hội thảo giúp nhân viên mở rộng vốn từ tiếng Anh thương mại.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Thường dùng số ít: a wide vocabulary. Nói số lượng từ bằng words (200 new words), không nói many vocabularies."
+  ]
+ },
+ {
+  "w": "distraction",
+  "pos": "noun",
+  "vi": "sự xao nhãng",
+  "ex": "Turn off your phone to avoid distractions during the training.",
+  "exVi": "Hãy tắt điện thoại để tránh bị xao nhãng trong buổi đào tạo.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "distract",
+    "verb",
+    "làm xao nhãng"
+   ],
+   [
+    "distracted",
+    "adjective",
+    "xao nhãng"
+   ]
+  ],
+  "luuY": [
+   "Họ từ: distract (v: distract sb from + N), distracting (adj, gây xao nhãng), distracted (adj, mất tập trung)."
+  ]
+ },
+ {
+  "w": "morale",
+  "pos": "noun",
+  "vi": "tinh thần làm việc",
+  "ex": "The surprise bonus improved morale across the whole department.",
+  "exVi": "Khoản thưởng bất ngờ nâng cao tinh thần làm việc của cả phòng.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Danh từ không đếm được, không thêm -s. Dễ nhầm: moral (adj, thuộc đạo đức; morals = các chuẩn mực đạo đức)."
+  ]
+ },
+ {
+  "w": "intermediate",
+  "pos": "adjective / noun",
+  "vi": "trung cấp, trung gian",
+  "ex": "The course is designed for intermediate learners of English.",
+  "exVi": "Khóa học được thiết kế cho người học tiếng Anh trình độ trung cấp.",
+  "coNg": true,
+  "dn": null,
+  "ht": [
+   [
+    "intermediary",
+    "noun",
+    "người trung gian"
+   ]
+  ],
+  "luuY": [
+   "Trình độ: beginner (sơ cấp), intermediate (trung cấp), advanced (cao cấp). Nghĩa trung gian: an intermediate stop = điểm dừng giữa chặng."
+  ]
+ },
+ {
+  "w": "handler",
+  "pos": "noun",
+  "vi": "người xử lý, nhân viên bốc xếp",
+  "ex": "Baggage handlers load the suitcases onto the plane.",
+  "exVi": "Nhân viên bốc xếp hành lý chất vali lên máy bay.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "handle",
+    "verb",
+    "xử lý"
+   ],
+   [
+    "handling",
+    "noun",
+    "việc xử lý"
+   ]
+  ],
+  "luuY": [
+   "Hay gặp: baggage handler, food handler, animal handler. Họ từ: handle (v, n: handle with care = xử lý nhẹ tay)."
+  ]
+ },
+ {
+  "w": "harm",
+  "pos": "verb / noun",
+  "vi": "làm hại, gây hư hại; tác hại, thiệt hại",
+  "ex": "Strong sunlight can harm the paint on outdoor signs.",
+  "exVi": "Ánh nắng mạnh có thể làm hỏng lớp sơn trên các biển hiệu ngoài trời.",
+  "coNg": true,
+  "dn": null,
+  "ht": [
+   [
+    "harmful",
+    "adjective",
+    "có hại"
+   ],
+   [
+    "harmless",
+    "adjective",
+    "vô hại"
+   ]
+  ],
+  "luuY": [
+   "Danh từ không đếm được: no harm done. Họ từ: harmful (adj: harmful to + N), harmless (adj, vô hại)."
+  ]
+ },
+ {
+  "w": "bookshelf",
+  "pos": "noun",
+  "vi": "giá sách",
+  "ex": "A tall bookshelf stands behind the reception desk.",
+  "exVi": "Một giá sách cao đứng phía sau quầy lễ tân.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "shelving",
+    "noun",
+    "hệ thống kệ"
+   ]
+  ],
+  "luuY": [
+   "Số nhiều: bookshelves (đổi f thành ves). Cũng nói bookcase. Từ gần: shelf, shelves."
+  ]
+ },
+ {
+  "w": "acrylic",
+  "pos": "noun / adjective",
+  "vi": "sơn acrylic; bằng acrylic",
+  "ex": "Most of the paintings in the gallery are done in acrylic.",
+  "exVi": "Phần lớn tranh trong phòng triển lãm được vẽ bằng sơn acrylic.",
+  "coNg": true,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Nhấn âm: a-CRYL-ic. Acrylic paint = sơn acrylic; acrylic sweater = áo len sợi acrylic nhân tạo."
+  ]
+ },
+ {
+  "w": "cardholder",
+  "pos": "noun",
+  "vi": "chủ thẻ",
+  "ex": "Each cardholder receives a monthly statement by e-mail.",
+  "exVi": "Mỗi chủ thẻ nhận bảng sao kê hằng tháng qua e-mail.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Viết cardholder hoặc card holder. Gần nghĩa: account holder = chủ tài khoản. Hay đi với credit card, bank, loyalty."
+  ]
+ },
+ {
+  "w": "messy",
+  "pos": "adjective",
+  "vi": "bừa bộn, lộn xộn",
+  "ex": "The meeting room was messy after the lunch event.",
+  "exVi": "Phòng họp bừa bộn sau sự kiện bữa trưa.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "mess",
+    "noun",
+    "sự bừa bộn"
+   ]
+  ],
+  "luuY": [
+   "Họ từ: mess (n: make a mess; in a mess), messily (adv). Trái nghĩa: tidy, neat."
+  ]
+ },
+ {
+  "w": "ensemble",
+  "pos": "noun",
+  "vi": "nhóm biểu diễn, dàn nhạc nhỏ",
+  "ex": "A local string ensemble will play at the opening dinner.",
+  "exVi": "Một nhóm đàn dây địa phương sẽ chơi nhạc tại bữa tối khai mạc.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Nhóm biểu diễn nhỏ, nhỏ hơn orchestra. Còn nghĩa bộ quần áo phối sẵn: a black ensemble = bộ đồ đen phối hợp."
+  ]
+ },
+ {
+  "w": "cane",
+  "pos": "noun",
+  "vi": "gậy chống",
+  "ex": "He walked slowly with the help of a wooden cane.",
+  "exVi": "Ông ấy đi chậm với sự hỗ trợ của một cây gậy gỗ.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Đếm được khi là gậy: a cane. Sugar cane = cây mía, không đếm khi nói chung."
+  ]
+ },
+ {
+  "w": "usher",
+  "pos": "noun / verb",
+  "vi": "người dẫn chỗ; dẫn đường",
+  "ex": "The usher will show you to your seats before the show begins.",
+  "exVi": "Người dẫn chỗ sẽ đưa bạn đến chỗ ngồi trước khi buổi diễn bắt đầu.",
+  "coNg": true,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Danh từ: người dẫn chỗ ở rạp hát, đám cưới. Cụm: usher in = mở ra (usher in a new era)."
+  ]
+ },
+ {
+  "w": "crown",
+  "pos": "noun",
+  "vi": "mão răng; vương miện",
+  "ex": "The dentist fitted a new crown on her back tooth.",
+  "exVi": "Nha sĩ gắn một mão răng mới lên chiếc răng hàm của cô ấy.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Mão răng: dental crown. Động từ crown sb + danh hiệu (crowned champion). the Crown = hoàng gia (ở Anh)."
+  ]
+ },
+ {
+  "w": "canal",
+  "pos": "noun",
+  "vi": "kênh đào; ống tủy",
+  "ex": "The old canal has been turned into a pleasant walking path.",
+  "exVi": "Con kênh cũ đã được biến thành lối đi bộ dễ chịu.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Kênh đào: Suez Canal, Panama Canal. Nha khoa: root canal (treatment) = chữa tủy răng."
+  ]
+ },
+ {
+  "w": "treatment",
+  "pos": "noun",
+  "vi": "sự điều trị; cách đối xử",
+  "ex": "The patient responded well to the new treatment.",
+  "exVi": "Bệnh nhân đáp ứng tốt với cách điều trị mới.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "treat",
+    "verb",
+    "điều trị"
+   ]
+  ],
+  "luuY": [
+   "Nghĩa chung là không đếm được; a treatment = một phương pháp điều trị. Giới từ: treatment for + bệnh. Động từ: treat."
+  ]
+ },
+ {
+  "w": "oppose",
+  "pos": "verb",
+  "vi": "phản đối",
+  "ex": "Several residents oppose the plan to build a parking garage.",
+  "exVi": "Nhiều cư dân phản đối kế hoạch xây bãi đỗ xe nhiều tầng.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "opposition",
+    "noun",
+    "sự phản đối"
+   ],
+   [
+    "opposite",
+    "adjective",
+    "đối diện"
+   ],
+   [
+    "opponent",
+    "noun",
+    "đối thủ"
+   ]
+  ],
+  "luuY": [
+   "Họ từ: opposition (n), opponent (n, đối thủ). Part 5: opposed to, trong đó to là giới từ nên sau là V-ing."
+  ]
+ },
+ {
+  "w": "bidder",
+  "pos": "noun",
+  "vi": "bên dự thầu, người trả giá",
+  "ex": "The council will choose the lowest qualified bidder for the work.",
+  "exVi": "Hội đồng sẽ chọn bên dự thầu đủ điều kiện có giá thấp nhất cho công việc.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "bid",
+    "verb",
+    "đấu thầu"
+   ],
+   [
+    "bidding",
+    "noun",
+    "việc đấu thầu"
+   ]
+  ],
+  "luuY": [
+   "Động từ và danh từ: bid (bid on hoặc bid for + N: a bid for the contract). Bidder = bên dự thầu hoặc người trả giá đấu giá."
+  ]
+ },
+ {
+  "w": "rubber",
+  "pos": "noun",
+  "vi": "cao su",
+  "ex": "The mats are made of rubber so they do not slip.",
+  "exVi": "Các tấm thảm làm bằng cao su nên không bị trượt.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Chất liệu: không đếm được. Rubber band = dây thun. Anh Anh: rubber cũng là cục tẩy; Mỹ dùng eraser."
+  ]
+ },
+ {
+  "w": "certify",
+  "pos": "verb",
+  "vi": "chứng nhận",
+  "ex": "The agency must certify each inspector before the new season begins.",
+  "exVi": "Cơ quan phải chứng nhận từng thanh tra viên trước khi mùa mới bắt đầu.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "certification",
+    "noun",
+    "chứng nhận"
+   ],
+   [
+    "recertification",
+    "noun",
+    "việc cấp lại chứng nhận"
+   ],
+   [
+    "certified",
+    "adjective",
+    "được chứng nhận"
+   ],
+   [
+    "certificate",
+    "noun",
+    "giấy chứng nhận"
+   ],
+   [
+    "certifiable",
+    "adjective",
+    "có thể được chứng nhận"
+   ]
+  ],
+  "luuY": [
+   "Họ từ: certificate (n, giấy chứng nhận), certification (n), certified (adj: a certified accountant). Part 5: phân biệt n, v, adj."
+  ]
+ },
+ {
+  "w": "certifiable",
+  "pos": "adjective",
+  "vi": "có thể được chứng nhận",
+  "ex": "Only certifiable skills will count toward the training credit.",
+  "exVi": "Chỉ những kỹ năng có thể được chứng nhận mới được tính vào tín chỉ đào tạo.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "certify",
+    "verb",
+    "chứng nhận"
+   ]
+  ],
+  "luuY": [
+   "Hiếm gặp; hay gặp hơn là certified (đã được chứng nhận). -able = có thể được chứng nhận. Họ từ: certify (v), certificate (n)."
+  ]
+ },
+ {
+  "w": "tolerant",
+  "pos": "adjective",
+  "vi": "khoan dung, dễ chấp nhận",
+  "ex": "Our manager is tolerant of small mistakes made by new staff.",
+  "exVi": "Quản lý của chúng tôi khoan dung với những lỗi nhỏ của nhân viên mới.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "tolerate",
+    "verb",
+    "chịu đựng"
+   ],
+   [
+    "tolerance",
+    "noun",
+    "sự khoan dung"
+   ],
+   [
+    "intolerant",
+    "adjective",
+    "không khoan dung"
+   ]
+  ],
+  "luuY": [
+   "Giới từ: tolerant of. Họ từ: tolerance (n), tolerate (v), tolerable (adj). Trái nghĩa: intolerant."
+  ]
+ },
+ {
+  "w": "tangible",
+  "pos": "adjective",
+  "vi": "hữu hình, rõ ràng",
+  "ex": "The new filing system brought tangible savings within three months.",
+  "exVi": "Hệ thống lưu hồ sơ mới mang lại khoản tiết kiệm rõ ràng chỉ sau ba tháng.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "intangible",
+    "adjective",
+    "vô hình"
+   ]
+  ],
+  "luuY": [
+   "Trái nghĩa: intangible. Tangible assets = tài sản hữu hình; intangible = vô hình (thương hiệu, bằng sáng chế). Hay đi với benefit, result, evidence."
+  ]
+ },
+ {
+  "w": "registrar",
+  "pos": "noun",
+  "vi": "nhân viên đăng ký, người giữ sổ đăng ký",
+  "ex": "The registrar at the college keeps records of every enrolled student.",
+  "exVi": "Người phụ trách đăng ký ở trường cao đẳng lưu hồ sơ của mọi sinh viên nhập học.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "register",
+    "verb",
+    "đăng ký"
+   ],
+   [
+    "registration",
+    "noun",
+    "việc đăng ký"
+   ]
+  ],
+  "luuY": [
+   "Hay gặp ở trường đại học (giữ hồ sơ sinh viên), tòa án, cơ quan hộ tịch. Họ từ: register (v, n), registration (n)."
+  ]
+ },
+ {
+  "w": "apparently",
+  "pos": "adverb",
+  "vi": "có vẻ như, nghe nói",
+  "ex": "The printer in room 4 has apparently been out of order since Monday.",
+  "exVi": "Có vẻ máy in ở phòng 4 hỏng từ hôm thứ Hai.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "apparent",
+    "adjective",
+    "rõ ràng"
+   ]
+  ],
+  "luuY": [
+   "Apparently = nghe nói, có vẻ vậy (chưa chắc). Dễ nhầm: apparent (adj, rõ ràng: be apparent to sb); obviously = hiển nhiên."
+  ]
+ },
+ {
+  "w": "liable",
+  "pos": "adjective",
+  "vi": "có trách nhiệm pháp lý",
+  "ex": "The company is liable for any damage caused during delivery.",
+  "exVi": "Công ty chịu trách nhiệm pháp lý cho mọi hư hại xảy ra khi giao hàng.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "liability",
+    "noun",
+    "trách nhiệm pháp lý"
+   ]
+  ],
+  "luuY": [
+   "liable for = chịu trách nhiệm pháp lý; liable to V = dễ xảy ra (thường là điều không hay). Họ từ: liability (n)."
+  ]
+ },
+ {
+  "w": "reroute",
+  "pos": "verb",
+  "vi": "chuyển hướng (tuyến đường)",
+  "ex": "Drivers had to be rerouted around the closed bridge.",
+  "exVi": "Tài xế phải được chuyển hướng đi vòng qua cây cầu bị đóng.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "route",
+    "noun",
+    "tuyến đường"
+   ]
+  ],
+  "luuY": [
+   "Họ từ: route (n: bus route), rerouting (n). Cụm gần nghĩa: detour (đường vòng)."
+  ]
+ },
+ {
+  "w": "imagined",
+  "pos": "adjective",
+  "vi": "tưởng tượng, không có thật",
+  "ex": "The delay turned out to be an imagined problem, not a real one.",
+  "exVi": "Sự chậm trễ hóa ra chỉ là vấn đề tưởng tượng, không phải thật.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "imagine",
+    "verb",
+    "tưởng tượng"
+   ],
+   [
+    "imagination",
+    "noun",
+    "trí tưởng tượng"
+   ],
+   [
+    "imaginary",
+    "adjective",
+    "tưởng tượng"
+   ]
+  ],
+  "luuY": [
+   "Dạng V3 của imagine dùng như tính từ. Dễ nhầm: imaginary (adj, hư cấu: imaginary friend), imaginative (adj, giàu trí tưởng tượng)."
+  ]
+ },
+ {
+  "w": "isolated",
+  "pos": "adjective",
+  "vi": "đơn lẻ, biệt lập",
+  "ex": "The power cuts were isolated incidents and did not affect other districts.",
+  "exVi": "Các vụ mất điện chỉ là sự cố đơn lẻ và không ảnh hưởng các quận khác.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "isolate",
+    "verb",
+    "cô lập"
+   ],
+   [
+    "isolation",
+    "noun",
+    "sự cô lập"
+   ]
+  ],
+  "luuY": [
+   "Họ từ: isolate (v), isolation (n: in isolation). Trong báo cáo: an isolated incident = sự việc đơn lẻ, không lặp lại."
+  ]
+ },
+ {
+  "w": "inflated",
+  "pos": "adjective",
+  "vi": "bị thổi phồng, tăng quá mức",
+  "ex": "The supplier sent an inflated bill that listed several charges twice.",
+  "exVi": "Nhà cung cấp gửi hóa đơn bị thổi phồng, ghi hai lần vài khoản phí.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "inflate",
+    "verb",
+    "bơm hơi"
+   ],
+   [
+    "inflation",
+    "noun",
+    "lạm phát"
+   ],
+   [
+    "deflate",
+    "verb",
+    "xì hơi"
+   ]
+  ],
+  "luuY": [
+   "Hai nghĩa: bơm căng (fully inflated) và bị đẩy lên quá cao (inflated prices). Họ từ: inflate (v), inflation (n)."
+  ]
+ },
+ {
+  "w": "representation",
+  "pos": "noun",
+  "vi": "sự đại diện",
+  "ex": "Each department has fair representation on the planning committee.",
+  "exVi": "Mỗi phòng ban đều có đại diện công bằng trong ủy ban kế hoạch.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "represent",
+    "verb",
+    "đại diện"
+   ],
+   [
+    "representative",
+    "noun",
+    "người đại diện"
+   ]
+  ],
+  "luuY": [
+   "Họ từ: represent (v), representative (n, adj: a sales representative). Nghĩa sự đại diện thường không đếm được."
+  ]
+ },
+ {
+  "w": "overtake",
+  "pos": "verb",
+  "vi": "vượt qua, vượt mặt",
+  "ex": "Our online store may overtake the main shop in sales this year.",
+  "exVi": "Cửa hàng trực tuyến của chúng tôi có thể vượt cửa hàng chính về doanh số năm nay.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Chia: overtake, overtook, overtaken. Vượt xe: Anh Anh dùng overtake, Mỹ hay dùng pass."
+  ]
+ },
+ {
+  "w": "outweigh",
+  "pos": "verb",
+  "vi": "nặng hơn, quan trọng hơn",
+  "ex": "The long-term savings outweigh the cost of the new machines.",
+  "exVi": "Khoản tiết kiệm lâu dài lớn hơn chi phí của máy mới.",
+  "coNg": false,
+  "dn": null,
+  "ht": [],
+  "luuY": [
+   "Động từ có tân ngữ trực tiếp, không cần giới từ. Chủ ngữ hay là benefits, advantages, risks. Họ từ: weigh (v), weight (n)."
+  ]
+ },
+ {
+  "w": "rapidity",
+  "pos": "noun",
+  "vi": "tốc độ nhanh, sự nhanh chóng",
+  "ex": "The rapidity of the repair surprised the whole office.",
+  "exVi": "Tốc độ sửa chữa nhanh khiến cả văn phòng ngạc nhiên.",
+  "coNg": false,
+  "dn": null,
+  "ht": [
+   [
+    "rapid",
+    "adjective",
+    "nhanh"
+   ],
+   [
+    "rapidly",
+    "adverb",
+    "nhanh chóng"
+   ]
+  ],
+  "luuY": [
+   "Trang trọng, ít gặp; thường dùng speed hoặc rapid growth. Họ từ: rapid (adj), rapidly (adv)."
+  ]
+ }
+]
