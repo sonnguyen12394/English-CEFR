@@ -1,0 +1,452 @@
+[
+ {
+  "w": "message",
+  "loi": "memo (văn bản nội bộ) không dùng cho lời nhắn để ở quầy",
+  "sua": {
+   "s": [
+    "note"
+   ],
+   "g": "Please leave a message for the director at the front desk.",
+   "d": "Please leave a note for the director at the front desk.",
+   "vi": "Vui lòng để lại lời nhắn cho giám đốc ở quầy lễ tân."
+  }
+ },
+ {
+  "w": "include",
+  "loi": "'The price comes with breakfast' sai kết hợp",
+  "sua": {
+   "s": [
+    "cover"
+   ],
+   "g": "The price includes breakfast and airport transportation.",
+   "d": "The price covers breakfast and airport transportation.",
+   "vi": "Giá đã bao gồm bữa sáng và xe đưa đón sân bay."
+  }
+ },
+ {
+  "w": "return",
+  "loi": "'give back any item' không tự nhiên khi trả hàng",
+  "sua": {
+   "s": [
+    "send back",
+    "bring back"
+   ],
+   "g": "Customers may return any item within thirty days.",
+   "d": "Customers may send back any item within thirty days.",
+   "vi": "Khách hàng có thể trả lại bất kỳ món hàng nào trong vòng ba mươi ngày."
+  }
+ },
+ {
+  "w": "expected",
+  "loi": "'is anticipated to arrive' gượng",
+  "sua": {
+   "s": [
+    "due"
+   ],
+   "g": "The train is expected to arrive at noon.",
+   "d": "The train is due to arrive at noon.",
+   "vi": "Tàu dự kiến sẽ đến vào buổi trưa."
+  }
+ },
+ {
+  "w": "check",
+  "loi": "confirm / verify lệch nghĩa 'xem lịch'",
+  "sua": {
+   "s": [
+    "look at",
+    "review"
+   ],
+   "g": "Please check the schedule before you come to the office.",
+   "d": "Please review the schedule before you come to the office.",
+   "vi": "Vui lòng kiểm tra lịch trước khi bạn đến văn phòng."
+  }
+ },
+ {
+  "w": "agree",
+  "loi": "(sát ngưỡng) consent = cho phép, lạ với hai công ty chia phí",
+  "sua": {
+   "s": [
+    "arrange",
+    "decide"
+   ],
+   "g": "The two companies agreed to share the shipping costs.",
+   "d": "The two companies arranged to split the shipping costs.",
+   "vi": "Hai công ty đã đồng ý chia sẻ chi phí vận chuyển."
+  }
+ },
+ {
+  "w": "membership",
+  "loi": "(sát ngưỡng) subscription lệch với giảm giá ở cửa hàng",
+  "sua": {
+   "s": [
+    "subscription"
+   ],
+   "g": "Your annual gym membership must be renewed by the end of June.",
+   "d": "Your yearly gym subscription must be renewed by the end of June.",
+   "vi": "Tư cách hội viên phòng tập hằng năm của bạn phải gia hạn trước cuối tháng Sáu."
+  }
+ },
+ {
+  "w": "stay",
+  "loi": "lodge cổ / trang trọng; remain đổi nghĩa",
+  "sua": {
+   "s": [
+    "spend"
+   ],
+   "g": "We will stay at a hotel near the airport for two nights.",
+   "d": "We will spend two nights at a hotel near the airport.",
+   "vi": "Chúng tôi sẽ ở khách sạn gần sân bay hai đêm."
+  }
+ },
+ {
+  "w": "replacement",
+  "loi": "substitute = người thay tạm, sai cho người nghỉ hưu; successor đi với 'to'",
+  "sua": {
+   "s": [
+    "successor"
+   ],
+   "g": "We are looking for a replacement for the retired manager.",
+   "d": "We are looking for a successor to the retired manager.",
+   "vi": "Chúng tôi đang tìm người thay cho quản lý đã nghỉ hưu."
+  }
+ },
+ {
+  "w": "instead",
+  "loi": "vi bỏ nghĩa 'thay vào đó'",
+  "sua": {
+   "s": [
+    "as an alternative"
+   ],
+   "g": "The cafeteria was closed, so we ate at a restaurant instead.",
+   "d": "The cafeteria was closed, so we ate at a restaurant as an alternative.",
+   "vi": "Căng-tin đóng cửa, nên thay vào đó chúng tôi đi ăn ở một nhà hàng."
+  }
+ },
+ {
+  "w": "invite",
+  "loi": "động từ để null",
+  "sua": {
+   "s": [
+    "ask"
+   ],
+   "g": "We would like to invite you to our annual awards dinner.",
+   "d": "We would like to ask you to come to our annual awards dinner.",
+   "vi": "Chúng tôi trân trọng mời bạn dự tiệc trao giải thường niên."
+  }
+ },
+ {
+  "w": "damage",
+  "loi": "để null, cặp damaged → broken rất hay gặp",
+  "sua": {
+   "s": [
+    "break"
+   ],
+   "g": "Several boxes were damaged during shipping.",
+   "d": "Several boxes were broken during shipping.",
+   "vi": "Vài thùng hàng bị hư hại trong lúc vận chuyển."
+  }
+ },
+ {
+  "w": "accord",
+  "loi": "để null, according to rất hay gặp ở Part 7",
+  "sua": {
+   "s": [
+    "as stated in",
+    "based on"
+   ],
+   "g": "According to the schedule, the train leaves at noon.",
+   "d": "As stated in the schedule, the train leaves at noon.",
+   "vi": "Theo lịch, tàu khởi hành lúc trưa."
+  }
+ },
+ {
+  "w": "share",
+  "loi": "động từ để null",
+  "sua": {
+   "s": [
+    "split",
+    "divide"
+   ],
+   "g": "The two departments will share the cost of the party.",
+   "d": "The two departments will split the cost of the party.",
+   "vi": "Hai phòng sẽ chia nhau chi phí bữa tiệc."
+  }
+ },
+ {
+  "w": "hear",
+  "loi": "động từ để null",
+  "sua": {
+   "s": [
+    "learn",
+    "be told"
+   ],
+   "g": "I heard that the office will move next spring.",
+   "d": "I learned that the office will move next spring.",
+   "vi": "Tôi nghe nói văn phòng sẽ chuyển vào mùa xuân tới."
+  }
+ },
+ {
+  "w": "let",
+  "loi": "động từ để null",
+  "sua": {
+   "s": [
+    "allow",
+    "permit"
+   ],
+   "g": "Our manager let us leave early on Friday.",
+   "d": "Our manager allowed us to leave early on Friday.",
+   "vi": "Quản lý cho chúng tôi về sớm hôm thứ Sáu."
+  }
+ },
+ {
+  "w": "hotel",
+  "loi": "chỗ ở để null",
+  "sua": {
+   "s": [
+    "accommodations",
+    "lodging"
+   ],
+   "g": "The company will pay for your hotel during the conference.",
+   "d": "The company will pay for your accommodations during the conference.",
+   "vi": "Công ty sẽ trả tiền khách sạn cho bạn trong thời gian hội nghị."
+  }
+ },
+ {
+  "w": "city",
+  "loi": "chỗ để null; 'the city' = chính quyền là cặp TOEIC",
+  "sua": {
+   "s": [
+    "town",
+    "local government"
+   ],
+   "g": "The city plans to open a new library next year.",
+   "d": "Local officials plan to open a new library next year.",
+   "vi": "Thành phố dự định mở thư viện mới vào năm sau."
+  }
+ },
+ {
+  "w": "weekend",
+  "loi": "thời gian để null",
+  "sua": {
+   "s": [
+    "Saturday and Sunday"
+   ],
+   "g": "The office is closed on the weekend.",
+   "d": "The office is closed on Saturdays and Sundays.",
+   "vi": "Văn phòng đóng cửa vào cuối tuần."
+  }
+ },
+ {
+  "w": "week",
+  "loi": "thời gian để null",
+  "sua": {
+   "s": [
+    "seven days"
+   ],
+   "g": "Delivery usually takes about a week.",
+   "d": "Delivery usually takes around seven days.",
+   "vi": "Giao hàng thường mất khoảng một tuần."
+  }
+ },
+ {
+  "w": "hour",
+  "loi": "thời gian để null",
+  "sua": {
+   "s": [
+    "sixty minutes"
+   ],
+   "g": "The tour of the factory lasts one hour.",
+   "d": "The tour of the factory lasts sixty minutes.",
+   "vi": "Chuyến tham quan nhà máy kéo dài một giờ."
+  }
+ },
+ {
+  "w": "second",
+  "loi": "để null, 'a second' → 'a moment' rất hay gặp",
+  "sua": {
+   "s": [
+    "moment"
+   ],
+   "g": "Could you wait a second while I check your reservation?",
+   "d": "Could you wait a moment while I check your reservation?",
+   "vi": "Bạn chờ một giây để tôi kiểm tra đặt chỗ nhé?"
+  }
+ },
+ {
+  "w": "time",
+  "loi": "thời gian để null",
+  "sua": {
+   "s": [
+    "period",
+    "while"
+   ],
+   "g": "The store will be closed for a short time next week.",
+   "d": "The store will be closed for a short period next week.",
+   "vi": "Cửa hàng sẽ đóng cửa một thời gian ngắn vào tuần tới."
+  }
+ },
+ {
+  "w": "seat",
+  "loi": "đồ vật Part 1 có từ khái quát",
+  "sua": {
+   "s": [
+    "chair",
+    "place"
+   ],
+   "g": "Please return to your seat before the presentation begins.",
+   "d": "Please return to your place before the presentation begins.",
+   "vi": "Vui lòng về chỗ ngồi trước khi bài trình bày bắt đầu."
+  }
+ },
+ {
+  "w": "printer",
+  "loi": "đồ vật Part 1 có từ khái quát",
+  "sua": {
+   "s": [
+    "machine",
+    "office equipment"
+   ],
+   "g": "The printer on the second floor is out of paper.",
+   "d": "The machine on the second floor has run out of paper.",
+   "vi": "Máy in ở tầng hai hết giấy."
+  }
+ },
+ {
+  "w": "projector",
+  "loi": "đồ vật Part 1 có từ khái quát",
+  "sua": {
+   "s": [
+    "equipment",
+    "device"
+   ],
+   "g": "A technician will set up the projector before the talk.",
+   "d": "A technician will set up the equipment before the talk.",
+   "vi": "Kỹ thuật viên sẽ lắp máy chiếu trước buổi nói chuyện."
+  }
+ },
+ {
+  "w": "address",
+  "loi": "để null, 'new address' → 'new location'",
+  "sua": {
+   "s": [
+    "location"
+   ],
+   "g": "Our store has moved to a new address on Main Street.",
+   "d": "Our store has moved to a new location on Main Street.",
+   "vi": "Cửa hàng chúng tôi đã chuyển đến địa chỉ mới trên phố Main."
+  }
+ },
+ {
+  "w": "back",
+  "loi": "chỗ để null, back → rear",
+  "sua": {
+   "s": [
+    "rear"
+   ],
+   "g": "Extra chairs are stored at the back of the room.",
+   "d": "Extra chairs are stored at the rear of the room.",
+   "vi": "Ghế dư được cất ở phía sau phòng."
+  }
+ },
+ {
+  "w": "quarter",
+  "loi": "để null, quý → khoảng ba tháng rất hay gặp",
+  "sua": {
+   "s": [
+    "three months",
+    "three-month period"
+   ],
+   "g": "Sales figures are reported every quarter.",
+   "d": "Sales figures are reported every three months.",
+   "vi": "Số liệu bán hàng được báo cáo mỗi quý."
+  }
+ },
+ {
+  "w": "safety",
+  "loi": "để null, for your safety → protection",
+  "sua": {
+   "s": [
+    "protection"
+   ],
+   "g": "Please wear a helmet for your own safety on the site.",
+   "d": "Please wear a helmet for your own protection on the site.",
+   "vi": "Vui lòng đội mũ bảo hộ để an toàn cho chính bạn ở công trường."
+  }
+ },
+ {
+  "w": "public",
+  "loi": "để null, public areas → common / shared areas",
+  "sua": {
+   "s": [
+    "common",
+    "shared"
+   ],
+   "g": "Smoking is not allowed in public areas of the building.",
+   "d": "Smoking is not allowed in common areas of the building.",
+   "vi": "Không được hút thuốc ở khu vực công cộng trong tòa nhà."
+  }
+ },
+ {
+  "w": "sample",
+  "loi": "để null, sample (động từ) → try",
+  "sua": {
+   "s": [
+    "try",
+    "taste"
+   ],
+   "g": "Visitors can sample our new coffee blends at the entrance.",
+   "d": "Visitors can try our new coffee blends at the entrance.",
+   "vi": "Khách có thể dùng thử các loại cà phê pha trộn mới ở lối vào."
+  }
+ },
+ {
+  "w": "system",
+  "loi": "để null",
+  "sua": {
+   "s": [
+    "method",
+    "process"
+   ],
+   "g": "The company introduced a new system for tracking expenses.",
+   "d": "The company introduced a new method for tracking expenses.",
+   "vi": "Công ty đưa vào một hệ thống mới để theo dõi chi phí."
+  }
+ },
+ {
+  "w": "account",
+  "loi": "để null, tài khoản trực tuyến → profile",
+  "sua": {
+   "s": [
+    "profile"
+   ],
+   "g": "You can view your order history by logging in to your account.",
+   "d": "You can view your order history by signing in to your profile.",
+   "vi": "Bạn có thể xem lịch sử đơn hàng bằng cách đăng nhập tài khoản."
+  }
+ },
+ {
+  "w": "view",
+  "loi": "để null; nghĩa quan điểm hay gặp ở Part 7 (luật 7)",
+  "sua": {
+   "s": [
+    "opinion",
+    "perspective"
+   ],
+   "g": "The manager asked for our views on the new policy.",
+   "d": "The manager asked for our opinions on the new policy.",
+   "vi": "Quản lý hỏi quan điểm của chúng tôi về chính sách mới."
+  }
+ },
+ {
+  "w": "included",
+  "loi": "để null; included → covered by (đổi giới từ in → by)",
+  "sua": {
+   "s": [
+    "covered"
+   ],
+   "g": "Breakfast is included in the room rate.",
+   "d": "Breakfast is covered by the room rate.",
+   "vi": "Bữa sáng đã bao gồm trong giá phòng."
+  }
+ }
+]

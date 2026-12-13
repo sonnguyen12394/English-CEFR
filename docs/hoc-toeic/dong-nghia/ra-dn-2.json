@@ -224,7 +224,15 @@
   "d": "The training recording is available on the company website.",
   "vi": "Video đào tạo có trên trang web của công ty."
  },
- "sample": null,
+ "sample": {
+  "s": [
+   "try",
+   "taste"
+  ],
+  "g": "Visitors can sample our new coffee blends at the entrance.",
+  "d": "Visitors can try our new coffee blends at the entrance.",
+  "vi": "Khách có thể dùng thử các loại cà phê pha trộn mới ở lối vào."
+ },
  "pool": null,
  "pass": {
   "s": [
@@ -237,8 +245,7 @@
  },
  "expected": {
   "s": [
-   "due",
-   "anticipated"
+   "due"
   ],
   "g": "The train is expected to arrive at noon.",
   "d": "The train is due to arrive at noon.",
@@ -260,7 +267,14 @@
   "d": "We plan to lease a small office near the station.",
   "vi": "Chúng tôi dự định thuê một văn phòng nhỏ gần nhà ga."
  },
- "address": null,
+ "address": {
+  "s": [
+   "location"
+  ],
+  "g": "Our store has moved to a new address on Main Street.",
+  "d": "Our store has moved to a new location on Main Street.",
+  "vi": "Cửa hàng chúng tôi đã chuyển đến địa chỉ mới trên phố Main."
+ },
  "interview": {
   "s": [
    "meet with",
@@ -287,7 +301,15 @@
   "d": "The company sells office furnishings at low prices.",
   "vi": "Công ty bán đồ nội thất văn phòng với giá thấp."
  },
- "share": null,
+ "share": {
+  "s": [
+   "split",
+   "divide"
+  ],
+  "g": "The two departments will share the cost of the party.",
+  "d": "The two departments will split the cost of the party.",
+  "vi": "Hai phòng sẽ chia nhau chi phí bữa tiệc."
+ },
  "o'clock": null,
  "shift": {
   "s": [
@@ -455,7 +477,15 @@
   "d": "The bank is opening a new outlet in the city center.",
   "vi": "Ngân hàng sắp mở chi nhánh mới ở trung tâm thành phố."
  },
- "projector": null,
+ "projector": {
+  "s": [
+   "equipment",
+   "device"
+  ],
+  "g": "A technician will set up the projector before the talk.",
+  "d": "A technician will set up the equipment before the talk.",
+  "vi": "Kỹ thuật viên sẽ lắp máy chiếu trước buổi nói chuyện."
+ },
  "purpose": {
   "s": [
    "aim",
@@ -493,7 +523,15 @@
   "d": "The hotel is too costly for our small budget.",
   "vi": "Khách sạn này quá đắt so với ngân sách ít ỏi của chúng tôi."
  },
- "hear": null,
+ "hear": {
+  "s": [
+   "learn",
+   "be told"
+  ],
+  "g": "I heard that the office will move next spring.",
+  "d": "I learned that the office will move next spring.",
+  "vi": "Tôi nghe nói văn phòng sẽ chuyển vào mùa xuân tới."
+ },
  "September": null,
  "spring": null,
  "laptop": {
@@ -531,14 +569,21 @@
   "d": "The bus journey to the factory takes about two hours.",
   "vi": "Chuyến đi xe buýt đến nhà máy mất khoảng hai giờ."
  },
- "safety": null,
+ "safety": {
+  "s": [
+   "protection"
+  ],
+  "g": "Please wear a helmet for your own safety on the site.",
+  "d": "Please wear a helmet for your own protection on the site.",
+  "vi": "Vui lòng đội mũ bảo hộ để an toàn cho chính bạn ở công trường."
+ },
  "membership": {
   "s": [
    "subscription"
   ],
-  "g": "Your membership entitles you to a discount at all stores.",
-  "d": "Your subscription entitles you to a discount at all stores.",
-  "vi": "Tư cách hội viên cho bạn được giảm giá ở mọi cửa hàng."
+  "g": "Your annual gym membership must be renewed by the end of June.",
+  "d": "Your yearly gym subscription must be renewed by the end of June.",
+  "vi": "Tư cách hội viên phòng tập hằng năm của bạn phải gia hạn trước cuối tháng Sáu."
  },
  "advance": {
   "s": [
@@ -558,7 +603,15 @@
   "d": "You can buy tickets at the front desk or online.",
   "vi": "Bạn có thể mua vé tại quầy lễ tân hoặc trực tuyến."
  },
- "public": null,
+ "public": {
+  "s": [
+   "common",
+   "shared"
+  ],
+  "g": "Smoking is not allowed in public areas of the building.",
+  "d": "Smoking is not allowed in common areas of the building.",
+  "vi": "Không được hút thuốc ở khu vực công cộng trong tòa nhà."
+ },
  "tent": null,
  "article": {
   "s": [
@@ -702,7 +755,14 @@
   "d": "The manager described how the new system works.",
   "vi": "Quản lý đã giải thích hệ thống mới vận hành thế nào."
  },
- "invite": null,
+ "invite": {
+  "s": [
+   "ask"
+  ],
+  "g": "We would like to invite you to our annual awards dinner.",
+  "d": "We would like to ask you to come to our annual awards dinner.",
+  "vi": "Chúng tôi trân trọng mời bạn dự tiệc trao giải thường niên."
+ },
  "keep": {
   "s": [
    "retain",
@@ -849,7 +909,15 @@
   "d": "Commerce between the two countries has grown quickly.",
   "vi": "Thương mại giữa hai nước đã tăng nhanh."
  },
- "view": null,
+ "view": {
+  "s": [
+   "opinion",
+   "perspective"
+  ],
+  "g": "The manager asked for our views on the new policy.",
+  "d": "The manager asked for our opinions on the new policy.",
+  "vi": "Quản lý hỏi quan điểm của chúng tôi về chính sách mới."
+ },
  "summer": null,
  "once": null,
  "cover": {
@@ -869,7 +937,14 @@
   "d": "Employees at this grade receive extra training.",
   "vi": "Nhân viên ở cấp này được đào tạo thêm."
  },
- "included": null,
+ "included": {
+  "s": [
+   "covered"
+  ],
+  "g": "Breakfast is included in the room rate.",
+  "d": "Breakfast is covered by the room rate.",
+  "vi": "Bữa sáng đã bao gồm trong giá phòng."
+ },
  "following": {
   "s": [
    "next",
@@ -925,11 +1000,10 @@
  },
  "replacement": {
   "s": [
-   "successor",
-   "substitute"
+   "successor"
   ],
   "g": "We are looking for a replacement for the retired manager.",
-  "d": "We are looking for a successor for the retired manager.",
+  "d": "We are looking for a successor to the retired manager.",
   "vi": "Chúng tôi đang tìm người thay cho quản lý đã nghỉ hưu."
  },
  "invoice": {
@@ -957,7 +1031,15 @@
   "d": "The due date for the application is next Friday.",
   "vi": "Hạn chót nộp đơn là thứ Sáu tới."
  },
- "quarter": null,
+ "quarter": {
+  "s": [
+   "three months",
+   "three-month period"
+  ],
+  "g": "Sales figures are reported every quarter.",
+  "d": "Sales figures are reported every three months.",
+  "vi": "Số liệu bán hàng được báo cáo mỗi quý."
+ },
  "however": {
   "s": [
    "nevertheless",
@@ -1005,7 +1087,14 @@
   "d": "Candidates should put in for the position before June.",
   "vi": "Ứng viên nên nộp đơn cho vị trí này trước tháng Sáu."
  },
- "damage": null,
+ "damage": {
+  "s": [
+   "break"
+  ],
+  "g": "Several boxes were damaged during shipping.",
+  "d": "Several boxes were broken during shipping.",
+  "vi": "Vài thùng hàng bị hư hại trong lúc vận chuyển."
+ },
  "fill": {
   "s": [
    "top up"
@@ -1033,8 +1122,7 @@
  },
  "message": {
   "s": [
-   "note",
-   "memo"
+   "note"
   ],
   "g": "Please leave a message for the director at the front desk.",
   "d": "Please leave a note for the director at the front desk.",
@@ -1119,10 +1207,11 @@
  },
  "agree": {
   "s": [
-   "consent"
+   "arrange",
+   "decide"
   ],
   "g": "The two companies agreed to share the shipping costs.",
-  "d": "The two companies consented to share the shipping costs.",
+  "d": "The two companies arranged to split the shipping costs.",
   "vi": "Hai công ty đã đồng ý chia sẻ chi phí vận chuyển."
  },
  "location": {
@@ -1262,7 +1351,15 @@
   "d": "The restaurant is fully booked for this evening.",
   "vi": "Nhà hàng đã kín chỗ cho tối nay."
  },
- "accord": null,
+ "accord": {
+  "s": [
+   "as stated in",
+   "based on"
+  ],
+  "g": "According to the schedule, the train leaves at noon.",
+  "d": "As stated in the schedule, the train leaves at noon.",
+  "vi": "Theo lịch, tàu khởi hành lúc trưa."
+ },
  "shuttle": {
   "s": [
    "bus",
