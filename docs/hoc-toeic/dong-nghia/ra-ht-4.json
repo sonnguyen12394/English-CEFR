@@ -1,6439 +1,6428 @@
 {
-"pharmaceutical": [
-[
-"pharmacy",
-"noun",
-"hiệu thuốc"
-],
-[
-"pharmacist",
-"noun",
-"dược sĩ"
-],
-[
-"pharmaceuticals",
-"noun",
-"dược phẩm"
-]
-],
-"fail": [
-[
-"failure",
-"noun",
-"sự thất bại"
-],
-[
-"failed",
-"adjective",
-"thất bại"
-]
-],
-"ability": [
-[
-"able",
-"adjective",
-"có khả năng"
-],
-[
-"unable",
-"adjective",
-"không thể"
-],
-[
-"enable",
-"verb",
-"cho phép"
-],
-[
-"disability",
-"noun",
-"khuyết tật"
-]
-],
-"knowledge": [
-[
-"know",
-"verb",
-"biết"
-],
-[
-"knowledgeable",
-"adjective",
-"am hiểu"
-],
-[
-"known",
-"adjective",
-"được biết đến"
-],
-[
-"unknown",
-"adjective",
-"chưa biết"
-]
-],
-"blog": [
-[
-"blogger",
-"noun",
-"người viết blog"
-]
-],
-"pot": [
-[
-"potted",
-"adjective",
-"trồng trong chậu"
-]
-],
-"soap": [
-[
-"soapy",
-"adjective",
-"có xà phòng"
-]
-],
-"verbal": [
-[
-"verbally",
-"adverb",
-"bằng lời nói"
-]
-],
-"refreshments": [
-[
-"refresh",
-"verb",
-"làm sảng khoái"
-],
-[
-"refreshing",
-"adjective",
-"sảng khoái"
-],
-[
-"refreshed",
-"adjective",
-"khoan khoái"
-]
-],
-"decade": [],
-"remains": [
-[
-"remain",
-"verb",
-"còn lại"
-],
-[
-"remaining",
-"adjective",
-"còn lại"
-],
-[
-"remainder",
-"noun",
-"phần còn lại"
-]
-],
-"image": [
-[
-"imagine",
-"verb",
-"tưởng tượng"
-],
-[
-"imagery",
-"noun",
-"hình ảnh"
-],
-[
-"imaginary",
-"adjective",
-"tưởng tượng"
-]
-],
-"productive": [
-[
-"produce",
-"verb",
-"sản xuất"
-],
-[
-"product",
-"noun",
-"sản phẩm"
-],
-[
-"production",
-"noun",
-"sự sản xuất"
-],
-[
-"productivity",
-"noun",
-"năng suất"
-]
-],
-"congratulate": [
-[
-"congratulation",
-"noun",
-"lời chúc mừng"
-],
-[
-"congratulations",
-"noun",
-"lời chúc mừng"
-]
-],
-"worth": [
-[
-"worthy",
-"adjective",
-"xứng đáng"
-],
-[
-"worthwhile",
-"adjective",
-"đáng giá"
-],
-[
-"worthless",
-"adjective",
-"vô giá trị"
-]
-],
-"tube": [
-[
-"tubing",
-"noun",
-"ống"
-]
-],
-"closet": [],
-"glass": [
-[
-"glasses",
-"noun",
-"kính mắt"
-],
-[
-"glassware",
-"noun",
-"đồ thủy tinh"
-]
-],
-"trading": [
-[
-"trade",
-"noun",
-"thương mại"
-],
-[
-"trader",
-"noun",
-"thương nhân"
-]
-],
-"frame": [
-[
-"framework",
-"noun",
-"khuôn khổ"
-],
-[
-"framed",
-"adjective",
-"đóng khung"
-]
-],
-"destination": [
-[
-"destine",
-"verb",
-"định sẵn"
-]
-],
-"translate": [
-[
-"translation",
-"noun",
-"bản dịch"
-],
-[
-"translator",
-"noun",
-"người dịch"
-]
-],
-"teaching": [
-[
-"teach",
-"verb",
-"dạy"
-],
-[
-"teacher",
-"noun",
-"giáo viên"
-]
-],
-"reporter": [
-[
-"report",
-"noun",
-"báo cáo"
-],
-[
-"reporting",
-"noun",
-"việc đưa tin"
-]
-],
-"cosmetics": [
-[
-"cosmetic",
-"adjective",
-"thuộc mỹ phẩm"
-]
-],
-"canvas": [],
-"retired": [
-[
-"retire",
-"verb",
-"nghỉ hưu"
-],
-[
-"retirement",
-"noun",
-"sự nghỉ hưu"
-],
-[
-"retiree",
-"noun",
-"người đã nghỉ hưu"
-]
-],
-"brief": [
-[
-"briefly",
-"adverb",
-"ngắn gọn"
-],
-[
-"briefing",
-"noun",
-"buổi họp báo"
-],
-[
-"brevity",
-"noun",
-"sự ngắn gọn"
-]
-],
-"disrupt": [
-[
-"disruption",
-"noun",
-"sự gián đoạn"
-],
-[
-"disruptive",
-"adjective",
-"gây rối"
-]
-],
-"benefit": [
-[
-"beneficial",
-"adjective",
-"có lợi"
-],
-[
-"beneficiary",
-"noun",
-"người thụ hưởng"
-]
-],
-"campus": [],
-"electrical": [
-[
-"electric",
-"adjective",
-"chạy bằng điện"
-],
-[
-"electricity",
-"noun",
-"điện"
-],
-[
-"electrician",
-"noun",
-"thợ điện"
-],
-[
-"electronic",
-"adjective",
-"điện tử"
-]
-],
-"outlet": [],
-"chapter": [],
-"aged": [
-[
-"age",
-"noun",
-"tuổi"
-],
-[
-"ageing",
-"adjective",
-"đang già đi"
-]
-],
-"stamp": [],
-"contain": [
-[
-"container",
-"noun",
-"vật chứa"
-],
-[
-"contents",
-"noun",
-"nội dung"
-],
-[
-"containment",
-"noun",
-"sự ngăn chặn"
-]
-],
-"allergy": [
-[
-"allergic",
-"adjective",
-"dị ứng"
-]
-],
-"nut": [],
-"souvenir": [],
-"photographer": [
-[
-"photograph",
-"noun",
-"bức ảnh"
-],
-[
-"photography",
-"noun",
-"nhiếp ảnh"
-],
-[
-"photographic",
-"adjective",
-"thuộc nhiếp ảnh"
-]
-],
-"step": [],
-"rude": [
-[
-"rudely",
-"adverb",
-"thô lỗ"
-],
-[
-"rudeness",
-"noun",
-"sự thô lỗ"
-]
-],
-"analytics": [
-[
-"analyze",
-"verb",
-"phân tích"
-],
-[
-"analysis",
-"noun",
-"sự phân tích"
-],
-[
-"analyst",
-"noun",
-"nhà phân tích"
-],
-[
-"analytical",
-"adjective",
-"mang tính phân tích"
-]
-],
-"passion": [
-[
-"passionate",
-"adjective",
-"đam mê"
-],
-[
-"passionately",
-"adverb",
-"say mê"
-]
-],
-"satisfy": [
-[
-"satisfaction",
-"noun",
-"sự hài lòng"
-],
-[
-"satisfied",
-"adjective",
-"hài lòng"
-],
-[
-"satisfactory",
-"adjective",
-"thỏa đáng"
-],
-[
-"satisfying",
-"adjective",
-"thỏa mãn"
-]
-],
-"suspend": [
-[
-"suspension",
-"noun",
-"sự đình chỉ"
-],
-[
-"suspended",
-"adjective",
-"bị đình chỉ"
-],
-[
-"suspense",
-"noun",
-"sự hồi hộp"
-]
-],
-"extreme": [
-[
-"extremely",
-"adverb",
-"cực kỳ"
-],
-[
-"extremist",
-"noun",
-"kẻ cực đoan"
-]
-],
-"partnership": [
-[
-"partner",
-"noun",
-"đối tác"
-],
-[
-"copartner",
-"noun",
-"đồng sở hữu"
-]
-],
-"prevent": [
-[
-"prevention",
-"noun",
-"sự phòng ngừa"
-],
-[
-"preventive",
-"adjective",
-"phòng ngừa"
-],
-[
-"preventable",
-"adjective",
-"có thể phòng tránh"
-]
-],
-"interesting": [
-[
-"interest",
-"noun",
-"sự quan tâm"
-],
-[
-"interested",
-"adjective",
-"quan tâm"
-],
-[
-"uninteresting",
-"adjective",
-"nhàm chán"
-]
-],
-"redesign": [
-[
-"design",
-"noun",
-"thiết kế"
-],
-[
-"designer",
-"noun",
-"nhà thiết kế"
-]
-],
-"stun": [
-[
-"stunning",
-"adjective",
-"choáng ngợp"
-],
-[
-"stunned",
-"adjective",
-"sững sờ"
-]
-],
-"manufacturing": [
-[
-"manufacture",
-"verb",
-"sản xuất"
-],
-[
-"manufacturer",
-"noun",
-"nhà sản xuất"
-],
-[
-"manufactured",
-"adjective",
-"được sản xuất"
-]
-],
-"banquet": [],
-"royal": [
-[
-"royalty",
-"noun",
-"hoàng gia"
-],
-[
-"royally",
-"adverb",
-"như hoàng gia"
-]
-],
-"greet": [
-[
-"greeting",
-"noun",
-"lời chào"
-],
-[
-"greeter",
-"noun",
-"người đón khách"
-]
-],
-"practice": [
-[
-"practical",
-"adjective",
-"thực tế"
-],
-[
-"practically",
-"adverb",
-"trên thực tế"
-],
-[
-"practitioner",
-"noun",
-"người hành nghề"
-],
-[
-"practise",
-"verb",
-"luyện tập"
-]
-],
-"associate": [
-[
-"association",
-"noun",
-"hiệp hội"
-],
-[
-"associated",
-"adjective",
-"có liên quan"
-],
-[
-"disassociate",
-"verb",
-"tách rời"
-]
-],
-"silver": [],
-"grass": [
-[
-"grassy",
-"adjective",
-"nhiều cỏ"
-]
-],
-"sailing": [
-[
-"sail",
-"verb",
-"đi thuyền"
-],
-[
-"sailor",
-"noun",
-"thủy thủ"
-]
-],
-"shore": [],
-"scissors": [],
-"trainee": [
-[
-"train",
-"verb",
-"đào tạo"
-],
-[
-"trainer",
-"noun",
-"huấn luyện viên"
-],
-[
-"training",
-"noun",
-"việc đào tạo"
-]
-],
-"suggestion": [
-[
-"suggest",
-"verb",
-"đề xuất"
-],
-[
-"suggestive",
-"adjective",
-"gợi ý"
-]
-],
-"moment": [
-[
-"momentary",
-"adjective",
-"thoáng qua"
-],
-[
-"momentarily",
-"adverb",
-"trong giây lát"
-],
-[
-"momentum",
-"noun",
-"đà tiến"
-]
-],
-"comfort": [
-[
-"comfortable",
-"adjective",
-"thoải mái"
-],
-[
-"comfortably",
-"adverb",
-"thoải mái"
-],
-[
-"uncomfortable",
-"adjective",
-"khó chịu"
-],
-[
-"comforting",
-"adjective",
-"an ủi"
-]
-],
-"living": [
-[
-"live",
-"verb",
-"sống"
-],
-[
-"lively",
-"adjective",
-"sôi nổi"
-],
-[
-"alive",
-"adjective",
-"còn sống"
-]
-],
-"hurry": [
-[
-"hurried",
-"adjective",
-"vội vã"
-],
-[
-"hurriedly",
-"adverb",
-"vội vàng"
-]
-],
-"strengthen": [
-[
-"strong",
-"adjective",
-"mạnh"
-],
-[
-"strength",
-"noun",
-"sức mạnh"
-],
-[
-"strongly",
-"adverb",
-"mạnh mẽ"
-]
-],
-"everywhere": [],
-"admission": [
-[
-"admit",
-"verb",
-"thừa nhận"
-],
-[
-"admittance",
-"noun",
-"sự cho vào"
-]
-],
-"solution": [
-[
-"solve",
-"verb",
-"giải quyết"
-],
-[
-"solvable",
-"adjective",
-"giải được"
-],
-[
-"solvent",
-"adjective",
-"có khả năng thanh toán"
-]
-],
-"fact": [
-[
-"factual",
-"adjective",
-"dựa trên thực tế"
-],
-[
-"factually",
-"adverb",
-"đúng sự thật"
-]
-],
-"recreation": [
-[
-"recreational",
-"adjective",
-"giải trí"
-],
-[
-"recreate",
-"verb",
-"tái tạo"
-]
-],
-"toothbrush": [
-[
-"tooth",
-"noun",
-"cái răng"
-],
-[
-"brush",
-"noun",
-"bàn chải"
-]
-],
-"specialize": [
-[
-"special",
-"adjective",
-"đặc biệt"
-],
-[
-"specialty",
-"noun",
-"chuyên môn"
-],
-[
-"specialist",
-"noun",
-"chuyên gia"
-],
-[
-"specialization",
-"noun",
-"sự chuyên môn hóa"
-]
-],
-"lawn": [],
-"inbox": [],
-"survive": [
-[
-"survival",
-"noun",
-"sự sống sót"
-],
-[
-"survivor",
-"noun",
-"người sống sót"
-]
-],
-"organic": [
-[
-"organically",
-"adverb",
-"một cách hữu cơ"
-],
-[
-"organism",
-"noun",
-"sinh vật"
-]
-],
-"shower": [],
-"seasonal": [
-[
-"season",
-"noun",
-"mùa"
-],
-[
-"seasonally",
-"adverb",
-"theo mùa"
-],
-[
-"seasoned",
-"adjective",
-"dày dạn"
-]
-],
-"deep": [
-[
-"deeply",
-"adverb",
-"sâu sắc"
-],
-[
-"depth",
-"noun",
-"chiều sâu"
-],
-[
-"deepen",
-"verb",
-"làm sâu thêm"
-]
-],
-"scratch": [
-[
-"scratchy",
-"adjective",
-"ngứa ráp"
-]
-],
-"examine": [
-[
-"examination",
-"noun",
-"kỳ thi"
-],
-[
-"exam",
-"noun",
-"bài thi"
-],
-[
-"examiner",
-"noun",
-"giám khảo"
-],
-[
-"examinee",
-"noun",
-"thí sinh"
-]
-],
-"sweep": [
-[
-"sweeper",
-"noun",
-"người quét"
-]
-],
-"depend": [
-[
-"dependent",
-"adjective",
-"phụ thuộc"
-],
-[
-"dependence",
-"noun",
-"sự phụ thuộc"
-],
-[
-"dependable",
-"adjective",
-"đáng tin cậy"
-],
-[
-"independent",
-"adjective",
-"độc lập"
-]
-],
-"basket": [],
-"stapler": [
-[
-"staple",
-"verb",
-"ghim"
-]
-],
-"drawer": [
-[
-"draw",
-"verb",
-"vẽ"
-],
-[
-"drawing",
-"noun",
-"bức vẽ"
-]
-],
-"disappointing": [
-[
-"disappoint",
-"verb",
-"làm thất vọng"
-],
-[
-"disappointed",
-"adjective",
-"thất vọng"
-],
-[
-"disappointment",
-"noun",
-"sự thất vọng"
-],
-[
-"disappointingly",
-"adverb",
-"đáng thất vọng"
-]
-],
-"heating": [
-[
-"heat",
-"noun",
-"nhiệt"
-],
-[
-"heater",
-"noun",
-"máy sưởi"
-],
-[
-"heated",
-"adjective",
-"được làm nóng"
-]
-],
-"slip": [
-[
-"slippery",
-"adjective",
-"trơn"
-],
-[
-"slipper",
-"noun",
-"dép đi trong nhà"
-]
-],
-"noodle": [],
-"shape": [
-[
-"shaped",
-"adjective",
-"có hình dạng"
-],
-[
-"shapeless",
-"adjective",
-"vô hình dạng"
-]
-],
-"inexpensive": [
-[
-"expensive",
-"adjective",
-"đắt"
-],
-[
-"expense",
-"noun",
-"chi phí"
-],
-[
-"expensively",
-"adverb",
-"một cách đắt đỏ"
-]
-],
-"silent": [
-[
-"silence",
-"noun",
-"sự im lặng"
-],
-[
-"silently",
-"adverb",
-"lặng lẽ"
-]
-],
-"captain": [
-[
-"captaincy",
-"noun",
-"chức đội trưởng"
-]
-],
-"clearly": [
-[
-"clear",
-"adjective",
-"rõ ràng"
-],
-[
-"clarity",
-"noun",
-"sự rõ ràng"
-],
-[
-"clarify",
-"verb",
-"làm rõ"
-]
-],
-"belt": [],
-"measure": [
-[
-"measurement",
-"noun",
-"số đo"
-],
-[
-"measurable",
-"adjective",
-"đo được"
-],
-[
-"measured",
-"adjective",
-"có chừng mực"
-]
-],
-"shed": [],
-"natural": [
-[
-"nature",
-"noun",
-"thiên nhiên"
-],
-[
-"naturally",
-"adverb",
-"một cách tự nhiên"
-],
-[
-"unnatural",
-"adjective",
-"không tự nhiên"
-]
-],
-"weigh": [
-[
-"weight",
-"noun",
-"trọng lượng"
-],
-[
-"weighty",
-"adjective",
-"nặng"
-]
-],
-"assemble": [
-[
-"assembly",
-"noun",
-"sự lắp ráp"
-],
-[
-"assembler",
-"noun",
-"thợ lắp ráp"
-],
-[
-"reassemble",
-"verb",
-"lắp ráp lại"
-]
-],
-"youth": [
-[
-"young",
-"adjective",
-"trẻ"
-],
-[
-"youthful",
-"adjective",
-"trẻ trung"
-],
-[
-"youngster",
-"noun",
-"người trẻ"
-]
-],
-"affordable": [
-[
-"afford",
-"verb",
-"có đủ khả năng"
-],
-[
-"affordably",
-"adverb",
-"với giá phải chăng"
-],
-[
-"unaffordable",
-"adjective",
-"quá đắt"
-],
-[
-"affordability",
-"noun",
-"khả năng chi trả"
-]
-],
-"laundry": [
-[
-"launder",
-"verb",
-"giặt là"
-],
-[
-"laundromat",
-"noun",
-"tiệm giặt tự động"
-]
-],
-"flour": [],
-"beam": [],
-"expectation": [
-[
-"expect",
-"verb",
-"mong đợi"
-],
-[
-"expected",
-"adjective",
-"được mong đợi"
-],
-[
-"unexpected",
-"adjective",
-"bất ngờ"
-],
-[
-"expectant",
-"adjective",
-"mong chờ"
-]
-],
-"volume": [
-[
-"voluminous",
-"adjective",
-"đồ sộ"
-]
-],
-"whale": [],
-"forest": [
-[
-"forestry",
-"noun",
-"lâm nghiệp"
-],
-[
-"deforestation",
-"noun",
-"nạn phá rừng"
-]
-],
-"alone": [
-[
-"lonely",
-"adjective",
-"cô đơn"
-],
-[
-"loneliness",
-"noun",
-"nỗi cô đơn"
-]
-],
-"fence": [
-[
-"fencing",
-"noun",
-"hàng rào"
-]
-],
-"diving": [
-[
-"dive",
-"verb",
-"lặn"
-],
-[
-"diver",
-"noun",
-"thợ lặn"
-]
-],
-"ocean": [
-[
-"oceanic",
-"adjective",
-"thuộc đại dương"
-]
-],
-"guard": [
-[
-"guardian",
-"noun",
-"người giám hộ"
-],
-[
-"guarded",
-"adjective",
-"thận trọng"
-]
-],
-"internship": [
-[
-"intern",
-"noun",
-"thực tập sinh"
-]
-],
-"skiing": [
-[
-"ski",
-"verb",
-"trượt tuyết"
-],
-[
-"skier",
-"noun",
-"người trượt tuyết"
-]
-],
-"frozen": [
-[
-"freeze",
-"verb",
-"đóng băng"
-],
-[
-"freezer",
-"noun",
-"tủ đông"
-],
-[
-"freezing",
-"adjective",
-"lạnh cóng"
-]
-],
-"dentist": [
-[
-"dental",
-"adjective",
-"thuộc răng"
-],
-[
-"dentistry",
-"noun",
-"nha khoa"
-]
-],
-"motor": [
-[
-"motorist",
-"noun",
-"người lái xe"
-],
-[
-"motorize",
-"verb",
-"cơ giới hóa"
-]
-],
-"crack": [
-[
-"cracked",
-"adjective",
-"bị nứt"
-]
-],
-"industrial": [
-[
-"industry",
-"noun",
-"ngành công nghiệp"
-],
-[
-"industrialize",
-"verb",
-"công nghiệp hóa"
-],
-[
-"industrialist",
-"noun",
-"nhà công nghiệp"
-],
-[
-"industrious",
-"adjective",
-"siêng năng"
-]
-],
-"born": [
-[
-"birth",
-"noun",
-"sự ra đời"
-],
-[
-"birthday",
-"noun",
-"sinh nhật"
-]
-],
-"ease": [
-[
-"easy",
-"adjective",
-"dễ"
-],
-[
-"easily",
-"adverb",
-"dễ dàng"
-],
-[
-"easiness",
-"noun",
-"sự dễ dàng"
-]
-],
-"tap": [],
-"symbol": [
-[
-"symbolic",
-"adjective",
-"tượng trưng"
-],
-[
-"symbolize",
-"verb",
-"tượng trưng"
-],
-[
-"symbolism",
-"noun",
-"biểu tượng"
-]
-],
-"theft": [
-[
-"thief",
-"noun",
-"kẻ trộm"
-],
-[
-"thieve",
-"verb",
-"ăn trộm"
-]
-],
-"county": [],
-"development": [
-[
-"develop",
-"verb",
-"phát triển"
-],
-[
-"developer",
-"noun",
-"nhà phát triển"
-],
-[
-"developing",
-"adjective",
-"đang phát triển"
-],
-[
-"developed",
-"adjective",
-"phát triển"
-]
-],
-"recipe": [],
-"wheelchair": [
-[
-"wheel",
-"noun",
-"bánh xe"
-],
-[
-"chair",
-"noun",
-"ghế"
-]
-],
-"accessible": [
-[
-"access",
-"noun",
-"quyền truy cập"
-],
-[
-"accessibility",
-"noun",
-"khả năng tiếp cận"
-],
-[
-"inaccessible",
-"adjective",
-"không thể tiếp cận"
-]
-],
-"fan": [],
-"musical": [
-[
-"music",
-"noun",
-"âm nhạc"
-],
-[
-"musician",
-"noun",
-"nhạc sĩ"
-],
-[
-"musically",
-"adverb",
-"về mặt âm nhạc"
-]
-],
-"rock": [
-[
-"rocky",
-"adjective",
-"nhiều đá"
-]
-],
-"drill": [],
-"sometime": [],
-"signature": [
-[
-"sign",
-"verb",
-"ký"
-],
-[
-"signatory",
-"noun",
-"người ký tên"
-]
-],
-"freezing": [
-[
-"freeze",
-"verb",
-"đóng băng"
-],
-[
-"freezer",
-"noun",
-"tủ đông"
-],
-[
-"frozen",
-"adjective",
-"đông lạnh"
-]
-],
-"nephew": [],
-"spin": [
-[
-"spinner",
-"noun",
-"vật xoay"
-]
-],
-"artistic": [
-[
-"art",
-"noun",
-"nghệ thuật"
-],
-[
-"artist",
-"noun",
-"nghệ sĩ"
-],
-[
-"artistically",
-"adverb",
-"một cách nghệ thuật"
-]
-],
-"blood": [
-[
-"bloody",
-"adjective",
-"đẫm máu"
-],
-[
-"bleed",
-"verb",
-"chảy máu"
-]
-],
-"arena": [],
-"wallet": [],
-"timeline": [
-[
-"time",
-"noun",
-"thời gian"
-],
-[
-"timely",
-"adjective",
-"kịp thời"
-]
-],
-"hub": [],
-"concentrate": [
-[
-"concentration",
-"noun",
-"sự tập trung"
-],
-[
-"concentrated",
-"adjective",
-"cô đặc"
-]
-],
-"elsewhere": [],
-"summarize": [
-[
-"summary",
-"noun",
-"bản tóm tắt"
-],
-[
-"summarization",
-"noun",
-"sự tóm tắt"
-]
-],
-"improvement": [
-[
-"improve",
-"verb",
-"cải thiện"
-],
-[
-"improved",
-"adjective",
-"được cải thiện"
-]
-],
-"permission": [
-[
-"permit",
-"verb",
-"cho phép"
-],
-[
-"permissible",
-"adjective",
-"được phép"
-]
-],
-"failure": [
-[
-"fail",
-"verb",
-"thất bại"
-],
-[
-"failed",
-"adjective",
-"thất bại"
-]
-],
-"explanation": [
-[
-"explain",
-"verb",
-"giải thích"
-],
-[
-"explanatory",
-"adjective",
-"mang tính giải thích"
-],
-[
-"unexplained",
-"adjective",
-"không rõ lý do"
-]
-],
-"handout": [],
-"shame": [
-[
-"shameful",
-"adjective",
-"đáng xấu hổ"
-],
-[
-"ashamed",
-"adjective",
-"xấu hổ"
-],
-[
-"shameless",
-"adjective",
-"vô liêm sỉ"
-]
-],
-"cancellation": [
-[
-"cancel",
-"verb",
-"hủy"
-],
-[
-"canceled",
-"adjective",
-"bị hủy"
-]
-],
-"technique": [
-[
-"technical",
-"adjective",
-"thuộc kỹ thuật"
-],
-[
-"technician",
-"noun",
-"kỹ thuật viên"
-],
-[
-"technically",
-"adverb",
-"về mặt kỹ thuật"
-],
-[
-"technology",
-"noun",
-"công nghệ"
-]
-],
-"journey": [],
-"economist": [
-[
-"economy",
-"noun",
-"nền kinh tế"
-],
-[
-"economic",
-"adjective",
-"thuộc kinh tế"
-],
-[
-"economical",
-"adjective",
-"tiết kiệm"
-],
-[
-"economics",
-"noun",
-"kinh tế học"
-],
-[
-"economize",
-"verb",
-"tiết kiệm"
-]
-],
-"competition": [
-[
-"compete",
-"verb",
-"cạnh tranh"
-],
-[
-"competitor",
-"noun",
-"đối thủ"
-],
-[
-"competitive",
-"adjective",
-"cạnh tranh"
-],
-[
-"competitively",
-"adverb",
-"một cách cạnh tranh"
-]
-],
-"marathon": [],
-"snow": [
-[
-"snowy",
-"adjective",
-"có tuyết"
-],
-[
-"snowfall",
-"noun",
-"lượng tuyết rơi"
-]
-],
-"middle": [
-[
-"midway",
-"adverb",
-"giữa chừng"
-],
-[
-"midnight",
-"noun",
-"nửa đêm"
-]
-],
-"mechanical": [
-[
-"mechanic",
-"noun",
-"thợ máy"
-],
-[
-"mechanism",
-"noun",
-"cơ chế"
-],
-[
-"mechanically",
-"adverb",
-"một cách máy móc"
-],
-[
-"mechanize",
-"verb",
-"cơ giới hóa"
-]
-],
-"smart": [
-[
-"smartly",
-"adverb",
-"thông minh"
-],
-[
-"smartphone",
-"noun",
-"điện thoại thông minh"
-]
-],
-"transport": [
-[
-"transportation",
-"noun",
-"việc vận chuyển"
-],
-[
-"transporter",
-"noun",
-"người vận chuyển"
-],
-[
-"transportable",
-"adjective",
-"có thể vận chuyển"
-]
-],
-"forum": [],
-"encouraging": [
-[
-"encourage",
-"verb",
-"khuyến khích"
-],
-[
-"encouragement",
-"noun",
-"sự khích lệ"
-],
-[
-"discourage",
-"verb",
-"làm nản lòng"
-],
-[
-"discouraging",
-"adjective",
-"gây nản lòng"
-]
-],
-"climate": [
-[
-"climatic",
-"adjective",
-"thuộc khí hậu"
-]
-],
-"pathway": [
-[
-"path",
-"noun",
-"con đường"
-]
-],
-"native": [
-[
-"nativity",
-"noun",
-"sự giáng sinh"
-]
-],
-"emphasize": [
-[
-"emphasis",
-"noun",
-"sự nhấn mạnh"
-],
-[
-"emphatic",
-"adjective",
-"nhấn mạnh"
-],
-[
-"emphatically",
-"adverb",
-"một cách nhấn mạnh"
-]
-],
-"textbook": [
-[
-"text",
-"noun",
-"văn bản"
-],
-[
-"book",
-"noun",
-"sách"
-]
-],
-"conclude": [
-[
-"conclusion",
-"noun",
-"kết luận"
-],
-[
-"conclusive",
-"adjective",
-"có tính quyết định"
-],
-[
-"conclusively",
-"adverb",
-"một cách dứt khoát"
-],
-[
-"inconclusive",
-"adjective",
-"chưa rõ kết quả"
-]
-],
-"significant": [
-[
-"significance",
-"noun",
-"tầm quan trọng"
-],
-[
-"significantly",
-"adverb",
-"đáng kể"
-],
-[
-"signify",
-"verb",
-"biểu thị"
-],
-[
-"insignificant",
-"adjective",
-"không đáng kể"
-]
-],
-"financial": [
-[
-"finance",
-"noun",
-"tài chính"
-],
-[
-"financially",
-"adverb",
-"về mặt tài chính"
-],
-[
-"financier",
-"noun",
-"nhà tài chính"
-]
-],
-"regulation": [
-[
-"regulate",
-"verb",
-"điều chỉnh"
-],
-[
-"regulator",
-"noun",
-"cơ quan quản lý"
-],
-[
-"regulatory",
-"adjective",
-"thuộc quy định"
-],
-[
-"deregulation",
-"noun",
-"việc bãi bỏ quy định"
-]
-],
-"thoroughfare": [
-[
-"thorough",
-"adjective",
-"kỹ lưỡng"
-],
-[
-"fare",
-"noun",
-"giá vé"
-]
-],
-"minor": [
-[
-"minority",
-"noun",
-"thiểu số"
-]
-],
-"regulate": [
-[
-"regulation",
-"noun",
-"quy định"
-],
-[
-"regulator",
-"noun",
-"cơ quan quản lý"
-],
-[
-"regulatory",
-"adjective",
-"thuộc quy định"
-],
-[
-"regular",
-"adjective",
-"đều đặn"
-]
-],
-"protection": [
-[
-"protect",
-"verb",
-"bảo vệ"
-],
-[
-"protective",
-"adjective",
-"bảo vệ"
-],
-[
-"protector",
-"noun",
-"người bảo vệ"
-]
-],
-"respect": [
-[
-"respectful",
-"adjective",
-"tôn trọng"
-],
-[
-"respectable",
-"adjective",
-"đáng kính"
-],
-[
-"respective",
-"adjective",
-"riêng từng"
-],
-[
-"disrespect",
-"noun",
-"sự thiếu tôn trọng"
-]
-],
-"posit": [
-[
-"position",
-"noun",
-"vị trí"
-],
-[
-"positive",
-"adjective",
-"tích cực"
-]
-],
-"inspire": [
-[
-"inspiration",
-"noun",
-"nguồn cảm hứng"
-],
-[
-"inspiring",
-"adjective",
-"truyền cảm hứng"
-],
-[
-"inspired",
-"adjective",
-"đầy cảm hứng"
-],
-[
-"inspirational",
-"adjective",
-"truyền cảm hứng"
-]
-],
-"acquire": [
-[
-"acquisition",
-"noun",
-"sự thu mua"
-],
-[
-"acquired",
-"adjective",
-"có được"
-]
-],
-"enthusiast": [
-[
-"enthusiasm",
-"noun",
-"sự nhiệt tình"
-],
-[
-"enthusiastic",
-"adjective",
-"nhiệt tình"
-],
-[
-"enthusiastically",
-"adverb",
-"nhiệt tình"
-]
-],
-"inquiry": [
-[
-"inquire",
-"verb",
-"hỏi thăm"
-],
-[
-"inquirer",
-"noun",
-"người hỏi"
-]
-],
-"attraction": [
-[
-"attract",
-"verb",
-"thu hút"
-],
-[
-"attractive",
-"adjective",
-"hấp dẫn"
-],
-[
-"attractively",
-"adverb",
-"hấp dẫn"
-]
-],
-"analyst": [
-[
-"analyze",
-"verb",
-"phân tích"
-],
-[
-"analysis",
-"noun",
-"sự phân tích"
-],
-[
-"analytical",
-"adjective",
-"mang tính phân tích"
-],
-[
-"analytics",
-"noun",
-"phân tích dữ liệu"
-]
-],
-"predict": [
-[
-"prediction",
-"noun",
-"dự đoán"
-],
-[
-"predictable",
-"adjective",
-"có thể đoán trước"
-],
-[
-"unpredictable",
-"adjective",
-"khó đoán"
-],
-[
-"predictor",
-"noun",
-"yếu tố dự báo"
-]
-],
-"applicable": [
-[
-"apply",
-"verb",
-"áp dụng"
-],
-[
-"application",
-"noun",
-"đơn xin"
-],
-[
-"applicant",
-"noun",
-"người nộp đơn"
-],
-[
-"applied",
-"adjective",
-"ứng dụng"
-]
-],
-"meanwhile": [
-[
-"meantime",
-"noun",
-"khoảng thời gian chờ"
-]
-],
-"moreover": [],
-"regain": [
-[
-"gain",
-"verb",
-"đạt được"
-]
-],
-"accomplish": [
-[
-"accomplishment",
-"noun",
-"thành tựu"
-],
-[
-"accomplished",
-"adjective",
-"thành thạo"
-]
-],
-"accumulate": [
-[
-"accumulation",
-"noun",
-"sự tích lũy"
-],
-[
-"accumulated",
-"adjective",
-"tích lũy"
-],
-[
-"accumulative",
-"adjective",
-"tích lũy dần"
-]
-],
-"breakthrough": [
-[
-"break",
-"verb",
-"phá vỡ"
-],
-[
-"through",
-"adverb",
-"xuyên qua"
-]
-],
-"incident": [
-[
-"incidental",
-"adjective",
-"ngẫu nhiên"
-],
-[
-"incidentally",
-"adverb",
-"tiện thể"
-]
-],
-"interference": [
-[
-"interfere",
-"verb",
-"can thiệp"
-],
-[
-"interfering",
-"adjective",
-"hay can thiệp"
-]
-],
-"reputation": [
-[
-"reputable",
-"adjective",
-"có uy tín"
-],
-[
-"repute",
-"noun",
-"danh tiếng"
-],
-[
-"disreputable",
-"adjective",
-"mang tiếng xấu"
-]
-],
-"crash": [],
-"clause": [],
-"hastily": [
-[
-"hasty",
-"adjective",
-"vội vàng"
-],
-[
-"haste",
-"noun",
-"sự vội vã"
-],
-[
-"hasten",
-"verb",
-"thúc đẩy"
-]
-],
-"hopefully": [
-[
-"hope",
-"noun",
-"hy vọng"
-],
-[
-"hopeful",
-"adjective",
-"đầy hy vọng"
-],
-[
-"hopeless",
-"adjective",
-"vô vọng"
-]
-],
-"thin": [
-[
-"thinly",
-"adverb",
-"mỏng"
-],
-[
-"thinness",
-"noun",
-"độ mỏng"
-],
-[
-"thinner",
-"noun",
-"chất pha loãng"
-]
-],
-"vague": [
-[
-"vaguely",
-"adverb",
-"mơ hồ"
-],
-[
-"vagueness",
-"noun",
-"sự mơ hồ"
-]
-],
-"occasionally": [
-[
-"occasion",
-"noun",
-"dịp"
-],
-[
-"occasional",
-"adjective",
-"thỉnh thoảng"
-]
-],
-"seldom": [],
-"deeply": [
-[
-"deep",
-"adjective",
-"sâu"
-],
-[
-"depth",
-"noun",
-"độ sâu"
-],
-[
-"deepen",
-"verb",
-"làm sâu"
-]
-],
-"calm": [
-[
-"calmly",
-"adverb",
-"bình tĩnh"
-],
-[
-"calmness",
-"noun",
-"sự bình tĩnh"
-]
-],
-"object": [
-[
-"objective",
-"noun",
-"mục tiêu"
-],
-[
-"objection",
-"noun",
-"sự phản đối"
-]
-],
-"partial": [
-[
-"partially",
-"adverb",
-"một phần"
-],
-[
-"partiality",
-"noun",
-"sự thiên vị"
-],
-[
-"impartial",
-"adjective",
-"vô tư"
-]
-],
-"dense": [
-[
-"densely",
-"adverb",
-"dày đặc"
-],
-[
-"density",
-"noun",
-"mật độ"
-]
-],
-"spread": [
-[
-"spreading",
-"noun",
-"sự lan rộng"
-],
-[
-"widespread",
-"adjective",
-"lan rộng"
-]
-],
-"lift": [
-[
-"lifting",
-"noun",
-"việc nâng"
-],
-[
-"lifter",
-"noun",
-"người nâng"
-]
-],
-"click": [
-[
-"clickable",
-"adjective",
-"có thể nhấp"
-],
-[
-"clicker",
-"noun",
-"thiết bị bấm"
-]
-],
-"bend": [
-[
-"bent",
-"adjective",
-"bị cong"
-],
-[
-"bendable",
-"adjective",
-"dễ uốn"
-]
-],
-"hunt": [
-[
-"hunter",
-"noun",
-"thợ săn"
-],
-[
-"hunting",
-"noun",
-"việc săn bắn"
-]
-],
-"owe": [
-[
-"owing",
-"adjective",
-"còn nợ"
-]
-],
-"melt": [
-[
-"melted",
-"adjective",
-"đã tan chảy"
-],
-[
-"molten",
-"adjective",
-"nóng chảy"
-]
-],
-"conclusion": [
-[
-"conclude",
-"verb",
-"kết luận"
-],
-[
-"conclusive",
-"adjective",
-"có tính quyết định"
-],
-[
-"inconclusive",
-"adjective",
-"chưa rõ kết quả"
-]
-],
-"mix": [
-[
-"mixture",
-"noun",
-"hỗn hợp"
-],
-[
-"mixed",
-"adjective",
-"hỗn hợp"
-],
-[
-"mixer",
-"noun",
-"máy trộn"
-]
-],
-"trivia": [
-[
-"trivial",
-"adjective",
-"tầm thường"
-],
-[
-"triviality",
-"noun",
-"chuyện vặt"
-]
-],
-"mingle": [],
-"rehearse": [
-[
-"rehearsal",
-"noun",
-"buổi diễn tập"
-]
-],
-"escape": [
-[
-"escapee",
-"noun",
-"người trốn thoát"
-],
-[
-"escapism",
-"noun",
-"sự trốn tránh"
-]
-],
-"gutter": [],
-"thermostat": [
-[
-"thermal",
-"adjective",
-"thuộc nhiệt"
-],
-[
-"thermometer",
-"noun",
-"nhiệt kế"
-]
-],
-"overpriced": [
-[
-"price",
-"noun",
-"giá"
-],
-[
-"pricey",
-"adjective",
-"đắt đỏ"
-],
-[
-"priceless",
-"adjective",
-"vô giá"
-]
-],
-"nutritious": [
-[
-"nutrition",
-"noun",
-"dinh dưỡng"
-],
-[
-"nutrient",
-"noun",
-"chất dinh dưỡng"
-],
-[
-"nutritional",
-"adjective",
-"thuộc dinh dưỡng"
-],
-[
-"nutritionist",
-"noun",
-"chuyên gia dinh dưỡng"
-]
-],
-"vintage": [],
-"lateness": [
-[
-"late",
-"adjective",
-"muộn"
-],
-[
-"lately",
-"adverb",
-"gần đây"
-],
-[
-"later",
-"adverb",
-"sau đó"
-],
-[
-"latest",
-"adjective",
-"mới nhất"
-]
-],
-"downtime": [],
-"advice": [
-[
-"advise",
-"verb",
-"khuyên"
-],
-[
-"advisor",
-"noun",
-"cố vấn"
-],
-[
-"advisable",
-"adjective",
-"nên làm"
-],
-[
-"advisory",
-"adjective",
-"tư vấn"
-]
-],
-"preferable": [
-[
-"prefer",
-"verb",
-"thích hơn"
-],
-[
-"preference",
-"noun",
-"sự ưu tiên"
-],
-[
-"preferably",
-"adverb",
-"tốt hơn là"
-],
-[
-"preferred",
-"adjective",
-"được ưa thích"
-]
-],
-"billboard": [],
-"bulletin": [],
-"mural": [],
-"paycheck": [
-[
-"pay",
-"verb",
-"trả tiền"
-],
-[
-"payment",
-"noun",
-"khoản thanh toán"
-],
-[
-"payroll",
-"noun",
-"bảng lương"
-]
-],
-"rear": [],
-"legroom": [
-[
-"leg",
-"noun",
-"chân"
-],
-[
-"room",
-"noun",
-"chỗ"
-]
-],
-"openly": [
-[
-"open",
-"adjective",
-"mở"
-],
-[
-"opening",
-"noun",
-"sự khai trương"
-],
-[
-"openness",
-"noun",
-"sự cởi mở"
-]
-],
-"template": [],
-"contributor": [
-[
-"contribute",
-"verb",
-"đóng góp"
-],
-[
-"contribution",
-"noun",
-"sự đóng góp"
-],
-[
-"contributory",
-"adjective",
-"góp phần"
-]
-],
-"collaborative": [
-[
-"collaborate",
-"verb",
-"cộng tác"
-],
-[
-"collaboration",
-"noun",
-"sự cộng tác"
-],
-[
-"collaborator",
-"noun",
-"người cộng tác"
-],
-[
-"collaboratively",
-"adverb",
-"cộng tác"
-]
-],
-"collaboration": [
-[
-"collaborate",
-"verb",
-"cộng tác"
-],
-[
-"collaborative",
-"adjective",
-"mang tính cộng tác"
-],
-[
-"collaborator",
-"noun",
-"người cộng tác"
-]
-],
-"collaborator": [
-[
-"collaborate",
-"verb",
-"cộng tác"
-],
-[
-"collaboration",
-"noun",
-"sự cộng tác"
-],
-[
-"collaborative",
-"adjective",
-"mang tính cộng tác"
-]
-],
-"reliability": [
-[
-"rely",
-"verb",
-"tin cậy"
-],
-[
-"reliable",
-"adjective",
-"đáng tin cậy"
-],
-[
-"reliably",
-"adverb",
-"một cách đáng tin"
-],
-[
-"unreliable",
-"adjective",
-"không đáng tin"
-],
-[
-"reliance",
-"noun",
-"sự phụ thuộc"
-]
-],
-"rely": [
-[
-"reliable",
-"adjective",
-"đáng tin cậy"
-],
-[
-"reliability",
-"noun",
-"độ tin cậy"
-],
-[
-"reliance",
-"noun",
-"sự dựa vào"
-],
-[
-"reliant",
-"adjective",
-"phụ thuộc"
-],
-[
-"unreliable",
-"adjective",
-"không đáng tin"
-]
-],
-"previously": [
-[
-"previous",
-"adjective",
-"trước đó"
-]
-],
-"aware": [
-[
-"awareness",
-"noun",
-"nhận thức"
-],
-[
-"unaware",
-"adjective",
-"không hay biết"
-],
-[
-"beware",
-"verb",
-"cẩn thận"
-]
-],
-"active": [
-[
-"activity",
-"noun",
-"hoạt động"
-],
-[
-"actively",
-"adverb",
-"tích cực"
-],
-[
-"activate",
-"verb",
-"kích hoạt"
-],
-[
-"inactive",
-"adjective",
-"không hoạt động"
-],
-[
-"activist",
-"noun",
-"nhà hoạt động"
-]
-],
-"behalf": [],
-"outstanding": [],
-"regret": [
-[
-"regrettable",
-"adjective",
-"đáng tiếc"
-],
-[
-"regretful",
-"adjective",
-"hối tiếc"
-],
-[
-"regrettably",
-"adverb",
-"đáng tiếc"
-]
-],
-"affection": [
-[
-"affectionate",
-"adjective",
-"trìu mến"
-],
-[
-"affectionately",
-"adverb",
-"trìu mến"
-],
-[
-"affect",
-"verb",
-"ảnh hưởng"
-]
-],
-"impressive": [
-[
-"impress",
-"verb",
-"gây ấn tượng"
-],
-[
-"impression",
-"noun",
-"ấn tượng"
-],
-[
-"impressed",
-"adjective",
-"ấn tượng"
-],
-[
-"impressively",
-"adverb",
-"một cách ấn tượng"
-]
-],
-"impress": [
-[
-"impression",
-"noun",
-"ấn tượng"
-],
-[
-"impressive",
-"adjective",
-"ấn tượng"
-],
-[
-"impressed",
-"adjective",
-"cảm kích"
-],
-[
-"impressively",
-"adverb",
-"một cách ấn tượng"
-]
-],
-"salt": [
-[
-"salty",
-"adjective",
-"mặn"
-],
-[
-"saltwater",
-"noun",
-"nước mặn"
-]
-],
-"latest": [
-[
-"late",
-"adjective",
-"muộn"
-],
-[
-"lately",
-"adverb",
-"gần đây"
-],
-[
-"later",
-"adverb",
-"sau này"
-]
-],
-"inclusion": [
-[
-"include",
-"verb",
-"bao gồm"
-],
-[
-"inclusive",
-"adjective",
-"bao gồm"
-],
-[
-"exclusion",
-"noun",
-"sự loại trừ"
-]
-],
-"rubbish": [],
-"rare": [
-[
-"rarely",
-"adverb",
-"hiếm khi"
-],
-[
-"rarity",
-"noun",
-"sự hiếm có"
-]
-],
-"boil": [
-[
-"boiling",
-"adjective",
-"sôi"
-],
-[
-"boiler",
-"noun",
-"nồi hơi"
-],
-[
-"boiled",
-"adjective",
-"đã luộc"
-]
-],
-"removal": [
-[
-"remove",
-"verb",
-"loại bỏ"
-],
-[
-"removable",
-"adjective",
-"có thể tháo rời"
-],
-[
-"remover",
-"noun",
-"chất tẩy"
-]
-],
-"continuous": [
-[
-"continue",
-"verb",
-"tiếp tục"
-],
-[
-"continuously",
-"adverb",
-"liên tục"
-],
-[
-"continuity",
-"noun",
-"sự liên tục"
-],
-[
-"continual",
-"adjective",
-"liên miên"
-],
-[
-"continuation",
-"noun",
-"sự tiếp nối"
-]
-],
-"completion": [
-[
-"complete",
-"verb",
-"hoàn thành"
-],
-[
-"completely",
-"adverb",
-"hoàn toàn"
-],
-[
-"incomplete",
-"adjective",
-"chưa hoàn thành"
-]
-],
-"properly": [
-[
-"proper",
-"adjective",
-"đúng đắn"
-],
-[
-"improper",
-"adjective",
-"không phù hợp"
-],
-[
-"improperly",
-"adverb",
-"không đúng cách"
-]
-],
-"compensation": [
-[
-"compensate",
-"verb",
-"bồi thường"
-],
-[
-"compensatory",
-"adjective",
-"bù đắp"
-]
-],
-"familiar": [
-[
-"familiarity",
-"noun",
-"sự quen thuộc"
-],
-[
-"familiarize",
-"verb",
-"làm quen"
-],
-[
-"unfamiliar",
-"adjective",
-"xa lạ"
-]
-],
-"architecture": [
-[
-"architect",
-"noun",
-"kiến trúc sư"
-],
-[
-"architectural",
-"adjective",
-"thuộc kiến trúc"
-],
-[
-"architecturally",
-"adverb",
-"về mặt kiến trúc"
-]
-],
-"increasingly": [
-[
-"increase",
-"verb",
-"tăng"
-],
-[
-"increasing",
-"adjective",
-"ngày càng tăng"
-],
-[
-"increased",
-"adjective",
-"tăng lên"
-]
-],
-"impact": [
-[
-"impactful",
-"adjective",
-"có tác động mạnh"
-]
-],
-"sustainability": [
-[
-"sustain",
-"verb",
-"duy trì"
-],
-[
-"sustainable",
-"adjective",
-"bền vững"
-],
-[
-"sustainably",
-"adverb",
-"một cách bền vững"
-],
-[
-"unsustainable",
-"adjective",
-"không bền vững"
-]
-],
-"reaction": [
-[
-"react",
-"verb",
-"phản ứng"
-],
-[
-"reactive",
-"adjective",
-"phản ứng"
-],
-[
-"reactor",
-"noun",
-"lò phản ứng"
-],
-[
-"reactionary",
-"adjective",
-"phản động"
-]
-],
-"government": [
-[
-"govern",
-"verb",
-"cai trị"
-],
-[
-"governor",
-"noun",
-"thống đốc"
-],
-[
-"governmental",
-"adjective",
-"thuộc chính phủ"
-]
-],
-"intended": [
-[
-"intend",
-"verb",
-"có ý định"
-],
-[
-"intention",
-"noun",
-"ý định"
-],
-[
-"intentional",
-"adjective",
-"cố ý"
-],
-[
-"unintended",
-"adjective",
-"ngoài ý muốn"
-]
-],
-"complex": [
-[
-"complexity",
-"noun",
-"sự phức tạp"
-],
-[
-"complicate",
-"verb",
-"làm phức tạp"
-],
-[
-"complicated",
-"adjective",
-"phức tạp"
-]
-],
-"candle": [
-[
-"candlelight",
-"noun",
-"ánh nến"
-]
-],
-"entertain": [
-[
-"entertainment",
-"noun",
-"sự giải trí"
-],
-[
-"entertainer",
-"noun",
-"nghệ sĩ giải trí"
-],
-[
-"entertaining",
-"adjective",
-"thú vị"
-]
-],
-"refuse": [
-[
-"refusal",
-"noun",
-"sự từ chối"
-],
-[
-"refused",
-"adjective",
-"bị từ chối"
-]
-],
-"thought": [
-[
-"think",
-"verb",
-"nghĩ"
-],
-[
-"thoughtful",
-"adjective",
-"chu đáo"
-],
-[
-"thoughtfully",
-"adverb",
-"chu đáo"
-],
-[
-"thoughtless",
-"adjective",
-"thiếu suy nghĩ"
-]
-],
-"act": [
-[
-"action",
-"noun",
-"hành động"
-],
-[
-"active",
-"adjective",
-"tích cực"
-],
-[
-"actor",
-"noun",
-"diễn viên"
-],
-[
-"actively",
-"adverb",
-"tích cực"
-],
-[
-"activity",
-"noun",
-"hoạt động"
-]
-],
-"movement": [
-[
-"move",
-"verb",
-"di chuyển"
-],
-[
-"movable",
-"adjective",
-"có thể di chuyển"
-],
-[
-"mover",
-"noun",
-"người chuyển nhà"
-],
-[
-"movie",
-"noun",
-"phim"
-]
-],
-"common": [
-[
-"commonly",
-"adverb",
-"thường"
-],
-[
-"commonplace",
-"adjective",
-"tầm thường"
-],
-[
-"uncommon",
-"adjective",
-"không phổ biến"
-]
-],
-"divide": [
-[
-"division",
-"noun",
-"sự phân chia"
-],
-[
-"divisible",
-"adjective",
-"chia hết"
-],
-[
-"divided",
-"adjective",
-"bị chia rẽ"
-],
-[
-"divider",
-"noun",
-"vách ngăn"
-]
-],
-"equal": [
-[
-"equally",
-"adverb",
-"ngang nhau"
-],
-[
-"equality",
-"noun",
-"sự bình đẳng"
-],
-[
-"equalize",
-"verb",
-"cân bằng"
-],
-[
-"unequal",
-"adjective",
-"không bằng nhau"
-]
-],
-"fridge": [
-[
-"refrigerator",
-"noun",
-"tủ lạnh"
-],
-[
-"refrigerate",
-"verb",
-"làm lạnh"
-]
-],
-"assume": [
-[
-"assumption",
-"noun",
-"giả định"
-],
-[
-"assumed",
-"adjective",
-"được giả định"
-]
-],
-"grind": [
-[
-"grinder",
-"noun",
-"máy xay"
-],
-[
-"ground",
-"adjective",
-"đã xay"
-]
-],
-"electronic": [
-[
-"electronics",
-"noun",
-"đồ điện tử"
-],
-[
-"electronically",
-"adverb",
-"bằng điện tử"
-],
-[
-"electric",
-"adjective",
-"thuộc điện"
-],
-[
-"electricity",
-"noun",
-"điện"
-]
-],
-"warning": [
-[
-"warn",
-"verb",
-"cảnh báo"
-],
-[
-"warned",
-"adjective",
-"được cảnh báo"
-]
-],
-"chemical": [
-[
-"chemist",
-"noun",
-"nhà hóa học"
-],
-[
-"chemistry",
-"noun",
-"hóa học"
-],
-[
-"chemically",
-"adverb",
-"về mặt hóa học"
-]
-],
-"absent": [
-[
-"absence",
-"noun",
-"sự vắng mặt"
-],
-[
-"absentee",
-"noun",
-"người vắng mặt"
-],
-[
-"absently",
-"adverb",
-"lơ đãng"
-]
-],
-"crystal": [
-[
-"crystalline",
-"adjective",
-"như pha lê"
-]
-],
-"husband": [],
-"wonderful": [
-[
-"wonder",
-"noun",
-"điều kỳ diệu"
-],
-[
-"wonderfully",
-"adverb",
-"tuyệt vời"
-]
-],
-"dislike": [
-[
-"like",
-"verb",
-"thích"
-],
-[
-"likeable",
-"adjective",
-"dễ mến"
-]
-],
-"ignore": [
-[
-"ignorance",
-"noun",
-"sự thiếu hiểu biết"
-],
-[
-"ignorant",
-"adjective",
-"thiếu hiểu biết"
-],
-[
-"ignored",
-"adjective",
-"bị phớt lờ"
-]
-],
-"mayor": [
-[
-"mayoral",
-"adjective",
-"thuộc thị trưởng"
-]
-],
-"cream": [
-[
-"creamy",
-"adjective",
-"béo mịn"
-]
-],
-"journal": [
-[
-"journalist",
-"noun",
-"nhà báo"
-],
-[
-"journalism",
-"noun",
-"báo chí"
-]
-],
-"unlock": [
-[
-"lock",
-"verb",
-"khóa"
-],
-[
-"locker",
-"noun",
-"tủ khóa"
-]
-],
-"fleet": [],
-"average": [],
-"rank": [
-[
-"ranking",
-"noun",
-"thứ hạng"
-],
-[
-"ranked",
-"adjective",
-"được xếp hạng"
-]
-],
-"decorate": [
-[
-"decoration",
-"noun",
-"đồ trang trí"
-],
-[
-"decorator",
-"noun",
-"người trang trí"
-],
-[
-"decorative",
-"adjective",
-"để trang trí"
-],
-[
-"decor",
-"noun",
-"cách trang trí"
-]
-],
-"serious": [
-[
-"seriously",
-"adverb",
-"nghiêm trọng"
-],
-[
-"seriousness",
-"noun",
-"sự nghiêm trọng"
-]
-],
-"coverage": [
-[
-"cover",
-"verb",
-"bao phủ"
-],
-[
-"covered",
-"adjective",
-"có mái che"
-],
-[
-"uncover",
-"verb",
-"phát hiện"
-]
-],
-"relieved": [
-[
-"relieve",
-"verb",
-"làm dịu"
-],
-[
-"relief",
-"noun",
-"sự nhẹ nhõm"
-],
-[
-"relieving",
-"adjective",
-"làm nhẹ nhõm"
-]
-],
-"split": [],
-"awake": [
-[
-"awaken",
-"verb",
-"đánh thức"
-],
-[
-"awakening",
-"noun",
-"sự thức tỉnh"
-]
-],
-"tip": [],
-"exclude": [
-[
-"exclusion",
-"noun",
-"sự loại trừ"
-],
-[
-"exclusive",
-"adjective",
-"độc quyền"
-],
-[
-"exclusively",
-"adverb",
-"chỉ riêng"
-]
-],
-"restriction": [
-[
-"restrict",
-"verb",
-"hạn chế"
-],
-[
-"restricted",
-"adjective",
-"bị hạn chế"
-],
-[
-"restrictive",
-"adjective",
-"mang tính hạn chế"
-],
-[
-"unrestricted",
-"adjective",
-"không hạn chế"
-]
-],
-"incur": [
-[
-"incurred",
-"adjective",
-"phát sinh"
-]
-],
-"core": [],
-"equally": [
-[
-"equal",
-"adjective",
-"ngang nhau"
-],
-[
-"equality",
-"noun",
-"sự bình đẳng"
-],
-[
-"equalize",
-"verb",
-"cân bằng"
-],
-[
-"unequal",
-"adjective",
-"không bằng nhau"
-]
-],
-"audio": [
-[
-"audible",
-"adjective",
-"nghe được"
-],
-[
-"audition",
-"noun",
-"buổi thử giọng"
-]
-],
-"visual": [
-[
-"vision",
-"noun",
-"thị lực"
-],
-[
-"visualize",
-"verb",
-"hình dung"
-],
-[
-"visually",
-"adverb",
-"về mặt thị giác"
-],
-[
-"visible",
-"adjective",
-"có thể thấy"
-]
-],
-"qualification": [
-[
-"qualify",
-"verb",
-"đủ điều kiện"
-],
-[
-"qualified",
-"adjective",
-"đủ tiêu chuẩn"
-],
-[
-"unqualified",
-"adjective",
-"không đủ tiêu chuẩn"
-],
-[
-"qualifier",
-"noun",
-"vòng loại"
-]
-],
-"proficiency": [
-[
-"proficient",
-"adjective",
-"thành thạo"
-],
-[
-"proficiently",
-"adverb",
-"một cách thành thạo"
-]
-],
-"involve": [
-[
-"involvement",
-"noun",
-"sự tham gia"
-],
-[
-"involved",
-"adjective",
-"có liên quan"
-],
-[
-"uninvolved",
-"adjective",
-"không dính líu"
-]
-],
-"memory": [
-[
-"memorize",
-"verb",
-"ghi nhớ"
-],
-[
-"memorable",
-"adjective",
-"đáng nhớ"
-],
-[
-"memorial",
-"noun",
-"đài tưởng niệm"
-]
-],
-"honey": [],
-"entertainment": [
-[
-"entertain",
-"verb",
-"giải trí"
-],
-[
-"entertainer",
-"noun",
-"nghệ sĩ giải trí"
-],
-[
-"entertaining",
-"adjective",
-"thú vị"
-]
-],
-"action": [
-[
-"act",
-"verb",
-"hành động"
-],
-[
-"active",
-"adjective",
-"tích cực"
-],
-[
-"actively",
-"adverb",
-"tích cực"
-],
-[
-"activity",
-"noun",
-"hoạt động"
-],
-[
-"react",
-"verb",
-"phản ứng"
-]
-],
-"recovery": [
-[
-"recover",
-"verb",
-"phục hồi"
-],
-[
-"recovered",
-"adjective",
-"đã hồi phục"
-]
-],
-"visa": [],
-"ending": [
-[
-"end",
-"noun",
-"kết thúc"
-],
-[
-"endless",
-"adjective",
-"vô tận"
-],
-[
-"endlessly",
-"adverb",
-"vô tận"
-]
-],
-"infer": [
-[
-"inference",
-"noun",
-"suy luận"
-],
-[
-"inferential",
-"adjective",
-"suy diễn"
-]
-],
-"star": [
-[
-"starry",
-"adjective",
-"đầy sao"
-],
-[
-"stardom",
-"noun",
-"sự nổi tiếng"
-]
-],
-"fade": [
-[
-"faded",
-"adjective",
-"phai màu"
-],
-[
-"fading",
-"adjective",
-"phai dần"
-]
-],
-"plug": [
-[
-"unplug",
-"verb",
-"rút phích cắm"
-],
-[
-"plugged",
-"adjective",
-"bị cắm"
-]
-],
-"sauce": [
-[
-"saucer",
-"noun",
-"đĩa lót tách"
-],
-[
-"saucy",
-"adjective",
-"xấc xược"
-]
-],
-"inspector": [
-[
-"inspect",
-"verb",
-"kiểm tra"
-],
-[
-"inspection",
-"noun",
-"cuộc kiểm tra"
-]
-],
-"swimsuit": [
-[
-"swim",
-"verb",
-"bơi"
-],
-[
-"swimmer",
-"noun",
-"người bơi"
-],
-[
-"swimming",
-"noun",
-"môn bơi"
-]
-],
-"overtime": [],
-"pad": [
-[
-"padded",
-"adjective",
-"có đệm"
-],
-[
-"padding",
-"noun",
-"lớp đệm"
-]
-],
-"dealership": [
-[
-"deal",
-"noun",
-"thỏa thuận"
-],
-[
-"dealer",
-"noun",
-"đại lý"
-]
-],
-"dairy": [],
-"pleasure": [
-[
-"please",
-"verb",
-"làm hài lòng"
-],
-[
-"pleased",
-"adjective",
-"hài lòng"
-],
-[
-"pleasant",
-"adjective",
-"dễ chịu"
-],
-[
-"pleasing",
-"adjective",
-"dễ chịu"
-]
-],
-"situation": [
-[
-"situate",
-"verb",
-"đặt vị trí"
-],
-[
-"situated",
-"adjective",
-"nằm ở"
-]
-],
-"windy": [
-[
-"wind",
-"noun",
-"gió"
-],
-[
-"windless",
-"adjective",
-"lặng gió"
-]
-],
-"surprise": [
-[
-"surprising",
-"adjective",
-"đáng ngạc nhiên"
-],
-[
-"surprised",
-"adjective",
-"ngạc nhiên"
-],
-[
-"surprisingly",
-"adverb",
-"đáng ngạc nhiên"
-]
-],
-"surprised": [
-[
-"surprise",
-"noun",
-"sự ngạc nhiên"
-],
-[
-"surprising",
-"adjective",
-"đáng ngạc nhiên"
-],
-[
-"surprisingly",
-"adverb",
-"đáng ngạc nhiên"
-]
-],
-"anywhere": [],
-"workplace": [
-[
-"work",
-"noun",
-"công việc"
-],
-[
-"worker",
-"noun",
-"người lao động"
-]
-],
-"beauty": [
-[
-"beautiful",
-"adjective",
-"xinh đẹp"
-],
-[
-"beautifully",
-"adverb",
-"một cách đẹp đẽ"
-],
-[
-"beautify",
-"verb",
-"làm đẹp"
-],
-[
-"beautician",
-"noun",
-"chuyên viên thẩm mỹ"
-]
-],
-"occupy": [
-[
-"occupation",
-"noun",
-"nghề nghiệp"
-],
-[
-"occupant",
-"noun",
-"người cư ngụ"
-],
-[
-"occupied",
-"adjective",
-"có người ở"
-],
-[
-"occupational",
-"adjective",
-"thuộc nghề nghiệp"
-]
-],
-"college": [
-[
-"collegiate",
-"adjective",
-"thuộc đại học"
-]
-],
-"imaginary": [
-[
-"imagine",
-"verb",
-"tưởng tượng"
-],
-[
-"imagination",
-"noun",
-"trí tưởng tượng"
-],
-[
-"imaginative",
-"adjective",
-"giàu trí tưởng tượng"
-],
-[
-"image",
-"noun",
-"hình ảnh"
-]
-],
-"wipe": [
-[
-"wiper",
-"noun",
-"cần gạt nước"
-]
-],
-"pleasant": [
-[
-"please",
-"verb",
-"làm hài lòng"
-],
-[
-"pleasure",
-"noun",
-"niềm vui"
-],
-[
-"pleasantly",
-"adverb",
-"một cách dễ chịu"
-],
-[
-"unpleasant",
-"adjective",
-"khó chịu"
-]
-],
-"fixture": [
-[
-"fix",
-"verb",
-"sửa"
-],
-[
-"fixed",
-"adjective",
-"cố định"
-],
-[
-"fixation",
-"noun",
-"sự ám ảnh"
-]
-],
-"senior": [
-[
-"seniority",
-"noun",
-"thâm niên"
-]
-],
-"citizen": [
-[
-"citizenship",
-"noun",
-"quyền công dân"
-],
-[
-"city",
-"noun",
-"thành phố"
-]
-],
-"cargo": [],
-"spouse": [],
-"feeling": [
-[
-"feel",
-"verb",
-"cảm thấy"
-],
-[
-"feelings",
-"noun",
-"cảm xúc"
-]
-],
-"landscape": [
-[
-"land",
-"noun",
-"đất"
-],
-[
-"scape",
-"noun",
-"cảnh"
-]
-],
-"correction": [
-[
-"correct",
-"verb",
-"sửa"
-],
-[
-"correctly",
-"adverb",
-"một cách đúng đắn"
-],
-[
-"incorrect",
-"adjective",
-"sai"
-]
-],
-"comparison": [
-[
-"compare",
-"verb",
-"so sánh"
-],
-[
-"comparative",
-"adjective",
-"tương đối"
-],
-[
-"comparable",
-"adjective",
-"có thể so sánh"
-],
-[
-"comparatively",
-"adverb",
-"tương đối"
-]
-],
-"accommodation": [
-[
-"accommodate",
-"verb",
-"cung cấp chỗ ở"
-],
-[
-"accommodating",
-"adjective",
-"dễ chiều"
-]
-],
-"orchestra": [
-[
-"orchestral",
-"adjective",
-"thuộc dàn nhạc"
-],
-[
-"orchestrate",
-"verb",
-"dàn dựng"
-]
-],
-"economy": [
-[
-"economic",
-"adjective",
-"thuộc kinh tế"
-],
-[
-"economical",
-"adjective",
-"tiết kiệm"
-],
-[
-"economist",
-"noun",
-"nhà kinh tế"
-],
-[
-"economize",
-"verb",
-"tiết kiệm"
-]
-],
-"baggage": [
-[
-"bag",
-"noun",
-"túi"
-]
-],
-"publishing": [
-[
-"publish",
-"verb",
-"xuất bản"
-],
-[
-"publisher",
-"noun",
-"nhà xuất bản"
-],
-[
-"publication",
-"noun",
-"ấn phẩm"
-],
-[
-"published",
-"adjective",
-"đã xuất bản"
-]
-],
-"priority": [
-[
-"prior",
-"adjective",
-"trước"
-],
-[
-"prioritize",
-"verb",
-"ưu tiên"
-],
-[
-"prioritization",
-"noun",
-"sự ưu tiên hóa"
-]
-],
-"convince": [
-[
-"convincing",
-"adjective",
-"thuyết phục"
-],
-[
-"convinced",
-"adjective",
-"tin chắc"
-],
-[
-"conviction",
-"noun",
-"niềm tin chắc"
-],
-[
-"convincingly",
-"adverb",
-"thuyết phục"
-]
-],
-"convinced": [
-[
-"convince",
-"verb",
-"thuyết phục"
-],
-[
-"convincing",
-"adjective",
-"có sức thuyết phục"
-],
-[
-"conviction",
-"noun",
-"niềm tin"
-],
-[
-"convincingly",
-"adverb",
-"thuyết phục"
-]
-],
-"crowd": [
-[
-"crowded",
-"adjective",
-"đông đúc"
-],
-[
-"overcrowded",
-"adjective",
-"quá đông"
-]
-],
-"century": [],
-"general": [
-[
-"generally",
-"adverb",
-"nói chung"
-],
-[
-"generalize",
-"verb",
-"khái quát hóa"
-],
-[
-"generality",
-"noun",
-"tính tổng quát"
-],
-[
-"generalist",
-"noun",
-"người đa năng"
-]
-],
-"acceptance": [
-[
-"accept",
-"verb",
-"chấp nhận"
-],
-[
-"acceptable",
-"adjective",
-"chấp nhận được"
-],
-[
-"accepted",
-"adjective",
-"được chấp nhận"
-],
-[
-"unacceptable",
-"adjective",
-"không chấp nhận được"
-]
-],
-"leaf": [
-[
-"leaflet",
-"noun",
-"tờ rơi"
-],
-[
-"leafy",
-"adjective",
-"nhiều lá"
-]
-],
-"aim": [
-[
-"aimless",
-"adjective",
-"vô mục đích"
-],
-[
-"aimlessly",
-"adverb",
-"vô định"
-]
-],
-"sudden": [
-[
-"suddenly",
-"adverb",
-"đột nhiên"
-],
-[
-"suddenness",
-"noun",
-"sự đột ngột"
-]
-],
-"pointed": [
-[
-"point",
-"noun",
-"điểm"
-],
-[
-"pointless",
-"adjective",
-"vô nghĩa"
-],
-[
-"pointedly",
-"adverb",
-"thẳng thừng"
-]
-],
-"clever": [
-[
-"cleverly",
-"adverb",
-"khéo léo"
-],
-[
-"cleverness",
-"noun",
-"sự thông minh"
-]
-],
-"painful": [
-[
-"pain",
-"noun",
-"cơn đau"
-],
-[
-"painfully",
-"adverb",
-"đau đớn"
-],
-[
-"painless",
-"adjective",
-"không đau"
-],
-[
-"painkiller",
-"noun",
-"thuốc giảm đau"
-]
-],
-"precision": [
-[
-"precise",
-"adjective",
-"chính xác"
-],
-[
-"precisely",
-"adverb",
-"một cách chính xác"
-],
-[
-"imprecise",
-"adjective",
-"không chính xác"
-]
-],
-"beverage": [],
-"overcharge": [
-[
-"charge",
-"noun",
-"phí"
-],
-[
-"charger",
-"noun",
-"bộ sạc"
-],
-[
-"rechargeable",
-"adjective",
-"sạc lại được"
-]
-],
-"treat": [
-[
-"treatment",
-"noun",
-"sự điều trị"
-],
-[
-"treated",
-"adjective",
-"đã xử lý"
-],
-[
-"mistreat",
-"verb",
-"ngược đãi"
-]
-],
-"series": [
-[
-"serial",
-"noun",
-"phim nhiều tập"
-]
-],
-"cap": [],
-"quantity": [
-[
-"quantify",
-"verb",
-"định lượng"
-],
-[
-"quantitative",
-"adjective",
-"định lượng"
-]
-],
-"marker": [
-[
-"mark",
-"noun",
-"dấu"
-],
-[
-"marked",
-"adjective",
-"rõ rệt"
-],
-[
-"markedly",
-"adverb",
-"rõ rệt"
-]
-],
-"difference": [
-[
-"differ",
-"verb",
-"khác nhau"
-],
-[
-"different",
-"adjective",
-"khác"
-],
-[
-"differently",
-"adverb",
-"một cách khác"
-],
-[
-"differentiate",
-"verb",
-"phân biệt"
-]
-],
-"substitution": [
-[
-"substitute",
-"verb",
-"thay thế"
-]
-],
-"involved": [
-[
-"involve",
-"verb",
-"liên quan"
-],
-[
-"involvement",
-"noun",
-"sự tham gia"
-],
-[
-"uninvolved",
-"adjective",
-"không liên quan"
-]
-],
-"movie": [
-[
-"move",
-"verb",
-"di chuyển"
-],
-[
-"movement",
-"noun",
-"sự chuyển động"
-]
-],
-"stress": [
-[
-"stressful",
-"adjective",
-"căng thẳng"
-],
-[
-"stressed",
-"adjective",
-"bị căng thẳng"
-],
-[
-"stressor",
-"noun",
-"tác nhân gây căng thẳng"
-]
-],
-"renewal": [
-[
-"renew",
-"verb",
-"gia hạn"
-],
-[
-"renewed",
-"adjective",
-"được làm mới"
-],
-[
-"renewable",
-"adjective",
-"có thể tái tạo"
-],
-[
-"renewably",
-"adverb",
-"một cách tái tạo"
-]
-],
-"cough": [],
-"vitamin": [],
-"relief": [
-[
-"relieve",
-"verb",
-"làm dịu"
-],
-[
-"relieved",
-"adjective",
-"nhẹ nhõm"
-]
-],
-"coin": [
-[
-"coinage",
-"noun",
-"việc đúc tiền"
-]
-],
-"famous": [
-[
-"fame",
-"noun",
-"danh tiếng"
-],
-[
-"famously",
-"adverb",
-"nổi tiếng"
-],
-[
-"infamous",
-"adjective",
-"khét tiếng"
-]
-],
-"election": [
-[
-"elect",
-"verb",
-"bầu cử"
-],
-[
-"elected",
-"adjective",
-"được bầu"
-],
-[
-"elector",
-"noun",
-"cử tri"
-],
-[
-"electoral",
-"adjective",
-"thuộc bầu cử"
-]
-],
-"generation": [
-[
-"generate",
-"verb",
-"tạo ra"
-],
-[
-"generator",
-"noun",
-"máy phát điện"
-],
-[
-"generational",
-"adjective",
-"thuộc thế hệ"
-],
-[
-"regenerate",
-"verb",
-"tái tạo"
-]
-],
-"tropical": [
-[
-"tropic",
-"noun",
-"vùng nhiệt đới"
-],
-[
-"tropics",
-"noun",
-"vùng nhiệt đới"
-]
-],
-"export": [
-[
-"exporter",
-"noun",
-"nhà xuất khẩu"
-],
-[
-"exportation",
-"noun",
-"việc xuất khẩu"
-],
-[
-"import",
-"verb",
-"nhập khẩu"
-]
-],
-"belief": [
-[
-"believe",
-"verb",
-"tin"
-],
-[
-"believer",
-"noun",
-"người tin"
-],
-[
-"believable",
-"adjective",
-"đáng tin"
-],
-[
-"unbelievable",
-"adjective",
-"không thể tin"
-]
-],
-"commit": [
-[
-"commitment",
-"noun",
-"cam kết"
-],
-[
-"committed",
-"adjective",
-"tận tụy"
-],
-[
-"committee",
-"noun",
-"ủy ban"
-]
-],
-"admit": [
-[
-"admission",
-"noun",
-"sự thừa nhận"
-],
-[
-"admittance",
-"noun",
-"sự cho vào"
-],
-[
-"admittedly",
-"adverb",
-"phải thừa nhận"
-]
-],
-"height": [
-[
-"high",
-"adjective",
-"cao"
-],
-[
-"heighten",
-"verb",
-"nâng cao"
-],
-[
-"highly",
-"adverb",
-"rất"
-]
-],
-"critic": [
-[
-"criticism",
-"noun",
-"sự chỉ trích"
-],
-[
-"critical",
-"adjective",
-"phê bình"
-],
-[
-"criticize",
-"verb",
-"chỉ trích"
-],
-[
-"critically",
-"adverb",
-"một cách phê phán"
-]
-],
-"anxious": [
-[
-"anxiety",
-"noun",
-"sự lo âu"
-],
-[
-"anxiously",
-"adverb",
-"lo lắng"
-]
-],
-"population": [
-[
-"populate",
-"verb",
-"cư trú"
-],
-[
-"populated",
-"adjective",
-"có dân cư"
-],
-[
-"populous",
-"adjective",
-"đông dân"
-],
-[
-"overpopulated",
-"adjective",
-"quá đông dân"
-]
-],
-"harvest": [
-[
-"harvester",
-"noun",
-"máy gặt"
-]
-],
-"routine": [
-[
-"routinely",
-"adverb",
-"thường lệ"
-]
-],
-"funding": [
-[
-"fund",
-"noun",
-"quỹ"
-],
-[
-"funder",
-"noun",
-"nhà tài trợ"
-],
-[
-"fundraiser",
-"noun",
-"buổi gây quỹ"
-]
-],
-"shine": [
-[
-"shiny",
-"adjective",
-"sáng bóng"
-],
-[
-"shining",
-"adjective",
-"chói sáng"
-]
-],
-"ruin": [
-[
-"ruined",
-"adjective",
-"bị hủy hoại"
-],
-[
-"ruinous",
-"adjective",
-"tai hại"
-]
-],
-"graphics": [
-[
-"graphic",
-"adjective",
-"bằng hình ảnh"
-],
-[
-"graph",
-"noun",
-"biểu đồ"
-],
-[
-"graphically",
-"adverb",
-"một cách sinh động"
-]
-],
-"strength": [
-[
-"strong",
-"adjective",
-"mạnh"
-],
-[
-"strongly",
-"adverb",
-"mạnh mẽ"
-],
-[
-"strengthen",
-"verb",
-"củng cố"
-]
-],
-"temperature": [],
-"retailer": [
-[
-"retail",
-"noun",
-"bán lẻ"
-]
-],
-"precise": [
-[
-"precisely",
-"adverb",
-"chính xác"
-],
-[
-"precision",
-"noun",
-"độ chính xác"
-],
-[
-"imprecise",
-"adjective",
-"không chính xác"
-]
-],
-"strict": [
-[
-"strictly",
-"adverb",
-"nghiêm ngặt"
-],
-[
-"strictness",
-"noun",
-"sự nghiêm khắc"
-]
-],
-"anyway": [],
-"celebrity": [
-[
-"celebrate",
-"verb",
-"ăn mừng"
-],
-[
-"celebration",
-"noun",
-"lễ kỷ niệm"
-],
-[
-"celebrated",
-"adjective",
-"nổi tiếng"
-]
-],
-"visible": [
-[
-"visibly",
-"adverb",
-"rõ ràng"
-],
-[
-"visibility",
-"noun",
-"tầm nhìn"
-],
-[
-"invisible",
-"adjective",
-"vô hình"
-],
-[
-"vision",
-"noun",
-"tầm nhìn"
-]
-],
-"income": [],
-"grab": [
-[
-"grabber",
-"noun",
-"dụng cụ gắp"
-]
-],
-"audit": [
-[
-"auditor",
-"noun",
-"kiểm toán viên"
-],
-[
-"auditorium",
-"noun",
-"khán phòng"
-]
-],
-"tape": [],
-"athlete": [
-[
-"athletic",
-"adjective",
-"thể thao"
-],
-[
-"athletics",
-"noun",
-"điền kinh"
-],
-[
-"athletically",
-"adverb",
-"về thể chất"
-]
-],
-"technology": [
-[
-"technological",
-"adjective",
-"thuộc công nghệ"
-],
-[
-"technologically",
-"adverb",
-"về công nghệ"
-],
-[
-"technologist",
-"noun",
-"chuyên gia công nghệ"
-],
-[
-"technical",
-"adjective",
-"kỹ thuật"
-]
-],
-"passage": [
-[
-"pass",
-"verb",
-"đi qua"
-],
-[
-"passenger",
-"noun",
-"hành khách"
-],
-[
-"passerby",
-"noun",
-"người qua đường"
-]
-],
-"journalist": [
-[
-"journalism",
-"noun",
-"báo chí"
-],
-[
-"journal",
-"noun",
-"tạp chí"
-],
-[
-"journalistic",
-"adjective",
-"thuộc báo chí"
-]
-],
-"literature": [
-[
-"literary",
-"adjective",
-"thuộc văn chương"
-],
-[
-"literate",
-"adjective",
-"biết chữ"
-],
-[
-"literacy",
-"noun",
-"khả năng đọc viết"
-]
-],
-"palace": [],
-"scan": [
-[
-"scanner",
-"noun",
-"máy quét"
-],
-[
-"scanning",
-"noun",
-"việc quét"
-]
-],
-"clarity": [
-[
-"clear",
-"adjective",
-"rõ ràng"
-],
-[
-"clearly",
-"adverb",
-"một cách rõ ràng"
-],
-[
-"clarify",
-"verb",
-"làm rõ"
-],
-[
-"clarification",
-"noun",
-"sự làm rõ"
-]
-],
-"editor": [
-[
-"edit",
-"verb",
-"biên tập"
-],
-[
-"edition",
-"noun",
-"ấn bản"
-],
-[
-"editorial",
-"noun",
-"bài xã luận"
-],
-[
-"editing",
-"noun",
-"việc biên tập"
-]
-],
-"resemble": [
-[
-"resemblance",
-"noun",
-"sự giống nhau"
-]
-],
-"suddenly": [
-[
-"sudden",
-"adjective",
-"đột ngột"
-],
-[
-"suddenness",
-"noun",
-"sự đột ngột"
-]
-],
-"consist": [
-[
-"consistent",
-"adjective",
-"nhất quán"
-],
-[
-"consistency",
-"noun",
-"sự nhất quán"
-],
-[
-"consistently",
-"adverb",
-"nhất quán"
-],
-[
-"inconsistent",
-"adjective",
-"mâu thuẫn"
-]
-],
-"import": [
-[
-"importer",
-"noun",
-"nhà nhập khẩu"
-],
-[
-"importation",
-"noun",
-"việc nhập khẩu"
-],
-[
-"export",
-"verb",
-"xuất khẩu"
-]
-],
-"remainder": [
-[
-"remain",
-"verb",
-"còn lại"
-],
-[
-"remaining",
-"adjective",
-"còn lại"
-],
-[
-"remains",
-"noun",
-"phần còn lại"
-]
-],
-"settle": [
-[
-"settlement",
-"noun",
-"sự giải quyết"
-],
-[
-"settled",
-"adjective",
-"ổn định"
-],
-[
-"settler",
-"noun",
-"người định cư"
-],
-[
-"unsettled",
-"adjective",
-"chưa ổn định"
-]
-],
-"discovery": [
-[
-"discover",
-"verb",
-"khám phá"
-],
-[
-"discoverer",
-"noun",
-"người khám phá"
-],
-[
-"rediscover",
-"verb",
-"khám phá lại"
-]
-],
-"argument": [
-[
-"argue",
-"verb",
-"tranh luận"
-],
-[
-"arguable",
-"adjective",
-"có thể tranh cãi"
-],
-[
-"arguably",
-"adverb",
-"có thể nói"
-],
-[
-"argumentative",
-"adjective",
-"hay cãi"
-]
-],
-"equip": [
-[
-"equipment",
-"noun",
-"thiết bị"
-],
-[
-"equipped",
-"adjective",
-"được trang bị"
-],
-[
-"well-equipped",
-"adjective",
-"đầy đủ trang thiết bị"
-]
-],
-"overlook": [
-[
-"look",
-"verb",
-"nhìn"
-]
-],
-"conversion": [
-[
-"convert",
-"verb",
-"chuyển đổi"
-],
-[
-"convertible",
-"adjective",
-"có thể chuyển đổi"
-],
-[
-"converter",
-"noun",
-"bộ chuyển đổi"
-]
-],
-"capital": [
-[
-"capitalism",
-"noun",
-"chủ nghĩa tư bản"
-],
-[
-"capitalize",
-"verb",
-"tận dụng"
-],
-[
-"capitalist",
-"noun",
-"nhà tư bản"
-]
-],
-"restoration": [
-[
-"restore",
-"verb",
-"phục hồi"
-],
-[
-"restored",
-"adjective",
-"được phục hồi"
-],
-[
-"restorer",
-"noun",
-"người phục chế"
-]
-],
-"partly": [
-[
-"part",
-"noun",
-"phần"
-],
-[
-"partial",
-"adjective",
-"một phần"
-],
-[
-"partially",
-"adverb",
-"một phần"
-],
-[
-"partner",
-"noun",
-"đối tác"
-]
-],
-"overdue": [
-[
-"due",
-"adjective",
-"đến hạn"
-],
-[
-"undue",
-"adjective",
-"quá mức"
-]
-],
-"rating": [
-[
-"rate",
-"noun",
-"tỷ lệ"
-],
-[
-"rated",
-"adjective",
-"được xếp hạng"
-]
-],
-"relocate": [
-[
-"relocation",
-"noun",
-"việc di dời"
-],
-[
-"locate",
-"verb",
-"xác định vị trí"
-],
-[
-"location",
-"noun",
-"vị trí"
-]
-],
-"employer": [
-[
-"employ",
-"verb",
-"thuê"
-],
-[
-"employee",
-"noun",
-"nhân viên"
-],
-[
-"employment",
-"noun",
-"việc làm"
-],
-[
-"unemployed",
-"adjective",
-"thất nghiệp"
-]
-],
-"statement": [
-[
-"state",
-"verb",
-"tuyên bố"
-],
-[
-"stated",
-"adjective",
-"đã nêu"
-],
-[
-"understatement",
-"noun",
-"lời nói giảm"
-]
-],
-"supplement": [
-[
-"supplementary",
-"adjective",
-"bổ sung"
-],
-[
-"supplemental",
-"adjective",
-"bổ sung"
-]
-],
-"accordingly": [
-[
-"accord",
-"noun",
-"sự đồng thuận"
-],
-[
-"according",
-"adjective",
-"theo như"
-],
-[
-"accordance",
-"noun",
-"sự phù hợp"
-]
-],
-"alert": [
-[
-"alertness",
-"noun",
-"sự cảnh giác"
-],
-[
-"alerted",
-"adjective",
-"được báo động"
-]
-],
-"utility": [
-[
-"utilize",
-"verb",
-"tận dụng"
-],
-[
-"utilization",
-"noun",
-"sự sử dụng"
-],
-[
-"utilities",
-"noun",
-"tiện ích"
-]
-],
-"debit": [
-[
-"debt",
-"noun",
-"khoản nợ"
-],
-[
-"debtor",
-"noun",
-"con nợ"
-],
-[
-"indebted",
-"adjective",
-"mắc nợ"
-]
-],
-"freeze": [
-[
-"freezer",
-"noun",
-"tủ đông"
-],
-[
-"frozen",
-"adjective",
-"đông lạnh"
-],
-[
-"freezing",
-"adjective",
-"lạnh cóng"
-]
-],
-"bottom": [],
-"injure": [
-[
-"injury",
-"noun",
-"vết thương"
-],
-[
-"injured",
-"adjective",
-"bị thương"
-],
-[
-"uninjured",
-"adjective",
-"không bị thương"
-]
-],
-"afford": [
-[
-"affordable",
-"adjective",
-"giá phải chăng"
-],
-[
-"affordability",
-"noun",
-"khả năng chi trả"
-]
-],
-"portrait": [
-[
-"portray",
-"verb",
-"miêu tả"
-],
-[
-"portrayal",
-"noun",
-"sự miêu tả"
-]
-],
-"recount": [
-[
-"count",
-"verb",
-"đếm"
-],
-[
-"counter",
-"noun",
-"quầy"
-]
-],
-"salmon": [],
-"lens": [],
-"infection": [
-[
-"infect",
-"verb",
-"lây nhiễm"
-],
-[
-"infected",
-"adjective",
-"bị nhiễm"
-],
-[
-"infectious",
-"adjective",
-"dễ lây"
-]
-],
-"medication": [
-[
-"medicate",
-"verb",
-"cho thuốc"
-],
-[
-"medicine",
-"noun",
-"thuốc"
-],
-[
-"medical",
-"adjective",
-"thuộc y tế"
-],
-[
-"medically",
-"adverb",
-"về mặt y tế"
-]
-],
-"blend": [
-[
-"blender",
-"noun",
-"máy xay sinh tố"
-],
-[
-"blended",
-"adjective",
-"pha trộn"
-]
-],
-"fragile": [
-[
-"fragility",
-"noun",
-"tính dễ vỡ"
-],
-[
-"fragilely",
-"adverb",
-"mong manh"
-]
-],
-"directory": [
-[
-"direct",
-"verb",
-"chỉ đạo"
-],
-[
-"direction",
-"noun",
-"hướng"
-],
-[
-"director",
-"noun",
-"giám đốc"
-],
-[
-"directly",
-"adverb",
-"trực tiếp"
-]
-],
-"luck": [
-[
-"lucky",
-"adjective",
-"may mắn"
-],
-[
-"luckily",
-"adverb",
-"may mắn thay"
-],
-[
-"unlucky",
-"adjective",
-"không may"
-],
-[
-"unluckily",
-"adverb",
-"không may"
-]
-],
-"bowl": [
-[
-"bowler",
-"noun",
-"người ném bóng"
-]
-],
-"rotate": [
-[
-"rotation",
-"noun",
-"sự xoay vòng"
-],
-[
-"rotating",
-"adjective",
-"xoay"
-],
-[
-"rotary",
-"adjective",
-"quay"
-]
-],
-"psychology": [
-[
-"psychologist",
-"noun",
-"nhà tâm lý"
-],
-[
-"psychological",
-"adjective",
-"thuộc tâm lý"
-],
-[
-"psychologically",
-"adverb",
-"về mặt tâm lý"
-]
-],
-"professor": [
-[
-"profession",
-"noun",
-"nghề nghiệp"
-],
-[
-"professional",
-"adjective",
-"chuyên nghiệp"
-],
-[
-"professorial",
-"adjective",
-"như giáo sư"
-]
-],
-"promotional": [
-[
-"promote",
-"verb",
-"quảng bá"
-],
-[
-"promotion",
-"noun",
-"khuyến mãi"
-],
-[
-"promoter",
-"noun",
-"người quảng bá"
-]
-],
-"smartphone": [
-[
-"smart",
-"adjective",
-"thông minh"
-],
-[
-"phone",
-"noun",
-"điện thoại"
-]
-],
-"width": [
-[
-"wide",
-"adjective",
-"rộng"
-],
-[
-"widely",
-"adverb",
-"rộng rãi"
-],
-[
-"widen",
-"verb",
-"mở rộng"
-],
-[
-"widespread",
-"adjective",
-"lan rộng"
-]
-],
-"complicated": [
-[
-"complicate",
-"verb",
-"làm phức tạp"
-],
-[
-"complication",
-"noun",
-"sự phức tạp"
-],
-[
-"complex",
-"adjective",
-"phức tạp"
-],
-[
-"complexity",
-"noun",
-"độ phức tạp"
-]
-],
-"explore": [
-[
-"exploration",
-"noun",
-"cuộc thám hiểm"
-],
-[
-"explorer",
-"noun",
-"nhà thám hiểm"
-],
-[
-"exploratory",
-"adjective",
-"mang tính khám phá"
-]
-],
-"foundation": [
-[
-"founder",
-"noun",
-"người sáng lập"
-],
-[
-"fundamental",
-"adjective",
-"cơ bản"
-]
-],
-"character": [
-[
-"characterize",
-"verb",
-"mô tả đặc điểm"
-],
-[
-"characteristic",
-"noun",
-"đặc điểm"
-],
-[
-"characteristically",
-"adverb",
-"đặc trưng"
-]
-],
-"relax": [
-[
-"relaxation",
-"noun",
-"sự thư giãn"
-],
-[
-"relaxed",
-"adjective",
-"thư thái"
-],
-[
-"relaxing",
-"adjective",
-"thư giãn"
-]
-],
-"loyalty": [
-[
-"loyal",
-"adjective",
-"trung thành"
-],
-[
-"loyally",
-"adverb",
-"một cách trung thành"
-],
-[
-"disloyal",
-"adjective",
-"không trung thành"
-],
-[
-"loyalist",
-"noun",
-"người trung thành"
-]
-],
-"protective": [
-[
-"protect",
-"verb",
-"bảo vệ"
-],
-[
-"protection",
-"noun",
-"sự bảo vệ"
-],
-[
-"protector",
-"noun",
-"người bảo vệ"
-],
-[
-"protectively",
-"adverb",
-"bảo vệ"
-]
-]
+ "pharmaceutical": [
+  [
+   "pharmacy",
+   "noun",
+   "hiệu thuốc"
+  ],
+  [
+   "pharmacist",
+   "noun",
+   "dược sĩ"
+  ],
+  [
+   "pharmaceuticals",
+   "noun",
+   "dược phẩm"
+  ]
+ ],
+ "fail": [
+  [
+   "failure",
+   "noun",
+   "sự thất bại"
+  ],
+  [
+   "failed",
+   "adjective",
+   "thất bại"
+  ]
+ ],
+ "ability": [
+  [
+   "able",
+   "adjective",
+   "có khả năng"
+  ],
+  [
+   "unable",
+   "adjective",
+   "không thể"
+  ],
+  [
+   "enable",
+   "verb",
+   "cho phép"
+  ],
+  [
+   "disability",
+   "noun",
+   "khuyết tật"
+  ]
+ ],
+ "knowledge": [
+  [
+   "know",
+   "verb",
+   "biết"
+  ],
+  [
+   "knowledgeable",
+   "adjective",
+   "am hiểu"
+  ],
+  [
+   "known",
+   "adjective",
+   "được biết đến"
+  ],
+  [
+   "unknown",
+   "adjective",
+   "chưa biết"
+  ]
+ ],
+ "blog": [
+  [
+   "blogger",
+   "noun",
+   "người viết blog"
+  ]
+ ],
+ "pot": [
+  [
+   "potted",
+   "adjective",
+   "trồng trong chậu"
+  ]
+ ],
+ "soap": [
+  [
+   "soapy",
+   "adjective",
+   "có xà phòng"
+  ]
+ ],
+ "verbal": [
+  [
+   "verbally",
+   "adverb",
+   "bằng lời nói"
+  ]
+ ],
+ "refreshments": [
+  [
+   "refresh",
+   "verb",
+   "làm sảng khoái"
+  ],
+  [
+   "refreshing",
+   "adjective",
+   "sảng khoái"
+  ],
+  [
+   "refreshed",
+   "adjective",
+   "khoan khoái"
+  ]
+ ],
+ "decade": [],
+ "remains": [
+  [
+   "remain",
+   "verb",
+   "còn lại"
+  ],
+  [
+   "remaining",
+   "adjective",
+   "còn lại"
+  ],
+  [
+   "remainder",
+   "noun",
+   "phần còn lại"
+  ]
+ ],
+ "image": [
+  [
+   "imagine",
+   "verb",
+   "tưởng tượng"
+  ],
+  [
+   "imagery",
+   "noun",
+   "hình ảnh"
+  ],
+  [
+   "imaginary",
+   "adjective",
+   "tưởng tượng"
+  ]
+ ],
+ "productive": [
+  [
+   "produce",
+   "verb",
+   "sản xuất"
+  ],
+  [
+   "product",
+   "noun",
+   "sản phẩm"
+  ],
+  [
+   "production",
+   "noun",
+   "sự sản xuất"
+  ],
+  [
+   "productivity",
+   "noun",
+   "năng suất"
+  ]
+ ],
+ "congratulate": [
+  [
+   "congratulation",
+   "noun",
+   "lời chúc mừng"
+  ],
+  [
+   "congratulations",
+   "noun",
+   "lời chúc mừng"
+  ]
+ ],
+ "worth": [
+  [
+   "worthy",
+   "adjective",
+   "xứng đáng"
+  ],
+  [
+   "worthwhile",
+   "adjective",
+   "đáng giá"
+  ],
+  [
+   "worthless",
+   "adjective",
+   "vô giá trị"
+  ]
+ ],
+ "tube": [
+  [
+   "tubing",
+   "noun",
+   "ống"
+  ]
+ ],
+ "closet": [],
+ "glass": [
+  [
+   "glasses",
+   "noun",
+   "kính mắt"
+  ],
+  [
+   "glassware",
+   "noun",
+   "đồ thủy tinh"
+  ]
+ ],
+ "trading": [
+  [
+   "trade",
+   "noun",
+   "thương mại"
+  ],
+  [
+   "trader",
+   "noun",
+   "thương nhân"
+  ]
+ ],
+ "frame": [
+  [
+   "framework",
+   "noun",
+   "khuôn khổ"
+  ],
+  [
+   "framed",
+   "adjective",
+   "đóng khung"
+  ]
+ ],
+ "destination": [
+  [
+   "destine",
+   "verb",
+   "định sẵn"
+  ]
+ ],
+ "translate": [
+  [
+   "translation",
+   "noun",
+   "bản dịch"
+  ],
+  [
+   "translator",
+   "noun",
+   "người dịch"
+  ]
+ ],
+ "teaching": [
+  [
+   "teach",
+   "verb",
+   "dạy"
+  ],
+  [
+   "teacher",
+   "noun",
+   "giáo viên"
+  ]
+ ],
+ "reporter": [
+  [
+   "report",
+   "noun",
+   "báo cáo"
+  ],
+  [
+   "reporting",
+   "noun",
+   "việc đưa tin"
+  ]
+ ],
+ "cosmetics": [
+  [
+   "cosmetic",
+   "adjective",
+   "thuộc mỹ phẩm"
+  ]
+ ],
+ "canvas": [],
+ "retired": [
+  [
+   "retire",
+   "verb",
+   "nghỉ hưu"
+  ],
+  [
+   "retirement",
+   "noun",
+   "sự nghỉ hưu"
+  ],
+  [
+   "retiree",
+   "noun",
+   "người đã nghỉ hưu"
+  ]
+ ],
+ "brief": [
+  [
+   "briefly",
+   "adverb",
+   "ngắn gọn"
+  ],
+  [
+   "briefing",
+   "noun",
+   "buổi họp báo"
+  ],
+  [
+   "brevity",
+   "noun",
+   "sự ngắn gọn"
+  ]
+ ],
+ "disrupt": [
+  [
+   "disruption",
+   "noun",
+   "sự gián đoạn"
+  ],
+  [
+   "disruptive",
+   "adjective",
+   "gây rối"
+  ]
+ ],
+ "benefit": [
+  [
+   "beneficial",
+   "adjective",
+   "có lợi"
+  ],
+  [
+   "beneficiary",
+   "noun",
+   "người thụ hưởng"
+  ]
+ ],
+ "campus": [],
+ "electrical": [
+  [
+   "electric",
+   "adjective",
+   "chạy bằng điện"
+  ],
+  [
+   "electricity",
+   "noun",
+   "điện"
+  ],
+  [
+   "electrician",
+   "noun",
+   "thợ điện"
+  ],
+  [
+   "electronic",
+   "adjective",
+   "điện tử"
+  ]
+ ],
+ "outlet": [],
+ "chapter": [],
+ "aged": [
+  [
+   "age",
+   "noun",
+   "tuổi"
+  ],
+  [
+   "ageing",
+   "adjective",
+   "đang già đi"
+  ]
+ ],
+ "stamp": [],
+ "contain": [
+  [
+   "container",
+   "noun",
+   "vật chứa"
+  ],
+  [
+   "contents",
+   "noun",
+   "nội dung"
+  ],
+  [
+   "containment",
+   "noun",
+   "sự ngăn chặn"
+  ]
+ ],
+ "allergy": [
+  [
+   "allergic",
+   "adjective",
+   "dị ứng"
+  ]
+ ],
+ "nut": [],
+ "souvenir": [],
+ "photographer": [
+  [
+   "photograph",
+   "noun",
+   "bức ảnh"
+  ],
+  [
+   "photography",
+   "noun",
+   "nhiếp ảnh"
+  ],
+  [
+   "photographic",
+   "adjective",
+   "thuộc nhiếp ảnh"
+  ]
+ ],
+ "step": [],
+ "rude": [
+  [
+   "rudely",
+   "adverb",
+   "thô lỗ"
+  ],
+  [
+   "rudeness",
+   "noun",
+   "sự thô lỗ"
+  ]
+ ],
+ "analytics": [
+  [
+   "analyze",
+   "verb",
+   "phân tích"
+  ],
+  [
+   "analysis",
+   "noun",
+   "sự phân tích"
+  ],
+  [
+   "analyst",
+   "noun",
+   "nhà phân tích"
+  ],
+  [
+   "analytical",
+   "adjective",
+   "mang tính phân tích"
+  ]
+ ],
+ "passion": [
+  [
+   "passionate",
+   "adjective",
+   "đam mê"
+  ],
+  [
+   "passionately",
+   "adverb",
+   "say mê"
+  ]
+ ],
+ "satisfy": [
+  [
+   "satisfaction",
+   "noun",
+   "sự hài lòng"
+  ],
+  [
+   "satisfied",
+   "adjective",
+   "hài lòng"
+  ],
+  [
+   "satisfactory",
+   "adjective",
+   "thỏa đáng"
+  ],
+  [
+   "satisfying",
+   "adjective",
+   "thỏa mãn"
+  ]
+ ],
+ "suspend": [
+  [
+   "suspension",
+   "noun",
+   "sự đình chỉ"
+  ],
+  [
+   "suspended",
+   "adjective",
+   "bị đình chỉ"
+  ],
+  [
+   "suspense",
+   "noun",
+   "sự hồi hộp"
+  ]
+ ],
+ "extreme": [
+  [
+   "extremely",
+   "adverb",
+   "cực kỳ"
+  ],
+  [
+   "extremist",
+   "noun",
+   "kẻ cực đoan"
+  ]
+ ],
+ "partnership": [
+  [
+   "partner",
+   "noun",
+   "đối tác"
+  ],
+  [
+   "copartner",
+   "noun",
+   "đồng sở hữu"
+  ]
+ ],
+ "prevent": [
+  [
+   "prevention",
+   "noun",
+   "sự phòng ngừa"
+  ],
+  [
+   "preventive",
+   "adjective",
+   "phòng ngừa"
+  ],
+  [
+   "preventable",
+   "adjective",
+   "có thể phòng tránh"
+  ]
+ ],
+ "interesting": [
+  [
+   "interest",
+   "noun",
+   "sự quan tâm"
+  ],
+  [
+   "interested",
+   "adjective",
+   "quan tâm"
+  ],
+  [
+   "uninteresting",
+   "adjective",
+   "nhàm chán"
+  ]
+ ],
+ "redesign": [
+  [
+   "design",
+   "noun",
+   "thiết kế"
+  ],
+  [
+   "designer",
+   "noun",
+   "nhà thiết kế"
+  ]
+ ],
+ "stun": [
+  [
+   "stunning",
+   "adjective",
+   "choáng ngợp"
+  ],
+  [
+   "stunned",
+   "adjective",
+   "sững sờ"
+  ]
+ ],
+ "manufacturing": [
+  [
+   "manufacture",
+   "verb",
+   "sản xuất"
+  ],
+  [
+   "manufacturer",
+   "noun",
+   "nhà sản xuất"
+  ],
+  [
+   "manufactured",
+   "adjective",
+   "được sản xuất"
+  ]
+ ],
+ "banquet": [],
+ "royal": [
+  [
+   "royalty",
+   "noun",
+   "hoàng gia"
+  ],
+  [
+   "royally",
+   "adverb",
+   "như hoàng gia"
+  ]
+ ],
+ "greet": [
+  [
+   "greeting",
+   "noun",
+   "lời chào"
+  ],
+  [
+   "greeter",
+   "noun",
+   "người đón khách"
+  ]
+ ],
+ "practice": [
+  [
+   "practical",
+   "adjective",
+   "thực tế"
+  ],
+  [
+   "practically",
+   "adverb",
+   "trên thực tế"
+  ],
+  [
+   "practitioner",
+   "noun",
+   "người hành nghề"
+  ],
+  [
+   "practise",
+   "verb",
+   "luyện tập"
+  ]
+ ],
+ "associate": [
+  [
+   "association",
+   "noun",
+   "hiệp hội"
+  ],
+  [
+   "associated",
+   "adjective",
+   "có liên quan"
+  ],
+  [
+   "disassociate",
+   "verb",
+   "tách rời"
+  ]
+ ],
+ "silver": [],
+ "grass": [
+  [
+   "grassy",
+   "adjective",
+   "nhiều cỏ"
+  ]
+ ],
+ "sailing": [
+  [
+   "sail",
+   "verb",
+   "đi thuyền"
+  ],
+  [
+   "sailor",
+   "noun",
+   "thủy thủ"
+  ]
+ ],
+ "shore": [],
+ "scissors": [],
+ "trainee": [
+  [
+   "train",
+   "verb",
+   "đào tạo"
+  ],
+  [
+   "trainer",
+   "noun",
+   "huấn luyện viên"
+  ],
+  [
+   "training",
+   "noun",
+   "việc đào tạo"
+  ]
+ ],
+ "suggestion": [
+  [
+   "suggest",
+   "verb",
+   "đề xuất"
+  ],
+  [
+   "suggestive",
+   "adjective",
+   "gợi ý"
+  ]
+ ],
+ "moment": [
+  [
+   "momentary",
+   "adjective",
+   "thoáng qua"
+  ],
+  [
+   "momentarily",
+   "adverb",
+   "trong giây lát"
+  ],
+  [
+   "momentum",
+   "noun",
+   "đà tiến"
+  ]
+ ],
+ "comfort": [
+  [
+   "comfortable",
+   "adjective",
+   "thoải mái"
+  ],
+  [
+   "comfortably",
+   "adverb",
+   "thoải mái"
+  ],
+  [
+   "uncomfortable",
+   "adjective",
+   "khó chịu"
+  ],
+  [
+   "comforting",
+   "adjective",
+   "an ủi"
+  ]
+ ],
+ "living": [
+  [
+   "live",
+   "verb",
+   "sống"
+  ],
+  [
+   "lively",
+   "adjective",
+   "sôi nổi"
+  ],
+  [
+   "alive",
+   "adjective",
+   "còn sống"
+  ]
+ ],
+ "hurry": [
+  [
+   "hurried",
+   "adjective",
+   "vội vã"
+  ],
+  [
+   "hurriedly",
+   "adverb",
+   "vội vàng"
+  ]
+ ],
+ "strengthen": [
+  [
+   "strong",
+   "adjective",
+   "mạnh"
+  ],
+  [
+   "strength",
+   "noun",
+   "sức mạnh"
+  ],
+  [
+   "strongly",
+   "adverb",
+   "mạnh mẽ"
+  ]
+ ],
+ "everywhere": [],
+ "admission": [
+  [
+   "admit",
+   "verb",
+   "thừa nhận"
+  ],
+  [
+   "admittance",
+   "noun",
+   "sự cho vào"
+  ]
+ ],
+ "solution": [
+  [
+   "solve",
+   "verb",
+   "giải quyết"
+  ],
+  [
+   "solvable",
+   "adjective",
+   "giải được"
+  ],
+  [
+   "solvent",
+   "adjective",
+   "có khả năng thanh toán"
+  ]
+ ],
+ "fact": [
+  [
+   "factual",
+   "adjective",
+   "dựa trên thực tế"
+  ],
+  [
+   "factually",
+   "adverb",
+   "đúng sự thật"
+  ]
+ ],
+ "recreation": [
+  [
+   "recreational",
+   "adjective",
+   "giải trí"
+  ],
+  [
+   "recreate",
+   "verb",
+   "tái tạo"
+  ]
+ ],
+ "toothbrush": [
+  [
+   "tooth",
+   "noun",
+   "cái răng"
+  ],
+  [
+   "brush",
+   "noun",
+   "bàn chải"
+  ]
+ ],
+ "specialize": [
+  [
+   "special",
+   "adjective",
+   "đặc biệt"
+  ],
+  [
+   "specialty",
+   "noun",
+   "chuyên môn"
+  ],
+  [
+   "specialist",
+   "noun",
+   "chuyên gia"
+  ],
+  [
+   "specialization",
+   "noun",
+   "sự chuyên môn hóa"
+  ]
+ ],
+ "lawn": [],
+ "inbox": [],
+ "survive": [
+  [
+   "survival",
+   "noun",
+   "sự sống sót"
+  ],
+  [
+   "survivor",
+   "noun",
+   "người sống sót"
+  ]
+ ],
+ "organic": [
+  [
+   "organically",
+   "adverb",
+   "một cách hữu cơ"
+  ],
+  [
+   "organism",
+   "noun",
+   "sinh vật"
+  ]
+ ],
+ "shower": [],
+ "seasonal": [
+  [
+   "season",
+   "noun",
+   "mùa"
+  ],
+  [
+   "seasonally",
+   "adverb",
+   "theo mùa"
+  ],
+  [
+   "seasoned",
+   "adjective",
+   "dày dạn"
+  ]
+ ],
+ "deep": [
+  [
+   "deeply",
+   "adverb",
+   "sâu sắc"
+  ],
+  [
+   "depth",
+   "noun",
+   "chiều sâu"
+  ],
+  [
+   "deepen",
+   "verb",
+   "làm sâu thêm"
+  ]
+ ],
+ "scratch": [
+  [
+   "scratchy",
+   "adjective",
+   "ngứa ráp"
+  ]
+ ],
+ "examine": [
+  [
+   "examination",
+   "noun",
+   "kỳ thi"
+  ],
+  [
+   "exam",
+   "noun",
+   "bài thi"
+  ],
+  [
+   "examiner",
+   "noun",
+   "giám khảo"
+  ],
+  [
+   "examinee",
+   "noun",
+   "thí sinh"
+  ]
+ ],
+ "sweep": [
+  [
+   "sweeper",
+   "noun",
+   "người quét"
+  ]
+ ],
+ "depend": [
+  [
+   "dependent",
+   "adjective",
+   "phụ thuộc"
+  ],
+  [
+   "dependence",
+   "noun",
+   "sự phụ thuộc"
+  ],
+  [
+   "dependable",
+   "adjective",
+   "đáng tin cậy"
+  ],
+  [
+   "independent",
+   "adjective",
+   "độc lập"
+  ]
+ ],
+ "basket": [],
+ "stapler": [
+  [
+   "staple",
+   "verb",
+   "ghim"
+  ]
+ ],
+ "drawer": [],
+ "disappointing": [
+  [
+   "disappoint",
+   "verb",
+   "làm thất vọng"
+  ],
+  [
+   "disappointed",
+   "adjective",
+   "thất vọng"
+  ],
+  [
+   "disappointment",
+   "noun",
+   "sự thất vọng"
+  ],
+  [
+   "disappointingly",
+   "adverb",
+   "đáng thất vọng"
+  ]
+ ],
+ "heating": [
+  [
+   "heat",
+   "noun",
+   "nhiệt"
+  ],
+  [
+   "heater",
+   "noun",
+   "máy sưởi"
+  ],
+  [
+   "heated",
+   "adjective",
+   "được làm nóng"
+  ]
+ ],
+ "slip": [
+  [
+   "slippery",
+   "adjective",
+   "trơn"
+  ],
+  [
+   "slipper",
+   "noun",
+   "dép đi trong nhà"
+  ]
+ ],
+ "noodle": [],
+ "shape": [
+  [
+   "shaped",
+   "adjective",
+   "có hình dạng"
+  ],
+  [
+   "shapeless",
+   "adjective",
+   "vô hình dạng"
+  ]
+ ],
+ "inexpensive": [
+  [
+   "expensive",
+   "adjective",
+   "đắt"
+  ],
+  [
+   "expense",
+   "noun",
+   "chi phí"
+  ],
+  [
+   "expensively",
+   "adverb",
+   "một cách đắt đỏ"
+  ]
+ ],
+ "silent": [
+  [
+   "silence",
+   "noun",
+   "sự im lặng"
+  ],
+  [
+   "silently",
+   "adverb",
+   "lặng lẽ"
+  ]
+ ],
+ "captain": [
+  [
+   "captaincy",
+   "noun",
+   "chức đội trưởng"
+  ]
+ ],
+ "clearly": [
+  [
+   "clear",
+   "adjective",
+   "rõ ràng"
+  ],
+  [
+   "clarity",
+   "noun",
+   "sự rõ ràng"
+  ],
+  [
+   "clarify",
+   "verb",
+   "làm rõ"
+  ]
+ ],
+ "belt": [],
+ "measure": [
+  [
+   "measurement",
+   "noun",
+   "số đo"
+  ],
+  [
+   "measurable",
+   "adjective",
+   "đo được"
+  ],
+  [
+   "measured",
+   "adjective",
+   "có chừng mực"
+  ]
+ ],
+ "shed": [],
+ "natural": [
+  [
+   "nature",
+   "noun",
+   "thiên nhiên"
+  ],
+  [
+   "naturally",
+   "adverb",
+   "một cách tự nhiên"
+  ],
+  [
+   "unnatural",
+   "adjective",
+   "không tự nhiên"
+  ]
+ ],
+ "weigh": [
+  [
+   "weight",
+   "noun",
+   "trọng lượng"
+  ],
+  [
+   "weighty",
+   "adjective",
+   "nặng"
+  ]
+ ],
+ "assemble": [
+  [
+   "assembly",
+   "noun",
+   "sự lắp ráp"
+  ],
+  [
+   "assembler",
+   "noun",
+   "thợ lắp ráp"
+  ],
+  [
+   "reassemble",
+   "verb",
+   "lắp ráp lại"
+  ]
+ ],
+ "youth": [
+  [
+   "young",
+   "adjective",
+   "trẻ"
+  ],
+  [
+   "youthful",
+   "adjective",
+   "trẻ trung"
+  ],
+  [
+   "youngster",
+   "noun",
+   "người trẻ"
+  ]
+ ],
+ "affordable": [
+  [
+   "afford",
+   "verb",
+   "có đủ khả năng"
+  ],
+  [
+   "affordably",
+   "adverb",
+   "với giá phải chăng"
+  ],
+  [
+   "unaffordable",
+   "adjective",
+   "quá đắt"
+  ],
+  [
+   "affordability",
+   "noun",
+   "khả năng chi trả"
+  ]
+ ],
+ "laundry": [
+  [
+   "launder",
+   "verb",
+   "giặt là"
+  ],
+  [
+   "laundromat",
+   "noun",
+   "tiệm giặt tự động"
+  ]
+ ],
+ "flour": [],
+ "beam": [],
+ "expectation": [
+  [
+   "expect",
+   "verb",
+   "mong đợi"
+  ],
+  [
+   "expected",
+   "adjective",
+   "được mong đợi"
+  ],
+  [
+   "unexpected",
+   "adjective",
+   "bất ngờ"
+  ],
+  [
+   "expectant",
+   "adjective",
+   "mong chờ"
+  ]
+ ],
+ "volume": [
+  [
+   "voluminous",
+   "adjective",
+   "đồ sộ"
+  ]
+ ],
+ "whale": [],
+ "forest": [
+  [
+   "forestry",
+   "noun",
+   "lâm nghiệp"
+  ],
+  [
+   "deforestation",
+   "noun",
+   "nạn phá rừng"
+  ]
+ ],
+ "alone": [
+  [
+   "lonely",
+   "adjective",
+   "cô đơn"
+  ],
+  [
+   "loneliness",
+   "noun",
+   "nỗi cô đơn"
+  ]
+ ],
+ "fence": [
+  [
+   "fencing",
+   "noun",
+   "hàng rào"
+  ]
+ ],
+ "diving": [
+  [
+   "dive",
+   "verb",
+   "lặn"
+  ],
+  [
+   "diver",
+   "noun",
+   "thợ lặn"
+  ]
+ ],
+ "ocean": [
+  [
+   "oceanic",
+   "adjective",
+   "thuộc đại dương"
+  ]
+ ],
+ "guard": [
+  [
+   "guardian",
+   "noun",
+   "người giám hộ"
+  ],
+  [
+   "guarded",
+   "adjective",
+   "thận trọng"
+  ]
+ ],
+ "internship": [
+  [
+   "intern",
+   "noun",
+   "thực tập sinh"
+  ]
+ ],
+ "skiing": [
+  [
+   "ski",
+   "verb",
+   "trượt tuyết"
+  ],
+  [
+   "skier",
+   "noun",
+   "người trượt tuyết"
+  ]
+ ],
+ "frozen": [
+  [
+   "freeze",
+   "verb",
+   "đóng băng"
+  ],
+  [
+   "freezer",
+   "noun",
+   "tủ đông"
+  ],
+  [
+   "freezing",
+   "adjective",
+   "lạnh cóng"
+  ]
+ ],
+ "dentist": [
+  [
+   "dental",
+   "adjective",
+   "thuộc răng"
+  ],
+  [
+   "dentistry",
+   "noun",
+   "nha khoa"
+  ]
+ ],
+ "motor": [
+  [
+   "motorist",
+   "noun",
+   "người lái xe"
+  ],
+  [
+   "motorize",
+   "verb",
+   "cơ giới hóa"
+  ]
+ ],
+ "crack": [
+  [
+   "cracked",
+   "adjective",
+   "bị nứt"
+  ]
+ ],
+ "industrial": [
+  [
+   "industry",
+   "noun",
+   "ngành công nghiệp"
+  ],
+  [
+   "industrialize",
+   "verb",
+   "công nghiệp hóa"
+  ],
+  [
+   "industrialist",
+   "noun",
+   "nhà công nghiệp"
+  ],
+  [
+   "industrious",
+   "adjective",
+   "siêng năng"
+  ]
+ ],
+ "born": [
+  [
+   "birth",
+   "noun",
+   "sự ra đời"
+  ],
+  [
+   "birthday",
+   "noun",
+   "sinh nhật"
+  ]
+ ],
+ "ease": [
+  [
+   "easy",
+   "adjective",
+   "dễ"
+  ],
+  [
+   "easily",
+   "adverb",
+   "dễ dàng"
+  ],
+  [
+   "easiness",
+   "noun",
+   "sự dễ dàng"
+  ]
+ ],
+ "tap": [],
+ "symbol": [
+  [
+   "symbolic",
+   "adjective",
+   "tượng trưng"
+  ],
+  [
+   "symbolize",
+   "verb",
+   "tượng trưng"
+  ],
+  [
+   "symbolism",
+   "noun",
+   "biểu tượng"
+  ]
+ ],
+ "theft": [
+  [
+   "thief",
+   "noun",
+   "kẻ trộm"
+  ],
+  [
+   "thieve",
+   "verb",
+   "ăn trộm"
+  ]
+ ],
+ "county": [],
+ "development": [
+  [
+   "develop",
+   "verb",
+   "phát triển"
+  ],
+  [
+   "developer",
+   "noun",
+   "nhà phát triển"
+  ],
+  [
+   "developing",
+   "adjective",
+   "đang phát triển"
+  ],
+  [
+   "developed",
+   "adjective",
+   "phát triển"
+  ]
+ ],
+ "recipe": [],
+ "wheelchair": [
+  [
+   "wheel",
+   "noun",
+   "bánh xe"
+  ],
+  [
+   "chair",
+   "noun",
+   "ghế"
+  ]
+ ],
+ "accessible": [
+  [
+   "access",
+   "noun",
+   "quyền truy cập"
+  ],
+  [
+   "accessibility",
+   "noun",
+   "khả năng tiếp cận"
+  ],
+  [
+   "inaccessible",
+   "adjective",
+   "không thể tiếp cận"
+  ]
+ ],
+ "fan": [],
+ "musical": [
+  [
+   "music",
+   "noun",
+   "âm nhạc"
+  ],
+  [
+   "musician",
+   "noun",
+   "nhạc sĩ"
+  ],
+  [
+   "musically",
+   "adverb",
+   "về mặt âm nhạc"
+  ]
+ ],
+ "rock": [
+  [
+   "rocky",
+   "adjective",
+   "nhiều đá"
+  ]
+ ],
+ "drill": [],
+ "sometime": [],
+ "signature": [
+  [
+   "sign",
+   "verb",
+   "ký"
+  ],
+  [
+   "signatory",
+   "noun",
+   "người ký tên"
+  ]
+ ],
+ "freezing": [
+  [
+   "freeze",
+   "verb",
+   "đóng băng"
+  ],
+  [
+   "freezer",
+   "noun",
+   "tủ đông"
+  ],
+  [
+   "frozen",
+   "adjective",
+   "đông lạnh"
+  ]
+ ],
+ "nephew": [],
+ "spin": [
+  [
+   "spinner",
+   "noun",
+   "vật xoay"
+  ]
+ ],
+ "artistic": [
+  [
+   "art",
+   "noun",
+   "nghệ thuật"
+  ],
+  [
+   "artist",
+   "noun",
+   "nghệ sĩ"
+  ],
+  [
+   "artistically",
+   "adverb",
+   "một cách nghệ thuật"
+  ]
+ ],
+ "blood": [
+  [
+   "bloody",
+   "adjective",
+   "đẫm máu"
+  ],
+  [
+   "bleed",
+   "verb",
+   "chảy máu"
+  ]
+ ],
+ "arena": [],
+ "wallet": [],
+ "timeline": [
+  [
+   "time",
+   "noun",
+   "thời gian"
+  ],
+  [
+   "timely",
+   "adjective",
+   "kịp thời"
+  ]
+ ],
+ "hub": [],
+ "concentrate": [
+  [
+   "concentration",
+   "noun",
+   "sự tập trung"
+  ],
+  [
+   "concentrated",
+   "adjective",
+   "cô đặc"
+  ]
+ ],
+ "elsewhere": [],
+ "summarize": [
+  [
+   "summary",
+   "noun",
+   "bản tóm tắt"
+  ],
+  [
+   "summarization",
+   "noun",
+   "sự tóm tắt"
+  ]
+ ],
+ "improvement": [
+  [
+   "improve",
+   "verb",
+   "cải thiện"
+  ],
+  [
+   "improved",
+   "adjective",
+   "được cải thiện"
+  ]
+ ],
+ "permission": [
+  [
+   "permit",
+   "verb",
+   "cho phép"
+  ],
+  [
+   "permissible",
+   "adjective",
+   "được phép"
+  ]
+ ],
+ "failure": [
+  [
+   "fail",
+   "verb",
+   "thất bại"
+  ],
+  [
+   "failed",
+   "adjective",
+   "thất bại"
+  ]
+ ],
+ "explanation": [
+  [
+   "explain",
+   "verb",
+   "giải thích"
+  ],
+  [
+   "explanatory",
+   "adjective",
+   "mang tính giải thích"
+  ],
+  [
+   "unexplained",
+   "adjective",
+   "không rõ lý do"
+  ]
+ ],
+ "handout": [],
+ "shame": [
+  [
+   "shameful",
+   "adjective",
+   "đáng xấu hổ"
+  ],
+  [
+   "ashamed",
+   "adjective",
+   "xấu hổ"
+  ],
+  [
+   "shameless",
+   "adjective",
+   "vô liêm sỉ"
+  ]
+ ],
+ "cancellation": [
+  [
+   "cancel",
+   "verb",
+   "hủy"
+  ],
+  [
+   "canceled",
+   "adjective",
+   "bị hủy"
+  ]
+ ],
+ "technique": [
+  [
+   "technical",
+   "adjective",
+   "thuộc kỹ thuật"
+  ],
+  [
+   "technician",
+   "noun",
+   "kỹ thuật viên"
+  ],
+  [
+   "technically",
+   "adverb",
+   "về mặt kỹ thuật"
+  ],
+  [
+   "technology",
+   "noun",
+   "công nghệ"
+  ]
+ ],
+ "journey": [],
+ "economist": [
+  [
+   "economy",
+   "noun",
+   "nền kinh tế"
+  ],
+  [
+   "economic",
+   "adjective",
+   "thuộc kinh tế"
+  ],
+  [
+   "economical",
+   "adjective",
+   "tiết kiệm"
+  ],
+  [
+   "economics",
+   "noun",
+   "kinh tế học"
+  ],
+  [
+   "economize",
+   "verb",
+   "tiết kiệm"
+  ]
+ ],
+ "competition": [
+  [
+   "compete",
+   "verb",
+   "cạnh tranh"
+  ],
+  [
+   "competitor",
+   "noun",
+   "đối thủ"
+  ],
+  [
+   "competitive",
+   "adjective",
+   "cạnh tranh"
+  ],
+  [
+   "competitively",
+   "adverb",
+   "một cách cạnh tranh"
+  ]
+ ],
+ "marathon": [],
+ "snow": [
+  [
+   "snowy",
+   "adjective",
+   "có tuyết"
+  ],
+  [
+   "snowfall",
+   "noun",
+   "lượng tuyết rơi"
+  ]
+ ],
+ "middle": [
+  [
+   "midway",
+   "adverb",
+   "giữa chừng"
+  ],
+  [
+   "midnight",
+   "noun",
+   "nửa đêm"
+  ]
+ ],
+ "mechanical": [
+  [
+   "mechanic",
+   "noun",
+   "thợ máy"
+  ],
+  [
+   "mechanism",
+   "noun",
+   "cơ chế"
+  ],
+  [
+   "mechanically",
+   "adverb",
+   "một cách máy móc"
+  ],
+  [
+   "mechanize",
+   "verb",
+   "cơ giới hóa"
+  ]
+ ],
+ "smart": [
+  [
+   "smartly",
+   "adverb",
+   "thông minh"
+  ],
+  [
+   "smartphone",
+   "noun",
+   "điện thoại thông minh"
+  ]
+ ],
+ "transport": [
+  [
+   "transportation",
+   "noun",
+   "việc vận chuyển"
+  ],
+  [
+   "transporter",
+   "noun",
+   "người vận chuyển"
+  ],
+  [
+   "transportable",
+   "adjective",
+   "có thể vận chuyển"
+  ]
+ ],
+ "forum": [],
+ "encouraging": [
+  [
+   "encourage",
+   "verb",
+   "khuyến khích"
+  ],
+  [
+   "encouragement",
+   "noun",
+   "sự khích lệ"
+  ],
+  [
+   "discourage",
+   "verb",
+   "làm nản lòng"
+  ],
+  [
+   "discouraging",
+   "adjective",
+   "gây nản lòng"
+  ]
+ ],
+ "climate": [
+  [
+   "climatic",
+   "adjective",
+   "thuộc khí hậu"
+  ]
+ ],
+ "pathway": [
+  [
+   "path",
+   "noun",
+   "con đường"
+  ]
+ ],
+ "native": [
+  [
+   "nativity",
+   "noun",
+   "sự giáng sinh"
+  ]
+ ],
+ "emphasize": [
+  [
+   "emphasis",
+   "noun",
+   "sự nhấn mạnh"
+  ],
+  [
+   "emphatic",
+   "adjective",
+   "nhấn mạnh"
+  ],
+  [
+   "emphatically",
+   "adverb",
+   "một cách nhấn mạnh"
+  ]
+ ],
+ "textbook": [
+  [
+   "text",
+   "noun",
+   "văn bản"
+  ],
+  [
+   "book",
+   "noun",
+   "sách"
+  ]
+ ],
+ "conclude": [
+  [
+   "conclusion",
+   "noun",
+   "kết luận"
+  ],
+  [
+   "conclusive",
+   "adjective",
+   "có tính quyết định"
+  ],
+  [
+   "conclusively",
+   "adverb",
+   "một cách dứt khoát"
+  ],
+  [
+   "inconclusive",
+   "adjective",
+   "chưa rõ kết quả"
+  ]
+ ],
+ "significant": [
+  [
+   "significance",
+   "noun",
+   "tầm quan trọng"
+  ],
+  [
+   "significantly",
+   "adverb",
+   "đáng kể"
+  ],
+  [
+   "signify",
+   "verb",
+   "biểu thị"
+  ],
+  [
+   "insignificant",
+   "adjective",
+   "không đáng kể"
+  ]
+ ],
+ "financial": [
+  [
+   "finance",
+   "noun",
+   "tài chính"
+  ],
+  [
+   "financially",
+   "adverb",
+   "về mặt tài chính"
+  ],
+  [
+   "financier",
+   "noun",
+   "nhà tài chính"
+  ]
+ ],
+ "regulation": [
+  [
+   "regulate",
+   "verb",
+   "điều chỉnh"
+  ],
+  [
+   "regulator",
+   "noun",
+   "cơ quan quản lý"
+  ],
+  [
+   "regulatory",
+   "adjective",
+   "thuộc quy định"
+  ],
+  [
+   "deregulation",
+   "noun",
+   "việc bãi bỏ quy định"
+  ]
+ ],
+ "thoroughfare": [
+  [
+   "thorough",
+   "adjective",
+   "kỹ lưỡng"
+  ],
+  [
+   "fare",
+   "noun",
+   "giá vé"
+  ]
+ ],
+ "minor": [
+  [
+   "minority",
+   "noun",
+   "thiểu số"
+  ]
+ ],
+ "regulate": [
+  [
+   "regulation",
+   "noun",
+   "quy định"
+  ],
+  [
+   "regulator",
+   "noun",
+   "cơ quan quản lý"
+  ],
+  [
+   "regulatory",
+   "adjective",
+   "thuộc quy định"
+  ],
+  [
+   "regular",
+   "adjective",
+   "đều đặn"
+  ]
+ ],
+ "protection": [
+  [
+   "protect",
+   "verb",
+   "bảo vệ"
+  ],
+  [
+   "protective",
+   "adjective",
+   "bảo vệ"
+  ],
+  [
+   "protector",
+   "noun",
+   "người bảo vệ"
+  ]
+ ],
+ "respect": [
+  [
+   "respectful",
+   "adjective",
+   "tôn trọng"
+  ],
+  [
+   "respectable",
+   "adjective",
+   "đáng kính"
+  ],
+  [
+   "respective",
+   "adjective",
+   "riêng từng"
+  ],
+  [
+   "disrespect",
+   "noun",
+   "sự thiếu tôn trọng"
+  ]
+ ],
+ "posit": [
+  [
+   "position",
+   "noun",
+   "vị trí"
+  ],
+  [
+   "positive",
+   "adjective",
+   "tích cực"
+  ]
+ ],
+ "inspire": [
+  [
+   "inspiration",
+   "noun",
+   "nguồn cảm hứng"
+  ],
+  [
+   "inspiring",
+   "adjective",
+   "truyền cảm hứng"
+  ],
+  [
+   "inspired",
+   "adjective",
+   "đầy cảm hứng"
+  ],
+  [
+   "inspirational",
+   "adjective",
+   "truyền cảm hứng"
+  ]
+ ],
+ "acquire": [
+  [
+   "acquisition",
+   "noun",
+   "sự thu mua"
+  ],
+  [
+   "acquired",
+   "adjective",
+   "có được"
+  ]
+ ],
+ "enthusiast": [
+  [
+   "enthusiasm",
+   "noun",
+   "sự nhiệt tình"
+  ],
+  [
+   "enthusiastic",
+   "adjective",
+   "nhiệt tình"
+  ],
+  [
+   "enthusiastically",
+   "adverb",
+   "nhiệt tình"
+  ]
+ ],
+ "inquiry": [
+  [
+   "inquire",
+   "verb",
+   "hỏi thăm"
+  ],
+  [
+   "inquirer",
+   "noun",
+   "người hỏi"
+  ]
+ ],
+ "attraction": [
+  [
+   "attract",
+   "verb",
+   "thu hút"
+  ],
+  [
+   "attractive",
+   "adjective",
+   "hấp dẫn"
+  ],
+  [
+   "attractively",
+   "adverb",
+   "hấp dẫn"
+  ]
+ ],
+ "analyst": [
+  [
+   "analyze",
+   "verb",
+   "phân tích"
+  ],
+  [
+   "analysis",
+   "noun",
+   "sự phân tích"
+  ],
+  [
+   "analytical",
+   "adjective",
+   "mang tính phân tích"
+  ],
+  [
+   "analytics",
+   "noun",
+   "phân tích dữ liệu"
+  ]
+ ],
+ "predict": [
+  [
+   "prediction",
+   "noun",
+   "dự đoán"
+  ],
+  [
+   "predictable",
+   "adjective",
+   "có thể đoán trước"
+  ],
+  [
+   "unpredictable",
+   "adjective",
+   "khó đoán"
+  ],
+  [
+   "predictor",
+   "noun",
+   "yếu tố dự báo"
+  ]
+ ],
+ "applicable": [
+  [
+   "apply",
+   "verb",
+   "áp dụng"
+  ],
+  [
+   "application",
+   "noun",
+   "đơn xin"
+  ],
+  [
+   "applicant",
+   "noun",
+   "người nộp đơn"
+  ],
+  [
+   "applied",
+   "adjective",
+   "ứng dụng"
+  ]
+ ],
+ "meanwhile": [
+  [
+   "meantime",
+   "noun",
+   "khoảng thời gian chờ"
+  ]
+ ],
+ "moreover": [],
+ "regain": [
+  [
+   "gain",
+   "verb",
+   "đạt được"
+  ]
+ ],
+ "accomplish": [
+  [
+   "accomplishment",
+   "noun",
+   "thành tựu"
+  ],
+  [
+   "accomplished",
+   "adjective",
+   "thành thạo"
+  ]
+ ],
+ "accumulate": [
+  [
+   "accumulation",
+   "noun",
+   "sự tích lũy"
+  ],
+  [
+   "accumulated",
+   "adjective",
+   "tích lũy"
+  ],
+  [
+   "accumulative",
+   "adjective",
+   "tích lũy dần"
+  ]
+ ],
+ "breakthrough": [
+  [
+   "break",
+   "verb",
+   "phá vỡ"
+  ],
+  [
+   "through",
+   "adverb",
+   "xuyên qua"
+  ]
+ ],
+ "incident": [
+  [
+   "incidental",
+   "adjective",
+   "ngẫu nhiên"
+  ],
+  [
+   "incidentally",
+   "adverb",
+   "tiện thể"
+  ]
+ ],
+ "interference": [
+  [
+   "interfere",
+   "verb",
+   "can thiệp"
+  ],
+  [
+   "interfering",
+   "adjective",
+   "hay can thiệp"
+  ]
+ ],
+ "reputation": [
+  [
+   "reputable",
+   "adjective",
+   "có uy tín"
+  ],
+  [
+   "repute",
+   "noun",
+   "danh tiếng"
+  ],
+  [
+   "disreputable",
+   "adjective",
+   "mang tiếng xấu"
+  ]
+ ],
+ "crash": [],
+ "clause": [],
+ "hastily": [
+  [
+   "hasty",
+   "adjective",
+   "vội vàng"
+  ],
+  [
+   "haste",
+   "noun",
+   "sự vội vã"
+  ],
+  [
+   "hasten",
+   "verb",
+   "thúc đẩy"
+  ]
+ ],
+ "hopefully": [
+  [
+   "hope",
+   "noun",
+   "hy vọng"
+  ],
+  [
+   "hopeful",
+   "adjective",
+   "đầy hy vọng"
+  ],
+  [
+   "hopeless",
+   "adjective",
+   "vô vọng"
+  ]
+ ],
+ "thin": [
+  [
+   "thinly",
+   "adverb",
+   "mỏng"
+  ],
+  [
+   "thinness",
+   "noun",
+   "độ mỏng"
+  ],
+  [
+   "thinner",
+   "noun",
+   "chất pha loãng"
+  ]
+ ],
+ "vague": [
+  [
+   "vaguely",
+   "adverb",
+   "mơ hồ"
+  ],
+  [
+   "vagueness",
+   "noun",
+   "sự mơ hồ"
+  ]
+ ],
+ "occasionally": [
+  [
+   "occasion",
+   "noun",
+   "dịp"
+  ],
+  [
+   "occasional",
+   "adjective",
+   "thỉnh thoảng"
+  ]
+ ],
+ "seldom": [],
+ "deeply": [
+  [
+   "deep",
+   "adjective",
+   "sâu"
+  ],
+  [
+   "depth",
+   "noun",
+   "độ sâu"
+  ],
+  [
+   "deepen",
+   "verb",
+   "làm sâu"
+  ]
+ ],
+ "calm": [
+  [
+   "calmly",
+   "adverb",
+   "bình tĩnh"
+  ],
+  [
+   "calmness",
+   "noun",
+   "sự bình tĩnh"
+  ]
+ ],
+ "object": [
+  [
+   "objective",
+   "noun",
+   "mục tiêu"
+  ],
+  [
+   "objection",
+   "noun",
+   "sự phản đối"
+  ]
+ ],
+ "partial": [
+  [
+   "partially",
+   "adverb",
+   "một phần"
+  ],
+  [
+   "partiality",
+   "noun",
+   "sự thiên vị"
+  ],
+  [
+   "impartial",
+   "adjective",
+   "vô tư"
+  ]
+ ],
+ "dense": [
+  [
+   "densely",
+   "adverb",
+   "dày đặc"
+  ],
+  [
+   "density",
+   "noun",
+   "mật độ"
+  ]
+ ],
+ "spread": [
+  [
+   "spreading",
+   "noun",
+   "sự lan rộng"
+  ],
+  [
+   "widespread",
+   "adjective",
+   "lan rộng"
+  ]
+ ],
+ "lift": [
+  [
+   "lifting",
+   "noun",
+   "việc nâng"
+  ],
+  [
+   "lifter",
+   "noun",
+   "người nâng"
+  ]
+ ],
+ "click": [
+  [
+   "clickable",
+   "adjective",
+   "có thể nhấp"
+  ],
+  [
+   "clicker",
+   "noun",
+   "thiết bị bấm"
+  ]
+ ],
+ "bend": [
+  [
+   "bent",
+   "adjective",
+   "bị cong"
+  ],
+  [
+   "bendable",
+   "adjective",
+   "dễ uốn"
+  ]
+ ],
+ "hunt": [
+  [
+   "hunter",
+   "noun",
+   "thợ săn"
+  ],
+  [
+   "hunting",
+   "noun",
+   "việc săn bắn"
+  ]
+ ],
+ "owe": [
+  [
+   "owing",
+   "adjective",
+   "còn nợ"
+  ]
+ ],
+ "melt": [
+  [
+   "melted",
+   "adjective",
+   "đã tan chảy"
+  ],
+  [
+   "molten",
+   "adjective",
+   "nóng chảy"
+  ]
+ ],
+ "conclusion": [
+  [
+   "conclude",
+   "verb",
+   "kết luận"
+  ],
+  [
+   "conclusive",
+   "adjective",
+   "có tính quyết định"
+  ],
+  [
+   "inconclusive",
+   "adjective",
+   "chưa rõ kết quả"
+  ]
+ ],
+ "mix": [
+  [
+   "mixture",
+   "noun",
+   "hỗn hợp"
+  ],
+  [
+   "mixed",
+   "adjective",
+   "hỗn hợp"
+  ],
+  [
+   "mixer",
+   "noun",
+   "máy trộn"
+  ]
+ ],
+ "trivia": [
+  [
+   "trivial",
+   "adjective",
+   "tầm thường"
+  ],
+  [
+   "triviality",
+   "noun",
+   "chuyện vặt"
+  ]
+ ],
+ "mingle": [],
+ "rehearse": [
+  [
+   "rehearsal",
+   "noun",
+   "buổi diễn tập"
+  ]
+ ],
+ "escape": [
+  [
+   "escapee",
+   "noun",
+   "người trốn thoát"
+  ],
+  [
+   "escapism",
+   "noun",
+   "sự trốn tránh"
+  ]
+ ],
+ "gutter": [],
+ "thermostat": [
+  [
+   "thermal",
+   "adjective",
+   "thuộc nhiệt"
+  ],
+  [
+   "thermometer",
+   "noun",
+   "nhiệt kế"
+  ]
+ ],
+ "overpriced": [
+  [
+   "price",
+   "noun",
+   "giá"
+  ],
+  [
+   "pricey",
+   "adjective",
+   "đắt đỏ"
+  ],
+  [
+   "priceless",
+   "adjective",
+   "vô giá"
+  ]
+ ],
+ "nutritious": [
+  [
+   "nutrition",
+   "noun",
+   "dinh dưỡng"
+  ],
+  [
+   "nutrient",
+   "noun",
+   "chất dinh dưỡng"
+  ],
+  [
+   "nutritional",
+   "adjective",
+   "thuộc dinh dưỡng"
+  ],
+  [
+   "nutritionist",
+   "noun",
+   "chuyên gia dinh dưỡng"
+  ]
+ ],
+ "vintage": [],
+ "lateness": [
+  [
+   "late",
+   "adjective",
+   "muộn"
+  ],
+  [
+   "lately",
+   "adverb",
+   "gần đây"
+  ],
+  [
+   "later",
+   "adverb",
+   "sau đó"
+  ],
+  [
+   "latest",
+   "adjective",
+   "mới nhất"
+  ]
+ ],
+ "downtime": [],
+ "advice": [
+  [
+   "advise",
+   "verb",
+   "khuyên"
+  ],
+  [
+   "advisor",
+   "noun",
+   "cố vấn"
+  ],
+  [
+   "advisable",
+   "adjective",
+   "nên làm"
+  ],
+  [
+   "advisory",
+   "adjective",
+   "tư vấn"
+  ]
+ ],
+ "preferable": [
+  [
+   "prefer",
+   "verb",
+   "thích hơn"
+  ],
+  [
+   "preference",
+   "noun",
+   "sự ưu tiên"
+  ],
+  [
+   "preferably",
+   "adverb",
+   "tốt hơn là"
+  ],
+  [
+   "preferred",
+   "adjective",
+   "được ưa thích"
+  ]
+ ],
+ "billboard": [],
+ "bulletin": [],
+ "mural": [],
+ "paycheck": [
+  [
+   "pay",
+   "verb",
+   "trả tiền"
+  ],
+  [
+   "payment",
+   "noun",
+   "khoản thanh toán"
+  ],
+  [
+   "payroll",
+   "noun",
+   "bảng lương"
+  ]
+ ],
+ "rear": [],
+ "legroom": [
+  [
+   "leg",
+   "noun",
+   "chân"
+  ],
+  [
+   "room",
+   "noun",
+   "chỗ"
+  ]
+ ],
+ "openly": [
+  [
+   "open",
+   "adjective",
+   "mở"
+  ],
+  [
+   "opening",
+   "noun",
+   "sự khai trương"
+  ],
+  [
+   "openness",
+   "noun",
+   "sự cởi mở"
+  ]
+ ],
+ "template": [],
+ "contributor": [
+  [
+   "contribute",
+   "verb",
+   "đóng góp"
+  ],
+  [
+   "contribution",
+   "noun",
+   "sự đóng góp"
+  ],
+  [
+   "contributory",
+   "adjective",
+   "góp phần"
+  ]
+ ],
+ "collaborative": [
+  [
+   "collaborate",
+   "verb",
+   "cộng tác"
+  ],
+  [
+   "collaboration",
+   "noun",
+   "sự cộng tác"
+  ],
+  [
+   "collaborator",
+   "noun",
+   "người cộng tác"
+  ],
+  [
+   "collaboratively",
+   "adverb",
+   "cộng tác"
+  ]
+ ],
+ "collaboration": [
+  [
+   "collaborate",
+   "verb",
+   "cộng tác"
+  ],
+  [
+   "collaborative",
+   "adjective",
+   "mang tính cộng tác"
+  ],
+  [
+   "collaborator",
+   "noun",
+   "người cộng tác"
+  ]
+ ],
+ "collaborator": [
+  [
+   "collaborate",
+   "verb",
+   "cộng tác"
+  ],
+  [
+   "collaboration",
+   "noun",
+   "sự cộng tác"
+  ],
+  [
+   "collaborative",
+   "adjective",
+   "mang tính cộng tác"
+  ]
+ ],
+ "reliability": [
+  [
+   "rely",
+   "verb",
+   "tin cậy"
+  ],
+  [
+   "reliable",
+   "adjective",
+   "đáng tin cậy"
+  ],
+  [
+   "reliably",
+   "adverb",
+   "một cách đáng tin"
+  ],
+  [
+   "unreliable",
+   "adjective",
+   "không đáng tin"
+  ],
+  [
+   "reliance",
+   "noun",
+   "sự phụ thuộc"
+  ]
+ ],
+ "rely": [
+  [
+   "reliable",
+   "adjective",
+   "đáng tin cậy"
+  ],
+  [
+   "reliability",
+   "noun",
+   "độ tin cậy"
+  ],
+  [
+   "reliance",
+   "noun",
+   "sự dựa vào"
+  ],
+  [
+   "reliant",
+   "adjective",
+   "phụ thuộc"
+  ],
+  [
+   "unreliable",
+   "adjective",
+   "không đáng tin"
+  ]
+ ],
+ "previously": [
+  [
+   "previous",
+   "adjective",
+   "trước đó"
+  ]
+ ],
+ "aware": [
+  [
+   "awareness",
+   "noun",
+   "nhận thức"
+  ],
+  [
+   "unaware",
+   "adjective",
+   "không hay biết"
+  ],
+  [
+   "beware",
+   "verb",
+   "cẩn thận"
+  ]
+ ],
+ "active": [
+  [
+   "activity",
+   "noun",
+   "hoạt động"
+  ],
+  [
+   "actively",
+   "adverb",
+   "tích cực"
+  ],
+  [
+   "activate",
+   "verb",
+   "kích hoạt"
+  ],
+  [
+   "inactive",
+   "adjective",
+   "không hoạt động"
+  ],
+  [
+   "activist",
+   "noun",
+   "nhà hoạt động"
+  ]
+ ],
+ "behalf": [],
+ "outstanding": [],
+ "regret": [
+  [
+   "regrettable",
+   "adjective",
+   "đáng tiếc"
+  ],
+  [
+   "regretful",
+   "adjective",
+   "hối tiếc"
+  ],
+  [
+   "regrettably",
+   "adverb",
+   "đáng tiếc"
+  ]
+ ],
+ "affection": [
+  [
+   "affectionate",
+   "adjective",
+   "trìu mến"
+  ],
+  [
+   "affectionately",
+   "adverb",
+   "trìu mến"
+  ],
+  [
+   "affect",
+   "verb",
+   "ảnh hưởng"
+  ]
+ ],
+ "impressive": [
+  [
+   "impress",
+   "verb",
+   "gây ấn tượng"
+  ],
+  [
+   "impression",
+   "noun",
+   "ấn tượng"
+  ],
+  [
+   "impressed",
+   "adjective",
+   "ấn tượng"
+  ],
+  [
+   "impressively",
+   "adverb",
+   "một cách ấn tượng"
+  ]
+ ],
+ "impress": [
+  [
+   "impression",
+   "noun",
+   "ấn tượng"
+  ],
+  [
+   "impressive",
+   "adjective",
+   "ấn tượng"
+  ],
+  [
+   "impressed",
+   "adjective",
+   "cảm kích"
+  ],
+  [
+   "impressively",
+   "adverb",
+   "một cách ấn tượng"
+  ]
+ ],
+ "salt": [
+  [
+   "salty",
+   "adjective",
+   "mặn"
+  ],
+  [
+   "saltwater",
+   "noun",
+   "nước mặn"
+  ]
+ ],
+ "latest": [
+  [
+   "late",
+   "adjective",
+   "muộn"
+  ],
+  [
+   "lately",
+   "adverb",
+   "gần đây"
+  ],
+  [
+   "later",
+   "adverb",
+   "sau này"
+  ]
+ ],
+ "inclusion": [
+  [
+   "include",
+   "verb",
+   "bao gồm"
+  ],
+  [
+   "inclusive",
+   "adjective",
+   "bao gồm"
+  ],
+  [
+   "exclusion",
+   "noun",
+   "sự loại trừ"
+  ]
+ ],
+ "rubbish": [],
+ "rare": [
+  [
+   "rarely",
+   "adverb",
+   "hiếm khi"
+  ],
+  [
+   "rarity",
+   "noun",
+   "sự hiếm có"
+  ]
+ ],
+ "boil": [
+  [
+   "boiling",
+   "adjective",
+   "sôi"
+  ],
+  [
+   "boiler",
+   "noun",
+   "nồi hơi"
+  ],
+  [
+   "boiled",
+   "adjective",
+   "đã luộc"
+  ]
+ ],
+ "removal": [
+  [
+   "remove",
+   "verb",
+   "loại bỏ"
+  ],
+  [
+   "removable",
+   "adjective",
+   "có thể tháo rời"
+  ],
+  [
+   "remover",
+   "noun",
+   "chất tẩy"
+  ]
+ ],
+ "continuous": [
+  [
+   "continue",
+   "verb",
+   "tiếp tục"
+  ],
+  [
+   "continuously",
+   "adverb",
+   "liên tục"
+  ],
+  [
+   "continuity",
+   "noun",
+   "sự liên tục"
+  ],
+  [
+   "continual",
+   "adjective",
+   "liên miên"
+  ],
+  [
+   "continuation",
+   "noun",
+   "sự tiếp nối"
+  ]
+ ],
+ "completion": [
+  [
+   "complete",
+   "verb",
+   "hoàn thành"
+  ],
+  [
+   "completely",
+   "adverb",
+   "hoàn toàn"
+  ],
+  [
+   "incomplete",
+   "adjective",
+   "chưa hoàn thành"
+  ]
+ ],
+ "properly": [
+  [
+   "proper",
+   "adjective",
+   "đúng đắn"
+  ],
+  [
+   "improper",
+   "adjective",
+   "không phù hợp"
+  ],
+  [
+   "improperly",
+   "adverb",
+   "không đúng cách"
+  ]
+ ],
+ "compensation": [
+  [
+   "compensate",
+   "verb",
+   "bồi thường"
+  ],
+  [
+   "compensatory",
+   "adjective",
+   "bù đắp"
+  ]
+ ],
+ "familiar": [
+  [
+   "familiarity",
+   "noun",
+   "sự quen thuộc"
+  ],
+  [
+   "familiarize",
+   "verb",
+   "làm quen"
+  ],
+  [
+   "unfamiliar",
+   "adjective",
+   "xa lạ"
+  ]
+ ],
+ "architecture": [
+  [
+   "architect",
+   "noun",
+   "kiến trúc sư"
+  ],
+  [
+   "architectural",
+   "adjective",
+   "thuộc kiến trúc"
+  ],
+  [
+   "architecturally",
+   "adverb",
+   "về mặt kiến trúc"
+  ]
+ ],
+ "increasingly": [
+  [
+   "increase",
+   "verb",
+   "tăng"
+  ],
+  [
+   "increasing",
+   "adjective",
+   "ngày càng tăng"
+  ],
+  [
+   "increased",
+   "adjective",
+   "tăng lên"
+  ]
+ ],
+ "impact": [
+  [
+   "impactful",
+   "adjective",
+   "có tác động mạnh"
+  ]
+ ],
+ "sustainability": [
+  [
+   "sustain",
+   "verb",
+   "duy trì"
+  ],
+  [
+   "sustainable",
+   "adjective",
+   "bền vững"
+  ],
+  [
+   "sustainably",
+   "adverb",
+   "một cách bền vững"
+  ],
+  [
+   "unsustainable",
+   "adjective",
+   "không bền vững"
+  ]
+ ],
+ "reaction": [
+  [
+   "react",
+   "verb",
+   "phản ứng"
+  ],
+  [
+   "reactive",
+   "adjective",
+   "phản ứng"
+  ],
+  [
+   "reactor",
+   "noun",
+   "lò phản ứng"
+  ],
+  [
+   "reactionary",
+   "adjective",
+   "phản động"
+  ]
+ ],
+ "government": [
+  [
+   "govern",
+   "verb",
+   "cai trị"
+  ],
+  [
+   "governor",
+   "noun",
+   "thống đốc"
+  ],
+  [
+   "governmental",
+   "adjective",
+   "thuộc chính phủ"
+  ]
+ ],
+ "intended": [
+  [
+   "intend",
+   "verb",
+   "có ý định"
+  ],
+  [
+   "intention",
+   "noun",
+   "ý định"
+  ],
+  [
+   "intentional",
+   "adjective",
+   "cố ý"
+  ],
+  [
+   "unintended",
+   "adjective",
+   "ngoài ý muốn"
+  ]
+ ],
+ "complex": [
+  [
+   "complexity",
+   "noun",
+   "sự phức tạp"
+  ],
+  [
+   "complicate",
+   "verb",
+   "làm phức tạp"
+  ],
+  [
+   "complicated",
+   "adjective",
+   "phức tạp"
+  ]
+ ],
+ "candle": [
+  [
+   "candlelight",
+   "noun",
+   "ánh nến"
+  ]
+ ],
+ "entertain": [
+  [
+   "entertainment",
+   "noun",
+   "sự giải trí"
+  ],
+  [
+   "entertainer",
+   "noun",
+   "nghệ sĩ giải trí"
+  ],
+  [
+   "entertaining",
+   "adjective",
+   "thú vị"
+  ]
+ ],
+ "refuse": [
+  [
+   "refusal",
+   "noun",
+   "sự từ chối"
+  ],
+  [
+   "refused",
+   "adjective",
+   "bị từ chối"
+  ]
+ ],
+ "thought": [
+  [
+   "think",
+   "verb",
+   "nghĩ"
+  ],
+  [
+   "thoughtful",
+   "adjective",
+   "chu đáo"
+  ],
+  [
+   "thoughtfully",
+   "adverb",
+   "chu đáo"
+  ],
+  [
+   "thoughtless",
+   "adjective",
+   "thiếu suy nghĩ"
+  ]
+ ],
+ "act": [
+  [
+   "action",
+   "noun",
+   "hành động"
+  ],
+  [
+   "active",
+   "adjective",
+   "tích cực"
+  ],
+  [
+   "actor",
+   "noun",
+   "diễn viên"
+  ],
+  [
+   "actively",
+   "adverb",
+   "tích cực"
+  ],
+  [
+   "activity",
+   "noun",
+   "hoạt động"
+  ]
+ ],
+ "movement": [
+  [
+   "move",
+   "verb",
+   "di chuyển"
+  ],
+  [
+   "movable",
+   "adjective",
+   "có thể di chuyển"
+  ],
+  [
+   "mover",
+   "noun",
+   "người chuyển nhà"
+  ],
+  [
+   "movie",
+   "noun",
+   "phim"
+  ]
+ ],
+ "common": [
+  [
+   "commonly",
+   "adverb",
+   "thường"
+  ],
+  [
+   "commonplace",
+   "adjective",
+   "tầm thường"
+  ],
+  [
+   "uncommon",
+   "adjective",
+   "không phổ biến"
+  ]
+ ],
+ "divide": [
+  [
+   "division",
+   "noun",
+   "sự phân chia"
+  ],
+  [
+   "divisible",
+   "adjective",
+   "chia hết"
+  ],
+  [
+   "divided",
+   "adjective",
+   "bị chia rẽ"
+  ],
+  [
+   "divider",
+   "noun",
+   "vách ngăn"
+  ]
+ ],
+ "equal": [
+  [
+   "equally",
+   "adverb",
+   "ngang nhau"
+  ],
+  [
+   "equality",
+   "noun",
+   "sự bình đẳng"
+  ],
+  [
+   "equalize",
+   "verb",
+   "cân bằng"
+  ],
+  [
+   "unequal",
+   "adjective",
+   "không bằng nhau"
+  ]
+ ],
+ "fridge": [
+  [
+   "refrigerator",
+   "noun",
+   "tủ lạnh"
+  ],
+  [
+   "refrigerate",
+   "verb",
+   "làm lạnh"
+  ]
+ ],
+ "assume": [
+  [
+   "assumption",
+   "noun",
+   "giả định"
+  ],
+  [
+   "assumed",
+   "adjective",
+   "được giả định"
+  ]
+ ],
+ "grind": [
+  [
+   "grinder",
+   "noun",
+   "máy xay"
+  ],
+  [
+   "ground",
+   "adjective",
+   "đã xay"
+  ]
+ ],
+ "electronic": [
+  [
+   "electronics",
+   "noun",
+   "đồ điện tử"
+  ],
+  [
+   "electronically",
+   "adverb",
+   "bằng điện tử"
+  ],
+  [
+   "electric",
+   "adjective",
+   "thuộc điện"
+  ],
+  [
+   "electricity",
+   "noun",
+   "điện"
+  ]
+ ],
+ "warning": [
+  [
+   "warn",
+   "verb",
+   "cảnh báo"
+  ],
+  [
+   "warned",
+   "adjective",
+   "được cảnh báo"
+  ]
+ ],
+ "chemical": [
+  [
+   "chemist",
+   "noun",
+   "nhà hóa học"
+  ],
+  [
+   "chemistry",
+   "noun",
+   "hóa học"
+  ],
+  [
+   "chemically",
+   "adverb",
+   "về mặt hóa học"
+  ]
+ ],
+ "absent": [
+  [
+   "absence",
+   "noun",
+   "sự vắng mặt"
+  ],
+  [
+   "absentee",
+   "noun",
+   "người vắng mặt"
+  ],
+  [
+   "absently",
+   "adverb",
+   "lơ đãng"
+  ]
+ ],
+ "crystal": [
+  [
+   "crystalline",
+   "adjective",
+   "như pha lê"
+  ]
+ ],
+ "husband": [],
+ "wonderful": [
+  [
+   "wonder",
+   "noun",
+   "điều kỳ diệu"
+  ],
+  [
+   "wonderfully",
+   "adverb",
+   "tuyệt vời"
+  ]
+ ],
+ "dislike": [
+  [
+   "like",
+   "verb",
+   "thích"
+  ],
+  [
+   "likeable",
+   "adjective",
+   "dễ mến"
+  ]
+ ],
+ "ignore": [
+  [
+   "ignorance",
+   "noun",
+   "sự thiếu hiểu biết"
+  ],
+  [
+   "ignorant",
+   "adjective",
+   "thiếu hiểu biết"
+  ],
+  [
+   "ignored",
+   "adjective",
+   "bị phớt lờ"
+  ]
+ ],
+ "mayor": [
+  [
+   "mayoral",
+   "adjective",
+   "thuộc thị trưởng"
+  ]
+ ],
+ "cream": [
+  [
+   "creamy",
+   "adjective",
+   "béo mịn"
+  ]
+ ],
+ "journal": [
+  [
+   "journalist",
+   "noun",
+   "nhà báo"
+  ],
+  [
+   "journalism",
+   "noun",
+   "báo chí"
+  ]
+ ],
+ "unlock": [
+  [
+   "lock",
+   "verb",
+   "khóa"
+  ],
+  [
+   "locker",
+   "noun",
+   "tủ khóa"
+  ]
+ ],
+ "fleet": [],
+ "average": [],
+ "rank": [
+  [
+   "ranking",
+   "noun",
+   "thứ hạng"
+  ],
+  [
+   "ranked",
+   "adjective",
+   "được xếp hạng"
+  ]
+ ],
+ "decorate": [
+  [
+   "decoration",
+   "noun",
+   "đồ trang trí"
+  ],
+  [
+   "decorator",
+   "noun",
+   "người trang trí"
+  ],
+  [
+   "decorative",
+   "adjective",
+   "để trang trí"
+  ],
+  [
+   "decor",
+   "noun",
+   "cách trang trí"
+  ]
+ ],
+ "serious": [
+  [
+   "seriously",
+   "adverb",
+   "nghiêm trọng"
+  ],
+  [
+   "seriousness",
+   "noun",
+   "sự nghiêm trọng"
+  ]
+ ],
+ "coverage": [
+  [
+   "cover",
+   "verb",
+   "bao phủ"
+  ],
+  [
+   "covered",
+   "adjective",
+   "có mái che"
+  ],
+  [
+   "uncover",
+   "verb",
+   "phát hiện"
+  ]
+ ],
+ "relieved": [
+  [
+   "relieve",
+   "verb",
+   "làm dịu"
+  ],
+  [
+   "relief",
+   "noun",
+   "sự nhẹ nhõm"
+  ],
+  [
+   "relieving",
+   "adjective",
+   "làm nhẹ nhõm"
+  ]
+ ],
+ "split": [],
+ "awake": [
+  [
+   "awaken",
+   "verb",
+   "đánh thức"
+  ],
+  [
+   "awakening",
+   "noun",
+   "sự thức tỉnh"
+  ]
+ ],
+ "tip": [],
+ "exclude": [
+  [
+   "exclusion",
+   "noun",
+   "sự loại trừ"
+  ],
+  [
+   "exclusive",
+   "adjective",
+   "độc quyền"
+  ],
+  [
+   "exclusively",
+   "adverb",
+   "chỉ riêng"
+  ]
+ ],
+ "restriction": [
+  [
+   "restrict",
+   "verb",
+   "hạn chế"
+  ],
+  [
+   "restricted",
+   "adjective",
+   "bị hạn chế"
+  ],
+  [
+   "restrictive",
+   "adjective",
+   "mang tính hạn chế"
+  ],
+  [
+   "unrestricted",
+   "adjective",
+   "không hạn chế"
+  ]
+ ],
+ "incur": [
+  [
+   "incurred",
+   "adjective",
+   "phát sinh"
+  ]
+ ],
+ "core": [],
+ "equally": [
+  [
+   "equal",
+   "adjective",
+   "ngang nhau"
+  ],
+  [
+   "equality",
+   "noun",
+   "sự bình đẳng"
+  ],
+  [
+   "equalize",
+   "verb",
+   "cân bằng"
+  ],
+  [
+   "unequal",
+   "adjective",
+   "không bằng nhau"
+  ]
+ ],
+ "audio": [
+  [
+   "audible",
+   "adjective",
+   "nghe được"
+  ],
+  [
+   "audition",
+   "noun",
+   "buổi thử giọng"
+  ]
+ ],
+ "visual": [
+  [
+   "vision",
+   "noun",
+   "thị lực"
+  ],
+  [
+   "visualize",
+   "verb",
+   "hình dung"
+  ],
+  [
+   "visually",
+   "adverb",
+   "về mặt thị giác"
+  ],
+  [
+   "visible",
+   "adjective",
+   "có thể thấy"
+  ]
+ ],
+ "qualification": [
+  [
+   "qualify",
+   "verb",
+   "đủ điều kiện"
+  ],
+  [
+   "qualified",
+   "adjective",
+   "đủ tiêu chuẩn"
+  ],
+  [
+   "unqualified",
+   "adjective",
+   "không đủ tiêu chuẩn"
+  ],
+  [
+   "qualifier",
+   "noun",
+   "vòng loại"
+  ]
+ ],
+ "proficiency": [
+  [
+   "proficient",
+   "adjective",
+   "thành thạo"
+  ],
+  [
+   "proficiently",
+   "adverb",
+   "một cách thành thạo"
+  ]
+ ],
+ "involve": [
+  [
+   "involvement",
+   "noun",
+   "sự tham gia"
+  ],
+  [
+   "involved",
+   "adjective",
+   "có liên quan"
+  ],
+  [
+   "uninvolved",
+   "adjective",
+   "không dính líu"
+  ]
+ ],
+ "memory": [
+  [
+   "memorize",
+   "verb",
+   "ghi nhớ"
+  ],
+  [
+   "memorable",
+   "adjective",
+   "đáng nhớ"
+  ],
+  [
+   "memorial",
+   "noun",
+   "đài tưởng niệm"
+  ]
+ ],
+ "honey": [],
+ "entertainment": [
+  [
+   "entertain",
+   "verb",
+   "giải trí"
+  ],
+  [
+   "entertainer",
+   "noun",
+   "nghệ sĩ giải trí"
+  ],
+  [
+   "entertaining",
+   "adjective",
+   "thú vị"
+  ]
+ ],
+ "action": [
+  [
+   "act",
+   "verb",
+   "hành động"
+  ],
+  [
+   "active",
+   "adjective",
+   "tích cực"
+  ],
+  [
+   "actively",
+   "adverb",
+   "tích cực"
+  ],
+  [
+   "activity",
+   "noun",
+   "hoạt động"
+  ],
+  [
+   "react",
+   "verb",
+   "phản ứng"
+  ]
+ ],
+ "recovery": [
+  [
+   "recover",
+   "verb",
+   "phục hồi"
+  ],
+  [
+   "recovered",
+   "adjective",
+   "đã hồi phục"
+  ]
+ ],
+ "visa": [],
+ "ending": [
+  [
+   "end",
+   "noun",
+   "kết thúc"
+  ],
+  [
+   "endless",
+   "adjective",
+   "vô tận"
+  ],
+  [
+   "endlessly",
+   "adverb",
+   "vô tận"
+  ]
+ ],
+ "infer": [
+  [
+   "inference",
+   "noun",
+   "suy luận"
+  ],
+  [
+   "inferential",
+   "adjective",
+   "suy diễn"
+  ]
+ ],
+ "star": [
+  [
+   "starry",
+   "adjective",
+   "đầy sao"
+  ],
+  [
+   "stardom",
+   "noun",
+   "sự nổi tiếng"
+  ]
+ ],
+ "fade": [
+  [
+   "faded",
+   "adjective",
+   "phai màu"
+  ],
+  [
+   "fading",
+   "adjective",
+   "phai dần"
+  ]
+ ],
+ "plug": [
+  [
+   "unplug",
+   "verb",
+   "rút phích cắm"
+  ],
+  [
+   "plugged",
+   "adjective",
+   "bị cắm"
+  ]
+ ],
+ "sauce": [
+  [
+   "saucer",
+   "noun",
+   "đĩa lót tách"
+  ],
+  [
+   "saucy",
+   "adjective",
+   "xấc xược"
+  ]
+ ],
+ "inspector": [
+  [
+   "inspect",
+   "verb",
+   "kiểm tra"
+  ],
+  [
+   "inspection",
+   "noun",
+   "cuộc kiểm tra"
+  ]
+ ],
+ "swimsuit": [
+  [
+   "swim",
+   "verb",
+   "bơi"
+  ],
+  [
+   "swimmer",
+   "noun",
+   "người bơi"
+  ],
+  [
+   "swimming",
+   "noun",
+   "môn bơi"
+  ]
+ ],
+ "overtime": [],
+ "pad": [
+  [
+   "padded",
+   "adjective",
+   "có đệm"
+  ],
+  [
+   "padding",
+   "noun",
+   "lớp đệm"
+  ]
+ ],
+ "dealership": [
+  [
+   "deal",
+   "noun",
+   "thỏa thuận"
+  ],
+  [
+   "dealer",
+   "noun",
+   "đại lý"
+  ]
+ ],
+ "dairy": [],
+ "pleasure": [
+  [
+   "please",
+   "verb",
+   "làm hài lòng"
+  ],
+  [
+   "pleased",
+   "adjective",
+   "hài lòng"
+  ],
+  [
+   "pleasant",
+   "adjective",
+   "dễ chịu"
+  ],
+  [
+   "pleasing",
+   "adjective",
+   "dễ chịu"
+  ]
+ ],
+ "situation": [
+  [
+   "situate",
+   "verb",
+   "đặt vị trí"
+  ],
+  [
+   "situated",
+   "adjective",
+   "nằm ở"
+  ]
+ ],
+ "windy": [
+  [
+   "wind",
+   "noun",
+   "gió"
+  ],
+  [
+   "windless",
+   "adjective",
+   "lặng gió"
+  ]
+ ],
+ "surprise": [
+  [
+   "surprising",
+   "adjective",
+   "đáng ngạc nhiên"
+  ],
+  [
+   "surprised",
+   "adjective",
+   "ngạc nhiên"
+  ],
+  [
+   "surprisingly",
+   "adverb",
+   "đáng ngạc nhiên"
+  ]
+ ],
+ "surprised": [
+  [
+   "surprise",
+   "noun",
+   "sự ngạc nhiên"
+  ],
+  [
+   "surprising",
+   "adjective",
+   "đáng ngạc nhiên"
+  ],
+  [
+   "surprisingly",
+   "adverb",
+   "đáng ngạc nhiên"
+  ]
+ ],
+ "anywhere": [],
+ "workplace": [
+  [
+   "work",
+   "noun",
+   "công việc"
+  ],
+  [
+   "worker",
+   "noun",
+   "người lao động"
+  ]
+ ],
+ "beauty": [
+  [
+   "beautiful",
+   "adjective",
+   "xinh đẹp"
+  ],
+  [
+   "beautifully",
+   "adverb",
+   "một cách đẹp đẽ"
+  ],
+  [
+   "beautify",
+   "verb",
+   "làm đẹp"
+  ],
+  [
+   "beautician",
+   "noun",
+   "chuyên viên thẩm mỹ"
+  ]
+ ],
+ "occupy": [
+  [
+   "occupation",
+   "noun",
+   "nghề nghiệp"
+  ],
+  [
+   "occupant",
+   "noun",
+   "người cư ngụ"
+  ],
+  [
+   "occupied",
+   "adjective",
+   "có người ở"
+  ],
+  [
+   "occupational",
+   "adjective",
+   "thuộc nghề nghiệp"
+  ]
+ ],
+ "college": [
+  [
+   "collegiate",
+   "adjective",
+   "thuộc đại học"
+  ]
+ ],
+ "imaginary": [
+  [
+   "imagine",
+   "verb",
+   "tưởng tượng"
+  ],
+  [
+   "imagination",
+   "noun",
+   "trí tưởng tượng"
+  ],
+  [
+   "imaginative",
+   "adjective",
+   "giàu trí tưởng tượng"
+  ],
+  [
+   "image",
+   "noun",
+   "hình ảnh"
+  ]
+ ],
+ "wipe": [
+  [
+   "wiper",
+   "noun",
+   "cần gạt nước"
+  ]
+ ],
+ "pleasant": [
+  [
+   "please",
+   "verb",
+   "làm hài lòng"
+  ],
+  [
+   "pleasure",
+   "noun",
+   "niềm vui"
+  ],
+  [
+   "pleasantly",
+   "adverb",
+   "một cách dễ chịu"
+  ],
+  [
+   "unpleasant",
+   "adjective",
+   "khó chịu"
+  ]
+ ],
+ "fixture": [
+  [
+   "fix",
+   "verb",
+   "sửa"
+  ],
+  [
+   "fixed",
+   "adjective",
+   "cố định"
+  ],
+  [
+   "fixation",
+   "noun",
+   "sự ám ảnh"
+  ]
+ ],
+ "senior": [
+  [
+   "seniority",
+   "noun",
+   "thâm niên"
+  ]
+ ],
+ "citizen": [
+  [
+   "citizenship",
+   "noun",
+   "quyền công dân"
+  ],
+  [
+   "city",
+   "noun",
+   "thành phố"
+  ]
+ ],
+ "cargo": [],
+ "spouse": [],
+ "feeling": [
+  [
+   "feel",
+   "verb",
+   "cảm thấy"
+  ],
+  [
+   "feelings",
+   "noun",
+   "cảm xúc"
+  ]
+ ],
+ "landscape": [
+  [
+   "land",
+   "noun",
+   "đất"
+  ],
+  [
+   "scape",
+   "noun",
+   "cảnh"
+  ]
+ ],
+ "correction": [
+  [
+   "correct",
+   "verb",
+   "sửa"
+  ],
+  [
+   "correctly",
+   "adverb",
+   "một cách đúng đắn"
+  ],
+  [
+   "incorrect",
+   "adjective",
+   "sai"
+  ]
+ ],
+ "comparison": [
+  [
+   "compare",
+   "verb",
+   "so sánh"
+  ],
+  [
+   "comparative",
+   "adjective",
+   "tương đối"
+  ],
+  [
+   "comparable",
+   "adjective",
+   "có thể so sánh"
+  ],
+  [
+   "comparatively",
+   "adverb",
+   "tương đối"
+  ]
+ ],
+ "accommodation": [
+  [
+   "accommodate",
+   "verb",
+   "cung cấp chỗ ở"
+  ],
+  [
+   "accommodating",
+   "adjective",
+   "dễ chiều"
+  ]
+ ],
+ "orchestra": [
+  [
+   "orchestral",
+   "adjective",
+   "thuộc dàn nhạc"
+  ],
+  [
+   "orchestrate",
+   "verb",
+   "dàn dựng"
+  ]
+ ],
+ "economy": [
+  [
+   "economic",
+   "adjective",
+   "thuộc kinh tế"
+  ],
+  [
+   "economical",
+   "adjective",
+   "tiết kiệm"
+  ],
+  [
+   "economist",
+   "noun",
+   "nhà kinh tế"
+  ],
+  [
+   "economize",
+   "verb",
+   "tiết kiệm"
+  ]
+ ],
+ "baggage": [
+  [
+   "bag",
+   "noun",
+   "túi"
+  ]
+ ],
+ "publishing": [
+  [
+   "publish",
+   "verb",
+   "xuất bản"
+  ],
+  [
+   "publisher",
+   "noun",
+   "nhà xuất bản"
+  ],
+  [
+   "publication",
+   "noun",
+   "ấn phẩm"
+  ],
+  [
+   "published",
+   "adjective",
+   "đã xuất bản"
+  ]
+ ],
+ "priority": [
+  [
+   "prior",
+   "adjective",
+   "trước"
+  ],
+  [
+   "prioritize",
+   "verb",
+   "ưu tiên"
+  ],
+  [
+   "prioritization",
+   "noun",
+   "sự ưu tiên hóa"
+  ]
+ ],
+ "convince": [
+  [
+   "convincing",
+   "adjective",
+   "thuyết phục"
+  ],
+  [
+   "convinced",
+   "adjective",
+   "tin chắc"
+  ],
+  [
+   "conviction",
+   "noun",
+   "niềm tin chắc"
+  ],
+  [
+   "convincingly",
+   "adverb",
+   "thuyết phục"
+  ]
+ ],
+ "convinced": [
+  [
+   "convince",
+   "verb",
+   "thuyết phục"
+  ],
+  [
+   "convincing",
+   "adjective",
+   "có sức thuyết phục"
+  ],
+  [
+   "conviction",
+   "noun",
+   "niềm tin"
+  ],
+  [
+   "convincingly",
+   "adverb",
+   "thuyết phục"
+  ]
+ ],
+ "crowd": [
+  [
+   "crowded",
+   "adjective",
+   "đông đúc"
+  ],
+  [
+   "overcrowded",
+   "adjective",
+   "quá đông"
+  ]
+ ],
+ "century": [],
+ "general": [
+  [
+   "generally",
+   "adverb",
+   "nói chung"
+  ],
+  [
+   "generalize",
+   "verb",
+   "khái quát hóa"
+  ],
+  [
+   "generality",
+   "noun",
+   "tính tổng quát"
+  ],
+  [
+   "generalist",
+   "noun",
+   "người đa năng"
+  ]
+ ],
+ "acceptance": [
+  [
+   "accept",
+   "verb",
+   "chấp nhận"
+  ],
+  [
+   "acceptable",
+   "adjective",
+   "chấp nhận được"
+  ],
+  [
+   "accepted",
+   "adjective",
+   "được chấp nhận"
+  ],
+  [
+   "unacceptable",
+   "adjective",
+   "không chấp nhận được"
+  ]
+ ],
+ "leaf": [
+  [
+   "leaflet",
+   "noun",
+   "tờ rơi"
+  ],
+  [
+   "leafy",
+   "adjective",
+   "nhiều lá"
+  ]
+ ],
+ "aim": [
+  [
+   "aimless",
+   "adjective",
+   "vô mục đích"
+  ],
+  [
+   "aimlessly",
+   "adverb",
+   "vô định"
+  ]
+ ],
+ "sudden": [
+  [
+   "suddenly",
+   "adverb",
+   "đột nhiên"
+  ],
+  [
+   "suddenness",
+   "noun",
+   "sự đột ngột"
+  ]
+ ],
+ "pointed": [
+  [
+   "point",
+   "noun",
+   "điểm"
+  ],
+  [
+   "pointless",
+   "adjective",
+   "vô nghĩa"
+  ],
+  [
+   "pointedly",
+   "adverb",
+   "thẳng thừng"
+  ]
+ ],
+ "clever": [
+  [
+   "cleverly",
+   "adverb",
+   "khéo léo"
+  ],
+  [
+   "cleverness",
+   "noun",
+   "sự thông minh"
+  ]
+ ],
+ "painful": [
+  [
+   "pain",
+   "noun",
+   "cơn đau"
+  ],
+  [
+   "painfully",
+   "adverb",
+   "đau đớn"
+  ],
+  [
+   "painless",
+   "adjective",
+   "không đau"
+  ],
+  [
+   "painkiller",
+   "noun",
+   "thuốc giảm đau"
+  ]
+ ],
+ "precision": [
+  [
+   "precise",
+   "adjective",
+   "chính xác"
+  ],
+  [
+   "precisely",
+   "adverb",
+   "một cách chính xác"
+  ],
+  [
+   "imprecise",
+   "adjective",
+   "không chính xác"
+  ]
+ ],
+ "beverage": [],
+ "overcharge": [
+  [
+   "charge",
+   "noun",
+   "phí"
+  ],
+  [
+   "charger",
+   "noun",
+   "bộ sạc"
+  ],
+  [
+   "rechargeable",
+   "adjective",
+   "sạc lại được"
+  ]
+ ],
+ "treat": [
+  [
+   "treatment",
+   "noun",
+   "sự điều trị"
+  ],
+  [
+   "treated",
+   "adjective",
+   "đã xử lý"
+  ],
+  [
+   "mistreat",
+   "verb",
+   "ngược đãi"
+  ]
+ ],
+ "series": [
+  [
+   "serial",
+   "noun",
+   "phim nhiều tập"
+  ]
+ ],
+ "cap": [],
+ "quantity": [
+  [
+   "quantify",
+   "verb",
+   "định lượng"
+  ],
+  [
+   "quantitative",
+   "adjective",
+   "định lượng"
+  ]
+ ],
+ "marker": [
+  [
+   "mark",
+   "noun",
+   "dấu"
+  ],
+  [
+   "marked",
+   "adjective",
+   "rõ rệt"
+  ],
+  [
+   "markedly",
+   "adverb",
+   "rõ rệt"
+  ]
+ ],
+ "difference": [
+  [
+   "differ",
+   "verb",
+   "khác nhau"
+  ],
+  [
+   "different",
+   "adjective",
+   "khác"
+  ],
+  [
+   "differently",
+   "adverb",
+   "một cách khác"
+  ],
+  [
+   "differentiate",
+   "verb",
+   "phân biệt"
+  ]
+ ],
+ "substitution": [
+  [
+   "substitute",
+   "verb",
+   "thay thế"
+  ]
+ ],
+ "involved": [
+  [
+   "involve",
+   "verb",
+   "liên quan"
+  ],
+  [
+   "involvement",
+   "noun",
+   "sự tham gia"
+  ],
+  [
+   "uninvolved",
+   "adjective",
+   "không liên quan"
+  ]
+ ],
+ "movie": [
+  [
+   "move",
+   "verb",
+   "di chuyển"
+  ],
+  [
+   "movement",
+   "noun",
+   "sự chuyển động"
+  ]
+ ],
+ "stress": [
+  [
+   "stressful",
+   "adjective",
+   "căng thẳng"
+  ],
+  [
+   "stressed",
+   "adjective",
+   "bị căng thẳng"
+  ],
+  [
+   "stressor",
+   "noun",
+   "tác nhân gây căng thẳng"
+  ]
+ ],
+ "renewal": [
+  [
+   "renew",
+   "verb",
+   "gia hạn"
+  ],
+  [
+   "renewed",
+   "adjective",
+   "được làm mới"
+  ],
+  [
+   "renewable",
+   "adjective",
+   "có thể tái tạo"
+  ],
+  [
+   "renewably",
+   "adverb",
+   "một cách tái tạo"
+  ]
+ ],
+ "cough": [],
+ "vitamin": [],
+ "relief": [
+  [
+   "relieve",
+   "verb",
+   "làm dịu"
+  ],
+  [
+   "relieved",
+   "adjective",
+   "nhẹ nhõm"
+  ]
+ ],
+ "coin": [
+  [
+   "coinage",
+   "noun",
+   "việc đúc tiền"
+  ]
+ ],
+ "famous": [
+  [
+   "fame",
+   "noun",
+   "danh tiếng"
+  ],
+  [
+   "famously",
+   "adverb",
+   "nổi tiếng"
+  ],
+  [
+   "infamous",
+   "adjective",
+   "khét tiếng"
+  ]
+ ],
+ "election": [
+  [
+   "elect",
+   "verb",
+   "bầu cử"
+  ],
+  [
+   "elected",
+   "adjective",
+   "được bầu"
+  ],
+  [
+   "elector",
+   "noun",
+   "cử tri"
+  ],
+  [
+   "electoral",
+   "adjective",
+   "thuộc bầu cử"
+  ]
+ ],
+ "generation": [
+  [
+   "generate",
+   "verb",
+   "tạo ra"
+  ],
+  [
+   "generator",
+   "noun",
+   "máy phát điện"
+  ],
+  [
+   "generational",
+   "adjective",
+   "thuộc thế hệ"
+  ],
+  [
+   "regenerate",
+   "verb",
+   "tái tạo"
+  ]
+ ],
+ "tropical": [
+  [
+   "tropic",
+   "noun",
+   "vùng nhiệt đới"
+  ],
+  [
+   "tropics",
+   "noun",
+   "vùng nhiệt đới"
+  ]
+ ],
+ "export": [
+  [
+   "exporter",
+   "noun",
+   "nhà xuất khẩu"
+  ],
+  [
+   "exportation",
+   "noun",
+   "việc xuất khẩu"
+  ],
+  [
+   "import",
+   "verb",
+   "nhập khẩu"
+  ]
+ ],
+ "belief": [
+  [
+   "believe",
+   "verb",
+   "tin"
+  ],
+  [
+   "believer",
+   "noun",
+   "người tin"
+  ],
+  [
+   "believable",
+   "adjective",
+   "đáng tin"
+  ],
+  [
+   "unbelievable",
+   "adjective",
+   "không thể tin"
+  ]
+ ],
+ "commit": [
+  [
+   "commitment",
+   "noun",
+   "cam kết"
+  ],
+  [
+   "committed",
+   "adjective",
+   "tận tụy"
+  ],
+  [
+   "committee",
+   "noun",
+   "ủy ban"
+  ]
+ ],
+ "admit": [
+  [
+   "admission",
+   "noun",
+   "sự thừa nhận"
+  ],
+  [
+   "admittance",
+   "noun",
+   "sự cho vào"
+  ],
+  [
+   "admittedly",
+   "adverb",
+   "phải thừa nhận"
+  ]
+ ],
+ "height": [
+  [
+   "high",
+   "adjective",
+   "cao"
+  ],
+  [
+   "heighten",
+   "verb",
+   "nâng cao"
+  ],
+  [
+   "highly",
+   "adverb",
+   "rất"
+  ]
+ ],
+ "critic": [
+  [
+   "criticism",
+   "noun",
+   "sự chỉ trích"
+  ],
+  [
+   "critical",
+   "adjective",
+   "phê bình"
+  ],
+  [
+   "criticize",
+   "verb",
+   "chỉ trích"
+  ],
+  [
+   "critically",
+   "adverb",
+   "một cách phê phán"
+  ]
+ ],
+ "anxious": [
+  [
+   "anxiety",
+   "noun",
+   "sự lo âu"
+  ],
+  [
+   "anxiously",
+   "adverb",
+   "lo lắng"
+  ]
+ ],
+ "population": [
+  [
+   "populate",
+   "verb",
+   "cư trú"
+  ],
+  [
+   "populated",
+   "adjective",
+   "có dân cư"
+  ],
+  [
+   "populous",
+   "adjective",
+   "đông dân"
+  ],
+  [
+   "overpopulated",
+   "adjective",
+   "quá đông dân"
+  ]
+ ],
+ "harvest": [
+  [
+   "harvester",
+   "noun",
+   "máy gặt"
+  ]
+ ],
+ "routine": [
+  [
+   "routinely",
+   "adverb",
+   "thường lệ"
+  ]
+ ],
+ "funding": [
+  [
+   "fund",
+   "noun",
+   "quỹ"
+  ],
+  [
+   "funder",
+   "noun",
+   "nhà tài trợ"
+  ],
+  [
+   "fundraiser",
+   "noun",
+   "buổi gây quỹ"
+  ]
+ ],
+ "shine": [
+  [
+   "shiny",
+   "adjective",
+   "sáng bóng"
+  ],
+  [
+   "shining",
+   "adjective",
+   "chói sáng"
+  ]
+ ],
+ "ruin": [
+  [
+   "ruined",
+   "adjective",
+   "bị hủy hoại"
+  ],
+  [
+   "ruinous",
+   "adjective",
+   "tai hại"
+  ]
+ ],
+ "graphics": [
+  [
+   "graphic",
+   "adjective",
+   "bằng hình ảnh"
+  ],
+  [
+   "graph",
+   "noun",
+   "biểu đồ"
+  ],
+  [
+   "graphically",
+   "adverb",
+   "một cách sinh động"
+  ]
+ ],
+ "strength": [
+  [
+   "strong",
+   "adjective",
+   "mạnh"
+  ],
+  [
+   "strongly",
+   "adverb",
+   "mạnh mẽ"
+  ],
+  [
+   "strengthen",
+   "verb",
+   "củng cố"
+  ]
+ ],
+ "temperature": [],
+ "retailer": [
+  [
+   "retail",
+   "noun",
+   "bán lẻ"
+  ]
+ ],
+ "precise": [
+  [
+   "precisely",
+   "adverb",
+   "chính xác"
+  ],
+  [
+   "precision",
+   "noun",
+   "độ chính xác"
+  ],
+  [
+   "imprecise",
+   "adjective",
+   "không chính xác"
+  ]
+ ],
+ "strict": [
+  [
+   "strictly",
+   "adverb",
+   "nghiêm ngặt"
+  ],
+  [
+   "strictness",
+   "noun",
+   "sự nghiêm khắc"
+  ]
+ ],
+ "anyway": [],
+ "celebrity": [
+  [
+   "celebrate",
+   "verb",
+   "ăn mừng"
+  ],
+  [
+   "celebration",
+   "noun",
+   "lễ kỷ niệm"
+  ],
+  [
+   "celebrated",
+   "adjective",
+   "nổi tiếng"
+  ]
+ ],
+ "visible": [
+  [
+   "visibly",
+   "adverb",
+   "rõ ràng"
+  ],
+  [
+   "visibility",
+   "noun",
+   "tầm nhìn"
+  ],
+  [
+   "invisible",
+   "adjective",
+   "vô hình"
+  ],
+  [
+   "vision",
+   "noun",
+   "tầm nhìn"
+  ]
+ ],
+ "income": [],
+ "grab": [
+  [
+   "grabber",
+   "noun",
+   "dụng cụ gắp"
+  ]
+ ],
+ "audit": [
+  [
+   "auditor",
+   "noun",
+   "kiểm toán viên"
+  ],
+  [
+   "auditorium",
+   "noun",
+   "khán phòng"
+  ]
+ ],
+ "tape": [],
+ "athlete": [
+  [
+   "athletic",
+   "adjective",
+   "thể thao"
+  ],
+  [
+   "athletics",
+   "noun",
+   "điền kinh"
+  ],
+  [
+   "athletically",
+   "adverb",
+   "về thể chất"
+  ]
+ ],
+ "technology": [
+  [
+   "technological",
+   "adjective",
+   "thuộc công nghệ"
+  ],
+  [
+   "technologically",
+   "adverb",
+   "về công nghệ"
+  ],
+  [
+   "technologist",
+   "noun",
+   "chuyên gia công nghệ"
+  ],
+  [
+   "technical",
+   "adjective",
+   "kỹ thuật"
+  ]
+ ],
+ "passage": [
+  [
+   "pass",
+   "verb",
+   "đi qua"
+  ],
+  [
+   "passenger",
+   "noun",
+   "hành khách"
+  ],
+  [
+   "passerby",
+   "noun",
+   "người qua đường"
+  ]
+ ],
+ "journalist": [
+  [
+   "journalism",
+   "noun",
+   "báo chí"
+  ],
+  [
+   "journal",
+   "noun",
+   "tạp chí"
+  ],
+  [
+   "journalistic",
+   "adjective",
+   "thuộc báo chí"
+  ]
+ ],
+ "literature": [
+  [
+   "literary",
+   "adjective",
+   "thuộc văn chương"
+  ],
+  [
+   "literate",
+   "adjective",
+   "biết chữ"
+  ],
+  [
+   "literacy",
+   "noun",
+   "khả năng đọc viết"
+  ]
+ ],
+ "palace": [],
+ "scan": [
+  [
+   "scanner",
+   "noun",
+   "máy quét"
+  ],
+  [
+   "scanning",
+   "noun",
+   "việc quét"
+  ]
+ ],
+ "clarity": [
+  [
+   "clear",
+   "adjective",
+   "rõ ràng"
+  ],
+  [
+   "clearly",
+   "adverb",
+   "một cách rõ ràng"
+  ],
+  [
+   "clarify",
+   "verb",
+   "làm rõ"
+  ],
+  [
+   "clarification",
+   "noun",
+   "sự làm rõ"
+  ]
+ ],
+ "editor": [
+  [
+   "edit",
+   "verb",
+   "biên tập"
+  ],
+  [
+   "edition",
+   "noun",
+   "ấn bản"
+  ],
+  [
+   "editorial",
+   "noun",
+   "bài xã luận"
+  ],
+  [
+   "editing",
+   "noun",
+   "việc biên tập"
+  ]
+ ],
+ "resemble": [
+  [
+   "resemblance",
+   "noun",
+   "sự giống nhau"
+  ]
+ ],
+ "suddenly": [
+  [
+   "sudden",
+   "adjective",
+   "đột ngột"
+  ],
+  [
+   "suddenness",
+   "noun",
+   "sự đột ngột"
+  ]
+ ],
+ "consist": [
+  [
+   "consistent",
+   "adjective",
+   "nhất quán"
+  ],
+  [
+   "consistency",
+   "noun",
+   "sự nhất quán"
+  ],
+  [
+   "consistently",
+   "adverb",
+   "nhất quán"
+  ],
+  [
+   "inconsistent",
+   "adjective",
+   "mâu thuẫn"
+  ]
+ ],
+ "import": [
+  [
+   "importer",
+   "noun",
+   "nhà nhập khẩu"
+  ],
+  [
+   "importation",
+   "noun",
+   "việc nhập khẩu"
+  ],
+  [
+   "export",
+   "verb",
+   "xuất khẩu"
+  ]
+ ],
+ "remainder": [
+  [
+   "remain",
+   "verb",
+   "còn lại"
+  ],
+  [
+   "remaining",
+   "adjective",
+   "còn lại"
+  ],
+  [
+   "remains",
+   "noun",
+   "phần còn lại"
+  ]
+ ],
+ "settle": [
+  [
+   "settlement",
+   "noun",
+   "sự giải quyết"
+  ],
+  [
+   "settled",
+   "adjective",
+   "ổn định"
+  ],
+  [
+   "settler",
+   "noun",
+   "người định cư"
+  ],
+  [
+   "unsettled",
+   "adjective",
+   "chưa ổn định"
+  ]
+ ],
+ "discovery": [
+  [
+   "discover",
+   "verb",
+   "khám phá"
+  ],
+  [
+   "discoverer",
+   "noun",
+   "người khám phá"
+  ],
+  [
+   "rediscover",
+   "verb",
+   "khám phá lại"
+  ]
+ ],
+ "argument": [
+  [
+   "argue",
+   "verb",
+   "tranh luận"
+  ],
+  [
+   "arguable",
+   "adjective",
+   "có thể tranh cãi"
+  ],
+  [
+   "arguably",
+   "adverb",
+   "có thể nói"
+  ],
+  [
+   "argumentative",
+   "adjective",
+   "hay cãi"
+  ]
+ ],
+ "equip": [
+  [
+   "equipment",
+   "noun",
+   "thiết bị"
+  ],
+  [
+   "equipped",
+   "adjective",
+   "được trang bị"
+  ],
+  [
+   "well-equipped",
+   "adjective",
+   "đầy đủ trang thiết bị"
+  ]
+ ],
+ "overlook": [
+  [
+   "look",
+   "verb",
+   "nhìn"
+  ]
+ ],
+ "conversion": [
+  [
+   "convert",
+   "verb",
+   "chuyển đổi"
+  ],
+  [
+   "convertible",
+   "adjective",
+   "có thể chuyển đổi"
+  ],
+  [
+   "converter",
+   "noun",
+   "bộ chuyển đổi"
+  ]
+ ],
+ "capital": [
+  [
+   "capitalism",
+   "noun",
+   "chủ nghĩa tư bản"
+  ],
+  [
+   "capitalize",
+   "verb",
+   "tận dụng"
+  ],
+  [
+   "capitalist",
+   "noun",
+   "nhà tư bản"
+  ]
+ ],
+ "restoration": [
+  [
+   "restore",
+   "verb",
+   "phục hồi"
+  ],
+  [
+   "restored",
+   "adjective",
+   "được phục hồi"
+  ],
+  [
+   "restorer",
+   "noun",
+   "người phục chế"
+  ]
+ ],
+ "partly": [
+  [
+   "part",
+   "noun",
+   "phần"
+  ],
+  [
+   "partial",
+   "adjective",
+   "một phần"
+  ],
+  [
+   "partially",
+   "adverb",
+   "một phần"
+  ],
+  [
+   "partner",
+   "noun",
+   "đối tác"
+  ]
+ ],
+ "overdue": [
+  [
+   "due",
+   "adjective",
+   "đến hạn"
+  ],
+  [
+   "undue",
+   "adjective",
+   "quá mức"
+  ]
+ ],
+ "rating": [
+  [
+   "rate",
+   "verb",
+   "đánh giá, xếp hạng"
+  ],
+  [
+   "rated",
+   "adjective",
+   "được xếp hạng"
+  ]
+ ],
+ "relocate": [
+  [
+   "relocation",
+   "noun",
+   "việc di dời"
+  ],
+  [
+   "locate",
+   "verb",
+   "xác định vị trí"
+  ],
+  [
+   "location",
+   "noun",
+   "vị trí"
+  ]
+ ],
+ "employer": [
+  [
+   "employ",
+   "verb",
+   "thuê"
+  ],
+  [
+   "employee",
+   "noun",
+   "nhân viên"
+  ],
+  [
+   "employment",
+   "noun",
+   "việc làm"
+  ],
+  [
+   "unemployed",
+   "adjective",
+   "thất nghiệp"
+  ]
+ ],
+ "statement": [
+  [
+   "state",
+   "verb",
+   "tuyên bố"
+  ],
+  [
+   "stated",
+   "adjective",
+   "đã nêu"
+  ],
+  [
+   "understatement",
+   "noun",
+   "lời nói giảm"
+  ]
+ ],
+ "supplement": [
+  [
+   "supplementary",
+   "adjective",
+   "bổ sung"
+  ],
+  [
+   "supplemental",
+   "adjective",
+   "bổ sung"
+  ]
+ ],
+ "accordingly": [
+  [
+   "accord",
+   "noun",
+   "sự đồng thuận"
+  ],
+  [
+   "according",
+   "adjective",
+   "theo như"
+  ],
+  [
+   "accordance",
+   "noun",
+   "sự phù hợp"
+  ]
+ ],
+ "alert": [
+  [
+   "alertness",
+   "noun",
+   "sự cảnh giác"
+  ],
+  [
+   "alerted",
+   "adjective",
+   "được báo động"
+  ]
+ ],
+ "utility": [
+  [
+   "utilize",
+   "verb",
+   "tận dụng"
+  ],
+  [
+   "utilization",
+   "noun",
+   "sự sử dụng"
+  ],
+  [
+   "utilities",
+   "noun",
+   "tiện ích"
+  ]
+ ],
+ "debit": [
+  [
+   "debt",
+   "noun",
+   "khoản nợ"
+  ],
+  [
+   "debtor",
+   "noun",
+   "con nợ"
+  ],
+  [
+   "indebted",
+   "adjective",
+   "mắc nợ"
+  ]
+ ],
+ "freeze": [
+  [
+   "freezer",
+   "noun",
+   "tủ đông"
+  ],
+  [
+   "frozen",
+   "adjective",
+   "đông lạnh"
+  ],
+  [
+   "freezing",
+   "adjective",
+   "lạnh cóng"
+  ]
+ ],
+ "bottom": [],
+ "injure": [
+  [
+   "injury",
+   "noun",
+   "vết thương"
+  ],
+  [
+   "injured",
+   "adjective",
+   "bị thương"
+  ],
+  [
+   "uninjured",
+   "adjective",
+   "không bị thương"
+  ]
+ ],
+ "afford": [
+  [
+   "affordable",
+   "adjective",
+   "giá phải chăng"
+  ],
+  [
+   "affordability",
+   "noun",
+   "khả năng chi trả"
+  ]
+ ],
+ "portrait": [
+  [
+   "portray",
+   "verb",
+   "miêu tả"
+  ],
+  [
+   "portrayal",
+   "noun",
+   "sự miêu tả"
+  ]
+ ],
+ "recount": [
+  [
+   "count",
+   "verb",
+   "đếm"
+  ],
+  [
+   "counter",
+   "noun",
+   "quầy"
+  ]
+ ],
+ "salmon": [],
+ "lens": [],
+ "infection": [
+  [
+   "infect",
+   "verb",
+   "lây nhiễm"
+  ],
+  [
+   "infected",
+   "adjective",
+   "bị nhiễm"
+  ],
+  [
+   "infectious",
+   "adjective",
+   "dễ lây"
+  ]
+ ],
+ "medication": [
+  [
+   "medicate",
+   "verb",
+   "cho thuốc"
+  ],
+  [
+   "medicine",
+   "noun",
+   "thuốc"
+  ],
+  [
+   "medical",
+   "adjective",
+   "thuộc y tế"
+  ],
+  [
+   "medically",
+   "adverb",
+   "về mặt y tế"
+  ]
+ ],
+ "blend": [
+  [
+   "blender",
+   "noun",
+   "máy xay sinh tố"
+  ],
+  [
+   "blended",
+   "adjective",
+   "pha trộn"
+  ]
+ ],
+ "fragile": [
+  [
+   "fragility",
+   "noun",
+   "tính dễ vỡ"
+  ],
+  [
+   "fragilely",
+   "adverb",
+   "mong manh"
+  ]
+ ],
+ "directory": [
+  [
+   "direct",
+   "verb",
+   "chỉ đạo"
+  ],
+  [
+   "direction",
+   "noun",
+   "hướng"
+  ],
+  [
+   "director",
+   "noun",
+   "giám đốc"
+  ],
+  [
+   "directly",
+   "adverb",
+   "trực tiếp"
+  ]
+ ],
+ "luck": [
+  [
+   "lucky",
+   "adjective",
+   "may mắn"
+  ],
+  [
+   "luckily",
+   "adverb",
+   "may mắn thay"
+  ],
+  [
+   "unlucky",
+   "adjective",
+   "không may"
+  ],
+  [
+   "unluckily",
+   "adverb",
+   "không may"
+  ]
+ ],
+ "bowl": [
+  [
+   "bowler",
+   "noun",
+   "người ném bóng"
+  ]
+ ],
+ "rotate": [
+  [
+   "rotation",
+   "noun",
+   "sự xoay vòng"
+  ],
+  [
+   "rotating",
+   "adjective",
+   "xoay"
+  ],
+  [
+   "rotary",
+   "adjective",
+   "quay"
+  ]
+ ],
+ "psychology": [
+  [
+   "psychologist",
+   "noun",
+   "nhà tâm lý"
+  ],
+  [
+   "psychological",
+   "adjective",
+   "thuộc tâm lý"
+  ],
+  [
+   "psychologically",
+   "adverb",
+   "về mặt tâm lý"
+  ]
+ ],
+ "professor": [
+  [
+   "profession",
+   "noun",
+   "nghề nghiệp"
+  ],
+  [
+   "professional",
+   "adjective",
+   "chuyên nghiệp"
+  ],
+  [
+   "professorial",
+   "adjective",
+   "như giáo sư"
+  ]
+ ],
+ "promotional": [
+  [
+   "promote",
+   "verb",
+   "quảng bá"
+  ],
+  [
+   "promotion",
+   "noun",
+   "khuyến mãi"
+  ],
+  [
+   "promoter",
+   "noun",
+   "người quảng bá"
+  ]
+ ],
+ "smartphone": [
+  [
+   "smart",
+   "adjective",
+   "thông minh"
+  ],
+  [
+   "phone",
+   "noun",
+   "điện thoại"
+  ]
+ ],
+ "width": [
+  [
+   "wide",
+   "adjective",
+   "rộng"
+  ],
+  [
+   "widely",
+   "adverb",
+   "rộng rãi"
+  ],
+  [
+   "widen",
+   "verb",
+   "mở rộng"
+  ],
+  [
+   "widespread",
+   "adjective",
+   "lan rộng"
+  ]
+ ],
+ "complicated": [
+  [
+   "complicate",
+   "verb",
+   "làm phức tạp"
+  ],
+  [
+   "complication",
+   "noun",
+   "sự phức tạp"
+  ],
+  [
+   "complex",
+   "adjective",
+   "phức tạp"
+  ],
+  [
+   "complexity",
+   "noun",
+   "độ phức tạp"
+  ]
+ ],
+ "explore": [
+  [
+   "exploration",
+   "noun",
+   "cuộc thám hiểm"
+  ],
+  [
+   "explorer",
+   "noun",
+   "nhà thám hiểm"
+  ],
+  [
+   "exploratory",
+   "adjective",
+   "mang tính khám phá"
+  ]
+ ],
+ "foundation": [
+  [
+   "founder",
+   "noun",
+   "người sáng lập"
+  ],
+  [
+   "fundamental",
+   "adjective",
+   "cơ bản"
+  ]
+ ],
+ "character": [
+  [
+   "characterize",
+   "verb",
+   "mô tả đặc điểm"
+  ],
+  [
+   "characteristic",
+   "noun",
+   "đặc điểm"
+  ],
+  [
+   "characteristically",
+   "adverb",
+   "đặc trưng"
+  ]
+ ],
+ "relax": [
+  [
+   "relaxation",
+   "noun",
+   "sự thư giãn"
+  ],
+  [
+   "relaxed",
+   "adjective",
+   "thư thái"
+  ],
+  [
+   "relaxing",
+   "adjective",
+   "thư giãn"
+  ]
+ ],
+ "loyalty": [
+  [
+   "loyal",
+   "adjective",
+   "trung thành"
+  ],
+  [
+   "loyally",
+   "adverb",
+   "một cách trung thành"
+  ],
+  [
+   "disloyal",
+   "adjective",
+   "không trung thành"
+  ],
+  [
+   "loyalist",
+   "noun",
+   "người trung thành"
+  ]
+ ],
+ "protective": [
+  [
+   "protect",
+   "verb",
+   "bảo vệ"
+  ],
+  [
+   "protection",
+   "noun",
+   "sự bảo vệ"
+  ],
+  [
+   "protector",
+   "noun",
+   "người bảo vệ"
+  ],
+  [
+   "protectively",
+   "adverb",
+   "bảo vệ"
+  ]
+ ]
 }

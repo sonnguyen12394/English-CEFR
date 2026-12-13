@@ -1,0 +1,245 @@
+[
+ {
+  "w": "rating",
+  "tep": "ra-ht-4.json",
+  "loi": "nặng: rate ghi nghĩa 'tỷ lệ' (danh từ), nhưng gốc của rating là động từ rate = đánh giá",
+  "sua": [
+   [
+    "rate",
+    "verb",
+    "đánh giá, xếp hạng"
+   ],
+   [
+    "rated",
+    "adjective",
+    "được xếp hạng"
+   ]
+  ]
+ },
+ {
+  "w": "aggressive",
+  "tep": "ra-ht-6.json",
+  "loi": "nặng: nghĩa sai bối cảnh TOEIC ('xâm lược'); aggressive marketing = quyết liệt",
+  "sua": [
+   [
+    "aggression",
+    "noun",
+    "sự hung hăng"
+   ],
+   [
+    "aggressively",
+    "adverb",
+    "quyết liệt, mạnh mẽ"
+   ]
+  ]
+ },
+ {
+  "w": "drawback",
+  "tep": "ra-ht-9.json",
+  "loi": "nặng: draw, drawing, drawer chỉ giống chữ, khác nghĩa (luật 7)",
+  "sua": []
+ },
+ {
+  "w": "converse",
+  "tep": "ra-ht-9.json",
+  "loi": "nặng: conversational dịch sai 'thông thường'",
+  "sua": [
+   [
+    "conversation",
+    "noun",
+    "cuộc trò chuyện"
+   ],
+   [
+    "conversational",
+    "adjective",
+    "mang tính đàm thoại"
+   ]
+  ]
+ },
+ {
+  "w": "mainly",
+  "tep": "ra-ht-10.json",
+  "loi": "nặng: mainstream không phải họ từ dùng ở Part 5 (luật 7)",
+  "sua": [
+   [
+    "main",
+    "adjective",
+    "chính"
+   ]
+  ]
+ },
+ {
+  "w": "cause",
+  "tep": "ra-ht-11.json",
+  "loi": "nặng: because là liên từ, ghi sai là adverb, không cùng họ khi dùng",
+  "sua": [
+   [
+    "causal",
+    "adjective",
+    "mang tính nhân quả"
+   ]
+  ]
+ },
+ {
+  "w": "duty",
+  "tep": "ra-ht-3.json",
+  "loi": "nhẹ: dutiful hiếm; thiếu duty-free, từ hay gặp ở TOEIC",
+  "sua": [
+   [
+    "duty-free",
+    "adjective",
+    "miễn thuế"
+   ]
+  ]
+ },
+ {
+  "w": "indoor",
+  "tep": "ra-ht-3.json",
+  "loi": "nhẹ: outdoor là từ trái nghĩa, không phải họ từ",
+  "sua": [
+   [
+    "indoors",
+    "adverb",
+    "trong nhà"
+   ]
+  ]
+ },
+ {
+  "w": "protect",
+  "tep": "ra-ht-3.json",
+  "loi": "nhẹ: protectively hiếm, nghĩa gượng",
+  "sua": [
+   [
+    "protection",
+    "noun",
+    "sự bảo vệ"
+   ],
+   [
+    "protective",
+    "adjective",
+    "để bảo vệ"
+   ],
+   [
+    "protector",
+    "noun",
+    "người bảo vệ"
+   ]
+  ]
+ },
+ {
+  "w": "analytically",
+  "tep": "ra-ht-5.json",
+  "loi": "nhẹ: thiếu analysis và analyst (luật 3, 6)",
+  "sua": [
+   [
+    "analytical",
+    "adjective",
+    "mang tính phân tích"
+   ],
+   [
+    "analyze",
+    "verb",
+    "phân tích"
+   ],
+   [
+    "analysis",
+    "noun",
+    "sự phân tích"
+   ],
+   [
+    "analyst",
+    "noun",
+    "nhà phân tích"
+   ]
+  ]
+ },
+ {
+  "w": "opportunity",
+  "tep": "ra-ht-5.json",
+  "loi": "nhẹ: opportune ít gặp ở TOEIC",
+  "sua": []
+ },
+ {
+  "w": "indoors",
+  "tep": "ra-ht-5.json",
+  "loi": "rỗng sai: có indoor (outdoors ở ht-2 đã ghi outdoor)",
+  "sua": [
+   [
+    "indoor",
+    "adjective",
+    "trong nhà"
+   ]
+  ]
+ },
+ {
+  "w": "flavour",
+  "tep": "ra-ht-6.json",
+  "loi": "rỗng sai: flavor ở ht-5 có họ từ, flavoured hay gặp",
+  "sua": [
+   [
+    "flavourful",
+    "adjective",
+    "đậm vị"
+   ],
+   [
+    "flavoured",
+    "adjective",
+    "có hương vị"
+   ]
+  ]
+ },
+ {
+  "w": "weave",
+  "tep": "ra-ht-8.json",
+  "loi": "rỗng nhẹ: woven hay gặp ở Part 1",
+  "sua": [
+   [
+    "woven",
+    "adjective",
+    "được dệt, đan"
+   ]
+  ]
+ },
+ {
+  "w": "workstation",
+  "tep": "ra-ht-5.json",
+  "loi": "rỗng nhẹ: không khớp với worldwide → world (luật 6)",
+  "sua": [
+   [
+    "work",
+    "noun",
+    "công việc"
+   ]
+  ]
+ },
+ {
+  "w": "drawer",
+  "tep": "ra-ht-4.json",
+  "loi": "ngoài mẫu: draw 'vẽ' khác nghĩa với ngăn kéo (luật 7)",
+  "sua": []
+ },
+ {
+  "w": "draw",
+  "tep": "ra-ht-8.json",
+  "loi": "ngoài mẫu: drawer (ngăn kéo) khác nghĩa, cần bỏ; giữ drawing. Mảng sua giả định draw chỉ có hai mục drawing và drawer (chỉ thấy được hai mục này). Có mục khác thì giữ lại.",
+  "sua": [
+   [
+    "drawing",
+    "noun",
+    "bản vẽ"
+   ]
+  ]
+ },
+ {
+  "w": "world",
+  "tep": "ra-ht-5.json",
+  "loi": "ngoài mẫu: rỗng sai, có worldwide",
+  "sua": [
+   [
+    "worldwide",
+    "adjective",
+    "toàn thế giới"
+   ]
+  ]
+ }
+]
