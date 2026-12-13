@@ -11,9 +11,11 @@ const dnB=ve(/\$\{dn\?`<p class="pm-h">Đồng nghĩa TOEIC<\/p>[\s\S]*?<\/div>`
  hB=ve(/\$\{ht&&ht\.length\?`<p class="pm-h">Họ từ[\s\S]*?:''\}\$\{!\(ht&&ht\.length\)&&fam\.length\?[\s\S]*?:''\}/),cB=ve(/\$\{cum\.length\?[\s\S]*?:''\}/);
 const dau=cu.slice(0,cu.indexOf('return `'));
 // dựng lại thân bằng cách ghép các khối gốc theo thứ tự mới (giữ nguyên mã từng khối)
-const than='return `<details class="pmore cdung"${cdOpen?\' open\':\'\'}><summary>Xem thêm: ${ten.join(\', \')}</summary>'+mB+'\n'+bB+'\n'+dnB+'\n'+hB+'\n'+cB+'</details>`}';
-const moi2=dau+'/*🧱KT*/const cdM=!!(e&&e.m&&e.m.length),cdB=!!(e&&e.b&&e.b.length),hasH=!!(ht&&ht.length)||fam.length>0;\n const ten=[cdM||cdB?\'cách dùng\':\'\',dn?\'đồng nghĩa\':\'\',hasH?\'họ từ\':\'\',cum.length?\'cụm từ\':\'\'].filter(Boolean);if(!ten.length)return \'\';\n '+than;
+const than='return `<details class="pmore cdung"${cdOpen?\' open\':\'\'}><summary>Xem thêm: ${ten.join(\', \')}</summary>'+cB+'\n'+mB+'\n'+hB+'\n'+bB+'\n'+dnB+'</details>`}';
+const moi2=dau+'/*🧱KT*/const cdM=!!(e&&e.m&&e.m.length),cdB=!!(e&&e.b&&e.b.length),hasH=!!(ht&&ht.length)||fam.length>0;\n const ten=[cum.length?\'cụm từ\':\'\',cdM?\'mẫu câu\':\'\',hasH?\'họ từ\':\'\',cdB?\'lưu ý\':\'\',dn?\'đồng nghĩa\':\'\'].filter(Boolean);if(!ten.length)return \'\';\n '+than;
 s=s.slice(0,i)+moi2+s.slice(j);
+// 5) Từ điển: "Xem thêm về loại từ" (vị trí, bẫy Part 5) xuống sau phần Xem thêm
+one("${posL(x.pos).map(p=>posMore(x,p)).join('')}${cdHtml(x)}","${cdHtml(x)}${posL(x.pos).map(p=>posMore(x,p)).join('')}");
 // 3) bỏ Cùng gốc trong posMore
 one("${fam.length?`<p class=\"pm-h\">Cùng gốc có trong từ điển</p>","${false&&fam.length?`<p class=\"pm-h\">Cùng gốc có trong từ điển</p>");
 // 4) IPA Mỹ trống
