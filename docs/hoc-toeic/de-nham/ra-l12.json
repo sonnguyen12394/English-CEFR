@@ -1,0 +1,1365 @@
+{
+ "appoint": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "name",
+    "hire"
+   ],
+   "g": "The board has appointed Ms. Chen as the new sales director.",
+   "d": "The board has named Ms. Chen as the new sales director.",
+   "vi": "Hội đồng đã bổ nhiệm bà Chen làm giám đốc kinh doanh mới."
+  }
+ },
+ "formalize": {
+  "nh": []
+ },
+ "formality": {
+  "nh": []
+ },
+ "simultaneously": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "at the same time"
+   ],
+   "g": "The webinar will be broadcast simultaneously in three languages.",
+   "d": "The webinar will be broadcast at the same time in three languages.",
+   "vi": "Hội thảo trực tuyến sẽ được phát đồng thời bằng ba thứ tiếng."
+  }
+ },
+ "slight": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "small",
+    "minor"
+   ],
+   "g": "There will be a slight increase in parking fees next month.",
+   "d": "There will be a small increase in parking fees next month.",
+   "vi": "Phí đậu xe sẽ tăng nhẹ vào tháng sau."
+  }
+ },
+ "component": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "part"
+   ],
+   "g": "The factory produces components for washing machines.",
+   "d": "The factory produces parts for washing machines.",
+   "vi": "Nhà máy sản xuất linh kiện cho máy giặt."
+  }
+ },
+ "enormously": {
+  "nh": []
+ },
+ "mysteriously": {
+  "nh": []
+ },
+ "unlike": {
+  "nh": []
+ },
+ "spree": {
+  "nh": []
+ },
+ "cashback": {
+  "nh": []
+ },
+ "desktop": {
+  "nh": []
+ },
+ "automate": {
+  "nh": []
+ },
+ "automation": {
+  "nh": []
+ },
+ "generosity": {
+  "nh": []
+ },
+ "investor": {
+  "nh": []
+ },
+ "suspense": {
+  "nh": []
+ },
+ "dynamic": {
+  "nh": []
+ },
+ "asset": {
+  "nh": []
+ },
+ "unique": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "distinctive",
+    "special"
+   ],
+   "g": "The hotel offers a unique dining experience on its rooftop.",
+   "d": "The hotel offers a special dining experience on its rooftop.",
+   "vi": "Khách sạn mang đến trải nghiệm ăn uống độc đáo trên sân thượng."
+  }
+ },
+ "destined": {
+  "nh": []
+ },
+ "ownership": {
+  "nh": []
+ },
+ "infusion": {
+  "nh": []
+ },
+ "progressive": {
+  "nh": []
+ },
+ "relevant": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "related"
+   ],
+   "g": "Applicants should have relevant experience in retail.",
+   "d": "Applicants should have related experience in retail.",
+   "vi": "Ứng viên nên có kinh nghiệm liên quan trong ngành bán lẻ."
+  }
+ },
+ "function": {
+  "nh": []
+ },
+ "innovation": {
+  "nh": []
+ },
+ "railway": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "train"
+   ],
+   "g": "The hotel is a short walk from the railway station.",
+   "d": "The hotel is a short walk from the train station.",
+   "vi": "Khách sạn cách ga đường sắt một quãng đi bộ ngắn."
+  }
+ },
+ "go": {
+  "nh": []
+ },
+ "desperate": {
+  "nh": []
+ },
+ "municipal": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "city",
+    "local"
+   ],
+   "g": "The municipal parking garage will close for repairs.",
+   "d": "The city parking garage will close for repairs.",
+   "vi": "Bãi đậu xe của thành phố sẽ đóng cửa để sửa chữa."
+  }
+ },
+ "accurate": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "correct"
+   ],
+   "g": "Please make sure the shipping address is accurate.",
+   "d": "Please make sure the shipping address is correct.",
+   "vi": "Vui lòng bảo đảm địa chỉ giao hàng chính xác."
+  }
+ },
+ "unload": {
+  "nh": [
+   [
+    "upload",
+    "chữ",
+    "upload = tải lên (upload a file); unload = dỡ hàng (unload the truck)"
+   ]
+  ]
+ },
+ "default": {
+  "nh": []
+ },
+ "virtually": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "almost",
+    "nearly"
+   ],
+   "g": "Virtually all the rooms were booked for the conference.",
+   "d": "Almost all the rooms were booked for the conference.",
+   "vi": "Hầu như tất cả các phòng đã được đặt cho hội nghị."
+  }
+ },
+ "maximize": {
+  "nh": []
+ },
+ "ergonomic": {
+  "nh": []
+ },
+ "adjustable": {
+  "nh": []
+ },
+ "constantly": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "continuously",
+    "always"
+   ],
+   "g": "The software is constantly updated to fix problems.",
+   "d": "The software is continuously updated to fix problems.",
+   "vi": "Phần mềm liên tục được cập nhật để sửa lỗi."
+  }
+ },
+ "strive": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "try",
+    "aim"
+   ],
+   "g": "Our staff strive to make every guest feel welcome.",
+   "d": "Our staff try to make every guest feel welcome.",
+   "vi": "Nhân viên chúng tôi nỗ lực để mọi khách đều thấy được chào đón."
+  }
+ },
+ "independent": {
+  "nh": []
+ },
+ "substantial": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "significant",
+    "considerable",
+    "large"
+   ],
+   "g": "The renovation will require a substantial investment.",
+   "d": "The renovation will require a significant investment.",
+   "vi": "Việc cải tạo sẽ cần một khoản đầu tư đáng kể."
+  }
+ },
+ "assignment": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "task"
+   ],
+   "g": "Each intern will receive a new assignment every week.",
+   "d": "Each intern will receive a new task every week.",
+   "vi": "Mỗi thực tập sinh sẽ nhận một nhiệm vụ mới mỗi tuần."
+  }
+ },
+ "shall": {
+  "nh": []
+ },
+ "analytical": {
+  "nh": []
+ },
+ "humour": {
+  "nh": []
+ },
+ "headquartered": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "based"
+   ],
+   "g": "The company is headquartered in Seoul but has offices across Asia.",
+   "d": "The company is based in Seoul but has offices across Asia.",
+   "vi": "Công ty có trụ sở chính ở Seoul nhưng có văn phòng khắp châu Á."
+  }
+ },
+ "perspective": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "point of view",
+    "viewpoint"
+   ],
+   "g": "The consultant offered a fresh perspective on our marketing plan.",
+   "d": "The consultant offered a fresh point of view on our marketing plan.",
+   "vi": "Chuyên gia tư vấn đưa ra góc nhìn mới về kế hoạch tiếp thị của chúng tôi."
+  }
+ },
+ "academia": {
+  "nh": []
+ },
+ "intrigued": {
+  "nh": []
+ },
+ "occasion": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "event"
+   ],
+   "g": "The hotel can host dinners for any special occasion.",
+   "d": "The hotel can host dinners for any special event.",
+   "vi": "Khách sạn có thể tổ chức tiệc tối cho mọi dịp đặc biệt."
+  }
+ },
+ "vast": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "large",
+    "wide"
+   ],
+   "g": "The store offers a vast selection of furniture.",
+   "d": "The store offers a large selection of furniture.",
+   "vi": "Cửa hàng có rất nhiều mẫu đồ nội thất để chọn."
+  }
+ },
+ "commensurate": {
+  "nh": []
+ },
+ "pattern": {
+  "nh": []
+ },
+ "internal": {
+  "nh": []
+ },
+ "editorial": {
+  "nh": []
+ },
+ "enhancement": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "improvement",
+    "upgrade"
+   ],
+   "g": "The update includes enhancements to the search function.",
+   "d": "The update includes improvements to the search function.",
+   "vi": "Bản cập nhật có các cải tiến cho chức năng tìm kiếm."
+  }
+ },
+ "educational": {
+  "nh": []
+ },
+ "birdlife": {
+  "nh": []
+ },
+ "lifelong": {
+  "nh": [],
+  "ex": "The museum offers lifelong learning classes for adults.",
+  "exVi": "Bảo tàng mở các lớp học suốt đời cho người lớn."
+ },
+ "elementary": {
+  "nh": []
+ },
+ "schoolchild": {
+  "nh": []
+ },
+ "faculty": {
+  "nh": [
+   [
+    "facility",
+    "chữ",
+    "facility = cơ sở vật chất (sports facilities); faculty = giảng viên, khoa (faculty members)"
+   ]
+  ]
+ },
+ "lay": {
+  "nh": [
+   [
+    "lie",
+    "ngữ pháp",
+    "lay + tân ngữ = đặt (lay the cables); lie = nằm, không tân ngữ (lie on the floor)"
+   ]
+  ]
+ },
+ "topsoil": {
+  "nh": []
+ },
+ "designate": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "assign",
+    "reserve"
+   ],
+   "g": "Visitors must park in designated spaces.",
+   "d": "Visitors must park in assigned spaces.",
+   "vi": "Khách phải đậu xe ở chỗ được chỉ định."
+  }
+ },
+ "aggressive": {
+  "nh": []
+ },
+ "downturn": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "slowdown",
+    "decline"
+   ],
+   "g": "Sales fell sharply during the recent downturn.",
+   "d": "Sales fell sharply during the recent slowdown.",
+   "vi": "Doanh số giảm mạnh trong đợt suy giảm vừa qua."
+  }
+ },
+ "onscreen": {
+  "nh": []
+ },
+ "organizational": {
+  "nh": []
+ },
+ "fulfill": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "meet",
+    "satisfy"
+   ],
+   "g": "Candidates must fulfill all the job requirements.",
+   "d": "Candidates must meet all the job requirements.",
+   "vi": "Ứng viên phải đáp ứng mọi yêu cầu của công việc."
+  }
+ },
+ "craftsperson": {
+  "nh": []
+ },
+ "planet": {
+  "nh": []
+ },
+ "dramatic": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "sharp",
+    "significant"
+   ],
+   "g": "There has been a dramatic rise in fuel prices.",
+   "d": "There has been a sharp rise in fuel prices.",
+   "vi": "Giá nhiên liệu đã tăng đột ngột."
+  }
+ },
+ "surge": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "rise",
+    "jump"
+   ],
+   "g": "Hotels expect a surge in bookings during the festival.",
+   "d": "Hotels expect a rise in bookings during the festival.",
+   "vi": "Các khách sạn dự đoán lượng đặt phòng tăng vọt trong lễ hội."
+  }
+ },
+ "coworker": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "colleague"
+   ],
+   "g": "I'll ask a coworker to cover my shift on Friday.",
+   "d": "I'll ask a colleague to cover my shift on Friday.",
+   "vi": "Tôi sẽ nhờ một đồng nghiệp làm thay ca của tôi vào thứ Sáu."
+  }
+ },
+ "everybody": {
+  "nh": []
+ },
+ "encounter": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "experience",
+    "run into"
+   ],
+   "g": "If you encounter any problems, please call the help desk.",
+   "d": "If you experience any problems, please call the help desk.",
+   "vi": "Nếu gặp bất kỳ trục trặc nào, vui lòng gọi bộ phận hỗ trợ."
+  }
+ },
+ "joke": {
+  "nh": []
+ },
+ "prime": {
+  "nh": []
+ },
+ "organisation": {
+  "nh": []
+ },
+ "functional": {
+  "nh": []
+ },
+ "harmony": {
+  "nh": []
+ },
+ "aesthetics": {
+  "nh": []
+ },
+ "practicality": {
+  "nh": []
+ },
+ "marvellous": {
+  "nh": []
+ },
+ "historical": {
+  "nh": [
+   [
+    "historic",
+    "nghĩa",
+    "historic = quan trọng, nổi tiếng trong lịch sử (a historic building); historical = thuộc lịch sử (historical records)"
+   ]
+  ]
+ },
+ "comprehend": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "understand"
+   ],
+   "g": "Some customers could not comprehend the new billing system.",
+   "d": "Some customers could not understand the new billing system.",
+   "vi": "Một số khách hàng không hiểu được hệ thống tính tiền mới."
+  }
+ },
+ "archaeologist": {
+  "nh": [],
+  "ex": "An archaeologist will lead the museum tour on Sunday.",
+  "exVi": "Một nhà khảo cổ học sẽ dẫn tham quan bảo tàng vào Chủ nhật."
+ },
+ "earthenware": {
+  "nh": []
+ },
+ "unearth": {
+  "nh": []
+ },
+ "literally": {
+  "nh": []
+ },
+ "stumble": {
+  "nh": [],
+  "ex": "A visitor stumbled on the loose carpet in the lobby.",
+  "exVi": "Một vị khách vấp phải tấm thảm bị lỏng ở sảnh."
+ },
+ "dig": {
+  "nh": []
+ },
+ "everyday": {
+  "nh": [
+   [
+    "every day",
+    "ngữ pháp",
+    "everyday (adj) đứng trước danh từ (everyday tasks); every day = mỗi ngày (open every day)"
+   ]
+  ]
+ },
+ "delicate": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "fragile"
+   ],
+   "g": "Please pack the delicate items in extra bubble wrap.",
+   "d": "Please pack the fragile items in extra bubble wrap.",
+   "vi": "Vui lòng gói các món dễ vỡ bằng thêm màng xốp hơi."
+  }
+ },
+ "glimpse": {
+  "nh": []
+ },
+ "archaeology": {
+  "nh": [],
+  "ex": "The museum's new archaeology exhibit opens this weekend.",
+  "exVi": "Triển lãm khảo cổ học mới của bảo tàng khai mạc cuối tuần này."
+ },
+ "artifact": {
+  "nh": []
+ },
+ "inclined": {
+  "nh": []
+ },
+ "stone": {
+  "nh": []
+ },
+ "truly": {
+  "nh": []
+ },
+ "amazing": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "wonderful",
+    "incredible"
+   ],
+   "g": "The hotel staff provided amazing service during our stay.",
+   "d": "The hotel staff provided wonderful service during our stay.",
+   "vi": "Nhân viên khách sạn phục vụ tuyệt vời trong thời gian chúng tôi ở."
+  }
+ },
+ "contemplate": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "consider"
+   ],
+   "g": "The company is contemplating opening a branch in Osaka.",
+   "d": "The company is considering opening a branch in Osaka.",
+   "vi": "Công ty đang cân nhắc mở chi nhánh ở Osaka."
+  },
+  "ex": "The board is contemplating a merger with a rival firm.",
+  "exVi": "Hội đồng quản trị đang cân nhắc sáp nhập với một công ty đối thủ."
+ },
+ "steward": {
+  "nh": []
+ },
+ "treasure": {
+  "nh": []
+ },
+ "historian": {
+  "nh": []
+ },
+ "rearrange": {
+  "nh": []
+ },
+ "singer": {
+  "nh": []
+ },
+ "recording": {
+  "nh": []
+ },
+ "initial": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "first",
+    "early"
+   ],
+   "g": "The initial results of the survey are encouraging.",
+   "d": "The first results of the survey are encouraging.",
+   "vi": "Kết quả ban đầu của cuộc khảo sát rất đáng khích lệ."
+  }
+ },
+ "posting": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "advertisement",
+    "listing"
+   ],
+   "g": "I saw your job posting on the company website.",
+   "d": "I saw your job advertisement on the company website.",
+   "vi": "Tôi thấy tin tuyển dụng của quý công ty trên trang web."
+  }
+ },
+ "choir": {
+  "nh": [],
+  "ex": "The city choir will perform at the hotel's holiday party.",
+  "exVi": "Dàn hợp xướng thành phố sẽ biểu diễn ở tiệc mừng lễ của khách sạn."
+ },
+ "debut": {
+  "nh": []
+ },
+ "oratorio": {
+  "nh": []
+ },
+ "honour": {
+  "nh": []
+ },
+ "composition": {
+  "nh": []
+ },
+ "expedite": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "speed up",
+    "rush"
+   ],
+   "g": "Please expedite the shipment so it arrives by Monday.",
+   "d": "Please speed up the shipment so it arrives by Monday.",
+   "vi": "Vui lòng đẩy nhanh lô hàng để kịp đến trước thứ Hai."
+  }
+ },
+ "countless": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "numerous",
+    "many"
+   ],
+   "g": "The museum has received countless visitors since it opened.",
+   "d": "The museum has received many visitors since it opened.",
+   "vi": "Bảo tàng đã đón vô số khách từ khi mở cửa."
+  }
+ },
+ "constraint": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "limitation",
+    "restriction"
+   ],
+   "g": "Due to time constraints, the meeting will end early.",
+   "d": "Due to time limitations, the meeting will end early.",
+   "vi": "Vì hạn chế thời gian, cuộc họp sẽ kết thúc sớm."
+  }
+ },
+ "alto": {
+  "nh": [],
+  "ex": "Our company choir needs one more alto.",
+  "exVi": "Dàn hợp xướng của công ty cần thêm một giọng nữ trầm."
+ },
+ "tenor": {
+  "nh": []
+ },
+ "manner": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "way"
+   ],
+   "g": "Please treat all guests in a polite manner.",
+   "d": "Please treat all guests in a polite way.",
+   "vi": "Vui lòng đối xử lịch sự với mọi vị khách."
+  }
+ },
+ "administer": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "manage",
+    "run"
+   ],
+   "g": "The city administers the grant program for small businesses.",
+   "d": "The city manages the grant program for small businesses.",
+   "vi": "Thành phố quản lý chương trình tài trợ cho doanh nghiệp nhỏ."
+  }
+ },
+ "pill": {
+  "nh": []
+ },
+ "liquid": {
+  "nh": []
+ },
+ "gala": {
+  "nh": []
+ },
+ "aesthetic": {
+  "nh": []
+ },
+ "alongside": {
+  "nh": []
+ },
+ "leveler": {
+  "nh": []
+ },
+ "stability": {
+  "nh": []
+ },
+ "uneven": {
+  "nh": []
+ },
+ "confidentiality": {
+  "nh": []
+ },
+ "sustainer": {
+  "nh": []
+ },
+ "western": {
+  "nh": []
+ },
+ "repurpose": {
+  "nh": []
+ },
+ "inquirer": {
+  "nh": []
+ },
+ "exceptionally": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "extremely",
+    "remarkably"
+   ],
+   "g": "The staff were exceptionally helpful during our stay.",
+   "d": "The staff were extremely helpful during our stay.",
+   "vi": "Nhân viên đặc biệt nhiệt tình trong thời gian chúng tôi ở."
+  }
+ },
+ "cookie": {
+  "nh": []
+ },
+ "combination": {
+  "nh": []
+ },
+ "preferably": {
+  "nh": []
+ },
+ "preferability": {
+  "nh": []
+ },
+ "pertain": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "relate"
+   ],
+   "g": "Questions pertaining to payroll should go to Ms. Kim.",
+   "d": "Questions relating to payroll should go to Ms. Kim.",
+   "vi": "Câu hỏi liên quan đến bảng lương xin gửi bà Kim."
+  }
+ },
+ "embark": {
+  "nh": []
+ },
+ "pediatric": {
+  "nh": []
+ },
+ "affiliation": {
+  "nh": []
+ },
+ "accurately": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "correctly",
+    "precisely"
+   ],
+   "g": "Please fill out the form accurately to avoid delays.",
+   "d": "Please fill out the form correctly to avoid delays.",
+   "vi": "Vui lòng điền phiếu chính xác để tránh chậm trễ."
+  }
+ },
+ "authentic": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "genuine",
+    "real"
+   ],
+   "g": "The market sells authentic leather bags at low prices.",
+   "d": "The market sells genuine leather bags at low prices.",
+   "vi": "Chợ bán túi da thật với giá rẻ."
+  }
+ },
+ "innovative": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "creative",
+    "original"
+   ],
+   "g": "The firm won an award for its innovative packaging.",
+   "d": "The firm won an award for its creative packaging.",
+   "vi": "Công ty đoạt giải nhờ bao bì sáng tạo."
+  }
+ },
+ "culinary": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "cooking"
+   ],
+   "g": "The hotel chef has won several culinary awards.",
+   "d": "The hotel chef has won several cooking awards.",
+   "vi": "Bếp trưởng khách sạn đã đoạt nhiều giải thưởng ẩm thực."
+  }
+ },
+ "echo": {
+  "nh": []
+ },
+ "doubt": {
+  "nh": []
+ },
+ "establishment": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "business"
+   ],
+   "g": "The restaurant is a family-owned establishment.",
+   "d": "The restaurant is a family-owned business.",
+   "vi": "Nhà hàng là một cơ sở do gia đình sở hữu."
+  }
+ },
+ "comedian": {
+  "nh": []
+ },
+ "memoir": {
+  "nh": []
+ },
+ "engaging": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "interesting",
+    "captivating"
+   ],
+   "g": "Dr. Ruiz is known for her engaging lectures.",
+   "d": "Dr. Ruiz is known for her interesting lectures.",
+   "vi": "Tiến sĩ Ruiz nổi tiếng với những bài giảng cuốn hút."
+  }
+ },
+ "brilliance": {
+  "nh": []
+ },
+ "introduction": {
+  "nh": []
+ },
+ "bookseller": {
+  "nh": []
+ },
+ "floral": {
+  "nh": []
+ },
+ "bouquet": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "bunch of flowers",
+    "flower arrangement"
+   ],
+   "g": "The hotel placed a bouquet in each guest room.",
+   "d": "The hotel placed a bunch of flowers in each guest room.",
+   "vi": "Khách sạn đặt một bó hoa trong mỗi phòng khách."
+  }
+ },
+ "decor": {
+  "nh": []
+ },
+ "provider": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "supplier"
+   ],
+   "g": "The hotel is looking for a new food provider.",
+   "d": "The hotel is looking for a new food supplier.",
+   "vi": "Khách sạn đang tìm nhà cung cấp thực phẩm mới."
+  }
+ },
+ "reciprocate": {
+  "nh": []
+ },
+ "verify": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "confirm",
+    "check"
+   ],
+   "g": "Please verify your account details before placing an order.",
+   "d": "Please confirm your account details before placing an order.",
+   "vi": "Vui lòng xác minh thông tin tài khoản trước khi đặt hàng."
+  }
+ },
+ "contrary": {
+  "nh": []
+ },
+ "referable": {
+  "nh": []
+ },
+ "resemblance": {
+  "nh": []
+ },
+ "attitude": {
+  "nh": []
+ },
+ "flexibility": {
+  "nh": []
+ },
+ "satellite": {
+  "nh": []
+ },
+ "airborne": {
+  "nh": []
+ },
+ "density": {
+  "nh": []
+ },
+ "depth": {
+  "nh": []
+ },
+ "snowpack": {
+  "nh": []
+ },
+ "analyse": {
+  "nh": []
+ },
+ "fluctuation": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "change",
+    "variation"
+   ],
+   "g": "Fluctuations in fuel prices affect our shipping costs.",
+   "d": "Changes in fuel prices affect our shipping costs.",
+   "vi": "Sự dao động giá nhiên liệu ảnh hưởng đến chi phí vận chuyển."
+  }
+ },
+ "snowmelt": {
+  "nh": []
+ },
+ "motivation": {
+  "nh": []
+ },
+ "barcode": {
+  "nh": []
+ },
+ "bleacher": {
+  "nh": []
+ },
+ "uncovered": {
+  "nh": []
+ },
+ "baseball": {
+  "nh": [],
+  "ex": "The company bought baseball tickets for all its employees.",
+  "exVi": "Công ty đã mua vé xem bóng chày cho toàn bộ nhân viên."
+ },
+ "division": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "department"
+   ],
+   "g": "Mr. Ito was transferred to the sales division last month.",
+   "d": "Mr. Ito was transferred to the sales department last month.",
+   "vi": "Ông Ito được chuyển sang bộ phận kinh doanh tháng trước."
+  }
+ },
+ "mission": {
+  "nh": []
+ },
+ "accessibility": {
+  "nh": []
+ },
+ "domestic": {
+  "nh": []
+ },
+ "resourcefulness": {
+  "nh": []
+ },
+ "inclusiveness": {
+  "nh": [],
+  "ex": "Our company values diversity and inclusiveness in the workplace.",
+  "exVi": "Công ty chúng tôi coi trọng sự đa dạng và hòa nhập ở nơi làm việc."
+ },
+ "prestigious": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "respected",
+    "renowned"
+   ],
+   "g": "She graduated from a prestigious business school.",
+   "d": "She graduated from a respected business school.",
+   "vi": "Cô ấy tốt nghiệp một trường kinh doanh danh giá."
+  }
+ },
+ "achievement": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "accomplishment"
+   ],
+   "g": "Winning the contract was a major achievement for the team.",
+   "d": "Winning the contract was a major accomplishment for the team.",
+   "vi": "Giành được hợp đồng là một thành tựu lớn của nhóm."
+  }
+ },
+ "tremendous": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "huge",
+    "enormous"
+   ],
+   "g": "The new product has been a tremendous success.",
+   "d": "The new product has been a huge success.",
+   "vi": "Sản phẩm mới đã thành công rực rỡ."
+  }
+ },
+ "privilege": {
+  "nh": []
+ },
+ "motorized": {
+  "nh": []
+ },
+ "mobility": {
+  "nh": []
+ },
+ "aid": {
+  "nh": [
+   [
+    "aide",
+    "âm",
+    "Part 2: aid (sự giúp đỡ) và aide (trợ lý: a senior aide) cùng âm /eɪd/"
+   ]
+  ]
+ },
+ "initiate": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "launch",
+    "start"
+   ],
+   "g": "The city initiated a recycling program last spring.",
+   "d": "The city launched a recycling program last spring.",
+   "vi": "Thành phố đã khởi xướng chương trình tái chế vào mùa xuân năm ngoái."
+  }
+ },
+ "appearance": {
+  "nh": []
+ },
+ "compliance": {
+  "nh": []
+ },
+ "appropriately": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "properly",
+    "suitably"
+   ],
+   "g": "All waste must be disposed of appropriately.",
+   "d": "All waste must be disposed of properly.",
+   "vi": "Mọi rác thải phải được xử lý đúng cách."
+  }
+ },
+ "enlarge": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "expand",
+    "extend"
+   ],
+   "g": "The museum plans to enlarge its parking lot.",
+   "d": "The museum plans to expand its parking lot.",
+   "vi": "Bảo tàng dự định mở rộng bãi đậu xe."
+  }
+ },
+ "preconstruction": {
+  "nh": []
+ },
+ "sixtieth": {
+  "nh": []
+ },
+ "elaborate": {
+  "nh": []
+ },
+ "march": {
+  "nh": []
+ },
+ "folk": {
+  "nh": []
+ },
+ "jazz": {
+  "nh": []
+ },
+ "painter": {
+  "nh": []
+ },
+ "potter": {
+  "nh": []
+ },
+ "insightful": {
+  "nh": []
+ },
+ "content": {
+  "nh": []
+ },
+ "commentary": {
+  "nh": []
+ },
+ "televise": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "broadcast"
+   ],
+   "g": "The awards ceremony will be televised live.",
+   "d": "The awards ceremony will be broadcast live.",
+   "vi": "Lễ trao giải sẽ được truyền hình trực tiếp."
+  }
+ },
+ "replay": {
+  "nh": []
+ },
+ "psychologist": {
+  "nh": []
+ },
+ "biography": {
+  "nh": []
+ },
+ "waterfront": {
+  "nh": []
+ },
+ "backdrop": {
+  "nh": [],
+  "ex": "The harbor makes a lovely backdrop for the outdoor concert.",
+  "exVi": "Bến cảng tạo phông nền tuyệt đẹp cho buổi hòa nhạc ngoài trời."
+ },
+ "transformation": {
+  "nh": []
+ },
+ "caption": {
+  "nh": []
+ },
+ "interactive": {
+  "nh": []
+ },
+ "spectacular": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "breathtaking",
+    "stunning"
+   ],
+   "g": "Guests can enjoy spectacular views from the rooftop restaurant.",
+   "d": "Guests can enjoy breathtaking views from the rooftop restaurant.",
+   "vi": "Khách có thể ngắm cảnh ngoạn mục từ nhà hàng trên sân thượng."
+  }
+ },
+ "secluded": {
+  "nh": []
+ },
+ "haven": {
+  "nh": []
+ },
+ "centre": {
+  "nh": []
+ },
+ "enchanted": {
+  "nh": [],
+  "ex": "Visitors love the enchanted garden at the city's new theme park.",
+  "exVi": "Khách rất thích khu vườn mê hoặc ở công viên giải trí mới của thành phố."
+ },
+ "eclectic": {
+  "nh": []
+ },
+ "preparation": {
+  "nh": []
+ },
+ "neon": {
+  "nh": []
+ },
+ "audiovisual": {
+  "nh": []
+ },
+ "occupation": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "job",
+    "profession"
+   ],
+   "g": "The survey asks each participant about his or her occupation.",
+   "d": "The survey asks each participant about his or her job.",
+   "vi": "Bản khảo sát hỏi mỗi người tham gia về nghề nghiệp của họ."
+  }
+ },
+ "actual": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "real"
+   ],
+   "g": "The actual price was higher than the estimate.",
+   "d": "The real price was higher than the estimate.",
+   "vi": "Giá thực tế cao hơn mức ước tính."
+  }
+ },
+ "terracotta": {
+  "nh": []
+ },
+ "durability": {
+  "nh": []
+ },
+ "worn": {
+  "nh": [
+   [
+    "warn",
+    "âm",
+    "Part 2: worn (cũ mòn) và warn (cảnh báo: warned the staff) cùng âm /wɔːrn/"
+   ]
+  ]
+ },
+ "fully": {
+  "nh": []
+ },
+ "boot": {
+  "nh": [],
+  "ex": "The store sells work boots in all sizes.",
+  "exVi": "Cửa hàng bán giày ống bảo hộ đủ mọi cỡ."
+ },
+ "inaccurate": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "incorrect",
+    "wrong"
+   ],
+   "g": "Some of the figures in the sales report are inaccurate.",
+   "d": "Some of the figures in the sales report are incorrect.",
+   "vi": "Một số số liệu trong báo cáo doanh số không chính xác."
+  }
+ },
+ "accidentally": {
+  "nh": []
+ },
+ "frequent": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "regular"
+   ],
+   "g": "Frequent customers receive a ten percent discount.",
+   "d": "Regular customers receive a ten percent discount.",
+   "vi": "Khách hàng thường xuyên được giảm giá mười phần trăm."
+  }
+ },
+ "overgrown": {
+  "nh": []
+ },
+ "weed": {
+  "nh": []
+ },
+ "briefing": {
+  "nh": []
+ },
+ "commissioner": {
+  "nh": []
+ },
+ "transition": {
+  "nh": []
+ },
+ "predecessor": {
+  "nh": []
+ },
+ "suspension": {
+  "nh": []
+ },
+ "involvement": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "participation"
+   ],
+   "g": "Thank you for your involvement in the charity event.",
+   "d": "Thank you for your participation in the charity event.",
+   "vi": "Cảm ơn bạn đã tham gia sự kiện từ thiện."
+  }
+ },
+ "debris": {
+  "nh": []
+ },
+ "trimmer": {
+  "nh": [],
+  "ex": "The gardener used a hedge trimmer outside the office.",
+  "exVi": "Người làm vườn dùng máy tỉa hàng rào bên ngoài văn phòng."
+ }
+}
