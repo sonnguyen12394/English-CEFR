@@ -1,0 +1,1014 @@
+{
+ "enact": {
+  "nh": []
+ },
+ "adaptable": {
+  "nh": []
+ },
+ "adaptively": {
+  "nh": []
+ },
+ "adaptation": {
+  "nh": []
+ },
+ "unfamiliar": {
+  "nh": []
+ },
+ "uncertain": {
+  "nh": []
+ },
+ "uncommon": {
+  "nh": []
+ },
+ "upon": {
+  "nh": []
+ },
+ "assumption": {
+  "nh": []
+ },
+ "acquisition": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "purchase",
+    "takeover"
+   ],
+   "g": "The acquisition of Bell Foods was announced on Monday.",
+   "d": "The purchase of Bell Foods was announced on Monday.",
+   "vi": "Việc mua lại Bell Foods được công bố hôm thứ Hai."
+  }
+ },
+ "analyze": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "examine",
+    "study"
+   ],
+   "g": "The team will analyze the survey results this week.",
+   "d": "The team will examine the survey results this week.",
+   "vi": "Nhóm sẽ phân tích kết quả khảo sát trong tuần này."
+  }
+ },
+ "analytically": {
+  "nh": []
+ },
+ "adopt": {
+  "nh": [
+   [
+    "adapt",
+    "chữ",
+    "adapt = điều chỉnh, thích nghi (adapt to change); adopt = áp dụng (adopt a new policy)"
+   ]
+  ]
+ },
+ "mutual": {
+  "nh": []
+ },
+ "indication": {
+  "nh": []
+ },
+ "imagination": {
+  "nh": []
+ },
+ "decisive": {
+  "nh": []
+ },
+ "abrupt": {
+  "nh": []
+ },
+ "safeguard": {
+  "nh": []
+ },
+ "stadium": {
+  "nh": []
+ },
+ "ambitious": {
+  "nh": []
+ },
+ "apologetic": {
+  "nh": []
+ },
+ "eventually": {
+  "nh": []
+ },
+ "merely": {
+  "nh": []
+ },
+ "undergo": {
+  "nh": []
+ },
+ "undertake": {
+  "nh": [
+   [
+    "undergo",
+    "nghĩa",
+    "undergo = trải qua (undergo renovations); undertake = đảm nhận làm (undertake a project)"
+   ]
+  ]
+ },
+ "uphold": {
+  "nh": []
+ },
+ "identifiable": {
+  "nh": []
+ },
+ "producer": {
+  "nh": []
+ },
+ "reflection": {
+  "nh": []
+ },
+ "roaster": {
+  "nh": []
+ },
+ "flavor": {
+  "nh": []
+ },
+ "hint": {
+  "nh": []
+ },
+ "ounce": {
+  "nh": []
+ },
+ "peak": {
+  "nh": []
+ },
+ "ripeness": {
+  "nh": []
+ },
+ "heart": {
+  "nh": []
+ },
+ "contrast": {
+  "nh": []
+ },
+ "pound": {
+  "nh": []
+ },
+ "helper": {
+  "nh": []
+ },
+ "shopper": {
+  "nh": []
+ },
+ "workmanship": {
+  "nh": []
+ },
+ "discretion": {
+  "nh": []
+ },
+ "accessory": {
+  "nh": []
+ },
+ "effort": {
+  "nh": [],
+  "ex": "Thank you for your effort on this project.",
+  "exVi": "Cảm ơn bạn đã nỗ lực cho dự án này."
+ },
+ "theme": {
+  "nh": []
+ },
+ "telehealth": {
+  "nh": []
+ },
+ "pioneer": {
+  "nh": []
+ },
+ "rural": {
+  "nh": []
+ },
+ "speaker": {
+  "nh": []
+ },
+ "consistency": {
+  "nh": []
+ },
+ "reorganize": {
+  "nh": []
+ },
+ "bigger": {
+  "nh": []
+ },
+ "rooftop": {
+  "nh": []
+ },
+ "thinner": {
+  "nh": []
+ },
+ "homeowner": {
+  "nh": []
+ },
+ "stable": {
+  "nh": []
+ },
+ "spokesperson": {
+  "nh": []
+ },
+ "dependable": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "reliable"
+   ],
+   "g": "We are looking for a dependable delivery service.",
+   "d": "We are looking for a reliable delivery service.",
+   "vi": "Chúng tôi đang tìm một dịch vụ giao hàng đáng tin cậy."
+  }
+ },
+ "reasonable": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "affordable",
+    "fair"
+   ],
+   "g": "The repair shop charges reasonable rates.",
+   "d": "The repair shop charges affordable rates.",
+   "vi": "Tiệm sửa chữa tính giá phải chăng."
+  }
+ },
+ "athletic": {
+  "nh": []
+ },
+ "receptionist": {
+  "nh": []
+ },
+ "server": {
+  "nh": []
+ },
+ "flattering": {
+  "nh": []
+ },
+ "disappointed": {
+  "nh": [
+   [
+    "disappointing",
+    "ngữ pháp",
+    "disappointed = người thấy thất vọng (we were disappointed); disappointing = gây thất vọng (disappointing sales)"
+   ]
+  ]
+ },
+ "shoreline": {
+  "nh": []
+ },
+ "afterward": {
+  "nh": []
+ },
+ "medal": {
+  "nh": [
+   [
+    "metal",
+    "âm",
+    "Part 1 / 2: medal (huy chương) và metal (kim loại) nghe gần như nhau; nghe cả câu"
+   ]
+  ],
+  "ex": "Our company won a gold medal for design at the trade fair.",
+  "exVi": "Công ty chúng tôi giành huy chương vàng về thiết kế tại hội chợ thương mại."
+ },
+ "ensure": {
+  "nh": [
+   [
+    "insure",
+    "nghĩa",
+    "insure = mua bảo hiểm (insure the building); ensure = bảo đảm việc xảy ra (ensure the door is locked)"
+   ],
+   [
+    "assure",
+    "ngữ pháp",
+    "assure + người (assure you that…); ensure + việc (ensure that the door is locked)"
+   ]
+  ],
+  "dn": {
+   "s": [
+    "make sure"
+   ],
+   "g": "Staff should ensure that all lights are off before leaving.",
+   "d": "Staff should make sure that all lights are off before leaving.",
+   "vi": "Nhân viên cần bảo đảm mọi đèn đã tắt trước khi ra về."
+  }
+ },
+ "opportunity": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "chance"
+   ],
+   "g": "The trade fair is a good opportunity to meet new clients.",
+   "d": "The trade fair is a good chance to meet new clients.",
+   "vi": "Hội chợ thương mại là cơ hội tốt để gặp khách hàng mới."
+  }
+ },
+ "monitor": {
+  "nh": []
+ },
+ "chase": {
+  "nh": [],
+  "ex": "The security guard chased the thief out of the store.",
+  "exVi": "Nhân viên bảo vệ đuổi tên trộm ra khỏi cửa hàng."
+ },
+ "overlap": {
+  "nh": []
+ },
+ "cloakroom": {
+  "nh": []
+ },
+ "politeness": {
+  "nh": []
+ },
+ "cafeteria": {
+  "nh": []
+ },
+ "possibly": {
+  "nh": []
+ },
+ "possibility": {
+  "nh": []
+ },
+ "submission": {
+  "nh": []
+ },
+ "auditorium": {
+  "nh": []
+ },
+ "effectiveness": {
+  "nh": []
+ },
+ "compliant": {
+  "nh": [
+   [
+    "complaint",
+    "chữ",
+    "complaint = lời phàn nàn (file a complaint); compliant = tuân thủ (compliant with the rules)"
+   ]
+  ]
+ },
+ "confined": {
+  "nh": []
+ },
+ "convene": {
+  "nh": []
+ },
+ "compose": {
+  "nh": []
+ },
+ "technician": {
+  "nh": []
+ },
+ "obliged": {
+  "nh": []
+ },
+ "durable": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "long-lasting",
+    "sturdy"
+   ],
+   "g": "Customers like our bags because they are durable.",
+   "d": "Customers like our bags because they are long-lasting.",
+   "vi": "Khách hàng thích túi của chúng tôi vì chúng bền."
+  }
+ },
+ "handy": {
+  "nh": []
+ },
+ "outlook": {
+  "nh": []
+ },
+ "lecture": {
+  "nh": []
+ },
+ "adverse": {
+  "nh": []
+ },
+ "punctual": {
+  "nh": []
+ },
+ "misuse": {
+  "nh": []
+ },
+ "command": {
+  "nh": [
+   [
+    "commend",
+    "chữ",
+    "commend = khen ngợi (commend the team); command = ra lệnh (command the crew)"
+   ]
+  ]
+ },
+ "commend": {
+  "nh": [
+   [
+    "command",
+    "chữ",
+    "command = ra lệnh (command the crew); commend = khen ngợi (commend the team)"
+   ]
+  ],
+  "dn": {
+   "s": [
+    "praise"
+   ],
+   "g": "The director commended the staff for their hard work.",
+   "d": "The director praised the staff for their hard work.",
+   "vi": "Giám đốc khen ngợi nhân viên vì đã làm việc chăm chỉ."
+  }
+ },
+ "execute": {
+  "nh": []
+ },
+ "insure": {
+  "nh": [
+   [
+    "ensure",
+    "nghĩa",
+    "ensure = bảo đảm việc xảy ra (ensure quality); insure = mua bảo hiểm (insure the building)"
+   ]
+  ]
+ },
+ "assure": {
+  "nh": [
+   [
+    "ensure",
+    "ngữ pháp",
+    "assure + người (assure you that…); ensure + việc (ensure that the order arrives)"
+   ]
+  ]
+ },
+ "endure": {
+  "nh": []
+ },
+ "breach": {
+  "nh": []
+ },
+ "stringent": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "strict"
+   ],
+   "g": "The company has stringent rules about data security.",
+   "d": "The company has strict rules about data security.",
+   "vi": "Công ty có quy định nghiêm ngặt về bảo mật dữ liệu."
+  }
+ },
+ "sluggish": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "slow",
+    "weak"
+   ],
+   "g": "Demand for new cars has been sluggish this year.",
+   "d": "Demand for new cars has been slow this year.",
+   "vi": "Nhu cầu mua xe mới năm nay trì trệ."
+  }
+ },
+ "attentive": {
+  "nh": []
+ },
+ "distribute": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "hand out",
+    "give out"
+   ],
+   "g": "Please distribute the agenda before the meeting.",
+   "d": "Please hand out the agenda before the meeting.",
+   "vi": "Vui lòng phát chương trình họp trước cuộc họp."
+  }
+ },
+ "constitute": {
+  "nh": []
+ },
+ "attribute": {
+  "nh": []
+ },
+ "login": {
+  "nh": []
+ },
+ "intranet": {
+  "nh": []
+ },
+ "navigate": {
+  "nh": []
+ },
+ "nominate": {
+  "nh": []
+ },
+ "narrate": {
+  "nh": []
+ },
+ "acceptable": {
+  "nh": []
+ },
+ "amenable": {
+  "nh": []
+ },
+ "inclination": {
+  "nh": []
+ },
+ "inheritance": {
+  "nh": []
+ },
+ "presence": {
+  "nh": [
+   [
+    "presents",
+    "âm",
+    "Part 2: presence (sự có mặt) và presents (quà) cùng âm; nghe cả câu (your presence is required)"
+   ]
+  ]
+ },
+ "poetry": {
+  "nh": []
+ },
+ "emerge": {
+  "nh": []
+ },
+ "edit": {
+  "nh": []
+ },
+ "poem": {
+  "nh": [],
+  "ex": "A local writer read a poem at the opening ceremony.",
+  "exVi": "Một nhà văn địa phương đọc một bài thơ tại lễ khai mạc."
+ },
+ "talent": {
+  "nh": []
+ },
+ "reverse": {
+  "nh": []
+ },
+ "reform": {
+  "nh": []
+ },
+ "simply": {
+  "nh": []
+ },
+ "mount": {
+  "nh": []
+ },
+ "screenshot": {
+  "nh": []
+ },
+ "manuscript": {
+  "nh": []
+ },
+ "publication": {
+  "nh": []
+ },
+ "wire": {
+  "nh": []
+ },
+ "sticker": {
+  "nh": []
+ },
+ "base": {
+  "nh": []
+ },
+ "screw": {
+  "nh": []
+ },
+ "blank": {
+  "nh": []
+ },
+ "metal": {
+  "nh": [
+   [
+    "medal",
+    "âm",
+    "Part 1 / 2: metal (kim loại) và medal (huy chương) nghe gần như nhau; nghe cả câu"
+   ]
+  ]
+ },
+ "changeover": {
+  "nh": []
+ },
+ "identity": {
+  "nh": []
+ },
+ "walker": {
+  "nh": []
+ },
+ "cyclist": {
+  "nh": []
+ },
+ "reopen": {
+  "nh": []
+ },
+ "pedestrian": {
+  "nh": []
+ },
+ "steel": {
+  "nh": [
+   [
+    "steal",
+    "âm",
+    "Part 2: steel (thép) và steal (ăn cắp) cùng âm /stiːl/ (a steel door)"
+   ]
+  ]
+ },
+ "wood": {
+  "nh": [
+   [
+    "would",
+    "âm",
+    "Part 2: wood (gỗ) và would cùng âm /wʊd/; nghe cả câu (made of wood / would you)"
+   ]
+  ]
+ },
+ "reopening": {
+  "nh": []
+ },
+ "commuter": {
+  "nh": []
+ },
+ "midpoint": {
+  "nh": []
+ },
+ "intend": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "plan",
+    "aim"
+   ],
+   "g": "We intend to hire three new engineers next year.",
+   "d": "We plan to hire three new engineers next year.",
+   "vi": "Chúng tôi dự định tuyển ba kỹ sư mới vào năm sau."
+  }
+ },
+ "tourist": {
+  "nh": []
+ },
+ "semester": {
+  "nh": [],
+  "ex": "The company pays for one semester of evening classes.",
+  "exVi": "Công ty trả tiền một học kỳ lớp học buổi tối."
+ },
+ "scholarship": {
+  "nh": [],
+  "ex": "The bank offers scholarships to local business students.",
+  "exVi": "Ngân hàng trao học bổng cho sinh viên kinh doanh ở địa phương."
+ },
+ "workday": {
+  "nh": []
+ },
+ "respondent": {
+  "nh": []
+ },
+ "kilometer": {
+  "nh": []
+ },
+ "farther": {
+  "nh": [
+   [
+    "further",
+    "nghĩa",
+    "farther = xa hơn về quãng đường (farther from the city); further = thêm (further information)"
+   ]
+  ]
+ },
+ "unpack": {
+  "nh": []
+ },
+ "wardrobe": {
+  "nh": []
+ },
+ "hoist": {
+  "nh": []
+ },
+ "lantern": {
+  "nh": []
+ },
+ "trio": {
+  "nh": []
+ },
+ "footbridge": {
+  "nh": []
+ },
+ "musician": {
+  "nh": []
+ },
+ "drummer": {
+  "nh": []
+ },
+ "aside": {
+  "nh": []
+ },
+ "unchangeable": {
+  "nh": []
+ },
+ "physician": {
+  "nh": [
+   [
+    "physicist",
+    "nghĩa",
+    "physicist = nhà vật lý; physician = bác sĩ (ask your physician)"
+   ]
+  ]
+ },
+ "specialist": {
+  "nh": []
+ },
+ "retrieve": {
+  "nh": []
+ },
+ "prepaid": {
+  "nh": []
+ },
+ "related": {
+  "nh": []
+ },
+ "reliance": {
+  "nh": []
+ },
+ "frequently": {
+  "nh": []
+ },
+ "congested": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "crowded",
+    "busy"
+   ],
+   "g": "The roads downtown are congested on weekday mornings.",
+   "d": "The roads downtown are crowded on weekday mornings.",
+   "vi": "Đường ở trung tâm bị tắc nghẽn vào sáng các ngày trong tuần."
+  }
+ },
+ "mainland": {
+  "nh": []
+ },
+ "bakery": {
+  "nh": []
+ },
+ "easier": {
+  "nh": []
+ },
+ "workspace": {
+  "nh": []
+ },
+ "holder": {
+  "nh": []
+ },
+ "convert": {
+  "nh": []
+ },
+ "wheel": {
+  "nh": []
+ },
+ "clay": {
+  "nh": []
+ },
+ "tile": {
+  "nh": []
+ },
+ "sculpture": {
+  "nh": []
+ },
+ "glaze": {
+  "nh": []
+ },
+ "brush": {
+  "nh": []
+ },
+ "kiln": {
+  "nh": []
+ },
+ "status": {
+  "nh": []
+ },
+ "ongoing": {
+  "nh": []
+ },
+ "virus": {
+  "nh": []
+ },
+ "suspicious": {
+  "nh": []
+ },
+ "carefulness": {
+  "nh": []
+ },
+ "calculator": {
+  "nh": []
+ },
+ "calculation": {
+  "nh": []
+ },
+ "underground": {
+  "nh": []
+ },
+ "mineral": {
+  "nh": []
+ },
+ "infinitely": {
+  "nh": []
+ },
+ "certainty": {
+  "nh": []
+ },
+ "justice": {
+  "nh": []
+ },
+ "excellence": {
+  "nh": []
+ },
+ "denial": {
+  "nh": []
+ },
+ "solicit": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "ask for",
+    "request"
+   ],
+   "g": "The hotel is soliciting comments from recent guests.",
+   "d": "The hotel is asking for comments from recent guests.",
+   "vi": "Khách sạn đang xin ý kiến của những khách vừa lưu trú."
+  }
+ },
+ "engage": {
+  "nh": []
+ },
+ "absorb": {
+  "nh": []
+ },
+ "overwhelm": {
+  "nh": []
+ },
+ "productivity": {
+  "nh": []
+ },
+ "apart": {
+  "nh": []
+ },
+ "cautiously": {
+  "nh": []
+ },
+ "seeker": {
+  "nh": []
+ },
+ "capture": {
+  "nh": []
+ },
+ "compensate": {
+  "nh": []
+ },
+ "anybody": {
+  "nh": []
+ },
+ "whoever": {
+  "nh": []
+ },
+ "disruptive": {
+  "nh": []
+ },
+ "opposition": {
+  "nh": []
+ },
+ "plumbing": {
+  "nh": []
+ },
+ "scientifically": {
+  "nh": []
+ },
+ "decidedly": {
+  "nh": []
+ },
+ "assurance": {
+  "nh": [
+   [
+    "insurance",
+    "nghĩa",
+    "insurance = bảo hiểm (travel insurance); assurance = lời cam đoan (give an assurance)"
+   ]
+  ]
+ },
+ "assuredly": {
+  "nh": []
+ },
+ "duplication": {
+  "nh": []
+ },
+ "declaration": {
+  "nh": []
+ },
+ "dedication": {
+  "nh": []
+ },
+ "lumber": {
+  "nh": []
+ },
+ "commercial": {
+  "nh": []
+ },
+ "determine": {
+  "nh": []
+ },
+ "diagnostic": {
+  "nh": []
+ },
+ "diagnosable": {
+  "nh": []
+ },
+ "desire": {
+  "nh": []
+ },
+ "nursery": {
+  "nh": []
+ },
+ "burst": {
+  "nh": []
+ },
+ "pond": {
+  "nh": []
+ },
+ "whatever": {
+  "nh": []
+ },
+ "expertise": {
+  "nh": [
+   [
+    "expert",
+    "nghĩa",
+    "expert = chuyên gia, chỉ người (a finance expert); expertise = chuyên môn (her expertise in finance)"
+   ]
+  ]
+ },
+ "unmatched": {
+  "nh": []
+ },
+ "enhance": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "improve"
+   ],
+   "g": "The new lighting will enhance the look of the lobby.",
+   "d": "The new lighting will improve the look of the lobby.",
+   "vi": "Hệ thống đèn mới sẽ làm sảnh đẹp hơn."
+  }
+ },
+ "vision": {
+  "nh": []
+ },
+ "reality": {
+  "nh": []
+ },
+ "moisture": {
+  "nh": []
+ },
+ "somehow": {
+  "nh": []
+ },
+ "creativity": {
+  "nh": []
+ },
+ "token": {
+  "nh": []
+ },
+ "likewise": {
+  "nh": []
+ },
+ "milestone": {
+  "nh": []
+ },
+ "consensus": {
+  "nh": [],
+  "dn": {
+   "s": [
+    "agreement"
+   ],
+   "g": "The managers reached a consensus on the new budget.",
+   "d": "The managers reached an agreement on the new budget.",
+   "vi": "Các quản lý đã đạt được đồng thuận về ngân sách mới."
+  }
+ },
+ "border": {
+  "nh": []
+ },
+ "refine": {
+  "nh": []
+ },
+ "particularly": {
+  "nh": []
+ },
+ "airy": {
+  "nh": []
+ },
+ "refill": {
+  "nh": []
+ },
+ "confusion": {
+  "nh": []
+ },
+ "resurface": {
+  "nh": []
+ }
+}
