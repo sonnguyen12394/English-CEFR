@@ -141,3 +141,9 @@ Thử Chromium giả lập (bỏ câu sau cancel < 100 ms + kẹt câu đầu): 
 - Áp cho: hàm đọc từ (`tvSayQuiet`: màn nối loại từ, cụm, 🔊 trong ô giải thích), `tvSay` (màn học từ); `hush()` dừng cả tệp.
 - Dựng: … gan-cai-dat → gan-kiem-am (tạm) → gan-giong. Thử Chromium: "will" phát từ tệp 6 ms sau chạm, không gọi giọng máy. Chưa kiểm trên iPhone.
 - Phát hành v110 (bản 110 của Sổ luyện): 5.350 tệp (4.544 Kokoro af_heart + 806 lấy lại từ `a/` của repo, giọng af_bella, đã cắt im đầu), 12 gói ~2,5 MB (~28 MB tổng). Khung 🩺 tải sẵn cả 2 từ thử. Thử Chromium: will / hello phát từ tệp, 0 lần gọi giọng máy.
+
+## 🔎KS dấu đã soát (16/12/2026, artifact Version 139–140)
+- `docs/hoc-toeic/tu-dien/soat.cjs` + sổ `da-soat.json` (chỉ tên từ + mã băm, không chứa nội dung). Một từ được ✓ lượt k khi soát đủ: ví dụ mọi loại từ (v), nghĩa + đủ loại từ hay gặp (o), nghĩa phụ ng nếu có (n). Nội dung đổi thì dấu tự mất.
+- `node soat.cjs ap <v2>` ghi trường `ks` vào tuvung.json; `node soat.cjs chua <v2> <ra.json> 300` xuất lô từ chưa soát (tần suất cao trước) để giao thợ `soat-lai`.
+- `gan-soat.cjs` gắn vào trang (sau 🧩NC; bản trước: `.truoc-ks`): huy hiệu 🔎✓ ở dòng từ, dòng chi tiết khi mở từ, thanh "Đã soát X / 5.117" + lọc Tất cả / Đã soát / Chưa soát.
+- Lượt 1 hiện có: 175 từ đủ; 58 từ có lỗi đã sửa qua `docs/hoc-toeic/nghia/sua8-soat.json` (áp bằng `ap2.cjs`).
