@@ -7,11 +7,14 @@ V, L, RA = sys.argv[1:4]
 BO = json.load(open(sys.argv[4])) if len(sys.argv) > 4 else {}
 T = json.load(open(V + '/tuvung.json')); M = {x['w']: x for x in T['W']}
 sua = {}; bo = []; loi = []
+MOI = {m['w'] for m in json.load(open(L + '/moi.json'))} if os.path.exists(L + '/moi.json') else set()
+bat = set()
 def loai(x): return [l['p'] for l in x['lt']] if x.get('lt') else [x['pos']]
 for f in sorted(glob.glob(L + '/ket-*.json')):
     for e in json.load(open(f))['loi']:
         w, cho = e['w'], e.get('cho', '')
         key = w + '|' + cho
+        if w in MOI and not f.endswith('-moi.json'): bat.add(w); continue
         if key in BO or w + '|*' in BO: bo.append(key); continue
         x = M.get(w)
         if not x: loi.append('không thấy ' + w); continue
@@ -26,6 +29,8 @@ for f in sorted(glob.glob(L + '/ket-*.json')):
                 x['pos'] = x['pos'] + ' / ' + p; x['vi'] = x['vi'] + '; ' + t['vi']
                 if x.get('ng'):
                     x['ng'].append({'p': p, 'nh': re.split(r'[,;(]', t['vi'])[0].strip().upper() or p.upper(), 'vi': t['vi'], 'ex': t['ex'], 'exVi': t['exVi']})
+            elif cho == 'pos':
+                x['pos'] = s['pos']
             elif cho == 'vi':
                 x['vi'] = s['vi']
                 if x.get('tv') and len(loai(x)) == 1: x.pop('tv')
@@ -37,8 +42,6 @@ for f in sorted(glob.glob(L + '/ket-*.json')):
                 old = it['ex']
                 for k in ('vi', 'ex', 'exVi'):
                     if k in s: it[k] = s[k]
-                for n in x.get('ng') or []:
-                    if n.get('ex') == old and 'ex' in s: n['ex'] = s['ex']; n['exVi'] = s.get('exVi', n['exVi'])
             elif cho.startswith('ng:'):
                 n = x['ng'][int(cho[3:])]
                 for k in ('vi', 'ex', 'exVi'):
@@ -55,10 +58,11 @@ for f in sorted(glob.glob(L + '/ket-*.json')):
     if not os.path.exists(fl): continue
     lo = json.load(open(fl))
     for o in lo:
+        if o['w'] in MOI and not f.endswith('-moi.json'): continue
         c = o['can'] + ('von' if o['w'] in sua else '')
         tich.append({'w': o['w'], 'v': 'v' in c or None, 'o': 1 if 'o' in c else 0, 'n': 1 if 'n' in c else 0})
 for t in tich:
     if t['v']: t['v'] = True
     else: t.pop('v')
 json.dump(tich, open(L + '/tich.json', 'w'), ensure_ascii=False)
-print('sửa', len(sua), 'từ · bỏ', len(bo), '· lỗi áp', len(loi), '· tích', len(tich)); [print(' ', l) for l in loi]
+print('mồi bị bắt', len(bat), '/', len(MOI)); print('sửa', len(sua), 'từ · bỏ', len(bo), '· lỗi áp', len(loi), '· tích', len(tich)); [print(' ', l) for l in loi]

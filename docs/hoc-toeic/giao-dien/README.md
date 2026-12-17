@@ -148,3 +148,9 @@ Thử Chromium giả lập (bỏ câu sau cancel < 100 ms + kẹt câu đầu): 
 - `gan-soat.cjs` gắn vào trang (sau 🧩NC; bản trước: `.truoc-ks`): huy hiệu 🔎✓ ở dòng từ, dòng chi tiết khi mở từ, thanh "Đã soát X / 5.117" + lọc Tất cả / Đã soát / Chưa soát.
 - Lượt 1 hiện có: 175 từ đủ; 58 từ có lỗi đã sửa qua `docs/hoc-toeic/nghia/sua8-soat.json` (áp bằng `ap2.cjs`).
 - Lượt 1 xong 17/12/2026: 22 đợt thợ `soat-lai` (Opus, effort high) theo `docs/hoc-toeic/tu-dien/LOI-GIAO-SOAT.md`; máy lọc trước bằng `nghi.py` (câu dịch không chứa nghĩa nào trong vi → thợ phải kết luận từng mục; bắt ~23% là lỗi). Sửa 239 từ (`docs/hoc-toeic/nghia/sua9-soat-l1.json`, áp bằng `ap-ket.py`). Bài học: lô đầu thợ đọc lướt (0,6–2,8% lỗi) → soát lại lô 1–5 với lời dặn đọc kỹ + mục nghi (thêm 9–18 lỗi mỗi lô).
+- Lượt 2 xong 17/12/2026 (artifact Version 142): 20 lô + 1 lô "moi" (thợ `soat-lai` Opus high, `docs/hoc-toeic/tu-dien/LOI-GIAO-SOAT-2.md`: đoán nghĩa TOEIC trước khi đọc vi, soát từ ghép). Cách mới:
+  - `chia-lo.cjs`: cờ máy (dich / loai bằng compromise / ngvi / ngan) + cài 4 lỗi mồi mỗi lô (đổi câu dịch, sai loại từ, mất nghĩa, thêm "không"); `cham-moi.py`: lô ĐẠT khi bắt ≥ n−1 mồi. Cả 20 lô ĐẠT (74/80 mồi; mồi "mất nghĩa" mà vẫn đúng thì ghi `khong_tinh`).
+  - Từ mồi soát lại ở lô riêng (bản gốc chưa cài lỗi); `ap-ket.py` bỏ lỗi trên từ mồi trừ tệp `ket-moi.json`.
+  - Tệp đáp án (tat.json, moi.json) phải để ngoài thư mục lô: thợ lô 1 đã mở trộm khi để chung.
+  - Sửa 78 từ (`docs/hoc-toeic/nghia/sua10-soat-l2.json`), chủ yếu thiếu nghĩa TOEIC (take, notice, deal, effective, collect, effect…). Bỏ 2 đề xuất (serial, benefits).
+  - Lỗi đã gỡ: `ap-ket.py` từng chép ex mới của lt sang ng cùng câu cũ (làm hỏng release ng:1) → bỏ đoạn đồng bộ ng.
