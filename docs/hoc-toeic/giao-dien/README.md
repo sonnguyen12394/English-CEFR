@@ -177,3 +177,10 @@ Thử Chromium giả lập (bỏ câu sau cancel < 100 ms + kẹt câu đầu): 
 - "Đã nắm" lưu `{d, n}` (n = số câu lúc nắm). Từ thêm câu mới thì cần luyện lại; dấu cũ dạng ngày chỉ giữ cho từ không có `ng`.
 - Danh sách: nhãn bên phải ghi "N câu" hoặc "✓ nắm", bỏ số lặp trong nút.
 - Chụp Chromium 375 px; chưa kiểm trên iPhone.
+
+### Từ điển ngữ pháp (17/12/2026, bản 148)
+- Khuôn: `docs/hoc-toeic/ngu-phap/KHUON-TU-DIEN-NP.md`, máy kiểm `kiem-np.py`. Dữ liệu `ngu-phap.json` (cạnh trang, không commit): 71 mục (57 luật cũ + 14 luật mới) + chặng 7 "Ngữ pháp nâng cao (990)" 14 luật × 15 câu.
+- Mỗi mục: mức điểm cần nắm (450/650/850/990), dùng để làm gì, công thức, cách dùng đánh số có ví dụ, nhận ra trong đề, bẫy ✗/✓, dễ nhầm, trong đề TOEIC, luật liên quan (chạm để mở). Lọc theo mức điểm; tìm kiếm cả trong nội dung mục.
+- Luật mới: giả định, mệnh đề danh từ, quan hệ nâng cao, rút gọn mệnh đề quan hệ, rút gọn trạng ngữ, giới từ / liên từ / trạng từ nối, hoà hợp chủ ngữ – động từ, sai khiến, thì nâng cao, other / another, trạng từ dễ nhầm, danh từ / tính từ ghép, bị động nâng cao, Part 6 theo cả đoạn.
+- Thợ: mẫu 3 mục do phiên chính làm; Sonnet medium soạn 68 mục + 13 luật mới. Soát: câu luyện 260 câu lỗi 5,7% và 9,2% (đạt, sửa 19); mục từ điển trượt (33–39% mục có lỗi chắc) → 3 thợ Opus đọc hết 68 mục, sửa 57 + 15 chỗ. Bài học ghi vào bảng chọn thợ (.claude/CLAUDE.md).
+- Chụp Chromium 375 px sáng / tối; chưa kiểm trên iPhone. Nội dung do AI soạn, chưa có giáo viên người thật kiểm.
