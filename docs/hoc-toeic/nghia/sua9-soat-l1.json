@@ -1,0 +1,3851 @@
+[
+{
+"w": "over",
+"pos": "preposition / adverb",
+"vi": "hơn (số lượng); trong suốt (thời gian); bên trên, qua; xong, kết thúc",
+"ex": "The plane flew over the mountains.",
+"exVi": "Máy bay bay qua những ngọn núi.",
+"lt": [
+{
+"p": "preposition",
+"vi": "hơn, trong suốt",
+"ex": "Over two hundred people attended the event.",
+"exVi": "Hơn hai trăm người đã dự sự kiện."
+},
+{
+"p": "adverb",
+"vi": "qua, lại",
+"ex": "Please send the files over by noon.",
+"exVi": "Vui lòng gửi các tệp sang trước buổi trưa."
+}
+],
+"ng": null
+},
+{
+"w": "order",
+"pos": "verb / noun",
+"vi": "đặt hàng; đơn hàng; gọi món; thứ tự; (in order to) để; (out of order) hỏng",
+"ex": "I would like to order a pizza.",
+"exVi": "Tôi muốn gọi một cái pizza.",
+"lt": [
+{
+"p": "verb",
+"vi": "đặt hàng, gọi món",
+"ex": "We ordered new chairs for the meeting room.",
+"exVi": "Chúng tôi đã đặt ghế mới cho phòng họp."
+},
+{
+"p": "noun",
+"vi": "đơn hàng",
+"ex": "Your order will ship on Monday.",
+"exVi": "Đơn hàng của bạn sẽ được giao vào thứ Hai."
+}
+],
+"ng": [
+{
+"p": "verb",
+"nh": "ĐẶT HÀNG",
+"t": 1,
+"vi": "đặt hàng",
+"ex": "We ordered new chairs for the meeting room.",
+"exVi": "Chúng tôi đã đặt ghế mới cho phòng họp."
+},
+{
+"p": "noun",
+"nh": "ĐƠN HÀNG",
+"t": 1,
+"vi": "đơn hàng",
+"ex": "Your order will ship on Monday.",
+"exVi": "Đơn hàng của bạn sẽ được giao vào thứ Hai."
+},
+{
+"p": "verb",
+"nh": "GỌI MÓN",
+"t": 1,
+"vi": "gọi món (nhà hàng)",
+"ex": "I would like to order a pizza.",
+"exVi": "Tôi muốn gọi một cái pizza."
+},
+{
+"p": "noun",
+"nh": "THỨ TỰ",
+"vi": "thứ tự, trình tự",
+"ex": "The files are arranged in alphabetical order.",
+"exVi": "Các hồ sơ được xếp theo thứ tự chữ cái."
+}
+]
+},
+{
+"w": "program",
+"pos": "noun",
+"vi": "chương trình (đào tạo, khách hàng…)",
+"ex": "All new employees must complete a two-week training program.",
+"exVi": "Mọi nhân viên mới phải hoàn thành chương trình đào tạo hai tuần.",
+"lt": null,
+"ng": null
+},
+{
+"w": "call",
+"pos": "verb / noun",
+"vi": "gọi (điện); cuộc gọi; triệu tập (họp)",
+"ex": "I'll call you tomorrow.",
+"exVi": "Mai tôi gọi cho bạn.",
+"lt": [
+{
+"p": "verb",
+"vi": "gọi điện",
+"ex": "Please call the office to confirm.",
+"exVi": "Vui lòng gọi văn phòng để xác nhận."
+},
+{
+"p": "noun",
+"vi": "cuộc gọi",
+"ex": "I missed a call from the client.",
+"exVi": "Tôi đã lỡ một cuộc gọi của khách hàng."
+}
+],
+"ng": [
+{
+"p": "verb",
+"nh": "GỌI ĐIỆN",
+"t": 1,
+"vi": "gọi điện",
+"ex": "Please call the office to confirm.",
+"exVi": "Vui lòng gọi văn phòng để xác nhận."
+},
+{
+"p": "noun",
+"nh": "CUỘC GỌI",
+"t": 1,
+"vi": "cuộc gọi",
+"ex": "I missed a call from the client.",
+"exVi": "Tôi đã lỡ một cuộc gọi của khách hàng."
+},
+{
+"p": "verb",
+"nh": "TRIỆU TẬP",
+"t": 1,
+"vi": "triệu tập (call a meeting)",
+"ex": "The manager called a meeting for noon.",
+"exVi": "Quản lý triệu tập một cuộc họp vào buổi trưa."
+},
+{
+"p": "verb",
+"nh": "GỌI LÀ",
+"t": 1,
+"vi": "gọi là, đặt tên",
+"ex": "She works for a company called Brightline Media.",
+"exVi": "Cô ấy làm cho một công ty tên là Brightline Media."
+}
+]
+},
+{
+"w": "much",
+"pos": "determiner",
+"vi": "nhiều (không đếm được)",
+"ex": "We don't have much time before the client meeting.",
+"exVi": "Chúng ta không còn nhiều thời gian trước cuộc họp với khách hàng.",
+"lt": null,
+"ng": null
+},
+{
+"w": "return",
+"pos": "verb / noun",
+"vi": "trả lại (hàng); trở về; gọi lại (return a call)",
+"ex": "When will you return from your holiday?",
+"exVi": "Khi nào bạn đi nghỉ về?",
+"lt": [
+{
+"p": "verb",
+"vi": "trả lại, trở về",
+"ex": "Customers may return items within 30 days.",
+"exVi": "Khách có thể trả hàng trong vòng 30 ngày."
+},
+{
+"p": "noun",
+"vi": "việc trả lại, sự trở về",
+"ex": "Her return from leave is scheduled for May.",
+"exVi": "Cô ấy dự kiến đi làm lại vào tháng Năm."
+}
+],
+"ng": [
+{
+"p": "verb",
+"nh": "TRẢ LẠI",
+"t": 1,
+"vi": "trả lại (hàng)",
+"ex": "Customers may return items within 30 days.",
+"exVi": "Khách có thể trả hàng trong vòng 30 ngày."
+},
+{
+"p": "verb",
+"nh": "TRỞ VỀ",
+"t": 1,
+"vi": "trở về, quay lại",
+"ex": "When will you return from your holiday?",
+"exVi": "Khi nào bạn đi nghỉ về?"
+},
+{
+"p": "noun",
+"nh": "SỰ TRỞ LẠI",
+"vi": "việc trả lại, sự trở về",
+"ex": "Her return from leave is scheduled for May.",
+"exVi": "Cô ấy dự kiến đi làm lại vào tháng Năm."
+}
+]
+},
+{
+"w": "left",
+"pos": "noun / adjective / adverb",
+"vi": "bên trái; còn lại (be left)",
+"ex": "Turn left at the traffic lights.",
+"exVi": "Rẽ trái ở đèn giao thông.",
+"lt": [
+{
+"p": "noun",
+"vi": "bên trái",
+"ex": "The restroom is on the left.",
+"exVi": "Nhà vệ sinh ở bên trái."
+},
+{
+"p": "adjective",
+"vi": "bên trái",
+"ex": "Use the left door to enter the building.",
+"exVi": "Hãy dùng cửa bên trái để vào tòa nhà."
+},
+{
+"p": "adverb",
+"vi": "sang trái",
+"ex": "Turn left at the traffic lights.",
+"exVi": "Rẽ trái ở đèn giao thông."
+}
+],
+"ng": [
+{
+"p": "noun",
+"nh": "BÊN TRÁI",
+"t": 1,
+"vi": "bên trái",
+"ex": "The restroom is on the left.",
+"exVi": "Nhà vệ sinh ở bên trái."
+},
+{
+"p": "adjective",
+"nh": "CÒN LẠI",
+"t": 1,
+"vi": "còn lại (be left)",
+"ex": "Only two seats are left on the flight.",
+"exVi": "Chuyến bay chỉ còn lại hai ghế."
+},
+{
+"p": "adjective",
+"nh": "TRÁI",
+"vi": "bên trái (đứng trước danh từ)",
+"ex": "Use the left door to enter the building.",
+"exVi": "Hãy dùng cửa bên trái để vào tòa nhà."
+},
+{
+"p": "adverb",
+"nh": "SANG TRÁI",
+"vi": "sang trái",
+"ex": "Turn left at the traffic lights.",
+"exVi": "Rẽ trái ở đèn giao thông."
+}
+]
+},
+{
+"w": "least",
+"pos": "determiner",
+"vi": "ít nhất",
+"ex": "Of the three plans, this one requires the least time to complete.",
+"exVi": "Trong ba phương án, phương án này cần ít thời gian nhất để hoàn thành.",
+"lt": null,
+"ng": null
+},
+{
+"w": "post",
+"pos": "noun / verb",
+"vi": "bưu điện, thư từ; chức vụ, vị trí việc làm; đăng, dán (thông báo), gửi",
+"ex": "I'll send you the book by post.",
+"exVi": "Tôi sẽ gửi sách cho bạn qua đường bưu điện.",
+"lt": [
+{
+"p": "noun",
+"vi": "bưu điện, thư từ",
+"ex": "The invoice was sent by post.",
+"exVi": "Hóa đơn được gửi qua bưu điện."
+},
+{
+"p": "verb",
+"vi": "đăng, gửi",
+"ex": "Please post the notice on the board.",
+"exVi": "Vui lòng dán thông báo lên bảng."
+}
+],
+"ng": [
+{
+"p": "verb",
+"nh": "ĐĂNG",
+"t": 1,
+"vi": "đăng, dán (thông báo)",
+"ex": "Please post the notice on the board.",
+"exVi": "Vui lòng dán thông báo lên bảng."
+},
+{
+"p": "noun",
+"nh": "CHỨC VỤ",
+"t": 1,
+"vi": "chức vụ, vị trí việc làm",
+"ex": "She accepted a post in the Paris office.",
+"exVi": "Cô ấy nhận một vị trí ở văn phòng Paris."
+},
+{
+"p": "noun",
+"nh": "BƯU ĐIỆN",
+"vi": "bưu điện, thư từ (by post)",
+"ex": "The invoice was sent by post.",
+"exVi": "Hóa đơn được gửi qua bưu điện."
+}
+]
+},
+{
+"w": "swimming",
+"pos": "noun",
+"vi": "môn bơi",
+"ex": "Swimming is a great way to relax after a long day at work.",
+"exVi": "Bơi lội là cách tuyệt vời để thư giãn sau một ngày làm việc dài.",
+"lt": null,
+"ng": null
+},
+{
+"w": "experience",
+"pos": "noun / verb",
+"vi": "kinh nghiệm, trải nghiệm; trải qua, gặp phải",
+"ex": "Do you have any experience with this software?",
+"exVi": "Bạn đã có kinh nghiệm với phần mềm này chưa?",
+"lt": [
+{
+"p": "noun",
+"vi": "kinh nghiệm",
+"ex": "Do you have any experience of working with children?",
+"exVi": "Bạn có kinh nghiệm làm việc với trẻ em không?"
+},
+{
+"p": "verb",
+"vi": "trải qua, gặp phải",
+"ex": "Some passengers may experience delays due to the storm.",
+"exVi": "Một số hành khách có thể bị trễ chuyến vì bão."
+}
+],
+"ng": null
+},
+{
+"w": "drop",
+"pos": "verb / noun",
+"vi": "đánh rơi, làm rơi; giảm, sụt (giá, doanh số); (drop off) đưa, gửi lại; sự sụt giảm, cú rơi",
+"ex": "Prices dropped sharply after the holidays.",
+"exVi": "Giá giảm mạnh sau kỳ nghỉ lễ.",
+"lt": [
+{
+"p": "verb",
+"vi": "đánh rơi, làm rơi",
+"ex": "Don't drop the glass!",
+"exVi": "Đừng làm rơi cái ly!"
+},
+{
+"p": "noun",
+"vi": "sự sụt giảm, cú rơi",
+"ex": "The report shows a sharp drop in sales.",
+"exVi": "Báo cáo cho thấy doanh số sụt giảm mạnh."
+}
+],
+"ng": null
+},
+{
+"w": "either",
+"pos": "determiner / adverb / conjunction",
+"vi": "cũng (không); một trong hai; hoặc ... hoặc (either ... or)",
+"ex": "You can pay either by card or in cash.",
+"exVi": "Bạn có thể trả bằng thẻ hoặc tiền mặt.",
+"lt": [
+{
+"p": "determiner",
+"vi": "một trong hai, bên nào cũng",
+"ex": "You can park on either side of the street.",
+"exVi": "Bạn có thể đỗ xe ở bên nào của con phố cũng được."
+},
+{
+"p": "adverb",
+"vi": "cũng không",
+"ex": "Mr. Lee did not attend the meeting, and I did not either.",
+"exVi": "Ông Lee không dự cuộc họp, và tôi cũng không."
+},
+{
+"p": "conjunction",
+"vi": "hoặc ... hoặc (either ... or)",
+"ex": "You can pay either by credit card or by bank transfer.",
+"exVi": "Bạn có thể thanh toán bằng thẻ tín dụng hoặc chuyển khoản."
+}
+],
+"ng": null
+},
+{
+"w": "special",
+"pos": "adjective",
+"vi": "đặc biệt",
+"ex": "The hotel offers a special rate for guests who stay three nights.",
+"exVi": "Khách sạn có giá đặc biệt cho khách ở ba đêm.",
+"lt": null,
+"ng": null
+},
+{
+"w": "fall",
+"pos": "verb / noun",
+"vi": "giảm, sụt (giá, doanh số); ngã, rơi; sự giảm; mùa thu (Mỹ)",
+"ex": "Be careful not to fall on the wet floor.",
+"exVi": "Cẩn thận kẻo ngã trên sàn ướt.",
+"lt": [
+{
+"p": "verb",
+"vi": "ngã, rơi",
+"ex": "Be careful! Don't fall off the ladder.",
+"exVi": "Cẩn thận! Đừng ngã khỏi thang."
+},
+{
+"p": "noun",
+"vi": "mùa thu (Mỹ)",
+"ex": "The new store will open this fall.",
+"exVi": "Cửa hàng mới sẽ khai trương vào mùa thu này."
+}
+],
+"ng": null
+},
+{
+"w": "far",
+"pos": "adjective / adverb",
+"vi": "xa; (đi với so sánh) hơn nhiều (far better); so far: cho đến nay",
+"ex": "Is the station far from here?",
+"exVi": "Nhà ga có xa đây không?",
+"lt": [
+{
+"p": "adjective",
+"vi": "xa, phía xa",
+"ex": "The exit is at the far end of the hall.",
+"exVi": "Lối ra ở phía cuối hội trường."
+},
+{
+"p": "adverb",
+"vi": "xa",
+"ex": "Many employees live far from the office, so they drive to work.",
+"exVi": "Nhiều nhân viên sống xa văn phòng nên họ lái xe đi làm."
+}
+],
+"ng": null
+},
+{
+"w": "warm",
+"pos": "adjective",
+"vi": "ấm; nồng hậu, nhiệt tình (warm welcome)",
+"ex": "Please bring a warm jacket because the factory floor gets cold.",
+"exVi": "Vui lòng mang áo khoác ấm vì xưởng sản xuất khá lạnh.",
+"lt": null,
+"ng": null
+},
+{
+"w": "air",
+"pos": "noun",
+"vi": "không khí",
+"ex": "Please open the windows to let fresh air into the meeting room.",
+"exVi": "Vui lòng mở cửa sổ để không khí trong lành vào phòng họp.",
+"lt": null,
+"ng": null
+},
+{
+"w": "life",
+"pos": "noun",
+"vi": "cuộc sống, cuộc đời; tuổi thọ, thời lượng (pin, sản phẩm)",
+"ex": "Ms. Ito spent most of her working life in the hotel industry.",
+"exVi": "Bà Ito đã dành phần lớn cuộc đời làm việc trong ngành khách sạn.",
+"lt": null,
+"ng": null
+},
+{
+"w": "whom",
+"pos": "pronoun",
+"vi": "ai (tân ngữ, trong câu hỏi); người mà (tân ngữ, trong mệnh đề quan hệ)",
+"ex": "The candidate whom we interviewed on Monday has accepted the job offer.",
+"exVi": "Ứng viên mà chúng tôi phỏng vấn hôm thứ Hai đã nhận lời mời làm việc.",
+"lt": null,
+"ng": null
+},
+{
+"w": "neither",
+"pos": "determiner",
+"vi": "không cái nào (trong hai)",
+"ex": "Neither printer on the third floor is working this morning.",
+"exVi": "Sáng nay cả hai máy in ở tầng ba đều không hoạt động.",
+"lt": null,
+"ng": null
+},
+{
+"w": "wish",
+"pos": "verb",
+"vi": "chúc; mong muốn (wish to); ước",
+"ex": "Many employees wish they could work from home more often.",
+"exVi": "Nhiều nhân viên ước họ có thể làm việc tại nhà thường xuyên hơn.",
+"lt": null,
+"ng": null
+},
+{
+"w": "heat",
+"pos": "noun",
+"vi": "sức nóng, cái nóng; hệ thống sưởi, máy sưởi",
+"ex": "The afternoon heat made the outdoor company picnic uncomfortable for guests.",
+"exVi": "Cái nóng buổi chiều khiến khách dự buổi dã ngoại ngoài trời của công ty thấy khó chịu.",
+"lt": null,
+"ng": null
+},
+{
+"w": "rush",
+"pos": "verb / noun",
+"vi": "vội vã; sự vội vã; gấp (rush order); giờ cao điểm (rush hour)",
+"ex": "Don't rush; we have plenty of time.",
+"exVi": "Đừng vội, chúng ta có nhiều thời gian.",
+"lt": [
+{
+"p": "verb",
+"vi": "vội vã",
+"ex": "Don't rush; we have plenty of time.",
+"exVi": "Đừng vội, chúng ta có nhiều thời gian."
+},
+{
+"p": "noun",
+"vi": "sự vội vã",
+"ex": "There is no rush to finish the report today.",
+"exVi": "Hôm nay không cần vội hoàn thành báo cáo."
+}
+],
+"ng": null
+},
+{
+"w": "recall",
+"pos": "verb / noun",
+"vi": "nhớ lại; thu hồi (sản phẩm); sự thu hồi (sản phẩm)",
+"ex": "The company recalled thousands of faulty heaters last month.",
+"exVi": "Công ty đã thu hồi hàng nghìn máy sưởi lỗi vào tháng trước.",
+"lt": [
+{
+"p": "verb",
+"vi": "nhớ lại",
+"ex": "I can't recall his name.",
+"exVi": "Tôi không nhớ ra tên anh ấy."
+},
+{
+"p": "noun",
+"vi": "sự thu hồi (sản phẩm)",
+"ex": "The company announced a recall of its faulty heaters.",
+"exVi": "Công ty thông báo thu hồi các máy sưởi bị lỗi."
+}
+],
+"ng": null
+},
+{
+"w": "growth",
+"pos": "noun",
+"vi": "sự tăng trưởng",
+"ex": "There has been rapid growth in the number of tourists.",
+"exVi": "Số lượng du khách đã tăng trưởng nhanh.",
+"lt": null,
+"ng": null
+},
+{
+"w": "smooth",
+"pos": "adjective",
+"vi": "suôn sẻ, êm (chuyến đi, quá trình); mịn, trơn",
+"ex": "The new desks have a smooth surface that is easy to clean.",
+"exVi": "Những chiếc bàn mới có mặt bàn nhẵn, dễ lau chùi.",
+"lt": null,
+"ng": null
+},
+{
+"w": "fail",
+"pos": "verb",
+"vi": "thất bại, trượt; hỏng, ngừng hoạt động (máy móc); không (làm được) (fail to do)",
+"ex": "Two of the product samples failed the quality test last week.",
+"exVi": "Tuần trước, hai mẫu sản phẩm đã trượt bài kiểm tra chất lượng.",
+"lt": null,
+"ng": null
+},
+{
+"w": "canvas",
+"pos": "noun",
+"vi": "vải vẽ tranh",
+"ex": "The gallery sold three large paintings on canvas last week.",
+"exVi": "Tuần trước phòng tranh bán được ba bức tranh lớn vẽ trên vải.",
+"lt": null,
+"ng": null
+},
+{
+"w": "campus",
+"pos": "noun",
+"vi": "khuôn viên (trường, công ty), khu làm việc",
+"ex": "The job fair will be held on the university campus next Friday.",
+"exVi": "Hội chợ việc làm sẽ được tổ chức trong khuôn viên trường đại học vào thứ Sáu tới.",
+"lt": null,
+"ng": null
+},
+{
+"w": "belt",
+"pos": "noun",
+"vi": "thắt lưng; dây đai (seat belt: dây an toàn); băng chuyền (conveyor belt)",
+"ex": "He bought a leather belt to wear with his new suit.",
+"exVi": "Anh ấy mua một chiếc thắt lưng da để đeo với bộ vest mới.",
+"lt": null,
+"ng": null
+},
+{
+"w": "alone",
+"pos": "adjective",
+"vi": "một mình",
+"ex": "She was alone in the office when the fire alarm went off.",
+"exVi": "Cô ấy ở một mình trong văn phòng khi chuông báo cháy reo.",
+"lt": null,
+"ng": null
+},
+{
+"w": "silent",
+"pos": "adjective",
+"vi": "im lặng",
+"ex": "Please remain silent while the speaker is giving her presentation.",
+"exVi": "Vui lòng giữ im lặng trong khi diễn giả đang thuyết trình.",
+"lt": null,
+"ng": null
+},
+{
+"w": "artistic",
+"pos": "adjective",
+"vi": "(thuộc) nghệ thuật; có khiếu nghệ thuật",
+"ex": "The job requires artistic skills and computer knowledge.",
+"exVi": "Công việc cần năng khiếu nghệ thuật và kiến thức máy tính.",
+"lt": null,
+"ng": null
+},
+{
+"w": "competition",
+"pos": "noun",
+"vi": "sự cạnh tranh; đối thủ cạnh tranh; cuộc thi",
+"ex": "Our bakery won first prize in a regional competition.",
+"exVi": "Tiệm bánh của chúng tôi đoạt giải nhất một cuộc thi khu vực.",
+"lt": null,
+"ng": null
+},
+{
+"w": "conclude",
+"pos": "verb",
+"vi": "kết thúc; kết luận; ký kết (thỏa thuận)",
+"ex": "We concluded that the plan was too expensive.",
+"exVi": "Chúng tôi kết luận rằng kế hoạch quá tốn kém.",
+"lt": null,
+"ng": null
+},
+{
+"w": "exercise",
+"pos": "noun / verb",
+"vi": "thể dục, bài tập; tập thể dục; thực hiện, vận dụng (exercise caution)",
+"ex": "Doing exercise every day is good for you.",
+"exVi": "Tập thể dục mỗi ngày tốt cho bạn.",
+"lt": [
+{
+"p": "noun",
+"vi": "thể dục, bài tập",
+"ex": "Doing exercise every day is good for you.",
+"exVi": "Tập thể dục mỗi ngày tốt cho bạn."
+},
+{
+"p": "verb",
+"vi": "tập thể dục",
+"ex": "She exercises at the gym every morning.",
+"exVi": "Cô ấy tập thể dục ở phòng gym mỗi sáng."
+}
+],
+"ng": [
+{
+"p": "verb",
+"nh": "THẬN TRỌNG",
+"t": 1,
+"vi": "thực hiện, vận dụng (exercise caution)",
+"ex": "Please exercise caution when walking on wet floors.",
+"exVi": "Vui lòng thận trọng khi đi trên sàn ướt."
+},
+{
+"p": "noun",
+"nh": "THỂ DỤC",
+"vi": "thể dục",
+"ex": "Doing exercise every day is good for you.",
+"exVi": "Tập thể dục mỗi ngày tốt cho bạn."
+},
+{
+"p": "verb",
+"nh": "TẬP THỂ DỤC",
+"vi": "tập thể dục",
+"ex": "She exercises at the gym every morning.",
+"exVi": "Cô ấy tập thể dục ở phòng gym mỗi sáng."
+},
+{
+"p": "noun",
+"nh": "BÀI TẬP",
+"vi": "bài tập",
+"ex": "The workbook has ten exercises in each unit.",
+"exVi": "Sách bài tập có mười bài tập trong mỗi bài học."
+}
+]
+},
+{
+"w": "clause",
+"pos": "noun",
+"vi": "điều khoản (hợp đồng); mệnh đề",
+"ex": "“Because it rained” is a clause.",
+"exVi": "“Because it rained” là một mệnh đề.",
+"lt": null,
+"ng": null
+},
+{
+"w": "escape",
+"pos": "verb",
+"vi": "thoát khỏi, tránh (cái nóng, sự ồn ào); trốn thoát",
+"ex": "Many visitors come to the island to escape the city heat.",
+"exVi": "Nhiều du khách đến đảo để tránh cái nóng thành phố.",
+"lt": null,
+"ng": null
+},
+{
+"w": "compensation",
+"pos": "noun",
+"vi": "tiền bồi thường; thù lao, lương thưởng (compensation package)",
+"ex": "The passengers received compensation for the delay.",
+"exVi": "Hành khách được bồi thường vì chuyến bay trễ.",
+"lt": null,
+"ng": null
+},
+{
+"w": "entertain",
+"pos": "verb",
+"vi": "giải trí, tiếp đãi",
+"ex": "A band will entertain guests during dinner.",
+"exVi": "Một ban nhạc sẽ biểu diễn góp vui cho khách trong bữa tối.",
+"lt": null,
+"ng": null
+},
+{
+"w": "inclusion",
+"pos": "noun",
+"vi": "sự đưa vào, việc có tên trong (danh sách); sự bao gồm; sự hoà nhập",
+"ex": "Inclusion in the business directory is free for members.",
+"exVi": "Hội viên được đưa vào danh bạ doanh nghiệp miễn phí.",
+"lt": null,
+"ng": null
+},
+{
+"w": "removal",
+"pos": "noun",
+"vi": "sự dọn đi, loại bỏ; sự dỡ bỏ, di dời",
+"ex": "Snow removal will begin early tomorrow morning.",
+"exVi": "Việc dọn tuyết sẽ bắt đầu sáng sớm mai.",
+"lt": null,
+"ng": null
+},
+{
+"w": "exclude",
+"pos": "verb",
+"vi": "không bao gồm; loại trừ",
+"ex": "The price excludes tax.",
+"exVi": "Giá chưa bao gồm thuế.",
+"lt": null,
+"ng": null
+},
+{
+"w": "visual",
+"pos": "adjective",
+"vi": "trực quan, bằng hình ảnh; thuộc thị giác",
+"ex": "The presentation used many charts and other visual aids.",
+"exVi": "Bài thuyết trình dùng nhiều biểu đồ và phương tiện trực quan khác.",
+"lt": null,
+"ng": null
+},
+{
+"w": "memory",
+"pos": "noun",
+"vi": "bộ nhớ (máy tính); trí nhớ; kỷ niệm",
+"ex": "This laptop has more memory than the old one.",
+"exVi": "Máy tính xách tay này có bộ nhớ lớn hơn máy cũ.",
+"lt": null,
+"ng": null
+},
+{
+"w": "surprise",
+"pos": "noun",
+"vi": "sự ngạc nhiên; điều bất ngờ",
+"ex": "We had a surprise party for her.",
+"exVi": "Chúng tôi tổ chức tiệc bất ngờ cho cô ấy.",
+"lt": null,
+"ng": null
+},
+{
+"w": "strict",
+"pos": "adjective",
+"vi": "nghiêm ngặt (quy định); nghiêm khắc",
+"ex": "The factory has strict safety rules.",
+"exVi": "Nhà máy có quy định an toàn nghiêm ngặt.",
+"lt": null,
+"ng": null
+},
+{
+"w": "grab",
+"pos": "verb",
+"vi": "chộp lấy; tranh thủ ăn / uống nhanh (grab lunch, grab a coffee)",
+"ex": "Let's grab a quick lunch before the meeting.",
+"exVi": "Mình tranh thủ ăn trưa nhanh trước cuộc họp nhé.",
+"lt": null,
+"ng": null
+},
+{
+"w": "literature",
+"pos": "noun",
+"vi": "tài liệu (giới thiệu sản phẩm, quảng cáo); văn học",
+"ex": "Please read the product literature before using the machine.",
+"exVi": "Vui lòng đọc tài liệu sản phẩm trước khi dùng máy.",
+"lt": null,
+"ng": null
+},
+{
+"w": "freeze",
+"pos": "verb",
+"vi": "đóng băng; tạm ngừng, giữ nguyên (tuyển dụng, lương, giá); lạnh cóng",
+"ex": "The company has decided to freeze hiring until June.",
+"exVi": "Công ty quyết định tạm ngừng tuyển dụng đến tháng Sáu.",
+"lt": null,
+"ng": null
+},
+{
+"w": "blend",
+"pos": "verb",
+"vi": "trộn đều, xay trộn (sinh tố); hoà quyện",
+"ex": "The café blends fresh fruit into smoothies to order.",
+"exVi": "Quán cà phê xay trái cây tươi thành sinh tố theo yêu cầu.",
+"lt": null,
+"ng": null
+},
+{
+"w": "loyalty",
+"pos": "noun",
+"vi": "lòng trung thành; (khách hàng) thân thiết (loyalty card, loyalty program)",
+"ex": "Our loyalty card gives members ten percent off.",
+"exVi": "Thẻ khách hàng thân thiết giúp thành viên được giảm mười phần trăm.",
+"lt": null,
+"ng": null
+},
+{
+"w": "basis",
+"pos": "noun",
+"vi": "cơ sở, nền tảng; on a daily / weekly / regular basis: hằng ngày / hằng tuần / thường xuyên",
+"ex": "We meet on a weekly basis.",
+"exVi": "Chúng tôi gặp nhau hằng tuần.",
+"lt": null,
+"ng": null
+},
+{
+"w": "appreciation",
+"pos": "noun",
+"vi": "lòng biết ơn, sự cảm kích; sự trân trọng; sự hiểu biết",
+"ex": "We gave her flowers as a sign of our appreciation.",
+"exVi": "Chúng tôi tặng hoa cô ấy để tỏ lòng biết ơn.",
+"lt": null,
+"ng": null
+},
+{
+"w": "badly",
+"pos": "adverb",
+"vi": "nặng, nghiêm trọng (badly damaged); tệ, kém",
+"ex": "The package was badly damaged during shipping.",
+"exVi": "Gói hàng bị hư hỏng nặng trong lúc vận chuyển.",
+"lt": null,
+"ng": null
+},
+{
+"w": "parent",
+"pos": "noun",
+"vi": "bố hoặc mẹ; (công ty) mẹ (parent company)",
+"ex": "The parent company owns three hotel chains.",
+"exVi": "Công ty mẹ sở hữu ba chuỗi khách sạn.",
+"lt": null,
+"ng": null
+},
+{
+"w": "earn",
+"pos": "verb",
+"vi": "kiếm (tiền); được, nhận (điểm thưởng, lời khen, danh tiếng)",
+"ex": "Members earn points every time they shop.",
+"exVi": "Thành viên được cộng điểm mỗi lần mua sắm.",
+"lt": null,
+"ng": null
+},
+{
+"w": "attempt",
+"pos": "noun / verb",
+"vi": "nỗ lực, sự cố gắng; cố gắng, thử",
+"ex": "We will attempt to deliver the package again tomorrow.",
+"exVi": "Chúng tôi sẽ cố gắng giao gói hàng lại vào ngày mai.",
+"lt": [
+{
+"p": "noun",
+"vi": "lần thử, nỗ lực, sự cố gắng",
+"ex": "He passed the test at his first attempt.",
+"exVi": "Anh ấy thi đỗ ngay lần đầu."
+},
+{
+"p": "verb",
+"vi": "cố gắng, thử",
+"ex": "We attempted to contact you several times yesterday.",
+"exVi": "Hôm qua chúng tôi đã cố liên lạc với bạn nhiều lần."
+}
+],
+"ng": null
+},
+{
+"w": "brush",
+"pos": "noun / verb",
+"vi": "cọ, bàn chải; chải",
+"ex": "Clean the brushes with water after you finish painting.",
+"exVi": "Rửa cọ bằng nước sau khi vẽ xong.",
+"lt": [
+{
+"p": "noun",
+"vi": "cọ, bàn chải",
+"ex": "Use a soft brush to clean the screen.",
+"exVi": "Dùng cọ mềm để lau màn hình."
+},
+{
+"p": "verb",
+"vi": "chải, quét",
+"ex": "Brush the dust off the shelves every week.",
+"exVi": "Quét bụi trên kệ mỗi tuần."
+}
+],
+"ng": [
+{
+"p": "noun",
+"nh": "CỌ VẼ",
+"vi": "cọ (để quét sơn)",
+"ex": "Clean the brushes with water after you finish painting.",
+"exVi": "Rửa cọ bằng nước sau khi vẽ xong."
+},
+{
+"p": "noun",
+"nh": "BÀN CHẢI",
+"vi": "bàn chải",
+"ex": "Use a soft brush to clean the screen.",
+"exVi": "Dùng bàn chải mềm để lau màn hình."
+},
+{
+"p": "verb",
+"nh": "CHẢI",
+"vi": "chải, quét sạch",
+"ex": "Brush the dust off the shelves every week.",
+"exVi": "Quét bụi trên kệ mỗi tuần."
+}
+]
+},
+{
+"w": "inclination",
+"pos": "noun",
+"vi": "ý muốn, sự sẵn lòng (làm gì); khuynh hướng, thiên hướng",
+"ex": "He showed no inclination to change jobs this year.",
+"exVi": "Anh ấy không có ý định đổi việc trong năm nay.",
+"lt": null,
+"ng": null
+},
+{
+"w": "helper",
+"pos": "noun",
+"vi": "người giúp đỡ, người phụ giúp; tình nguyện viên",
+"ex": "We need ten helpers for the charity dinner.",
+"exVi": "Chúng tôi cần mười người giúp cho bữa tiệc từ thiện.",
+"lt": null,
+"ng": null
+},
+{
+"w": "pantry",
+"pos": "noun",
+"vi": "phòng pha chế, phòng đựng đồ ăn (ở văn phòng); tủ đựng thực phẩm",
+"ex": "Snacks and drinks are kept in the office pantry.",
+"exVi": "Đồ ăn nhẹ và nước uống để trong phòng đựng đồ ăn của văn phòng.",
+"lt": null,
+"ng": null
+},
+{
+"w": "peak",
+"pos": "noun / verb",
+"vi": "cao điểm, đỉnh điểm (peak season: mùa cao điểm); đỉnh núi; đạt đỉnh",
+"ex": "Traffic reaches its peak at five o'clock.",
+"exVi": "Giao thông đạt đỉnh điểm lúc năm giờ.",
+"lt": [
+{
+"p": "noun",
+"vi": "đỉnh cao, thời điểm tốt nhất; đỉnh núi",
+"ex": "Traffic reaches its peak at five o'clock.",
+"exVi": "Giao thông đạt đỉnh điểm lúc năm giờ."
+},
+{
+"p": "verb",
+"vi": "đạt đỉnh",
+"ex": "Online sales usually peak in the week before holidays.",
+"exVi": "Doanh số trực tuyến thường đạt đỉnh trong tuần trước kỳ nghỉ."
+}
+],
+"ng": null
+},
+{
+"w": "courtesy",
+"pos": "noun",
+"vi": "phép lịch sự; (dịch vụ) miễn phí, phục vụ khách (courtesy shuttle: xe đưa đón miễn phí); thiện chí",
+"ex": "Coffee is provided as a courtesy to our guests.",
+"exVi": "Cà phê được mời như một sự ưu đãi cho khách.",
+"lt": null,
+"ng": null
+},
+{
+"w": "toward",
+"pos": "preposition",
+"vi": "về phía, hướng tới; gần, vào khoảng (toward the end of: gần cuối); để góp vào, dùng cho (khoản chi)",
+"ex": "The bus is heading toward the airport.",
+"exVi": "Xe buýt đang đi về phía sân bay.",
+"lt": null,
+"ng": null
+},
+{
+"w": "navigate",
+"pos": "verb",
+"vi": "điều hướng, thao tác (trên trang web, phần mềm); tìm đường",
+"ex": "The tutorial shows you how to navigate the new software.",
+"exVi": "Phần hướng dẫn chỉ cách sử dụng phần mềm mới.",
+"lt": null,
+"ng": null
+},
+{
+"w": "admire",
+"pos": "verb",
+"vi": "ngắm, chiêm ngưỡng (cảnh, tác phẩm); ngưỡng mộ, khâm phục",
+"ex": "Many staff admire the director's honest style.",
+"exVi": "Nhiều nhân viên ngưỡng mộ phong cách trung thực của giám đốc.",
+"lt": null,
+"ng": null
+},
+{
+"w": "drew",
+"pos": "verb",
+"vi": "thu hút (drew a crowd); bốc (thăm), rút; vẽ",
+"ex": "She drew a card from the box to pick the winner.",
+"exVi": "Cô ấy rút một lá thăm trong hộp để chọn người thắng.",
+"lt": null,
+"ng": null
+},
+{
+"w": "honor",
+"pos": "verb / noun",
+"vi": "vinh danh; thực hiện đúng (cam kết, ưu đãi); danh dự",
+"ex": "The company honored her with an award for service.",
+"exVi": "Công ty vinh danh cô ấy bằng một giải thưởng cống hiến.",
+"lt": [
+{
+"p": "verb",
+"vi": "vinh danh; thực hiện đúng",
+"ex": "The company honored her with an award.",
+"exVi": "Công ty vinh danh cô ấy bằng một giải thưởng."
+},
+{
+"p": "noun",
+"vi": "danh dự, vinh dự",
+"ex": "It is an honor to speak at this event.",
+"exVi": "Thật vinh dự khi được phát biểu tại sự kiện này."
+}
+],
+"ng": [
+{
+"p": "verb",
+"nh": "VINH DANH",
+"t": 1,
+"vi": "vinh danh",
+"ex": "The company honored her with an award for service.",
+"exVi": "Công ty vinh danh cô ấy bằng một giải thưởng cống hiến."
+},
+{
+"p": "verb",
+"nh": "THỰC HIỆN ĐÚNG",
+"t": 1,
+"vi": "chấp nhận, thực hiện đúng (phiếu, ưu đãi, cam kết)",
+"ex": "The store will honor the coupon until Friday.",
+"exVi": "Cửa hàng sẽ chấp nhận phiếu giảm giá đến thứ Sáu."
+},
+{
+"p": "noun",
+"nh": "DANH DỰ",
+"t": 1,
+"vi": "danh dự, vinh dự",
+"ex": "It is an honor to speak at this event.",
+"exVi": "Thật vinh dự khi được phát biểu tại sự kiện này."
+}
+]
+},
+{
+"w": "kit",
+"pos": "noun",
+"vi": "bộ đồ dùng, bộ tài liệu (welcome kit, press kit); bộ dụng cụ; bộ nguyên liệu",
+"ex": "Every new employee receives a welcome kit.",
+"exVi": "Mỗi nhân viên mới nhận một bộ quà chào mừng.",
+"lt": null,
+"ng": null
+},
+{
+"w": "holder",
+"pos": "noun",
+"vi": "người giữ, người sở hữu (pass holder: người có thẻ); giá đỡ, đồ đựng",
+"ex": "Pass holders may enter the gym before opening hours.",
+"exVi": "Người có thẻ được vào phòng tập trước giờ mở cửa.",
+"lt": null,
+"ng": null
+},
+{
+"w": "whatever",
+"pos": "pronoun / determiner",
+"vi": "bất cứ cái gì",
+"ex": "Whatever you decide, please tell me by Friday.",
+"exVi": "Bạn quyết định thế nào cũng được, hãy báo tôi trước thứ Sáu.",
+"lt": [
+{
+"p": "pronoun",
+"vi": "bất cứ điều gì",
+"ex": "Whatever you decide, please tell me by Friday.",
+"exVi": "Dù bạn quyết định điều gì, xin hãy báo tôi trước thứ Sáu."
+},
+{
+"p": "determiner",
+"vi": "bất kỳ … nào",
+"ex": "Use whatever tools you need to finish the job.",
+"exVi": "Hãy dùng bất kỳ dụng cụ nào bạn cần để xong việc."
+}
+],
+"ng": [
+{
+"p": "pronoun",
+"nh": "ĐIỀU GÌ",
+"t": 1,
+"vi": "bất cứ điều gì",
+"ex": "Whatever you decide, please tell me by Friday.",
+"exVi": "Dù bạn quyết định điều gì, xin hãy báo tôi trước thứ Sáu."
+},
+{
+"p": "determiner",
+"nh": "BẤT KỲ",
+"t": 1,
+"vi": "bất kỳ … nào",
+"ex": "Use whatever tools you need to finish the job.",
+"exVi": "Hãy dùng bất kỳ dụng cụ nào bạn cần để xong việc."
+}
+]
+},
+{
+"w": "edge",
+"pos": "noun / verb",
+"vi": "lợi thế; cạnh, mép; nhích dần",
+"ex": "Sand the edges of the table so they are smooth.",
+"exVi": "Hãy chà nhẵn các cạnh bàn cho mịn.",
+"lt": [
+{
+"p": "noun",
+"vi": "cạnh, mép",
+"ex": "Sand the edges of the table so they are smooth.",
+"exVi": "Hãy chà nhẵn các cạnh bàn cho mịn."
+},
+{
+"p": "verb",
+"vi": "nhích dần",
+"ex": "Prices edged up slightly in the last quarter.",
+"exVi": "Giá nhích lên nhẹ trong quý vừa rồi."
+}
+],
+"ng": [
+{
+"p": "noun",
+"nh": "LỢI THẾ",
+"t": 1,
+"vi": "lợi thế (có lợi thế hơn)",
+"ex": "Fast delivery gives us an edge over our rivals.",
+"exVi": "Giao hàng nhanh cho chúng tôi lợi thế hơn đối thủ."
+},
+{
+"p": "verb",
+"nh": "NHÍCH",
+"t": 1,
+"vi": "nhích dần (lên, xuống)",
+"ex": "Prices edged up slightly in the last quarter.",
+"exVi": "Giá nhích lên nhẹ trong quý vừa rồi."
+},
+{
+"p": "noun",
+"nh": "MÉP",
+"vi": "cạnh, mép",
+"ex": "Sand the edges of the table so they are smooth.",
+"exVi": "Hãy chà nhẵn các cạnh bàn cho mịn."
+}
+]
+},
+{
+"w": "stem",
+"pos": "noun / verb",
+"vi": "bắt nguồn từ (stem from); ngăn chặn; thân, cuống (cây)",
+"ex": "Cut the stems before putting the flowers in water.",
+"exVi": "Hãy cắt thân hoa trước khi cắm vào nước.",
+"lt": [
+{
+"p": "noun",
+"vi": "thân, cuống (cây)",
+"ex": "Cut the stems before putting the flowers in water.",
+"exVi": "Hãy cắt thân hoa trước khi cắm vào nước."
+},
+{
+"p": "verb",
+"vi": "ngăn chặn; bắt nguồn từ",
+"ex": "New rules aim to stem the loss of customers.",
+"exVi": "Quy định mới nhằm ngăn việc mất khách hàng."
+}
+],
+"ng": [
+{
+"p": "verb",
+"nh": "BẮT NGUỒN",
+"t": 1,
+"vi": "bắt nguồn từ (stem from)",
+"ex": "Most delays stem from late approvals.",
+"exVi": "Hầu hết sự chậm trễ bắt nguồn từ việc duyệt muộn."
+},
+{
+"p": "verb",
+"nh": "NGĂN CHẶN",
+"t": 1,
+"vi": "ngăn chặn",
+"ex": "New rules aim to stem the loss of customers.",
+"exVi": "Quy định mới nhằm ngăn việc mất khách hàng."
+},
+{
+"p": "noun",
+"nh": "THÂN CÂY",
+"vi": "thân, cuống (cây)",
+"ex": "Cut the stems before putting the flowers in water.",
+"exVi": "Hãy cắt thân hoa trước khi cắm vào nước."
+}
+]
+},
+{
+"w": "proceed",
+"pos": "verb",
+"vi": "tiến hành, tiếp tục; đi tới (proceed to)",
+"ex": "Please proceed to the gate when your row is called.",
+"exVi": "Xin hãy đến cổng khi hàng ghế của bạn được gọi.",
+"lt": null,
+"ng": null
+},
+{
+"w": "recommendation",
+"pos": "noun",
+"vi": "đề xuất, khuyến nghị, lời khuyên; sự giới thiệu (thư giới thiệu)",
+"ex": "The consultant made three recommendations to cut costs.",
+"exVi": "Chuyên gia tư vấn đưa ra ba đề xuất để cắt giảm chi phí.",
+"lt": null,
+"ng": null
+},
+{
+"w": "spiral",
+"pos": "noun / adjective",
+"vi": "hình xoắn ốc; xoắn",
+"ex": "The notebook has a spiral binding along the edge.",
+"exVi": "Cuốn sổ có gáy lò xo xoắn ở mép.",
+"lt": [
+{
+"p": "noun",
+"vi": "vòng xoáy (đi xuống); hình xoắn ốc",
+"ex": "Prices went into a downward spiral last year.",
+"exVi": "Giá cả rơi vào vòng xoáy đi xuống năm ngoái."
+},
+{
+"p": "adjective",
+"vi": "xoắn ốc, lò xo",
+"ex": "The notebook has a spiral binding along the edge.",
+"exVi": "Cuốn sổ có gáy lò xo xoắn ở mép."
+}
+],
+"ng": [
+{
+"p": "noun",
+"nh": "VÒNG XOÁY",
+"t": 1,
+"vi": "vòng xoáy (đi xuống)",
+"ex": "Prices went into a downward spiral last year.",
+"exVi": "Giá cả rơi vào vòng xoáy đi xuống năm ngoái."
+},
+{
+"p": "adjective",
+"nh": "LÒ XO",
+"vi": "xoắn ốc, lò xo",
+"ex": "The notebook has a spiral binding along the edge.",
+"exVi": "Cuốn sổ có gáy lò xo xoắn ở mép."
+},
+{
+"p": "noun",
+"nh": "XOẮN ỐC",
+"vi": "hình xoắn ốc",
+"ex": "The stairs wind up in a tall spiral.",
+"exVi": "Cầu thang uốn lên thành một vòng xoắn ốc cao."
+}
+]
+},
+{
+"w": "curate",
+"pos": "verb",
+"vi": "tuyển chọn, biên tập",
+"ex": "The museum curated an exhibit of local photography.",
+"exVi": "Bảo tàng đã tuyển chọn tác phẩm cho một triển lãm nhiếp ảnh địa phương.",
+"lt": null,
+"ng": null
+},
+{
+"w": "acknowledge",
+"pos": "verb",
+"vi": "ghi nhận; xác nhận (đã nhận: acknowledge receipt of); thừa nhận",
+"ex": "We acknowledge your hard work on this project.",
+"exVi": "Chúng tôi ghi nhận sự nỗ lực của bạn trong dự án này.",
+"lt": null,
+"ng": null
+},
+{
+"w": "critical",
+"pos": "adjective",
+"vi": "then chốt, cực kỳ quan trọng; chỉ trích, phê bình; (đánh giá) kỹ lưỡng",
+"ex": "Meeting this deadline is critical to keeping our biggest client.",
+"exVi": "Kịp hạn chót này là điều then chốt để giữ khách hàng lớn nhất.",
+"lt": null,
+"ng": [
+{
+"p": "adjective",
+"nh": "THEN CHỐT",
+"t": 1,
+"vi": "then chốt, cực kỳ quan trọng",
+"ex": "Speed is critical when we handle urgent orders.",
+"exVi": "Tốc độ là then chốt khi chúng tôi xử lý đơn gấp."
+},
+{
+"p": "adjective",
+"nh": "TINH TƯỜNG",
+"t": 1,
+"vi": "tinh tường, đánh giá kỹ lưỡng",
+"ex": "A critical review of the budget revealed several errors.",
+"exVi": "Bản rà soát kỹ ngân sách phát hiện nhiều lỗi."
+},
+{
+"p": "adjective",
+"nh": "PHÊ BÌNH",
+"vi": "phê bình, chê trách",
+"ex": "The article was critical of the company's new policy.",
+"exVi": "Bài báo chỉ trích chính sách mới của công ty."
+}
+]
+},
+{
+"w": "deceptively",
+"pos": "adverb",
+"vi": "một cách đánh lừa",
+"ex": "The small box is deceptively heavy for its size.",
+"exVi": "Chiếc hộp nhỏ trông vậy mà nặng hơn nhiều so với kích cỡ của nó.",
+"lt": null,
+"ng": null
+},
+{
+"w": "planner",
+"pos": "noun",
+"vi": "người lập kế hoạch, người tổ chức (event planner); sổ kế hoạch",
+"ex": "Event planners must be good at managing time.",
+"exVi": "Người tổ chức sự kiện phải giỏi quản lý thời gian.",
+"lt": null,
+"ng": null
+},
+{
+"w": "apart",
+"pos": "adverb",
+"vi": "cách xa, cách nhau; riêng ra; apart from: ngoài … ra",
+"ex": "The two offices are ten kilometers apart.",
+"exVi": "Hai văn phòng cách nhau mười ki-lô-mét.",
+"lt": null,
+"ng": null
+},
+{
+"w": "get",
+"pos": "verb",
+"vi": "nhận được, có được; đến (get to); trở nên (get + tính từ)",
+"ex": "The team has gotten good news from the client.",
+"exVi": "Nhóm đã nhận được tin tốt từ khách hàng.",
+"lt": null,
+"ng": null
+},
+{
+"w": "administrator",
+"pos": "noun",
+"vi": "người quản lý, quản trị viên; người quản lý hành chính",
+"ex": "The system administrator reset my password this morning.",
+"exVi": "Quản trị viên hệ thống đã đặt lại mật khẩu của tôi sáng nay.",
+"lt": null,
+"ng": null
+},
+{
+"w": "capture",
+"pos": "verb / noun",
+"vi": "nắm bắt, ghi lại; giành, chiếm (thị phần); sự bắt giữ",
+"ex": "The photo captures the mood of the event.",
+"exVi": "Bức ảnh ghi lại không khí của sự kiện.",
+"lt": [
+{
+"p": "verb",
+"vi": "nắm bắt, ghi lại",
+"ex": "The photo captures the mood of the event.",
+"exVi": "Bức ảnh ghi lại không khí của sự kiện."
+},
+{
+"p": "noun",
+"vi": "sự bắt giữ, sự ghi lại",
+"ex": "Screen capture software is useful for training videos.",
+"exVi": "Phần mềm ghi màn hình hữu ích cho video đào tạo."
+}
+],
+"ng": [
+{
+"p": "verb",
+"nh": "NẮM BẮT",
+"t": 1,
+"vi": "nắm bắt, ghi lại",
+"ex": "The photo captures the mood of the event.",
+"exVi": "Bức ảnh ghi lại không khí của sự kiện."
+},
+{
+"p": "noun",
+"nh": "GHI LẠI",
+"t": 1,
+"vi": "sự ghi lại (hình, dữ liệu)",
+"ex": "Screen capture software is useful for training videos.",
+"exVi": "Phần mềm ghi màn hình hữu ích cho video đào tạo."
+},
+{
+"p": "noun",
+"nh": "BẮT GIỮ",
+"vi": "sự bắt giữ",
+"ex": "The capture of the thief was reported on the news.",
+"exVi": "Việc bắt giữ tên trộm được đưa trên bản tin."
+}
+]
+},
+{
+"w": "tear",
+"pos": "verb / noun",
+"vi": "xé, làm rách; vết rách (wear and tear: hao mòn); nước mắt",
+"ex": "The wind has torn the banner from the building.",
+"exVi": "Gió đã xé tấm băng rôn khỏi tòa nhà.",
+"lt": [
+{
+"p": "verb",
+"vi": "xé, làm rách",
+"ex": "Be careful not to tear the receipt.",
+"exVi": "Cẩn thận đừng làm rách hoá đơn."
+},
+{
+"p": "noun",
+"vi": "nước mắt (đọc /tɪə(r)/)",
+"ex": "She smiled through her tears.",
+"exVi": "Cô ấy mỉm cười trong nước mắt."
+}
+],
+"ng": [
+{
+"p": "verb",
+"nh": "XÉ",
+"vi": "xé, làm rách",
+"ex": "Be careful not to tear the receipt.",
+"exVi": "Cẩn thận đừng làm rách hoá đơn."
+},
+{
+"p": "noun",
+"nh": "NƯỚC MẮT",
+"vi": "nước mắt (đọc /tɪə(r)/)",
+"ex": "She smiled through her tears.",
+"exVi": "Cô ấy mỉm cười trong nước mắt."
+}
+]
+},
+{
+"w": "patch",
+"pos": "verb / noun",
+"vi": "vá; miếng vá; bản vá (phần mềm); mảng, vệt",
+"ex": "Crews will patch the holes in the road tomorrow.",
+"exVi": "Các đội sẽ vá những ổ gà trên đường vào ngày mai.",
+"lt": [
+{
+"p": "verb",
+"vi": "vá, chắp vá",
+"ex": "Crews will patch the holes in the road tomorrow.",
+"exVi": "Các đội sẽ vá những ổ gà trên đường vào ngày mai."
+},
+{
+"p": "noun",
+"vi": "miếng vá; mảng",
+"ex": "There is a wet patch on the floor near the door.",
+"exVi": "Có một mảng ướt trên sàn gần cửa."
+}
+],
+"ng": [
+{
+"p": "noun",
+"nh": "BẢN VÁ",
+"t": 1,
+"vi": "bản vá (phần mềm)",
+"ex": "The IT team released a patch to fix the security problem.",
+"exVi": "Nhóm CNTT phát hành bản vá để sửa lỗi bảo mật."
+},
+{
+"p": "verb",
+"nh": "VÁ",
+"vi": "vá, chắp vá",
+"ex": "Crews will patch the holes in the road tomorrow.",
+"exVi": "Các đội sẽ vá những ổ gà trên đường vào ngày mai."
+},
+{
+"p": "noun",
+"nh": "MIẾNG VÁ",
+"vi": "miếng vá",
+"ex": "Sew a patch over the hole in the jacket.",
+"exVi": "Hãy khâu một miếng vá lên chỗ thủng của áo khoác."
+},
+{
+"p": "noun",
+"nh": "MẢNG",
+"vi": "mảng, vệt",
+"ex": "There is a wet patch on the floor near the door.",
+"exVi": "Có một mảng ướt trên sàn gần cửa."
+}
+]
+},
+{
+"w": "bump",
+"pos": "noun / verb",
+"vi": "chỗ xóc, cú va; sự tăng nhẹ (bump in sales); va, đụng",
+"ex": "The new tires absorb bumps on rough roads.",
+"exVi": "Lốp mới hấp thụ các cú xóc trên đường gồ ghề.",
+"lt": [
+{
+"p": "noun",
+"vi": "chỗ gồ, cú xóc",
+"ex": "The new tires absorb bumps on rough roads.",
+"exVi": "Lốp mới hấp thụ các cú xóc trên đường gồ ghề."
+},
+{
+"p": "verb",
+"vi": "va, đụng",
+"ex": "Please do not bump the shelf while moving boxes.",
+"exVi": "Xin đừng va vào kệ khi chuyển thùng."
+}
+],
+"ng": [
+{
+"p": "noun",
+"nh": "TĂNG NHẸ",
+"t": 1,
+"vi": "sự tăng nhẹ (doanh số)",
+"ex": "The new ad caused a bump in sales.",
+"exVi": "Quảng cáo mới làm doanh số tăng nhẹ."
+},
+{
+"p": "noun",
+"nh": "CHỖ XÓC",
+"vi": "chỗ gồ, cú xóc",
+"ex": "The new tires absorb bumps on rough roads.",
+"exVi": "Lốp mới hấp thụ các cú xóc trên đường gồ ghề."
+},
+{
+"p": "verb",
+"nh": "VA",
+"vi": "va, đụng",
+"ex": "Please do not bump the shelf while moving boxes.",
+"exVi": "Xin đừng va vào kệ khi chuyển thùng."
+}
+]
+},
+{
+"w": "stabilization",
+"pos": "noun",
+"vi": "sự làm ổn định, bình ổn; chống rung (image stabilization)",
+"ex": "The camera has image stabilization for steady video.",
+"exVi": "Máy ảnh có chống rung để quay hình ổn định.",
+"lt": null,
+"ng": null
+},
+{
+"w": "styling",
+"pos": "noun",
+"vi": "kiểu cách; tạo mẫu",
+"ex": "The salon offers hair styling for guests before the gala dinner.",
+"exVi": "Tiệm làm tóc có dịch vụ tạo kiểu tóc cho khách trước buổi dạ tiệc.",
+"lt": null,
+"ng": null
+},
+{
+"w": "administer",
+"pos": "verb",
+"vi": "quản lý, điều hành; tổ chức, tiến hành (bài kiểm tra, khảo sát); cho dùng (thuốc)",
+"ex": "The nurse administered the medicine twice a day.",
+"exVi": "Y tá cho dùng thuốc hai lần mỗi ngày.",
+"lt": null,
+"ng": null
+},
+{
+"w": "pattern",
+"pos": "noun",
+"vi": "xu hướng, quy luật, khuôn mẫu; mẫu, họa tiết, hoa văn",
+"ex": "The data shows a clear pattern in customer orders.",
+"exVi": "Dữ liệu cho thấy một mô hình rõ ràng trong đơn hàng.",
+"lt": null,
+"ng": null
+},
+{
+"w": "repurpose",
+"pos": "verb",
+"vi": "dùng lại cho mục đích khác",
+"ex": "They are repurposing old warehouses as studios.",
+"exVi": "Họ đang dùng lại các nhà kho cũ làm xưởng sáng tác.",
+"lt": null,
+"ng": null
+},
+{
+"w": "referable",
+"pos": "adjective",
+"vi": "có thể chuyển đến (cấp, bộ phận khác); có thể quy cho",
+"ex": "The issue is referable to the legal department.",
+"exVi": "Vấn đề có thể chuyển cho bộ phận pháp lý.",
+"lt": null,
+"ng": null
+},
+{
+"w": "biography",
+"pos": "noun",
+"vi": "tiểu sử, sách tiểu sử",
+"ex": "She is writing a biography of a famous inventor.",
+"exVi": "Cô ấy đang viết tiểu sử của một nhà phát minh nổi tiếng.",
+"lt": null,
+"ng": null
+},
+{
+"w": "custom",
+"pos": "adjective / noun",
+"vi": "đặt làm riêng; phong tục; (customs) hải quan",
+"ex": "The shop makes custom furniture to fit any room.",
+"exVi": "Cửa hàng làm đồ nội thất đặt riêng vừa mọi phòng.",
+"lt": [
+{
+"p": "adjective",
+"vi": "đặt làm riêng",
+"ex": "The shop makes custom furniture to fit any room.",
+"exVi": "Cửa hàng làm đồ nội thất đặt riêng vừa mọi phòng."
+},
+{
+"p": "noun",
+"vi": "phong tục, tập quán",
+"ex": "It is a custom to exchange cards at the new year.",
+"exVi": "Trao đổi thiệp vào dịp năm mới là một phong tục."
+}
+],
+"ng": [
+{
+"p": "adjective",
+"nh": "ĐẶT LÀM",
+"t": 1,
+"vi": "đặt làm riêng",
+"ex": "The shop makes custom furniture to fit any room.",
+"exVi": "Cửa hàng làm đồ nội thất đặt riêng vừa mọi phòng."
+},
+{
+"p": "noun",
+"nh": "HẢI QUAN",
+"t": 1,
+"vi": "(customs) hải quan",
+"ex": "Passengers must go through customs before leaving the airport.",
+"exVi": "Hành khách phải qua hải quan trước khi rời sân bay."
+},
+{
+"p": "noun",
+"nh": "PHONG TỤC",
+"vi": "phong tục, tập quán",
+"ex": "It is a custom to exchange cards at the new year.",
+"exVi": "Trao đổi thiệp vào dịp năm mới là một phong tục."
+}
+]
+},
+{
+"w": "establishment",
+"pos": "noun",
+"vi": "cơ sở (kinh doanh), tổ chức; sự thành lập",
+"ex": "Several establishments on this street accept the card.",
+"exVi": "Nhiều cơ sở trên con phố này nhận thẻ.",
+"lt": null,
+"ng": null
+},
+{
+"w": "lay",
+"pos": "verb",
+"vi": "đặt, xếp, trải; (lay off) cho nghỉ việc, sa thải",
+"ex": "Workers laid new cables under the street.",
+"exVi": "Công nhân đã đặt cáp mới dưới đường.",
+"lt": null,
+"ng": null
+},
+{
+"w": "contrary",
+"pos": "adjective / noun",
+"vi": "trái ngược",
+"ex": "Contrary to reports, the store will remain open.",
+"exVi": "Trái với các báo cáo, cửa hàng vẫn mở cửa.",
+"lt": [
+{
+"p": "adjective",
+"vi": "trái ngược",
+"ex": "The results were contrary to our expectations.",
+"exVi": "Kết quả trái với kỳ vọng của chúng tôi."
+},
+{
+"p": "noun",
+"vi": "điều trái ngược",
+"ex": "The manager did not object; on the contrary, she supported the plan.",
+"exVi": "Quản lý không phản đối; ngược lại, bà ủng hộ kế hoạch."
+}
+],
+"ng": [
+{
+"p": "adjective",
+"nh": "TRÁI VỚI",
+"t": 1,
+"vi": "trái với (contrary to)",
+"ex": "Contrary to reports, the store will remain open.",
+"exVi": "Trái với các báo cáo, cửa hàng vẫn mở cửa."
+},
+{
+"p": "adjective",
+"nh": "TRÁI NGƯỢC",
+"vi": "trái ngược",
+"ex": "The results were contrary to our expectations.",
+"exVi": "Kết quả trái với kỳ vọng của chúng tôi."
+},
+{
+"p": "noun",
+"nh": "NGƯỢC LẠI",
+"vi": "điều trái ngược",
+"ex": "The manager did not object; on the contrary, she supported the plan.",
+"exVi": "Quản lý không phản đối; ngược lại, bà ủng hộ kế hoạch."
+}
+]
+},
+{
+"w": "composition",
+"pos": "noun",
+"vi": "tác phẩm; thành phần",
+"ex": "The orchestra played a new composition by a local composer.",
+"exVi": "Dàn nhạc chơi một tác phẩm mới của một nhạc sĩ địa phương.",
+"lt": null,
+"ng": null
+},
+{
+"w": "sustainer",
+"pos": "noun",
+"vi": "người ủng hộ, nhà tài trợ định kỳ; người duy trì",
+"ex": "She is a sustainer of the local arts fund.",
+"exVi": "Bà là người duy trì quỹ nghệ thuật địa phương.",
+"lt": null,
+"ng": null
+},
+{
+"w": "specialise",
+"pos": "verb",
+"vi": "chuyên về",
+"ex": "The shop specialises in handmade furniture for small offices.",
+"exVi": "Cửa hàng chuyên về đồ nội thất làm thủ công cho văn phòng nhỏ.",
+"lt": null,
+"ng": null
+},
+{
+"w": "gain",
+"pos": "verb / noun",
+"vi": "đạt được, thu được; tăng (giá trị); lợi ích, mức tăng",
+"ex": "Interns gain valuable experience during the summer.",
+"exVi": "Thực tập sinh thu được kinh nghiệm quý giá trong mùa hè.",
+"lt": [
+{
+"p": "verb",
+"vi": "đạt được, thu được",
+"ex": "Interns gain valuable experience during the summer.",
+"exVi": "Thực tập sinh thu được kinh nghiệm quý giá trong mùa hè."
+},
+{
+"p": "noun",
+"vi": "lợi ích; mức tăng",
+"ex": "The company reported a small gain in profits.",
+"exVi": "Công ty báo cáo lợi nhuận tăng nhẹ."
+}
+],
+"ng": [
+{
+"p": "verb",
+"nh": "ĐẠT ĐƯỢC",
+"t": 1,
+"vi": "đạt được, thu được",
+"ex": "Interns gain valuable experience during the summer.",
+"exVi": "Thực tập sinh thu được kinh nghiệm quý giá trong mùa hè."
+},
+{
+"p": "noun",
+"nh": "MỨC TĂNG",
+"t": 1,
+"vi": "mức tăng, khoản lời",
+"ex": "The company reported a small gain in profits.",
+"exVi": "Công ty báo cáo lợi nhuận tăng nhẹ."
+},
+{
+"p": "noun",
+"nh": "LỢI ÍCH",
+"vi": "lợi ích",
+"ex": "Any gains from the merger will be shared with employees.",
+"exVi": "Mọi lợi ích từ vụ sáp nhập sẽ được chia cho nhân viên."
+}
+]
+},
+{
+"w": "introductory",
+"pos": "adjective",
+"vi": "giới thiệu, mở đầu; nhập môn (khóa học); ưu đãi ra mắt (introductory offer / price)",
+"ex": "The introductory course is free for new members.",
+"exVi": "Khóa học nhập môn miễn phí cho hội viên mới.",
+"lt": null,
+"ng": null
+},
+{
+"w": "engaged",
+"pos": "adjective",
+"vi": "tham gia (engaged in), gắn bó, chú tâm, hứng thú; đang bận (máy, đường dây); đã đính hôn",
+"ex": "Please keep customers engaged during the long wait.",
+"exVi": "Hãy giữ cho khách hàng hứng thú trong lúc chờ lâu.",
+"lt": null,
+"ng": null
+},
+{
+"w": "training",
+"pos": "noun",
+"vi": "sự đào tạo, huấn luyện; buổi / khóa đào tạo (training session / course)",
+"ex": "The next training session will take place on Friday morning.",
+"exVi": "Buổi đào tạo tiếp theo sẽ diễn ra vào sáng thứ Sáu.",
+"lt": null,
+"ng": null
+},
+{
+"w": "predecessor",
+"pos": "noun",
+"vi": "người tiền nhiệm; phiên bản / mẫu trước (của sản phẩm)",
+"ex": "My predecessor left detailed notes for me.",
+"exVi": "Người tiền nhiệm của tôi để lại ghi chú chi tiết cho tôi.",
+"lt": null,
+"ng": null
+},
+{
+"w": "liberty",
+"pos": "noun",
+"vi": "sự tự do; (take the liberty of) mạn phép, tự ý làm",
+"ex": "I took the liberty of booking the meeting room.",
+"exVi": "Tôi tự ý đặt phòng họp trước.",
+"lt": null,
+"ng": null
+},
+{
+"w": "obedient",
+"pos": "adjective",
+"vi": "vâng lời, biết nghe lời",
+"ex": "The hotel welcomes small, obedient dogs in guest rooms.",
+"exVi": "Khách sạn cho phép chó nhỏ, biết nghe lời ở trong phòng nghỉ.",
+"lt": null,
+"ng": null
+},
+{
+"w": "hiker",
+"pos": "noun",
+"vi": "người đi bộ đường dài",
+"ex": "Hikers must register at the park office before starting the trail.",
+"exVi": "Người đi bộ đường dài phải đăng ký tại văn phòng công viên trước khi vào đường mòn.",
+"lt": null,
+"ng": null
+},
+{
+"w": "diversion",
+"pos": "noun",
+"vi": "đường vòng, sự chuyển hướng (giao thông); trò giải trí",
+"ex": "A road diversion added twenty minutes to our trip.",
+"exVi": "Đoạn đường vòng làm chuyến đi dài thêm hai mươi phút.",
+"lt": null,
+"ng": null
+},
+{
+"w": "luxury",
+"pos": "noun",
+"vi": "sự xa xỉ, đồ xa xỉ; (trước danh từ) sang trọng, cao cấp",
+"ex": "The resort offers luxury rooms with sea views.",
+"exVi": "Khu nghỉ dưỡng có các phòng sang trọng nhìn ra biển.",
+"lt": null,
+"ng": null
+},
+{
+"w": "cone",
+"pos": "noun",
+"vi": "ốc quế; cọc tiêu giao thông; hình nón",
+"ex": "Children can order ice cream in cups or cones.",
+"exVi": "Trẻ em có thể gọi kem trong ly hoặc ốc quế.",
+"lt": null,
+"ng": null
+},
+{
+"w": "rehire",
+"pos": "verb",
+"vi": "thuê lại",
+"ex": "The company rehired several seasonal workers before the holiday rush.",
+"exVi": "Công ty thuê lại vài công nhân thời vụ trước đợt cao điểm mùa lễ.",
+"lt": null,
+"ng": null
+},
+{
+"w": "cabin",
+"pos": "noun",
+"vi": "khoang (máy bay); cabin",
+"ex": "Passengers may bring one small bag into the cabin.",
+"exVi": "Hành khách được mang một túi nhỏ vào khoang máy bay.",
+"lt": null,
+"ng": null
+},
+{
+"w": "input",
+"pos": "noun / verb",
+"vi": "ý kiến đóng góp; dữ liệu nhập",
+"ex": "We welcome your input on the new design.",
+"exVi": "Chúng tôi hoan nghênh ý kiến của bạn về thiết kế mới.",
+"lt": [
+{
+"p": "noun",
+"vi": "ý kiến đóng góp; dữ liệu",
+"ex": "The software needs more input from users.",
+"exVi": "Phần mềm cần thêm ý kiến từ người dùng."
+},
+{
+"p": "verb",
+"vi": "nhập (dữ liệu)",
+"ex": "Please input the figures into the sheet.",
+"exVi": "Vui lòng nhập số liệu vào bảng tính."
+}
+],
+"ng": [
+{
+"p": "noun",
+"nh": "Ý KIẾN",
+"t": 1,
+"vi": "ý kiến đóng góp",
+"ex": "We welcome your input on the new design.",
+"exVi": "Chúng tôi hoan nghênh ý kiến của bạn về thiết kế mới."
+},
+{
+"p": "verb",
+"nh": "NHẬP",
+"t": 1,
+"vi": "nhập (dữ liệu)",
+"ex": "Please input the figures into the sheet.",
+"exVi": "Vui lòng nhập số liệu vào bảng tính."
+},
+{
+"p": "noun",
+"nh": "DỮ LIỆU",
+"vi": "dữ liệu đầu vào",
+"ex": "The system checks all input before saving it to the database.",
+"exVi": "Hệ thống kiểm tra mọi dữ liệu đầu vào trước khi lưu vào cơ sở dữ liệu."
+}
+]
+},
+{
+"w": "cast",
+"pos": "verb / noun",
+"vi": "chọn vai; ném, bỏ (phiếu); dàn diễn viên",
+"ex": "The director cast a young actor in the lead role.",
+"exVi": "Đạo diễn chọn một nam diễn viên trẻ vào vai chính.",
+"lt": [
+{
+"p": "verb",
+"vi": "bỏ (phiếu); chọn vai; ném, tung",
+"ex": "She cast her vote early in the morning.",
+"exVi": "Cô ấy bỏ phiếu từ sáng sớm."
+},
+{
+"p": "noun",
+"vi": "dàn diễn viên",
+"ex": "The whole cast attended the opening.",
+"exVi": "Cả dàn diễn viên dự buổi ra mắt."
+}
+],
+"ng": [
+{
+"p": "verb",
+"nh": "BỎ PHIẾU",
+"t": 1,
+"vi": "bỏ (phiếu)",
+"ex": "She cast her vote early in the morning.",
+"exVi": "Cô ấy bỏ phiếu từ sáng sớm."
+},
+{
+"p": "verb",
+"nh": "CHỌN VAI",
+"vi": "chọn vai",
+"ex": "The director cast a young actor in the lead role.",
+"exVi": "Đạo diễn chọn một nam diễn viên trẻ vào vai chính."
+},
+{
+"p": "noun",
+"nh": "DÀN DIỄN VIÊN",
+"vi": "dàn diễn viên",
+"ex": "The whole cast attended the opening.",
+"exVi": "Cả dàn diễn viên dự buổi ra mắt."
+}
+]
+},
+{
+"w": "dozen",
+"pos": "noun",
+"vi": "tá (mười hai cái); hàng chục, rất nhiều (dozens of)",
+"ex": "Dozens of guests arrived before the doors opened.",
+"exVi": "Hàng chục khách đã đến trước khi cửa mở.",
+"lt": null,
+"ng": null
+},
+{
+"w": "furnish",
+"pos": "verb",
+"vi": "trang bị đồ đạc (nhà, văn phòng); cung cấp (thông tin, giấy tờ)",
+"ex": "The company will furnish the new office with standing desks.",
+"exVi": "Công ty sẽ trang bị bàn đứng cho văn phòng mới.",
+"lt": null,
+"ng": null
+},
+{
+"w": "unhappy",
+"pos": "adjective",
+"vi": "không hài lòng; không vui",
+"ex": "Several customers were unhappy with the delay.",
+"exVi": "Vài khách hàng không hài lòng về sự chậm trễ.",
+"lt": null,
+"ng": null
+},
+{
+"w": "recertification",
+"pos": "noun",
+"vi": "việc cấp lại chứng chỉ",
+"ex": "Annual recertification is required for all drivers.",
+"exVi": "Mọi tài xế phải làm thủ tục cấp lại chứng chỉ hằng năm.",
+"lt": null,
+"ng": null
+},
+{
+"w": "acquisitional",
+"pos": "adjective",
+"vi": "thuộc về việc mua lại, thu nhận",
+"ex": "The museum's acquisitional budget is used to buy new artworks.",
+"exVi": "Ngân sách thu mua của bảo tàng được dùng để mua tác phẩm nghệ thuật mới.",
+"lt": null,
+"ng": null
+},
+{
+"w": "exposure",
+"pos": "noun",
+"vi": "sự tiếp xúc; sự quảng bá, xuất hiện trước công chúng; sự phơi bày",
+"ex": "Long exposure to sunlight can fade the fabric.",
+"exVi": "Tiếp xúc lâu với ánh nắng có thể làm phai màu vải.",
+"lt": null,
+"ng": null
+},
+{
+"w": "detach",
+"pos": "verb",
+"vi": "tách rời, xé rời (phiếu, cuống vé theo đường chấm); tháo ra, gỡ ra",
+"ex": "Detach the form along the dotted line.",
+"exVi": "Hãy xé tờ mẫu theo đường chấm chấm.",
+"lt": null,
+"ng": null
+},
+{
+"w": "idle",
+"pos": "adjective / verb",
+"vi": "nhàn rỗi, không hoạt động",
+"ex": "The idle equipment in the warehouse will be sold next month.",
+"exVi": "Thiết bị không hoạt động trong kho sẽ được bán vào tháng sau.",
+"lt": [
+{
+"p": "adjective",
+"vi": "nhàn rỗi, không hoạt động",
+"ex": "The idle equipment in the warehouse will be sold next month.",
+"exVi": "Thiết bị không hoạt động trong kho sẽ được bán vào tháng sau."
+},
+{
+"p": "verb",
+"vi": "ngừng hoạt động, để không",
+"ex": "Machines that idle for long periods waste energy and should be switched off.",
+"exVi": "Máy móc để không trong thời gian dài lãng phí điện và nên được tắt."
+}
+],
+"ng": [
+{
+"p": "adjective",
+"nh": "NHÀN RỖI",
+"t": 1,
+"vi": "nhàn rỗi, không hoạt động",
+"ex": "The idle equipment in the warehouse will be sold next month.",
+"exVi": "Thiết bị không hoạt động trong kho sẽ được bán vào tháng sau."
+},
+{
+"p": "verb",
+"nh": "NGỪNG CHẠY",
+"vi": "ngừng hoạt động, để không",
+"ex": "The factory was idled for two weeks while new equipment was installed.",
+"exVi": "Nhà máy tạm ngừng hoạt động hai tuần trong lúc lắp thiết bị mới."
+}
+]
+},
+{
+"w": "surplus",
+"pos": "noun / adjective",
+"vi": "số dư thừa, thặng dư",
+"ex": "The company sold its surplus stock at half price to clear the warehouse.",
+"exVi": "Công ty bán hàng tồn dư thừa với nửa giá để dọn kho.",
+"lt": [
+{
+"p": "noun",
+"vi": "số dư thừa, thặng dư",
+"ex": "The company reported a budget surplus of two million dollars this year.",
+"exVi": "Công ty báo cáo khoản thặng dư ngân sách hai triệu đô-la trong năm nay."
+},
+{
+"p": "adjective",
+"vi": "dư thừa",
+"ex": "Surplus furniture will be donated to a local school.",
+"exVi": "Đồ nội thất dư thừa sẽ được tặng cho một trường học địa phương."
+}
+],
+"ng": [
+{
+"p": "noun",
+"nh": "SỐ DƯ",
+"t": 1,
+"vi": "số dư thừa, thặng dư",
+"ex": "The company reported a budget surplus of two million dollars this year.",
+"exVi": "Công ty báo cáo khoản thặng dư ngân sách hai triệu đô-la trong năm nay."
+},
+{
+"p": "adjective",
+"nh": "DƯ THỪA",
+"t": 1,
+"vi": "dư thừa",
+"ex": "Surplus furniture will be donated to a local school.",
+"exVi": "Đồ nội thất dư thừa sẽ được tặng cho một trường học địa phương."
+}
+]
+},
+{
+"w": "warrant",
+"pos": "verb / noun",
+"vi": "đáng được, cần đến (biện minh cho); bảo hành, bảo đảm; lệnh (khám xét), giấy phép",
+"ex": "The manufacturer warrants every part against defects for twelve months.",
+"exVi": "Nhà sản xuất bảo hành mọi bộ phận chống lỗi trong mười hai tháng.",
+"lt": [
+{
+"p": "verb",
+"vi": "bảo hành, bảo đảm",
+"ex": "The manufacturer warrants every part against defects for twelve months.",
+"exVi": "Nhà sản xuất bảo hành mọi bộ phận chống lỗi trong mười hai tháng."
+},
+{
+"p": "noun",
+"vi": "lệnh, giấy phép",
+"ex": "Inspectors need a warrant before they can enter the private warehouse.",
+"exVi": "Thanh tra cần có lệnh mới được vào kho riêng."
+}
+],
+"ng": [
+{
+"p": "verb",
+"nh": "ĐÁNG ĐƯỢC",
+"t": 1,
+"vi": "đáng được, biện minh cho",
+"ex": "The situation warrants a full investigation.",
+"exVi": "Tình huống này đáng được điều tra kỹ lưỡng."
+},
+{
+"p": "verb",
+"nh": "BẢO ĐẢM",
+"t": 1,
+"vi": "bảo hành, bảo đảm",
+"ex": "The manufacturer warrants every part for twelve months.",
+"exVi": "Nhà sản xuất bảo hành mọi bộ phận trong mười hai tháng."
+},
+{
+"p": "noun",
+"nh": "LỆNH",
+"vi": "lệnh (khám xét, bắt giữ)",
+"ex": "Inspectors need a warrant to enter the private warehouse.",
+"exVi": "Thanh tra cần có lệnh mới được vào kho riêng."
+}
+]
+},
+{
+"w": "polish",
+"pos": "verb / noun",
+"vi": "đánh bóng; trau chuốt, hoàn thiện; chất đánh bóng",
+"ex": "The staff polish the steel counters every evening before closing.",
+"exVi": "Nhân viên đánh bóng các quầy thép mỗi tối trước khi đóng cửa.",
+"lt": [
+{
+"p": "verb",
+"vi": "đánh bóng",
+"ex": "The staff polish the steel counters every evening before closing.",
+"exVi": "Nhân viên đánh bóng các quầy thép mỗi tối trước khi đóng cửa."
+},
+{
+"p": "noun",
+"vi": "chất đánh bóng, nước bóng",
+"ex": "Use a small amount of polish on the wooden table.",
+"exVi": "Hãy dùng một ít chất đánh bóng cho chiếc bàn gỗ."
+}
+],
+"ng": [
+{
+"p": "verb",
+"nh": "TRAU CHUỐT",
+"t": 1,
+"vi": "trau chuốt, hoàn thiện",
+"ex": "Please polish your resume before you apply.",
+"exVi": "Hãy trau chuốt sơ yếu lý lịch trước khi nộp đơn."
+},
+{
+"p": "verb",
+"nh": "ĐÁNH BÓNG",
+"vi": "đánh bóng",
+"ex": "The staff polish the steel counters every evening before closing.",
+"exVi": "Nhân viên đánh bóng các quầy thép mỗi tối trước khi đóng cửa."
+},
+{
+"p": "noun",
+"nh": "NƯỚC BÓNG",
+"vi": "chất đánh bóng, nước bóng",
+"ex": "Use a small amount of polish on the wooden table.",
+"exVi": "Hãy dùng một ít chất đánh bóng cho chiếc bàn gỗ."
+}
+]
+},
+{
+"w": "throw",
+"pos": "verb",
+"vi": "ném, vứt; tổ chức (tiệc: throw a party)",
+"ex": "Empty bottles should not be thrown into the paper recycling bin.",
+"exVi": "Chai rỗng không được vứt vào thùng tái chế giấy.",
+"lt": null,
+"ng": null
+},
+{
+"w": "stick",
+"pos": "verb",
+"vi": "bám sát, tuân theo (stick to); kẹt, dính",
+"ex": "The drawer sticks whenever the weather is humid.",
+"exVi": "Ngăn kéo bị kẹt mỗi khi thời tiết ẩm.",
+"lt": null,
+"ng": null
+},
+{
+"w": "voice",
+"pos": "noun / verb",
+"vi": "giọng nói; tiếng nói, ý kiến; bày tỏ, nói lên",
+"ex": "Customers can leave a voice message after the beep.",
+"exVi": "Khách hàng có thể để lại tin nhắn thoại sau tiếng bíp.",
+"lt": [
+{
+"p": "noun",
+"vi": "giọng nói",
+"ex": "The receptionist answered the call in a calm, friendly voice.",
+"exVi": "Lễ tân trả lời cuộc gọi bằng giọng nói bình tĩnh, thân thiện."
+},
+{
+"p": "verb",
+"vi": "nói lên, bày tỏ",
+"ex": "Employees may voice their concerns at the monthly meeting.",
+"exVi": "Nhân viên có thể bày tỏ mối lo ngại tại cuộc họp hằng tháng."
+}
+],
+"ng": [
+{
+"p": "noun",
+"nh": "GIỌNG NÓI",
+"t": 1,
+"vi": "giọng nói",
+"ex": "The receptionist answered the call in a calm, friendly voice.",
+"exVi": "Lễ tân trả lời cuộc gọi bằng giọng nói bình tĩnh, thân thiện."
+},
+{
+"p": "verb",
+"nh": "BÀY TỎ",
+"t": 1,
+"vi": "nói lên, bày tỏ",
+"ex": "Employees may voice their concerns at the monthly meeting.",
+"exVi": "Nhân viên có thể bày tỏ mối lo ngại tại cuộc họp hằng tháng."
+},
+{
+"p": "noun",
+"nh": "TIẾNG NÓI",
+"t": 1,
+"vi": "tiếng nói, ý kiến",
+"ex": "Every employee deserves a voice in company decisions.",
+"exVi": "Mỗi nhân viên xứng đáng có tiếng nói trong các quyết định của công ty."
+}
+]
+},
+{
+"w": "arrest",
+"pos": "verb",
+"vi": "bắt giữ",
+"ex": "Police arrested a suspect near the station on Tuesday morning.",
+"exVi": "Cảnh sát đã bắt giữ một nghi phạm gần nhà ga vào sáng thứ Ba.",
+"lt": null,
+"ng": null
+},
+{
+"w": "disposal",
+"pos": "noun",
+"vi": "việc vứt bỏ, xử lý (rác, chất thải); sự sẵn có để dùng (at one's disposal)",
+"ex": "Proper disposal of old batteries is required by law.",
+"exVi": "Việc xử lý pin cũ đúng cách là bắt buộc theo luật.",
+"lt": null,
+"ng": null
+},
+{
+"w": "draw",
+"pos": "verb",
+"vi": "thu hút, lôi cuốn; vẽ; soạn thảo (draw up); rút ra (kết luận)",
+"ex": "Free samples at the entrance draw large crowds to our stand.",
+"exVi": "Mẫu thử miễn phí ở lối vào thu hút đông khách đến gian hàng của chúng tôi.",
+"lt": null,
+"ng": [
+{
+"p": "verb",
+"nh": "THU HÚT",
+"t": 1,
+"vi": "thu hút, lôi cuốn",
+"ex": "Free samples at the entrance draw large crowds to our stand.",
+"exVi": "Mẫu thử miễn phí ở lối vào thu hút đông khách đến gian hàng của chúng tôi."
+},
+{
+"p": "verb",
+"nh": "VẼ",
+"vi": "vẽ",
+"ex": "She will draw a map of the new office.",
+"exVi": "Cô ấy sẽ vẽ bản đồ văn phòng mới."
+}
+]
+},
+{
+"w": "portfolio",
+"pos": "noun",
+"vi": "hồ sơ năng lực, danh mục tác phẩm; danh mục (đầu tư, sản phẩm)",
+"ex": "Designers should bring a portfolio of recent work to the interview.",
+"exVi": "Các nhà thiết kế nên mang theo hồ sơ năng lực gồm các tác phẩm gần đây đến buổi phỏng vấn.",
+"lt": null,
+"ng": null
+},
+{
+"w": "outgoing",
+"pos": "adjective",
+"vi": "gửi đi, đi ra; cởi mở, hướng ngoại (tính cách); sắp mãn nhiệm (chức vụ)",
+"ex": "All outgoing mail is collected from the front desk at four o'clock.",
+"exVi": "Mọi thư gửi đi được lấy ở quầy lễ tân lúc bốn giờ.",
+"lt": null,
+"ng": null
+},
+{
+"w": "inhabit",
+"pos": "verb",
+"vi": "sinh sống ở, cư trú tại",
+"ex": "Very few people inhabit the remote area where the new plant will be built.",
+"exVi": "Rất ít người sinh sống ở khu vực hẻo lánh nơi nhà máy mới sẽ được xây.",
+"lt": null,
+"ng": null
+},
+{
+"w": "canoe",
+"pos": "noun",
+"vi": "xuồng (chèo tay)",
+"ex": "The outdoor club keeps one canoe at the lake for members.",
+"exVi": "Câu lạc bộ ngoài trời giữ một chiếc xuồng chèo ở hồ cho hội viên.",
+"lt": null,
+"ng": null
+},
+{
+"w": "premise",
+"pos": "noun",
+"vi": "(số nhiều premises) cơ sở, khuôn viên, mặt bằng; tiền đề",
+"ex": "The proposal rests on the premise that demand will keep growing.",
+"exVi": "Đề xuất dựa trên tiền đề rằng nhu cầu sẽ tiếp tục tăng.",
+"lt": null,
+"ng": null
+},
+{
+"w": "prospect",
+"pos": "noun",
+"vi": "triển vọng, khả năng; khách hàng tiềm năng",
+"ex": "The firm's prospects improved after it won the city contract.",
+"exVi": "Triển vọng của công ty được cải thiện sau khi trúng hợp đồng với thành phố.",
+"lt": null,
+"ng": null
+},
+{
+"w": "breakout",
+"pos": "noun",
+"vi": "phiên thảo luận nhóm nhỏ (breakout session); sự đột phá, thành công bất ngờ",
+"ex": "Attendees can choose one of four breakout sessions after lunch.",
+"exVi": "Sau bữa trưa, người dự có thể chọn một trong bốn phiên thảo luận nhóm nhỏ.",
+"lt": null,
+"ng": null
+},
+{
+"w": "liability",
+"pos": "noun",
+"vi": "trách nhiệm pháp lý; (số nhiều) các khoản nợ phải trả",
+"ex": "The firm carries insurance to cover its liability for accidents.",
+"exVi": "Công ty mua bảo hiểm để chi trả trách nhiệm pháp lý khi có tai nạn.",
+"lt": null,
+"ng": null
+},
+{
+"w": "hardcover",
+"pos": "noun",
+"vi": "sách bìa cứng",
+"ex": "The novel is available in hardcover and as an e-book.",
+"exVi": "Cuốn tiểu thuyết có bản sách bìa cứng và bản sách điện tử.",
+"lt": null,
+"ng": null
+},
+{
+"w": "humble",
+"pos": "adjective",
+"vi": "khiêm tốn; đơn sơ, giản dị (nơi chốn, xuất thân)",
+"ex": "The founder began her company in a humble garage.",
+"exVi": "Người sáng lập đã bắt đầu công ty trong một gara khiêm tốn.",
+"lt": null,
+"ng": null
+},
+{
+"w": "dramatization",
+"pos": "noun",
+"vi": "đoạn kịch tái hiện, bản dựng thành kịch / phim; sự kịch tính hóa",
+"ex": "The training video is a short dramatization of a real customer complaint.",
+"exVi": "Video đào tạo là một đoạn dựng lại ngắn về một khiếu nại có thật của khách hàng.",
+"lt": null,
+"ng": null
+},
+{
+"w": "chip",
+"pos": "noun",
+"vi": "khoai tây chiên lát; con chip, vi mạch; mảnh vụn, chỗ sứt mẻ",
+"ex": "The snack bar sells chips and fruit juice at the counter.",
+"exVi": "Quầy đồ ăn nhẹ bán khoai tây chiên và nước ép trái cây.",
+"lt": null,
+"ng": null
+},
+{
+"w": "makeup",
+"pos": "noun",
+"vi": "thành phần, cơ cấu; đồ trang điểm",
+"ex": "The makeup of the committee changed after two members retired.",
+"exVi": "Thành phần của ủy ban thay đổi sau khi hai thành viên nghỉ hưu.",
+"lt": null,
+"ng": null
+},
+{
+"w": "beneath",
+"pos": "preposition",
+"vi": "bên dưới",
+"ex": "Network cables run beneath the floor of the main conference room.",
+"exVi": "Cáp mạng chạy bên dưới sàn phòng họp chính.",
+"lt": null,
+"ng": null
+},
+{
+"w": "consultative",
+"pos": "adjective",
+"vi": "mang tính tham vấn (hỏi ý kiến), tư vấn",
+"ex": "The director prefers a consultative style when planning large projects.",
+"exVi": "Giám đốc thích phong cách tham vấn khi lập kế hoạch cho các dự án lớn.",
+"lt": null,
+"ng": null
+},
+{
+"w": "conclusive",
+"pos": "adjective",
+"vi": "đủ để kết luận, xác thực, thuyết phục",
+"ex": "The test results were not conclusive, so the team ran them again.",
+"exVi": "Kết quả kiểm tra chưa đủ để kết luận nên nhóm chạy lại.",
+"lt": null,
+"ng": null
+},
+{
+"w": "negate",
+"pos": "verb",
+"vi": "vô hiệu hóa, phủ nhận",
+"ex": "A single late delivery can negate weeks of careful planning.",
+"exVi": "Một chuyến giao hàng trễ có thể làm mất tác dụng của nhiều tuần lên kế hoạch cẩn thận.",
+"lt": null,
+"ng": null
+},
+{
+"w": "cylinder",
+"pos": "noun",
+"vi": "bình (khí), xi lanh, hình trụ",
+"ex": "The gas cylinder must be stored upright in a cool room.",
+"exVi": "Bình khí phải được cất thẳng đứng trong phòng mát.",
+"lt": null,
+"ng": null
+},
+{
+"w": "hammer",
+"pos": "noun / verb",
+"vi": "cái búa; đóng (bằng búa)",
+"ex": "The carpenter lifted the hammer and fixed the last panel in place.",
+"exVi": "Người thợ mộc nâng cây búa và đóng tấm cuối cùng vào chỗ.",
+"lt": [
+{
+"p": "noun",
+"vi": "cái búa",
+"ex": "The carpenter lifted the hammer and fixed the last panel in place.",
+"exVi": "Người thợ mộc nâng cây búa và đóng tấm cuối cùng vào chỗ."
+},
+{
+"p": "verb",
+"vi": "đóng bằng búa",
+"ex": "Workers hammered nails into the wooden frame of the new stage.",
+"exVi": "Công nhân đóng đinh vào khung gỗ của sân khấu mới."
+}
+],
+"ng": [
+{
+"p": "noun",
+"nh": "CÁI BÚA",
+"vi": "cái búa",
+"ex": "The carpenter lifted the hammer and fixed the last panel in place.",
+"exVi": "Người thợ mộc nâng cây búa và đóng tấm cuối cùng vào chỗ."
+},
+{
+"p": "verb",
+"nh": "ĐÓNG BÚA",
+"vi": "đóng bằng búa",
+"ex": "Workers hammered nails into the wooden frame of the new stage.",
+"exVi": "Công nhân đóng đinh vào khung gỗ của sân khấu mới."
+}
+]
+},
+{
+"w": "inaugural",
+"pos": "adjective",
+"vi": "khai mạc; đầu tiên",
+"ex": "The inaugural conference will be held at the Grand Plaza Hotel.",
+"exVi": "Hội nghị lần đầu tiên sẽ được tổ chức tại khách sạn Grand Plaza.",
+"lt": null,
+"ng": null
+},
+{
+"w": "faint",
+"pos": "adjective / verb",
+"vi": "mờ nhạt, yếu; ngất xỉu",
+"ex": "A faint smell of smoke came from the storage room.",
+"exVi": "Một mùi khói thoang thoảng bay ra từ phòng kho.",
+"lt": [
+{
+"p": "adjective",
+"vi": "mờ nhạt, yếu, nhẹ (mùi, tiếng)",
+"ex": "A faint smell of smoke came from the storage room.",
+"exVi": "Một mùi khói thoang thoảng bay ra từ phòng kho."
+},
+{
+"p": "verb",
+"vi": "ngất xỉu",
+"ex": "One visitor fainted in the hot hall.",
+"exVi": "Một khách bị ngất trong sảnh nóng."
+}
+],
+"ng": [
+{
+"p": "adjective",
+"nh": "MỜ NHẠT",
+"vi": "mờ nhạt, yếu, nhẹ (mùi, tiếng)",
+"ex": "A faint smell of smoke came from the storage room.",
+"exVi": "Một mùi khói thoang thoảng bay ra từ phòng kho."
+},
+{
+"p": "verb",
+"nh": "NGẤT",
+"vi": "ngất xỉu",
+"ex": "One visitor fainted in the hot hall.",
+"exVi": "Một khách bị ngất trong sảnh nóng."
+}
+]
+},
+{
+"w": "batch",
+"pos": "noun",
+"vi": "lô, mẻ (hàng, sản phẩm)",
+"ex": "The next batch will be ready on Monday.",
+"exVi": "Mẻ tiếp theo sẽ sẵn sàng vào thứ Hai.",
+"lt": null,
+"ng": null
+},
+{
+"w": "precaution",
+"pos": "noun",
+"vi": "biện pháp phòng ngừa",
+"ex": "Take precautions when lifting heavy boxes.",
+"exVi": "Hãy có biện pháp phòng ngừa khi nâng các thùng nặng.",
+"lt": null,
+"ng": null
+},
+{
+"w": "vacancy",
+"pos": "noun",
+"vi": "phòng trống; vị trí còn trống",
+"ex": "Sorry, we have no vacancies this weekend.",
+"exVi": "Xin lỗi, cuối tuần này chúng tôi hết phòng trống.",
+"lt": null,
+"ng": [
+{
+"p": "noun",
+"nh": "PHÒNG TRỐNG",
+"t": 1,
+"vi": "phòng trống",
+"ex": "Sorry, we have no vacancies this weekend.",
+"exVi": "Xin lỗi, cuối tuần này chúng tôi hết phòng trống."
+},
+{
+"p": "noun",
+"nh": "VỊ TRÍ TRỐNG",
+"t": 1,
+"vi": "vị trí còn trống (việc làm)",
+"ex": "We have a vacancy for a receptionist.",
+"exVi": "Chúng tôi còn trống một vị trí lễ tân."
+}
+]
+},
+{
+"w": "satisfactorily",
+"pos": "adverb",
+"vi": "một cách thỏa đáng, đạt yêu cầu",
+"ex": "The printer was repaired and now works satisfactorily.",
+"exVi": "Máy in đã được sửa và hiện hoạt động tốt, đạt yêu cầu.",
+"lt": null,
+"ng": null
+},
+{
+"w": "withdraw",
+"pos": "verb",
+"vi": "rút (tiền); rút lại, rút khỏi (đơn, đề nghị, cuộc thi)",
+"ex": "You can withdraw cash at any branch.",
+"exVi": "Bạn có thể rút tiền mặt tại bất kỳ chi nhánh nào.",
+"lt": null,
+"ng": null
+},
+{
+"w": "enroll",
+"pos": "verb",
+"vi": "đăng ký, ghi danh (khóa học, chương trình)",
+"ex": "Fifty employees enrolled in the course.",
+"exVi": "Năm mươi nhân viên đã đăng ký khóa học.",
+"lt": null,
+"ng": null
+},
+{
+"w": "initiative",
+"pos": "noun",
+"vi": "sáng kiến, chương trình; tính chủ động",
+"ex": "The recycling initiative was popular with staff.",
+"exVi": "Sáng kiến tái chế được nhân viên hưởng ứng nhiệt tình.",
+"lt": null,
+"ng": null
+},
+{
+"w": "exclusive",
+"pos": "adjective",
+"vi": "độc quyền, dành riêng; cao cấp",
+"ex": "Members receive exclusive access to the lounge on the top floor.",
+"exVi": "Hội viên được vào riêng phòng chờ ở tầng trên cùng.",
+"lt": null,
+"ng": null
+},
+{
+"w": "clearance",
+"pos": "noun",
+"vi": "thanh lý hàng tồn; sự cho phép, giấy phép",
+"ex": "The clearance sale ends on Sunday.",
+"exVi": "Đợt thanh lý hàng tồn kết thúc vào Chủ nhật.",
+"lt": null,
+"ng": null
+},
+{
+"w": "generic",
+"pos": "adjective",
+"vi": "chung, không nhãn hiệu",
+"ex": "The pharmacy sells a cheaper generic version of the medicine.",
+"exVi": "Hiệu thuốc bán một loại thuốc tương đương không mang nhãn hiệu, rẻ hơn loại thuốc này.",
+"lt": null,
+"ng": null
+},
+{
+"w": "desirable",
+"pos": "adjective",
+"vi": "đáng mong muốn, được ưu tiên (tuyển dụng); hấp dẫn",
+"ex": "Experience in sales is desirable for this position.",
+"exVi": "Kinh nghiệm bán hàng là một lợi thế cho vị trí này.",
+"lt": null,
+"ng": null
+},
+{
+"w": "query",
+"pos": "noun / verb",
+"vi": "câu hỏi, thắc mắc; hỏi, chất vấn",
+"ex": "Send any query about your invoice to the billing department.",
+"exVi": "Hãy gửi mọi thắc mắc về hóa đơn đến bộ phận thanh toán.",
+"lt": [
+{
+"p": "noun",
+"vi": "câu hỏi, thắc mắc",
+"ex": "Send any query about your invoice to the billing department.",
+"exVi": "Hãy gửi mọi thắc mắc về hóa đơn đến bộ phận thanh toán."
+},
+{
+"p": "verb",
+"vi": "thắc mắc, hỏi lại (về tính đúng đắn), chất vấn",
+"ex": "Some customers query the extra charges on their bills.",
+"exVi": "Một số khách hàng thắc mắc về các khoản phí phát sinh trên hóa đơn."
+}
+],
+"ng": null
+},
+{
+"w": "universal",
+"pos": "adjective",
+"vi": "chung, phổ quát (cho mọi người); vạn năng, đa năng (thiết bị)",
+"ex": "This charger has a universal plug that fits most outlets.",
+"exVi": "Bộ sạc này có đầu cắm đa năng, vừa với hầu hết ổ điện.",
+"lt": null,
+"ng": null
+},
+{
+"w": "strain",
+"pos": "noun / verb",
+"vi": "sự căng thẳng, áp lực; làm căng",
+"ex": "Long hours at a screen can cause eye strain.",
+"exVi": "Nhìn màn hình nhiều giờ có thể gây mỏi mắt.",
+"lt": [
+{
+"p": "noun",
+"vi": "sự căng thẳng, áp lực",
+"ex": "The busy holiday season puts a strain on our small staff.",
+"exVi": "Mùa lễ bận rộn gây áp lực lớn cho đội ngũ ít người của chúng tôi."
+},
+{
+"p": "verb",
+"vi": "làm căng, gây áp lực",
+"ex": "Rising costs have strained the company's budget.",
+"exVi": "Chi phí tăng đã gây áp lực lên ngân sách công ty."
+}
+],
+"ng": null
+},
+{
+"w": "expose",
+"pos": "verb",
+"vi": "để tiếp xúc với, phơi ra (nắng, nhiệt, hoá chất); để lộ, phơi bày",
+"ex": "Do not expose this device to direct sunlight.",
+"exVi": "Không để thiết bị này tiếp xúc với ánh nắng trực tiếp.",
+"lt": null,
+"ng": null
+},
+{
+"w": "scene",
+"pos": "noun",
+"vi": "cảnh, hiện trường",
+"ex": "Police arrived at the scene of the accident within minutes.",
+"exVi": "Cảnh sát có mặt tại hiện trường vụ tai nạn chỉ sau vài phút.",
+"lt": null,
+"ng": null
+},
+{
+"w": "silence",
+"pos": "noun",
+"vi": "sự im lặng",
+"ex": "Silence is required in the main reading area of the library.",
+"exVi": "Khu đọc chính của thư viện yêu cầu giữ im lặng.",
+"lt": null,
+"ng": null
+},
+{
+"w": "uncertainty",
+"pos": "noun",
+"vi": "sự không chắc chắn, sự bất ổn",
+"ex": "Economic uncertainty has slowed down hiring this year.",
+"exVi": "Sự bất ổn kinh tế làm chậm việc tuyển dụng trong năm nay.",
+"lt": null,
+"ng": null
+},
+{
+"w": "happiness",
+"pos": "noun",
+"vi": "niềm hạnh phúc, sự vui vẻ",
+"ex": "Employee happiness often leads to better customer service.",
+"exVi": "Nhân viên vui vẻ, hạnh phúc thường mang lại dịch vụ khách hàng tốt hơn.",
+"lt": null,
+"ng": null
+},
+{
+"w": "educate",
+"pos": "verb",
+"vi": "giáo dục, đào tạo",
+"ex": "The workshop aims to educate staff about safety rules.",
+"exVi": "Buổi hội thảo nhằm đào tạo nhân viên về các quy tắc an toàn.",
+"lt": null,
+"ng": null
+},
+{
+"w": "chamber",
+"pos": "noun",
+"vi": "phòng (chamber of commerce: phòng thương mại); phòng họp; viện (lập pháp)",
+"ex": "The local chamber of commerce meets on the first Monday.",
+"exVi": "Phòng thương mại địa phương họp vào thứ Hai đầu tiên.",
+"lt": null,
+"ng": null
+},
+{
+"w": "blind",
+"pos": "adjective / noun",
+"vi": "mù, khiếm thị; rèm cửa sổ (thường số nhiều: blinds)",
+"ex": "The museum offers audio guides for blind visitors.",
+"exVi": "Bảo tàng có hướng dẫn bằng âm thanh cho khách khiếm thị.",
+"lt": [
+{
+"p": "adjective",
+"vi": "mù, khiếm thị",
+"ex": "The museum offers audio guides for blind visitors.",
+"exVi": "Bảo tàng có hướng dẫn bằng âm thanh cho khách khiếm thị."
+},
+{
+"p": "noun",
+"vi": "rèm cửa sổ (thường số nhiều: blinds)",
+"ex": "The window blinds in the meeting room have been lowered.",
+"exVi": "Rèm cửa sổ trong phòng họp đã được hạ xuống."
+}
+],
+"ng": null
+},
+{
+"w": "up",
+"pos": "adverb / preposition",
+"vi": "lên, lên trên",
+"ex": "Please sign up for the workshop by Friday.",
+"exVi": "Vui lòng đăng ký buổi hội thảo trước thứ Sáu.",
+"lt": [
+{
+"p": "adverb",
+"vi": "lên, hoàn tất",
+"ex": "Prices have gone up by ten percent since January.",
+"exVi": "Giá đã tăng lên mười phần trăm kể từ tháng Một."
+},
+{
+"p": "preposition",
+"vi": "lên (trên)",
+"ex": "She carried the boxes up the stairs.",
+"exVi": "Cô ấy bê các thùng lên cầu thang."
+}
+],
+"ng": null
+},
+{
+"w": "team",
+"pos": "noun",
+"vi": "nhóm, đội (làm việc)",
+"ex": "Our sales team exceeded its target this quarter.",
+"exVi": "Nhóm bán hàng của chúng tôi vượt chỉ tiêu quý này.",
+"lt": null,
+"ng": null
+},
+{
+"w": "available",
+"pos": "adjective",
+"vi": "có sẵn, còn trống (phòng, chỗ), còn hàng; rảnh",
+"ex": "Is this room available tonight?",
+"exVi": "Phòng này tối nay còn trống không?",
+"lt": null,
+"ng": null
+},
+{
+"w": "down",
+"pos": "adverb / preposition",
+"vi": "xuống, xuống dưới; giảm (doanh số, giá)",
+"ex": "Please write down your order number.",
+"exVi": "Vui lòng ghi lại số đơn hàng.",
+"lt": [
+{
+"p": "adverb",
+"vi": "xuống, giảm",
+"ex": "Sales went down in the third quarter.",
+"exVi": "Doanh số giảm trong quý ba."
+},
+{
+"p": "preposition",
+"vi": "dọc xuống",
+"ex": "The office is down the hall on the left.",
+"exVi": "Văn phòng ở cuối hành lang bên trái."
+}
+],
+"ng": null
+},
+{
+"w": "across",
+"pos": "preposition",
+"vi": "ở bên kia, đối diện (across from); ngang qua, băng qua",
+"ex": "The bank is across the street from the hotel.",
+"exVi": "Ngân hàng nằm bên kia đường, đối diện khách sạn.",
+"lt": null,
+"ng": null
+},
+{
+"w": "unit",
+"pos": "noun",
+"vi": "đơn vị; chiếc, bộ (sản phẩm); căn hộ (trong tòa nhà); bài (sách)",
+"ex": "Each unit comes with a one-year warranty.",
+"exVi": "Mỗi máy đi kèm bảo hành một năm.",
+"lt": null,
+"ng": null
+},
+{
+"w": "strong",
+"pos": "adjective",
+"vi": "mạnh, khoẻ; vững, tốt (doanh số, danh tiếng, ứng viên)",
+"ex": "The company has a strong reputation for quality.",
+"exVi": "Công ty có danh tiếng vững về chất lượng.",
+"lt": null,
+"ng": null
+},
+{
+"w": "addition",
+"pos": "noun",
+"vi": "sự thêm vào; in addition (to): ngoài ra, ngoài … còn; người / vật mới được bổ sung",
+"ex": "In addition to English, she speaks French.",
+"exVi": "Ngoài tiếng Anh, cô ấy còn nói tiếng Pháp.",
+"lt": null,
+"ng": null
+},
+{
+"w": "social",
+"pos": "adjective",
+"vi": "(thuộc) xã hội; giao lưu, gặp gỡ (social event)",
+"ex": "The company organizes a social event every month.",
+"exVi": "Công ty tổ chức một buổi giao lưu mỗi tháng.",
+"lt": null,
+"ng": null
+},
+{
+"w": "care",
+"pos": "noun",
+"vi": "sự chăm sóc; sự cẩn thận (with care); take care of: lo liệu, xử lý",
+"ex": "Please handle the boxes with care.",
+"exVi": "Vui lòng cầm các thùng cẩn thận.",
+"lt": null,
+"ng": null
+},
+{
+"w": "such",
+"pos": "determiner",
+"vi": "như vậy, thật là",
+"ex": "It was such a busy day at the store.",
+"exVi": "Hôm đó cửa hàng thật là bận rộn.",
+"lt": null,
+"ng": null
+},
+{
+"w": "celebrate",
+"pos": "verb",
+"vi": "ăn mừng, kỷ niệm, đón (lễ)",
+"ex": "The company will celebrate its tenth anniversary in May.",
+"exVi": "Công ty sẽ kỷ niệm mười năm thành lập vào tháng Năm.",
+"lt": null,
+"ng": null
+},
+{
+"w": "trouble",
+"pos": "noun",
+"vi": "rắc rối; khó khăn (have trouble doing: gặp khó khăn khi làm)",
+"ex": "I had trouble finding your house.",
+"exVi": "Tôi đã gặp khó khăn khi tìm nhà bạn.",
+"lt": null,
+"ng": null
+},
+{
+"w": "supervisor",
+"pos": "noun",
+"vi": "cấp trên trực tiếp, quản lý; người giám sát",
+"ex": "Ask your supervisor for permission.",
+"exVi": "Xin phép người quản lý trực tiếp của bạn.",
+"lt": null,
+"ng": null
+},
+{
+"w": "release",
+"pos": "verb / noun",
+"vi": "phát hành; sự ra mắt (press release: thông cáo báo chí)",
+"ex": "The band will release a new album.",
+"exVi": "Ban nhạc sẽ phát hành album mới.",
+"lt": [
+{
+"p": "verb",
+"vi": "phát hành",
+"ex": "The firm will release its new phone in May.",
+"exVi": "Công ty sẽ ra mắt điện thoại mới vào tháng Năm."
+},
+{
+"p": "noun",
+"vi": "sự ra mắt, bản phát hành",
+"ex": "The release of the new software is set for May.",
+"exVi": "Phần mềm mới dự kiến ra mắt vào tháng Năm."
+}
+],
+"ng": [
+{
+"p": "verb",
+"nh": "PHÁT HÀNH",
+"t": 1,
+"vi": "phát hành, cho ra mắt",
+"ex": "The firm will release its new phone in May.",
+"exVi": "Công ty sẽ ra mắt điện thoại mới vào tháng Năm."
+},
+{
+"p": "noun",
+"nh": "THÔNG CÁO",
+"t": 1,
+"vi": "thông cáo báo chí (press release)",
+"ex": "The release of the new software is set for May.",
+"exVi": "Phần mềm mới dự kiến ra mắt vào tháng Năm."
+},
+{
+"p": "noun",
+"nh": "RA MẮT",
+"t": 1,
+"vi": "sự ra mắt, bản phát hành",
+"ex": "The release of the new software is set for May.",
+"exVi": "Phần mềm mới dự kiến ra mắt vào tháng Năm."
+}
+]
+},
+{
+"w": "representative",
+"pos": "noun",
+"vi": "người đại diện; nhân viên (bán hàng, chăm sóc khách hàng)",
+"ex": "Please speak to a customer service representative.",
+"exVi": "Vui lòng nói chuyện với nhân viên chăm sóc khách hàng.",
+"lt": null,
+"ng": null
+},
+{
+"w": "loyal",
+"pos": "adjective",
+"vi": "trung thành; thân thiết (khách hàng, hội viên)",
+"ex": "Loyal members receive a free coffee every month.",
+"exVi": "Hội viên thân thiết được tặng một ly cà phê mỗi tháng.",
+"lt": null,
+"ng": null
+},
+{
+"w": "push",
+"pos": "verb",
+"vi": "đẩy; nhấn, bấm (nút)",
+"ex": "Push the button to start.",
+"exVi": "Bấm nút để bắt đầu.",
+"lt": null,
+"ng": null
+},
+{
+"w": "win",
+"pos": "verb",
+"vi": "thắng; giành được (hợp đồng, giải thưởng)",
+"ex": "Which agency will win the advertising contract?",
+"exVi": "Công ty nào sẽ giành được hợp đồng quảng cáo?",
+"lt": null,
+"ng": null
+},
+{
+"w": "officer",
+"pos": "noun",
+"vi": "nhân viên, cán bộ (security officer, loan officer); sĩ quan, cảnh sát",
+"ex": "A security officer will check your ID at the gate.",
+"exVi": "Nhân viên an ninh sẽ kiểm tra giấy tờ của bạn ở cổng.",
+"lt": null,
+"ng": null
+},
+{
+"w": "strongly",
+"pos": "adverb",
+"vi": "rất, hết sức (strongly recommend); mạnh mẽ",
+"ex": "I strongly recommend this book.",
+"exVi": "Tôi rất khuyên bạn đọc cuốn sách này.",
+"lt": null,
+"ng": null
+},
+{
+"w": "consistently",
+"pos": "adverb",
+"vi": "luôn luôn, đều đặn; một cách nhất quán",
+"ex": "Our restaurant has consistently received excellent customer reviews.",
+"exVi": "Nhà hàng chúng tôi luôn nhận được đánh giá rất tốt từ khách.",
+"lt": null,
+"ng": null
+},
+{
+"w": "reluctant",
+"pos": "adjective",
+"vi": "ngần ngại, không muốn; miễn cưỡng",
+"ex": "Some staff were reluctant to use the new system.",
+"exVi": "Vài nhân viên ngại dùng hệ thống mới.",
+"lt": null,
+"ng": null
+},
+{
+"w": "implementation",
+"pos": "noun",
+"vi": "sự triển khai, thực hiện, áp dụng",
+"ex": "The implementation of the new system was slow.",
+"exVi": "Việc áp dụng hệ thống mới diễn ra chậm.",
+"lt": null,
+"ng": null
+},
+{
+"w": "survive",
+"pos": "verb",
+"vi": "sống sót; trụ vững, vượt qua (khó khăn)",
+"ex": "The small company survived a difficult year.",
+"exVi": "Công ty nhỏ đã vượt qua một năm khó khăn.",
+"lt": null,
+"ng": null
+},
+{
+"w": "sense",
+"pos": "noun / verb",
+"vi": "giác quan; ý thức; có lý, hợp lý (make sense); cảm nhận",
+"ex": "She has a good sense of direction.",
+"exVi": "Cô ấy có khả năng định hướng tốt.",
+"lt": [
+{
+"p": "noun",
+"vi": "giác quan; cảm giác; lẽ phải",
+"ex": "It makes sense to book the room early.",
+"exVi": "Đặt phòng sớm là hợp lý."
+},
+{
+"p": "verb",
+"vi": "cảm nhận, phát hiện",
+"ex": "The device can sense changes in temperature.",
+"exVi": "Thiết bị có thể cảm nhận thay đổi nhiệt độ."
+}
+],
+"ng": [
+{
+"p": "noun",
+"nh": "CÓ LÝ",
+"t": 1,
+"vi": "có lý, hợp lý, dễ hiểu (make sense)",
+"ex": "It makes sense to book the room early.",
+"exVi": "Đặt phòng sớm là hợp lý."
+},
+{
+"p": "noun",
+"nh": "Ý THỨC",
+"t": 1,
+"vi": "ý thức, nhận thức",
+"ex": "She has a strong sense of responsibility.",
+"exVi": "Cô ấy có ý thức trách nhiệm rất cao."
+},
+{
+"p": "verb",
+"nh": "CẢM NHẬN",
+"t": 1,
+"vi": "cảm nhận, phát hiện",
+"ex": "The device can sense changes in temperature.",
+"exVi": "Thiết bị có thể cảm nhận thay đổi nhiệt độ."
+},
+{
+"p": "noun",
+"nh": "GIÁC QUAN",
+"vi": "giác quan; cảm giác",
+"ex": "Dogs have a very strong sense of smell.",
+"exVi": "Chó có khứu giác rất nhạy."
+}
+]
+},
+{
+"w": "sustain",
+"pos": "verb",
+"vi": "duy trì, chống đỡ; chịu, gánh (tổn thất, thiệt hại)",
+"ex": "The company cannot sustain these losses for long.",
+"exVi": "Công ty không thể chịu các khoản lỗ này lâu.",
+"lt": null,
+"ng": null
+},
+{
+"w": "off",
+"pos": "preposition / adverb",
+"vi": "giảm (giá: 20% off); tắt; ra khỏi, rời khỏi; nghỉ (day off)",
+"ex": "Please turn off the light when you leave.",
+"exVi": "Làm ơn tắt đèn khi bạn ra về.",
+"lt": [
+{
+"p": "preposition",
+"vi": "rời khỏi, giảm",
+"ex": "Take twenty percent off the regular price.",
+"exVi": "Giảm hai mươi phần trăm so với giá thường."
+},
+{
+"p": "adverb",
+"vi": "tắt, nghỉ",
+"ex": "Please turn off the lights when you leave.",
+"exVi": "Vui lòng tắt đèn khi bạn rời đi."
+}
+],
+"ng": null
+},
+{
+"w": "wait",
+"pos": "verb / noun",
+"vi": "đợi, chờ; thời gian chờ",
+"ex": "Please wait here. I'll be back soon.",
+"exVi": "Làm ơn đợi ở đây. Tôi quay lại ngay.",
+"lt": [
+{
+"p": "verb",
+"vi": "đợi, chờ",
+"ex": "Please wait here. I'll be back soon.",
+"exVi": "Làm ơn đợi ở đây. Tôi quay lại ngay."
+},
+{
+"p": "noun",
+"vi": "thời gian chờ",
+"ex": "There is a twenty-minute wait for a table.",
+"exVi": "Phải chờ hai mươi phút mới có bàn."
+}
+],
+"ng": null
+},
+{
+"w": "welcome",
+"pos": "exclamation / adjective / verb",
+"vi": "chào mừng; được hoan nghênh; chào đón",
+"ex": "Welcome to our school!",
+"exVi": "Chào mừng đến với trường chúng tôi!",
+"lt": [
+{
+"p": "exclamation",
+"vi": "chào mừng",
+"ex": "Welcome! Please sign in at the desk.",
+"exVi": "Chào mừng! Vui lòng đăng ký ở quầy."
+},
+{
+"p": "adjective",
+"vi": "được hoan nghênh",
+"ex": "New ideas are always welcome here.",
+"exVi": "Ý tưởng mới luôn được hoan nghênh ở đây."
+},
+{
+"p": "verb",
+"vi": "chào đón, hoan nghênh",
+"ex": "Please join us to welcome our new director.",
+"exVi": "Mời mọi người cùng chào đón giám đốc mới của chúng ta."
+}
+],
+"ng": [
+{
+"p": "verb",
+"nh": "CHÀO ĐÓN",
+"t": 1,
+"vi": "chào đón, hoan nghênh",
+"ex": "Please join us to welcome our new director.",
+"exVi": "Mời mọi người cùng chào đón giám đốc mới của chúng ta."
+},
+{
+"p": "exclamation",
+"nh": "CHÀO MỪNG",
+"t": 1,
+"vi": "chào mừng",
+"ex": "Welcome! Please sign in at the desk.",
+"exVi": "Chào mừng! Vui lòng đăng ký ở quầy."
+},
+{
+"p": "adjective",
+"nh": "HOAN NGHÊNH",
+"t": 1,
+"vi": "được hoan nghênh",
+"ex": "New ideas are always welcome here.",
+"exVi": "Ý tưởng mới luôn được hoan nghênh ở đây."
+},
+{
+"p": "exclamation",
+"nh": "KHÔNG CÓ CHI",
+"vi": "không có chi (You're welcome)",
+"ex": "When I thanked the receptionist, she smiled and said, \"You're welcome.\"",
+"exVi": "Khi tôi cảm ơn lễ tân, cô ấy mỉm cười nói: \"Không có chi.\""
+}
+]
+},
+{
+"w": "rent",
+"pos": "verb / noun",
+"vi": "thuê, cho thuê; tiền thuê",
+"ex": "You can rent a car at the airport.",
+"exVi": "Bạn có thể thuê xe ở sân bay.",
+"lt": [
+{
+"p": "verb",
+"vi": "thuê",
+"ex": "We rent a small flat.",
+"exVi": "Chúng tôi thuê một căn hộ nhỏ."
+},
+{
+"p": "noun",
+"vi": "tiền thuê",
+"ex": "The rent for the office is due on Monday.",
+"exVi": "Tiền thuê văn phòng đến hạn vào thứ Hai."
+}
+],
+"ng": null
+},
+{
+"w": "set",
+"pos": "noun / verb",
+"vi": "bộ; đặt, thiết lập, ấn định; (set up) lắp đặt, dựng, thành lập",
+"ex": "I bought a new set of pens.",
+"exVi": "Tôi mua một bộ bút mới.",
+"lt": [
+{
+"p": "noun",
+"vi": "bộ",
+"ex": "I bought a new set of pens.",
+"exVi": "Tôi mua một bộ bút mới."
+},
+{
+"p": "verb",
+"vi": "đặt, thiết lập, ấn định",
+"ex": "Let's set a date for the next meeting.",
+"exVi": "Chúng ta hãy ấn định ngày cho cuộc họp tới."
+}
+],
+"ng": [
+{
+"p": "verb",
+"nh": "ẤN ĐỊNH",
+"t": 1,
+"vi": "ấn định, đặt (ngày, giá)",
+"ex": "Let's set a date for the next meeting.",
+"exVi": "Chúng ta hãy ấn định ngày cho cuộc họp tới."
+},
+{
+"p": "verb",
+"nh": "CÀI ĐẶT",
+"t": 1,
+"vi": "đặt, thiết lập (máy móc)",
+"ex": "Please set the alarm before you leave the building.",
+"exVi": "Vui lòng cài báo động trước khi rời tòa nhà."
+},
+{
+"p": "noun",
+"nh": "BỘ",
+"vi": "bộ",
+"ex": "I bought a new set of pens.",
+"exVi": "Tôi mua một bộ bút mới."
+}
+]
+},
+{
+"w": "replacement",
+"pos": "noun",
+"vi": "sự thay thế; người / vật thay thế",
+"ex": "We need a replacement for the broken window.",
+"exVi": "Chúng tôi cần kính mới thay cửa sổ vỡ.",
+"lt": null,
+"ng": null
+},
+{
+"w": "management",
+"pos": "noun",
+"vi": "sự quản lý; ban quản lý",
+"ex": "Management decided to open a new branch.",
+"exVi": "Ban quản lý quyết định mở chi nhánh mới.",
+"lt": null,
+"ng": null
+},
+{
+"w": "resource",
+"pos": "noun",
+"vi": "tài nguyên, nguồn lực; tài liệu, nguồn tham khảo",
+"ex": "Our website has useful resources for new employees.",
+"exVi": "Trang web của chúng tôi có nhiều tài liệu hữu ích cho nhân viên mới.",
+"lt": null,
+"ng": null
+},
+{
+"w": "expected",
+"pos": "adjective",
+"vi": "dự kiến, được mong đợi",
+"ex": "The expected arrival time is 6 p.m.",
+"exVi": "Giờ đến dự kiến là 6 giờ tối.",
+"lt": null,
+"ng": null
+},
+{
+"w": "total",
+"pos": "adjective / noun / verb",
+"vi": "tổng cộng; hoàn toàn; tổng số; tổng cộng lên tới",
+"ex": "The total cost was $500.",
+"exVi": "Tổng chi phí là 500 đô.",
+"lt": [
+{
+"p": "adjective",
+"vi": "tổng cộng; hoàn toàn",
+"ex": "The total cost was $500.",
+"exVi": "Tổng chi phí là 500 đô."
+},
+{
+"p": "noun",
+"vi": "tổng số",
+"ex": "A total of 200 people attended the conference.",
+"exVi": "Tổng cộng 200 người đã dự hội nghị."
+},
+{
+"p": "verb",
+"vi": "tổng cộng lên tới",
+"ex": "Sales at the new branch totaled two million dollars last year.",
+"exVi": "Doanh số chi nhánh mới năm ngoái tổng cộng đạt hai triệu đô."
+}
+],
+"ng": null
+},
+{
+"w": "grow",
+"pos": "verb",
+"vi": "tăng trưởng, phát triển, tăng; lớn lên; trồng",
+"ex": "Our company has grown quickly over the past five years.",
+"exVi": "Công ty chúng tôi đã lớn mạnh nhanh trong năm năm qua.",
+"lt": null,
+"ng": null
+},
+{
+"w": "trainer",
+"pos": "noun",
+"vi": "người đào tạo, người hướng dẫn (nhân viên); huấn luyện viên (cá nhân); giày thể thao",
+"ex": "The trainer will show new staff how to use the system.",
+"exVi": "Người đào tạo sẽ chỉ nhân viên mới cách dùng hệ thống.",
+"lt": null,
+"ng": null
+},
+{
+"w": "claim",
+"pos": "verb / noun",
+"vi": "nhận lại, đòi (đồ, quyền lợi); khẳng định; yêu cầu bồi thường, đề nghị thanh toán (expense claim)",
+"ex": "You can claim your bags at carousel 4.",
+"exVi": "Bạn có thể nhận lại hành lý ở băng chuyền số 4.",
+"lt": [
+{
+"p": "verb",
+"vi": "nhận lại, đòi, khẳng định",
+"ex": "You can claim your bags at carousel 4.",
+"exVi": "Bạn có thể nhận lại hành lý ở băng chuyền số 4."
+},
+{
+"p": "noun",
+"vi": "yêu cầu bồi thường, lời khẳng định",
+"ex": "Please submit your expense claim by Friday.",
+"exVi": "Vui lòng nộp yêu cầu thanh toán chi phí trước thứ Sáu."
+}
+],
+"ng": [
+{
+"p": "verb",
+"nh": "NHẬN LẠI",
+"t": 1,
+"vi": "nhận lại, đòi (đồ, quyền lợi)",
+"ex": "You can claim your bags at carousel 4.",
+"exVi": "Bạn có thể nhận lại hành lý ở băng chuyền số 4."
+},
+{
+"p": "noun",
+"nh": "YÊU CẦU",
+"t": 1,
+"vi": "yêu cầu bồi thường, thanh toán",
+"ex": "Please submit your expense claim by Friday.",
+"exVi": "Vui lòng nộp yêu cầu thanh toán chi phí trước thứ Sáu."
+},
+{
+"p": "verb",
+"nh": "KHẲNG ĐỊNH",
+"vi": "khẳng định, tuyên bố",
+"ex": "The company claims that its product is the cheapest.",
+"exVi": "Công ty khẳng định sản phẩm của mình rẻ nhất."
+}
+]
+},
+{
+"w": "record",
+"pos": "noun / verb",
+"vi": "hồ sơ, bản ghi; kỷ lục (record sales); ghi lại, thu âm",
+"ex": "The band recorded a new album.",
+"exVi": "Ban nhạc đã thu âm một album mới.",
+"lt": [
+{
+"p": "noun",
+"vi": "hồ sơ, bản ghi",
+"ex": "Please keep a record of all expenses.",
+"exVi": "Hãy lưu lại hồ sơ mọi khoản chi."
+},
+{
+"p": "verb",
+"vi": "ghi lại, thu âm",
+"ex": "The meeting will be recorded for absent staff.",
+"exVi": "Cuộc họp sẽ được ghi lại cho nhân viên vắng mặt."
+}
+],
+"ng": [
+{
+"p": "noun",
+"nh": "HỒ SƠ",
+"t": 1,
+"vi": "hồ sơ, bản ghi",
+"ex": "Please keep a record of all expenses.",
+"exVi": "Hãy lưu lại hồ sơ mọi khoản chi."
+},
+{
+"p": "verb",
+"nh": "GHI LẠI",
+"t": 1,
+"vi": "ghi lại",
+"ex": "The meeting will be recorded for absent staff.",
+"exVi": "Cuộc họp sẽ được ghi lại cho nhân viên vắng mặt."
+},
+{
+"p": "noun",
+"nh": "KỶ LỤC",
+"t": 1,
+"vi": "kỷ lục",
+"ex": "The team set a new sales record in June.",
+"exVi": "Nhóm đã lập kỷ lục doanh số mới vào tháng Sáu."
+},
+{
+"p": "verb",
+"nh": "THU ÂM",
+"vi": "thu âm",
+"ex": "The band recorded a new album.",
+"exVi": "Ban nhạc đã thu âm một album mới."
+}
+]
+},
+{
+"w": "top",
+"pos": "noun / adjective",
+"vi": "đỉnh, phần trên cùng; ở trên cùng; cao nhất, hàng đầu (top priority)",
+"ex": "We climbed to the top of the mountain.",
+"exVi": "Chúng tôi leo lên tới đỉnh núi.",
+"lt": [
+{
+"p": "noun",
+"vi": "đỉnh, phần trên cùng",
+"ex": "We climbed to the top of the mountain.",
+"exVi": "Chúng tôi leo lên tới đỉnh núi."
+},
+{
+"p": "adjective",
+"vi": "ở trên cùng",
+"ex": "The restaurant is on the top floor of the hotel.",
+"exVi": "Nhà hàng nằm ở tầng cao nhất của khách sạn."
+}
+],
+"ng": null
+},
+{
+"w": "mind",
+"pos": "verb / noun",
+"vi": "phiền, bận tâm; tâm trí, đầu óc",
+"ex": "Do you mind if I open the window?",
+"exVi": "Bạn có phiền nếu tôi mở cửa sổ không?",
+"lt": [
+{
+"p": "verb",
+"vi": "phiền, bận tâm",
+"ex": "Do you mind if I open the window?",
+"exVi": "Bạn có phiền nếu tôi mở cửa sổ không?"
+},
+{
+"p": "noun",
+"vi": "tâm trí, đầu óc; keep in mind: lưu ý, ghi nhớ",
+"ex": "Please keep in mind that the office closes early.",
+"exVi": "Xin lưu ý rằng văn phòng đóng cửa sớm."
+}
+],
+"ng": null
+},
+{
+"w": "convention",
+"pos": "noun",
+"vi": "hội nghị; quy ước",
+"ex": "The annual sales convention will be held in Chicago this July.",
+"exVi": "Hội nghị bán hàng thường niên sẽ được tổ chức ở Chicago vào tháng Bảy này.",
+"lt": null,
+"ng": null
+},
+{
+"w": "benefits",
+"pos": "noun / verb",
+"vi": "phúc lợi; lợi ích; có lợi cho, giúp ích",
+"ex": "The job offers excellent benefits, including health insurance.",
+"exVi": "Công việc này có phúc lợi rất tốt, gồm cả bảo hiểm y tế.",
+"lt": [
+{
+"p": "noun",
+"vi": "phúc lợi",
+"ex": "The job offers excellent benefits, including health insurance.",
+"exVi": "Công việc này có phúc lợi rất tốt, gồm cả bảo hiểm y tế."
+},
+{
+"p": "verb",
+"vi": "có lợi cho, giúp ích",
+"ex": "The new policy will benefit all full-time employees.",
+"exVi": "Chính sách mới sẽ có lợi cho mọi nhân viên toàn thời gian."
+}
+],
+"ng": null
+},
+{
+"w": "distribution",
+"pos": "noun",
+"vi": "sự phân phối (hàng hóa); sự phân phát, phân bố",
+"ex": "The company handles the distribution of medical supplies.",
+"exVi": "Công ty phụ trách phân phối vật tư y tế.",
+"lt": null,
+"ng": null
+},
+{
+"w": "exhibit",
+"pos": "verb / noun",
+"vi": "trưng bày; cuộc triển lãm, khu trưng bày; vật trưng bày",
+"ex": "Her paintings are exhibited in the city museum.",
+"exVi": "Tranh của cô ấy được trưng bày ở bảo tàng thành phố.",
+"lt": [
+{
+"p": "verb",
+"vi": "trưng bày",
+"ex": "Her paintings are exhibited in the city museum.",
+"exVi": "Tranh của cô ấy được trưng bày ở bảo tàng thành phố."
+},
+{
+"p": "noun",
+"vi": "vật trưng bày",
+"ex": "The museum's new exhibit opens to visitors next week.",
+"exVi": "Khu trưng bày mới của bảo tàng mở cửa đón khách vào tuần sau."
+}
+],
+"ng": null
+},
+{
+"w": "highlight",
+"pos": "verb / noun",
+"vi": "làm nổi bật, nhấn mạnh; tô sáng, đánh dấu (chữ); điểm nổi bật",
+"ex": "Please highlight the key points in the report.",
+"exVi": "Vui lòng đánh dấu các ý chính trong báo cáo.",
+"lt": [
+{
+"p": "verb",
+"vi": "làm nổi bật",
+"ex": "Highlight the new words in yellow.",
+"exVi": "Tô vàng những từ mới."
+},
+{
+"p": "noun",
+"vi": "điểm nổi bật",
+"ex": "The highlight of the tour is the river cruise.",
+"exVi": "Điểm nổi bật của chuyến đi là chuyến du thuyền trên sông."
+}
+],
+"ng": null
+},
+{
+"w": "helmet",
+"pos": "noun",
+"vi": "mũ bảo hiểm, mũ bảo hộ",
+"ex": "Helmets are available at the front gate for all visitors.",
+"exVi": "Mũ bảo hộ có sẵn ở cổng trước cho mọi khách.",
+"lt": null,
+"ng": null
+},
+{
+"w": "giveaway",
+"pos": "noun",
+"vi": "quà tặng miễn phí; chương trình tặng quà (bốc thăm trúng thưởng)",
+"ex": "Every visitor to the booth will enter a prize giveaway.",
+"exVi": "Mỗi khách ghé gian hàng sẽ được tham gia bốc thăm nhận quà tặng.",
+"lt": null,
+"ng": null
+},
+{
+"w": "breakdown",
+"pos": "noun",
+"vi": "sự hỏng hóc; bảng phân tích chi tiết; sự đổ vỡ, suy sụp",
+"ex": "We had a breakdown on the motorway.",
+"exVi": "Xe chúng tôi bị hỏng trên cao tốc.",
+"lt": null,
+"ng": [
+{
+"p": "noun",
+"nh": "HỎNG HÓC",
+"t": 1,
+"vi": "sự hỏng hóc",
+"ex": "We had a breakdown on the motorway.",
+"exVi": "Xe chúng tôi bị hỏng trên cao tốc."
+},
+{
+"p": "noun",
+"nh": "BẢNG CHI TIẾT",
+"t": 1,
+"vi": "bảng phân tích chi tiết",
+"ex": "The report includes a breakdown of expenses.",
+"exVi": "Báo cáo có bảng chi tiết các khoản chi."
+},
+{
+"p": "noun",
+"nh": "ĐỔ VỠ",
+"vi": "sự đổ vỡ, suy sụp",
+"ex": "The breakdown of the talks surprised everyone.",
+"exVi": "Việc cuộc đàm phán đổ vỡ làm mọi người ngạc nhiên."
+}
+]
+},
+{
+"w": "fasten",
+"pos": "verb",
+"vi": "thắt (dây an toàn), buộc chặt; gắn chặt, cố định",
+"ex": "Fasten the shelves to the wall for safety.",
+"exVi": "Hãy bắt chặt các kệ vào tường cho an toàn.",
+"lt": null,
+"ng": null
+},
+{
+"w": "orientation",
+"pos": "noun",
+"vi": "buổi định hướng; phương hướng",
+"ex": "New students attend an orientation day.",
+"exVi": "Sinh viên mới dự buổi định hướng.",
+"lt": null,
+"ng": [
+{
+"p": "noun",
+"nh": "ĐỊNH HƯỚNG",
+"t": 1,
+"vi": "buổi định hướng (cho người mới)",
+"ex": "New students attend an orientation day.",
+"exVi": "Sinh viên mới dự buổi định hướng."
+},
+{
+"p": "noun",
+"nh": "PHƯƠNG HƯỚNG",
+"vi": "phương hướng, hướng",
+"ex": "The building's south-facing orientation keeps the offices bright all afternoon.",
+"exVi": "Hướng nam của tòa nhà giúp các văn phòng sáng sủa suốt buổi chiều."
+}
+]
+},
+{
+"w": "full",
+"pos": "adjective",
+"vi": "đầy; đầy đủ, toàn bộ (full refund, full-time); no",
+"ex": "The hotel is full this weekend.",
+"exVi": "Khách sạn kín phòng cuối tuần này.",
+"lt": null,
+"ng": null
+},
+{
+"w": "interest",
+"pos": "noun",
+"vi": "sự quan tâm, sở thích; tiền lãi, lãi suất (interest rate)",
+"ex": "Thank you for your interest in our company.",
+"exVi": "Cảm ơn bạn đã quan tâm đến công ty chúng tôi.",
+"lt": null,
+"ng": null
+},
+{
+"w": "remote",
+"pos": "adjective",
+"vi": "từ xa (remote work, remote control); xa xôi, hẻo lánh",
+"ex": "They live in a remote village.",
+"exVi": "Họ sống ở một ngôi làng hẻo lánh.",
+"lt": null,
+"ng": null
+},
+{
+"w": "suppose",
+"pos": "verb",
+"vi": "cho rằng; (be supposed to) phải, theo dự kiến sẽ",
+"ex": "I suppose you're right.",
+"exVi": "Tôi cho là bạn đúng.",
+"lt": null,
+"ng": null
+},
+{
+"w": "advise",
+"pos": "verb",
+"vi": "khuyên; thông báo (Please be advised that …)",
+"ex": "The doctor advised me to rest for a week.",
+"exVi": "Bác sĩ khuyên tôi nghỉ một tuần.",
+"lt": null,
+"ng": null
+},
+{
+"w": "vendor",
+"pos": "noun",
+"vi": "nhà cung cấp; người bán hàng",
+"ex": "Street vendors sell food near the station.",
+"exVi": "Người bán hàng rong bán đồ ăn gần ga.",
+"lt": null,
+"ng": null
+},
+{
+"w": "reception",
+"pos": "noun",
+"vi": "quầy lễ tân; tiệc chiêu đãi",
+"ex": "Please ask at reception for a city map.",
+"exVi": "Vui lòng hỏi quầy lễ tân để lấy bản đồ thành phố.",
+"lt": null,
+"ng": null
+}
+]

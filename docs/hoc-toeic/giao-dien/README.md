@@ -147,3 +147,4 @@ Thử Chromium giả lập (bỏ câu sau cancel < 100 ms + kẹt câu đầu): 
 - `node soat.cjs ap <v2>` ghi trường `ks` vào tuvung.json; `node soat.cjs chua <v2> <ra.json> 300` xuất lô từ chưa soát (tần suất cao trước) để giao thợ `soat-lai`.
 - `gan-soat.cjs` gắn vào trang (sau 🧩NC; bản trước: `.truoc-ks`): huy hiệu 🔎✓ ở dòng từ, dòng chi tiết khi mở từ, thanh "Đã soát X / 5.117" + lọc Tất cả / Đã soát / Chưa soát.
 - Lượt 1 hiện có: 175 từ đủ; 58 từ có lỗi đã sửa qua `docs/hoc-toeic/nghia/sua8-soat.json` (áp bằng `ap2.cjs`).
+- Lượt 1 xong 17/12/2026: 22 đợt thợ `soat-lai` (Opus, effort high) theo `docs/hoc-toeic/tu-dien/LOI-GIAO-SOAT.md`; máy lọc trước bằng `nghi.py` (câu dịch không chứa nghĩa nào trong vi → thợ phải kết luận từng mục; bắt ~23% là lỗi). Sửa 239 từ (`docs/hoc-toeic/nghia/sua9-soat-l1.json`, áp bằng `ap-ket.py`). Bài học: lô đầu thợ đọc lướt (0,6–2,8% lỗi) → soát lại lô 1–5 với lời dặn đọc kỹ + mục nghi (thêm 9–18 lỗi mỗi lô).
