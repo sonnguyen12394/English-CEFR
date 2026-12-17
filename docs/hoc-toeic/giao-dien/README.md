@@ -196,3 +196,9 @@ Thử Chromium giả lập (bỏ câu sau cancel < 100 ms + kẹt câu đầu): 
 - 47 lỗi thật ở 28/71 mục (39%; lượt 1: 45 lỗi / 32 mục = 45%): quy tắc nói quá rộng 31, giải thích sai 8, hai đáp án 4, câu dịch 3, mức 1. 38 chắc, 9 chưa chắc. Áp cả 47 (vài sửa vào `lotrinh.json`). 71/71 mục 🔎✓✓.
 - Tỷ lệ giảm chậm: lỗi chủ yếu là mẹo "thấy X chọn Y" thiếu điều kiện; mỗi lượt soát tìm thêm phản ví dụ mới. Lời giao thêm ghi chú `ci` = chỉ số cue.
 - Chụp Chromium 375 px; chưa kiểm trên iPhone.
+
+### Từ điển ngữ pháp: lượt 3 rà riêng mẹo (17/12/2026, bản 151)
+- Lời giao mới `docs/hoc-toeic/ngu-phap/LOI-GIAO-RA-MEO.md`: mỗi câu mẹo / quy tắc (y, ct, cd.vi, tin, bay.vi, nham.vi, de, luật cue / rule / why) viết lại "nếu … thì …", thử ~12 hướng phản ví dụ (người ↔ vật, 2 tân ngữ, danh từ ghép, bị động…), chỉ báo khi phản ví dụ gặp được ở TOEIC; sửa thêm điều kiện ngắn.
+- 6 thợ soat-lai (Opus high). Mồi 12/12. Rà 1.814 câu mẹo: 156 lỗi thật (8,6% số mẹo) ở 61/71 mục; quy tắc rộng 142, giải thích sai / tự mâu thuẫn 11, hai đáp án 2, câu bẫy 1. 122 chắc, 34 chưa chắc. Áp cả 156 (một số vào `lotrinh.json`). 71/71 mục 🔎✓✓✓.
+- So lượt 1–2 (45 và 47 lỗi): rà có phương pháp bắt gấp ~3 lần. Lỗi loại này không lộ khi đọc lướt.
+- Chụp Chromium 375 px; chưa kiểm trên iPhone.
