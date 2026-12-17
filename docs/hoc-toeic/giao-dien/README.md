@@ -158,3 +158,9 @@ Thử Chromium giả lập (bỏ câu sau cancel < 100 ms + kẹt câu đầu): 
   - Bài học: lượt 3 tìm GẤP ĐÔI lượt 2 → lỗi "thiếu nghĩa" không cạn theo lượt mà tuỳ lời giao nhấn vào đâu; thợ cũng hay đề xuất nghĩa phụ ít quan trọng (chac "khong"). Lô từ mồi tự dựng phải có trường `can` (ap-ket cần). `ap-ket.py` nay áp đủ pos / vi / ex / exVi khi cho = vi hoặc pos.
 - Lượt 4 xong 17/12/2026 (artifact Version 144, huy hiệu 🔎✓✓✓✓): cùng lời giao lượt 3 (để so được), xáo + mồi mới (`SEED=44`). 20 lô ĐẠT (79/80 mồi). Sửa 62 từ (`docs/hoc-toeic/nghia/sua12-soat-l4.json`). Chạm hạn mức 5 giờ giữa lượt: lô nào đã ghi `ket-*.json` đủ `da_doc` thì giữ, còn lại chạy lại.
   - Tỷ lệ lỗi thật mỗi lượt (`tu-dien/ty-le-loi.py`, trên 5.117 từ, không tính mồi): lượt 1 4,7% (sai rõ 1,0%) → lượt 2 1,6% (0,1%) → lượt 3 3,0% (0,1%, lời giao mới nhấn "thiếu nghĩa") → lượt 4 1,2% (0,02%). Cùng lời giao: lượt 3 → 4 giảm 60%; lỗi "chắc" chỉ còn 22 từ (0,4%), phần còn lại là nghĩa phụ "chưa chắc".
+
+### Soát lượt 5 (17/12/2026)
+- Cùng lời giao `LOI-GIAO-SOAT-3.md`, 20 lô + lô mồi gốc, thợ soat-lai (Opus, effort high), seed 55.
+- Mồi: 76/76 mồi tính được bắt đủ, 20/20 lô ĐẠT.
+- Sửa 40 từ (`docs/hoc-toeic/nghia/sua13-soat-l5.json`), bỏ 0. Huy hiệu thêm 🔎✓✓✓✓✓ = 5 lượt.
+- Tỷ lệ lỗi (5.117 từ, trừ mồi): L1 4,7% → L2 1,6% → L3 3,0% → L4 1,2% → L5 0,8%. Sai chắc: 51 → 6 → 5 → 1 → 1. Thiếu nghĩa chắc: 110 → 41 → 75 → 21 → 9.
