@@ -29,10 +29,10 @@ for f in sorted(glob.glob(L + '/ket-*.json')):
                 x['pos'] = x['pos'] + ' / ' + p; x['vi'] = x['vi'] + '; ' + t['vi']
                 if x.get('ng'):
                     x['ng'].append({'p': p, 'nh': re.split(r'[,;(]', t['vi'])[0].strip().upper() or p.upper(), 'vi': t['vi'], 'ex': t['ex'], 'exVi': t['exVi']})
-            elif cho == 'pos':
-                x['pos'] = s['pos']
-            elif cho == 'vi':
-                x['vi'] = s['vi']
+            elif cho in ('pos', 'vi'):
+                # áp mọi trường thợ ghi (lượt 2: index chỉ được áp vi, sót exVi)
+                for k in ('pos', 'vi', 'ex', 'exVi'):
+                    if k in s: x[k] = s[k]
                 if x.get('tv') and len(loai(x)) == 1: x.pop('tv')
             elif cho == 'ex':
                 for k in ('vi', 'ex', 'exVi'):

@@ -42,7 +42,7 @@ const lots = []; let cur = [], sz = 0, gioi = (+KB || 65) * 1000;
 for (const o of out) { const s = JSON.stringify(o).length; if (sz + s > gioi && cur.length) { lots.push(cur); cur = []; sz = 0 } cur.push(o); sz += s }
 lots.push(cur);
 // lỗi mồi: 4 mỗi lô, trên mục 1 loại từ, không có cờ nghi, không có ng
-let seed = 7; const rnd = n => { seed = (seed * 1103515245 + 12345) % 2147483648; return Math.floor(seed / 2147483648 * n) };
+let seed = +(process.env.SEED || 7); const rnd = n => { seed = (seed * 1103515245 + 12345) % 2147483648; return Math.floor(seed / 2147483648 * n) };
 const moi = [];
 lots.forEach((lo, li) => {
   const ung = lo.filter(o => !o.lt && !o.ng && !o.nghi && o.ex && o.exVi);
