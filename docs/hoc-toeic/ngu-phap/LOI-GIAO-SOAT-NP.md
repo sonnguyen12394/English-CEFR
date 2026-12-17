@@ -10,7 +10,7 @@ Mỗi mục trong lô: `id`, `R` (mục từ điển: muc, y, ct, cd, tin, bay, 
 - `giai-thich-sai`: y, ct, cd.vi, tin, nham, de nói sai, tự mâu thuẫn, hoặc ghi số liệu tần suất không nguồn ("1–2 câu mỗi đề").
 - `vi-du-loi`: ex sai / không tự nhiên; exVi dịch sai nghĩa, không khớp câu ex, hoặc không tự nhiên.
 - `lech-luat`: nội dung không khớp tên / phạm vi luật. `muc-lech`: mức điểm vô lý. `lq-sai`.
-- Với `luat_moi`: từng câu items che đáp án tự giải; `hai-dap-an`, `dap-an-sai`, `cau-loi`, `nhan-sai` (nhãn phương án / why / vi / ci lệch). Câu nh: đáp án duy nhất.
+- Với `luat_moi`: từng câu items che đáp án tự giải; `hai-dap-an`, `dap-an-sai`, `cau-loi`, `nhan-sai` (nhãn phương án / why / vi / ci lệch). Lưu ý: đáp án luôn ở `o[0]` (trang tự xáo); `ci` là chỉ số `cue` giải thích câu, KHÔNG phải vị trí đáp án. Câu nh: đáp án duy nhất.
 
 Ghi kết quả vào tệp được giao, dạng:
 `{"lo": số, "doc": [mọi id đã đọc], "loi": [{"id", "cho", "kieu", "ghi", "sua", "chac": "co"|"khong"}]}`

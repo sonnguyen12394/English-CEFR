@@ -190,3 +190,9 @@ Thử Chromium giả lập (bỏ câu sau cancel < 100 ms + kẹt câu đầu): 
 - Trang: huy hiệu 🔎✓ ở từng luật, thanh "Đã soát X / 71 luật", lọc Tất cả / Đã soát / Chưa soát, dòng "Đã soát N lượt" khi mở luật.
 - Lượt 1: 6 thợ soat-lai (Opus high). Mồi 12/12 bắt đủ. 45 lỗi thật ở 32/71 mục (45%): quy tắc nói quá rộng 30, giải thích sai 7, ví dụ / câu dịch 4, hai đáp án 3, bẫy 1. Áp cả 45 (1 sửa vào `lotrinh.json`: nh:vdang). 71/71 mục 🔎✓.
 - Chụp Chromium 375 px; chưa kiểm trên iPhone.
+
+### Từ điển ngữ pháp: soát lượt 2 (17/12/2026, bản 150)
+- 6 thợ soat-lai (Opus high), chia lô xáo lại. Mồi 12/12 bắt đủ.
+- 47 lỗi thật ở 28/71 mục (39%; lượt 1: 45 lỗi / 32 mục = 45%): quy tắc nói quá rộng 31, giải thích sai 8, hai đáp án 4, câu dịch 3, mức 1. 38 chắc, 9 chưa chắc. Áp cả 47 (vài sửa vào `lotrinh.json`). 71/71 mục 🔎✓✓.
+- Tỷ lệ giảm chậm: lỗi chủ yếu là mẹo "thấy X chọn Y" thiếu điều kiện; mỗi lượt soát tìm thêm phản ví dụ mới. Lời giao thêm ghi chú `ci` = chỉ số cue.
+- Chụp Chromium 375 px; chưa kiểm trên iPhone.
