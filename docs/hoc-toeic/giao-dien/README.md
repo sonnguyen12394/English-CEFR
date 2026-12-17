@@ -164,3 +164,9 @@ Thử Chromium giả lập (bỏ câu sau cancel < 100 ms + kẹt câu đầu): 
 - Mồi: 76/76 mồi tính được bắt đủ, 20/20 lô ĐẠT.
 - Sửa 40 từ (`docs/hoc-toeic/nghia/sua13-soat-l5.json`), bỏ 0. Huy hiệu thêm 🔎✓✓✓✓✓ = 5 lượt.
 - Tỷ lệ lỗi (5.117 từ, trừ mồi): L1 4,7% → L2 1,6% → L3 3,0% → L4 1,2% → L5 0,8%. Sai chắc: 51 → 6 → 5 → 1 → 1. Thiếu nghĩa chắc: 110 → 41 → 75 → 21 → 9.
+
+### Học từ theo Từ điển (17/12/2026, bản 146)
+- Sau 5 lượt soát, nghĩa `vi` dài hơn ("gọi (điện); cuộc gọi; gọi là…") làm cột nghĩa ở màn nối từ cao gấp đôi. Các ô đáp án (nối từ, Học, Lọc nhanh) giờ chỉ hiện nghĩa đầu (`viN`: phần trước dấu ";"), bỏ cặp từ trùng nghĩa đầu.
+- Thẻ hiện ra khi nối đúng dùng chung khung Từ điển: huy hiệu đã soát, UK/US hai giọng, nghĩa đánh số ⭐ TOEIC; thêm nút "📖 Xem đủ trong Từ điển".
+- Khung 🩺 Kiểm âm thanh (tạm) gập lại, chạm mới mở; vẫn giữ tới khi người sáng lập báo giọng đọc trên iPhone ổn.
+- Chụp Chromium khổ 375 px (máy soạn không có WebKit); chưa kiểm trên iPhone.
