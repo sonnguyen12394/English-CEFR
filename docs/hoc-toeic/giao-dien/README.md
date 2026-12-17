@@ -184,3 +184,9 @@ Thử Chromium giả lập (bỏ câu sau cancel < 100 ms + kẹt câu đầu): 
 - Luật mới: giả định, mệnh đề danh từ, quan hệ nâng cao, rút gọn mệnh đề quan hệ, rút gọn trạng ngữ, giới từ / liên từ / trạng từ nối, hoà hợp chủ ngữ – động từ, sai khiến, thì nâng cao, other / another, trạng từ dễ nhầm, danh từ / tính từ ghép, bị động nâng cao, Part 6 theo cả đoạn.
 - Thợ: mẫu 3 mục do phiên chính làm; Sonnet medium soạn 68 mục + 13 luật mới. Soát: câu luyện 260 câu lỗi 5,7% và 9,2% (đạt, sửa 19); mục từ điển trượt (33–39% mục có lỗi chắc) → 3 thợ Opus đọc hết 68 mục, sửa 57 + 15 chỗ. Bài học ghi vào bảng chọn thợ (.claude/CLAUDE.md).
 - Chụp Chromium 375 px sáng / tối; chưa kiểm trên iPhone. Nội dung do AI soạn, chưa có giáo viên người thật kiểm.
+
+### Từ điển ngữ pháp: dấu soát + lượt 1 (17/12/2026, bản 149)
+- Công cụ `docs/hoc-toeic/ngu-phap/np-soat.py` (chia lô ~12 mục, 2 mồi / lô: đảo câu bẫy sai ↔ đúng, câu dịch lấy nhầm; cham; ap), lời giao `LOI-GIAO-SOAT-NP.md`, sổ dấu `da-soat-np.json` (mã băm nội dung, đổi nội dung → dấu về 0).
+- Trang: huy hiệu 🔎✓ ở từng luật, thanh "Đã soát X / 71 luật", lọc Tất cả / Đã soát / Chưa soát, dòng "Đã soát N lượt" khi mở luật.
+- Lượt 1: 6 thợ soat-lai (Opus high). Mồi 12/12 bắt đủ. 45 lỗi thật ở 32/71 mục (45%): quy tắc nói quá rộng 30, giải thích sai 7, ví dụ / câu dịch 4, hai đáp án 3, bẫy 1. Áp cả 45 (1 sửa vào `lotrinh.json`: nh:vdang). 71/71 mục 🔎✓.
+- Chụp Chromium 375 px; chưa kiểm trên iPhone.
