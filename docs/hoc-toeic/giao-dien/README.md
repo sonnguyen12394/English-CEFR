@@ -202,3 +202,9 @@ Thử Chromium giả lập (bỏ câu sau cancel < 100 ms + kẹt câu đầu): 
 - 6 thợ soat-lai (Opus high). Mồi 12/12. Rà 1.814 câu mẹo: 156 lỗi thật (8,6% số mẹo) ở 61/71 mục; quy tắc rộng 142, giải thích sai / tự mâu thuẫn 11, hai đáp án 2, câu bẫy 1. 122 chắc, 34 chưa chắc. Áp cả 156 (một số vào `lotrinh.json`). 71/71 mục 🔎✓✓✓.
 - So lượt 1–2 (45 và 47 lỗi): rà có phương pháp bắt gấp ~3 lần. Lỗi loại này không lộ khi đọc lướt.
 - Chụp Chromium 375 px; chưa kiểm trên iPhone.
+
+### Từ điển ngữ pháp: lượt 4 rà mẹo + xem lại sửa "chưa chắc" (17/12/2026, bản 152)
+- Lời giao `LOI-GIAO-RA-MEO.md` thêm mục 2b: lô có `xem_lai_sua_l3` (34 sửa "chưa chắc" của lượt 3) thì đọc lại; mẹo quá dài được rút gọn.
+- 6 thợ soat-lai (Opus high), chia lô mới. Mồi 12/12. Rà 1.814 mẹo: 89 lỗi thật (4,9%; lượt 3: 156 = 8,6%) ở 51/71 mục; quy tắc rộng 79, giải thích sai 9, hai đáp án 1. 68 chắc, 21 chưa chắc. Xem lại 34 sửa lượt 3: 26 ổn, 8 sửa lại. Áp cả 89; phiên chính sửa thêm luật cũ dt:qd, dt:td (`lotrinh.json`). 71/71 mục 🔎✓✓✓✓.
+- Nhiều lỗi lượt này là cùng một mẹo lặp ở trường khác của mục (tin đã sửa, de / L.rule chưa) → lượt sau soát "đồng bộ trong mục".
+- Chụp Chromium 375 px; chưa kiểm trên iPhone.

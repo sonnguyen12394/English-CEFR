@@ -1,4 +1,4 @@
-# Lời giao rà MẸO Từ điển ngữ pháp (lượt 3, mỗi lô ~12 mục)
+# Lời giao rà MẸO Từ điển ngữ pháp (lượt 3 trở đi, mỗi lô ~12 mục)
 
 Vì sao có lời giao này: lượt 1–2, 2/3 lỗi là mẹo "thấy X → chọn Y" nói quá rộng (vd. "sau giới từ → whom" quên vật; "có danh từ theo sau → our" quên give us tickets). Soát chung thì mỗi lượt chỉ bắt thêm vài phản ví dụ. Lượt này rà RIÊNG từng câu mẹo / quy tắc, có phương pháp.
 
@@ -15,6 +15,10 @@ Bạn là giáo viên tiếng Anh, người ra đề TOEIC. Chỉ đọc tệp l
 5. Sửa (`sua`): giữ ngắn, câu tiếng Việt ngắn; thêm ĐIỀU KIỆN ("khi danh từ trước là người…") hoặc "trừ …" kèm 1 ví dụ ngắn. Không dài quá ~1,5 lần câu cũ. Không biến mẹo thành vô dụng ("tùy trường hợp").
 
 Trong khi đọc, lỗi rõ ở chỗ khác (câu bẫy đảo đúng / sai, câu dịch không khớp, câu có hai đáp án) vẫn PHẢI báo, theo kiểu trong `LOI-GIAO-SOAT-NP.md`.
+
+## 2b. Từ lượt 4: xem lại sửa "chưa chắc"
+Mục nào có `xem_lai_sua_l3` (danh sách `{cho, ly_do_sua}`): trường đó đã được sửa ở lượt 3 khi người soát chưa chắc. Đọc giá trị HIỆN TẠI của trường: sửa sai, nói quá, quá dài, khó hiểu, hoặc mâu thuẫn chỗ khác trong mục → báo lỗi như thường (sửa lại); nếu ổn thì thôi. Ghi thêm vào kết quả `"xem_lai": {"ok": số, "sua": số}`.
+Mẹo nào dài hơn ~250 ký tự mà rút gọn được không mất điều kiện → được báo `giai-thich-sai` với `ghi` "quá dài" (chỉ khi thật sự khó đọc trên điện thoại).
 
 ## 3. Kết quả
 `{"lo": số, "doc": [mọi id], "meo": số câu mẹo đã rà, "loi": [{"id","cho","kieu","ghi","sua","chac":"co"|"khong"}]}`
