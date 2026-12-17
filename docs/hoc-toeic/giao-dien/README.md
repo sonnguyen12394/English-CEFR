@@ -170,3 +170,10 @@ Thử Chromium giả lập (bỏ câu sau cancel < 100 ms + kẹt câu đầu): 
 - Thẻ hiện ra khi nối đúng dùng chung khung Từ điển: huy hiệu đã soát, UK/US hai giọng, nghĩa đánh số ⭐ TOEIC; thêm nút "📖 Xem đủ trong Từ điển".
 - Khung 🩺 Kiểm âm thanh (tạm) gập lại, chạm mới mở; vẫn giữ tới khi người sáng lập báo giọng đọc trên iPhone ổn.
 - Chụp Chromium khổ 375 px (máy soạn không có WebKit); chưa kiểm trên iPhone.
+
+### Cách dùng lấy đủ nghĩa (17/12/2026, bản 147)
+- Lỗi: `xcSents` chỉ lấy câu từ `lt` (theo loại từ), bỏ qua nghĩa đánh số `ng` mà Từ điển hiện. 215 từ mất 295 câu (vd. take mất cả 5 nghĩa, call mất 2/4).
+- Sửa: từ có `ng` thì lấy câu của từng nghĩa `ng` (thay cho `lt`; đã kiểm `ng` phủ đủ mọi loại từ của `lt`), sau đó tới mẫu trong `cach-dung.json`.
+- "Đã nắm" lưu `{d, n}` (n = số câu lúc nắm). Từ thêm câu mới thì cần luyện lại; dấu cũ dạng ngày chỉ giữ cho từ không có `ng`.
+- Danh sách: nhãn bên phải ghi "N câu" hoặc "✓ nắm", bỏ số lặp trong nút.
+- Chụp Chromium 375 px; chưa kiểm trên iPhone.
