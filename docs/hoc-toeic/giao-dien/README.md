@@ -235,3 +235,13 @@ Thử Chromium giả lập (bỏ câu sau cancel < 100 ms + kẹt câu đầu): 
 - Dưới dòng "🎯 HỌC · 9/34": "Hôm nay xong 24% · còn 26 câu" + thanh `.hbar` (có role="progressbar"). Câu sai quay lại cuối hàng nên tổng có thể tăng.
 - Thanh trên cùng (dkBar) vẫn là mục tiêu câu đúng / ngày của cả Sổ luyện, khác nghĩa.
 - Chụp Chromium 375 px, 0 lỗi trang, vùng bấm ≥ 44 px; chưa kiểm trên iPhone.
+
+## Bản 157 (18/12/2026): Bàn câu trong Nắm từ điển
+Theo `docs/hoc-toeic/ban-cau/KET-QUA-THU-BOT.md` (bot giải mù + người học máy):
+- Cách dùng gộp vào từ: mỗi lần ôn hỏi một công thức khác của từ (núm nhanh `cd1` chọn giới từ / to, `cd9` chọn công thức).
+- 🔒 Chốt dựng câu: lần ôn bậc 1 (sau 7 ngày) = xếp câu có nghĩa tiếng Việt; bậc 3 (sau 30 ngày) = nghe rồi xếp. Có 1 mảnh bẫy (giới từ sai / từ cùng họ / phương án sai của câu ngữ pháp). Qua chốt bậc 3 mới ✓ Đã nắm. Ngữ pháp cũng có chốt (câu đã điền đúng).
+- Xếp khác mẫu mà không dùng mảnh bẫy: người học tự xác nhận ("Câu tôi cũng đúng" / "Tôi xếp sai"), vì 33% câu có cách xếp khác vẫn đúng.
+- Sai: lùi 2 bậc (không về đầu lịch). Sai ≥ 4 lần = 🐢 khó dai: hiện thẻ (kèm các công thức) trước câu hỏi; > 40 mục khó dai thì tạm dừng từ mới.
+- Bẫy giới từ bỏ mọi giới từ có trong công thức khác của chính từ đó. Nút "Tôi chọn cũng đúng" ghi phương án vào `nm.bao`, lần sau không dùng.
+- Câu hỏi ôn có "Chưa biết" để bớt đoán mò. Số liệu xuất thêm: theo_kieu (đúng / gặp theo kiểu, kể cả lý do sai xep:bay / trat_tu), kho_dai, bao_dap_an.
+- Thử Playwright (đặt sẵn mục ở bậc 1, 3, khó dai): 0 lỗi trang, vùng bấm ≥ 44 px; 4 bài thử cũ 0 lỗi. Chụp Chromium 375 px; chưa kiểm trên iPhone.
