@@ -56,6 +56,8 @@ if cmd=='ap':
         for e in r['loi']:
             if any(e['id']==m['id'] and e.get('cho','').startswith(m['cho']) for m in mm):continue
             try:
+                la=re.findall(r'(\w+)$',e['cho'])
+                if la and isinstance(e['sua'],dict) and la[0] in e['sua']:e['sua']=e['sua'][la[0]]  # thợ ghi cả object cho trường lá (vd. bay[1].vi)
                 if e['cho'].startswith('L.'):
                     L=[l for l in d['L'] if l['id']==e['id']]
                     if not L:

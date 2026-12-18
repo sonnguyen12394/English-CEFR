@@ -214,3 +214,10 @@ Thử Chromium giả lập (bỏ câu sau cancel < 100 ms + kẹt câu đầu): 
 - 6 thợ soat-lai (Opus high). Mồi 12/12. Rà 1.814 mẹo: 109 lỗi ở 48/71 mục; trong đó 77 lỗi đồng bộ (trường khác chưa theo kịp điều kiện đã sửa), 32 lỗi mới độc lập (1,8% số mẹo). Xem lại 21 sửa chưa chắc lượt 4: 16 ổn, 5 sửa lại. Áp cả 109. 71/71 mục 🔎✓✓✓✓✓.
 - Tỷ lệ mẹo có lỗi theo lượt: 8,6% → 4,9% → 6,0% (gồm đồng bộ) / 1,8% (chỉ lỗi mới).
 - Chụp Chromium 375 px; chưa kiểm trên iPhone.
+
+### Từ điển ngữ pháp: lượt 6 (18/12/2026, bản 154)
+- Cùng cách lượt 5 (rà mẹo + đồng bộ + xem lại 36 sửa chưa chắc). Mồi 12/12. 85 lỗi ở 45/71 mục: 51 đồng bộ, 34 lỗi mới (1,9% số mẹo, lượt 5: 1,8%). Xem lại: 34/36 ổn. Áp cả 85. 71/71 mục 🔎✓6.
+- Phát hiện lượt 5 áp nhầm một object vào `bay[1].vi` (ch:NN). Thêm chặn: `kiem-np.py` kiểm mọi trường chữ là chuỗi; `np-soat.py ap` tự bóc object khi thợ ghi cả object cho trường lá.
+- Huy hiệu: từ 6 lượt hiện "🔎✓6" thay vì 5 dấu ✓.
+- Tỷ lệ lỗi mới chững ở ~1,8–1,9% hai lượt liền: soát máy đã tới đáy; cần người dùng thật.
+- Chụp Chromium 375 px; chưa kiểm trên iPhone.

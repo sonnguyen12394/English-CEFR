@@ -28,6 +28,16 @@ for id_,t in d.get('R',{}).items():
         for k in ('a','b','vi'):
             if not n.get(k):e(f'{id_}: nham thiếu {k}')
     if not t.get('de'):e(f'{id_}: thiếu de')
+    # kiểu dữ liệu: mọi chữ hiển thị phải là chuỗi (lượt 5 từng áp nhầm object vào bay[1].vi)
+    def S(v,ch):
+        if not isinstance(v,str):e(f'{id_}: {ch} không phải chuỗi')
+    S(t.get('y',''),'y');S(t.get('de',''),'de')
+    for j,x in enumerate(t.get('tin',[])):S(x,f'tin[{j}]')
+    for j,c in enumerate(t.get('ct',[])):
+        for q,x in enumerate(c if isinstance(c,list) else []):S(x,f'ct[{j}][{q}]')
+    for nm,ks in (('cd',('nh','vi','ex','exVi')),('bay',('sai','dung','vi')),('nham',('a','b','vi'))):
+        for j,c in enumerate(t.get(nm,[])):
+            for k in ks:S(c.get(k,''),f'{nm}[{j}].{k}')
     if ids:
         for q in t.get('lq',[]):
             if q not in ids:e(f'{id_}: lq không có thật {q}')
