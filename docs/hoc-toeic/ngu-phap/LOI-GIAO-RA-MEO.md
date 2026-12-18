@@ -17,8 +17,15 @@ Bạn là giáo viên tiếng Anh, người ra đề TOEIC. Chỉ đọc tệp l
 Trong khi đọc, lỗi rõ ở chỗ khác (câu bẫy đảo đúng / sai, câu dịch không khớp, câu có hai đáp án) vẫn PHẢI báo, theo kiểu trong `LOI-GIAO-SOAT-NP.md`.
 
 ## 2b. Từ lượt 4: xem lại sửa "chưa chắc"
-Mục nào có `xem_lai_sua_l3` (danh sách `{cho, ly_do_sua}`): trường đó đã được sửa ở lượt 3 khi người soát chưa chắc. Đọc giá trị HIỆN TẠI của trường: sửa sai, nói quá, quá dài, khó hiểu, hoặc mâu thuẫn chỗ khác trong mục → báo lỗi như thường (sửa lại); nếu ổn thì thôi. Ghi thêm vào kết quả `"xem_lai": {"ok": số, "sua": số}`.
+Mục nào có `xem_lai_sua` (lượt 4 tên `xem_lai_sua_l3`) (danh sách `{cho, ly_do_sua}`): trường đó đã được sửa ở lượt trước khi người soát chưa chắc. Đọc giá trị HIỆN TẠI của trường: sửa sai, nói quá, quá dài, khó hiểu, hoặc mâu thuẫn chỗ khác trong mục → báo lỗi như thường (sửa lại); nếu ổn thì thôi. Ghi thêm vào kết quả `"xem_lai": {"ok": số, "sua": số}`.
 Mẹo nào dài hơn ~250 ký tự mà rút gọn được không mất điều kiện → được báo `giai-thich-sai` với `ghi` "quá dài" (chỉ khi thật sự khó đọc trên điện thoại).
+
+## 2c. Từ lượt 5: đồng bộ trong mục
+Lượt 4, gần nửa số lỗi là một mẹo đã sửa ở `tin` nhưng ý cũ còn ở `de`, `L.rule`, `ct`, `nham`, `bay.vi`, `L.cue` của cùng mục. Với MỖI mục, sau khi rà từng câu:
+1. Liệt kê các "ý luật" của mục (vd. "sau giới từ → which / whom", "thấy last → quá khứ").
+2. Với mỗi ý, tìm MỌI trường trong mục nói ý đó; các trường phải cùng điều kiện / ngoại lệ (cách nói có thể ngắn hơn, nhưng không trường nào được nói rộng hơn trường khác).
+3. Khi báo một lỗi, báo luôn lỗi ở các trường khác cùng ý (mỗi trường một mục `loi`, `ghi` ghi "đồng bộ với <trường>").
+Ghi thêm vào kết quả `"dong_bo": số lỗi loại này`.
 
 ## 3. Kết quả
 `{"lo": số, "doc": [mọi id], "meo": số câu mẹo đã rà, "loi": [{"id","cho","kieu","ghi","sua","chac":"co"|"khong"}]}`

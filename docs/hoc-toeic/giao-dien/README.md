@@ -208,3 +208,9 @@ Thử Chromium giả lập (bỏ câu sau cancel < 100 ms + kẹt câu đầu): 
 - 6 thợ soat-lai (Opus high), chia lô mới. Mồi 12/12. Rà 1.814 mẹo: 89 lỗi thật (4,9%; lượt 3: 156 = 8,6%) ở 51/71 mục; quy tắc rộng 79, giải thích sai 9, hai đáp án 1. 68 chắc, 21 chưa chắc. Xem lại 34 sửa lượt 3: 26 ổn, 8 sửa lại. Áp cả 89; phiên chính sửa thêm luật cũ dt:qd, dt:td (`lotrinh.json`). 71/71 mục 🔎✓✓✓✓.
 - Nhiều lỗi lượt này là cùng một mẹo lặp ở trường khác của mục (tin đã sửa, de / L.rule chưa) → lượt sau soát "đồng bộ trong mục".
 - Chụp Chromium 375 px; chưa kiểm trên iPhone.
+
+### Từ điển ngữ pháp: lượt 5 rà mẹo + đồng bộ trong mục (18/12/2026, bản 153)
+- Lời giao thêm mục 2c (đồng bộ: mỗi "ý luật" phải cùng điều kiện ở mọi trường của mục) và 2b dùng khóa `xem_lai_sua`.
+- 6 thợ soat-lai (Opus high). Mồi 12/12. Rà 1.814 mẹo: 109 lỗi ở 48/71 mục; trong đó 77 lỗi đồng bộ (trường khác chưa theo kịp điều kiện đã sửa), 32 lỗi mới độc lập (1,8% số mẹo). Xem lại 21 sửa chưa chắc lượt 4: 16 ổn, 5 sửa lại. Áp cả 109. 71/71 mục 🔎✓✓✓✓✓.
+- Tỷ lệ mẹo có lỗi theo lượt: 8,6% → 4,9% → 6,0% (gồm đồng bộ) / 1,8% (chỉ lỗi mới).
+- Chụp Chromium 375 px; chưa kiểm trên iPhone.
