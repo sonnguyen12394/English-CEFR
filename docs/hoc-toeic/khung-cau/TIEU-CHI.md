@@ -29,3 +29,11 @@ Bản đồ gọn (mỗi luật 1 chấm nhãn ngắn) · danh sách chi tiết 
 | KC9 | Đúng bước 1 (chỗ trống → ô) tăng sau 2 tuần | Số liệu `S.kc.lg` | +20 điểm % | | Chưa đo được: cần người dùng thật |
 
 Chỗ xếp còn bàn được: g:sauV (trạng từ sau động từ / giữa trợ động từ) để ở Trạng ngữ; so sánh hơn / bằng ở S2 nhưng so sánh nhất ở C2; cn:tg (when / during) ở N1 dù "during + N" là giới từ.
+
+## Bản 159: lăng kính Ma trận + bước 0
+- Nút "Xếp theo: Theo câu | Ma trận". Ma trận: hàng = 6 khối câu, cột = kiểu 4 phương án (A loại từ 18 · B dạng động từ 22 · C đại từ / hạn định 14 · D nối / cấu trúc 12 · E nghĩa 5). Bảng cột `KCK` trong trang.
+- 16 / 30 ô trống: hai trục liên quan chặt (nhìn phương án gần như biết ô) — đó là điều muốn dạy.
+- Luyện chỗ trống: Bước 0 nhìn 4 phương án → chọn cột · Bước 1 chọn ô · Bước 2 chọn đáp án. Log `c0`, `c1`, `c2` trong `S.kc.lg`.
+- Biết trước: câu có phương án lẫn loại từ và dạng động từ (implement / implementation / implemented / implementing) vẫn chấm theo cột của luật (B) — có thể gây tranh cãi; xem số liệu c0 sai theo luật để chỉnh.
+- Ma trận dài ~2.100 px cả dọc lẫn ngang (khung app rộng tối đa ~688 px, mỗi ô 1 chấm / hàng). KC7 chưa đạt cho lăng kính này.
+- Chụp Chromium 375 px dọc, 844 px ngang; 0 lỗi trang; vùng bấm ≥ 44 px. Chưa kiểm trên iPhone.
