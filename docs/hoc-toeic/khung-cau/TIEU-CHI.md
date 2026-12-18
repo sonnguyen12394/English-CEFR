@@ -37,3 +37,11 @@ Chỗ xếp còn bàn được: g:sauV (trạng từ sau động từ / giữa t
 - Biết trước: câu có phương án lẫn loại từ và dạng động từ (implement / implementation / implemented / implementing) vẫn chấm theo cột của luật (B) — có thể gây tranh cãi; xem số liệu c0 sai theo luật để chỉnh.
 - Ma trận dài ~2.100 px cả dọc lẫn ngang (khung app rộng tối đa ~688 px, mỗi ô 1 chấm / hàng). KC7 chưa đạt cho lăng kính này.
 - Chụp Chromium 375 px dọc, 844 px ngang; 0 lỗi trang; vùng bấm ≥ 44 px. Chưa kiểm trên iPhone.
+
+## Bản 160 (18/12/2026): Bảng nêu ngữ pháp
+Người sáng lập: bảng phải giúp nhớ CÔNG THỨC để áp dụng nhanh, như bảng nêu chi pháp; bản đồ ô / ma trận chấm luật không làm được việc đó.
+- 1 bảng: hàng = tín hiệu quanh chỗ trống (38 hàng, 5 dải), cột = kiểu 4 phương án (5 cột, như bước 0), ô = điền gì (49 ô). Xếp đủ 71 / 71 luật, 0 luật lọt (`bang-neu.js`, mảng KBN).
+- Cách dùng: tra xuôi (bấm ô → công thức `ct` của từ điển ngữ pháp + 1 câu mẫu + luyện luật), tra ngược (bấm tên cột → chỉ còn cột đó), che ô để tự nhớ, "Thử 10 ô" (hàng × cột → chọn ô, ghi `bn` vào S.kc.lg).
+- Màn < 700 px: mỗi hàng chỉ hiện ô có nội dung kèm nhãn cột (không kéo ngang); ≥ 700 px: lưới đủ 5 cột.
+- Đo (Chromium, chưa kiểm trên iPhone): rộng 375 không tràn, mọi nút ≥ 44 px, bảng cao ~2.900 px dọc / ~2.100 px ngang; lọc 1 cột thì ngắn hơn nhiều.
+- Chưa làm: tìm từ (gõ "avoid" → sáng hàng), tô màu nắm / lỗi trên ô, nối bước 0 / 1 của Luyện vào hàng × cột của bảng.
