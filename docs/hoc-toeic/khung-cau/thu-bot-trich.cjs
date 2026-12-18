@@ -1,0 +1,6 @@
+const {chromium}=require('playwright');const fs=require('fs'),R='v2/';
+(async()=>{const b=await chromium.launch();const ctx=await b.newContext();const p=await ctx.newPage();
+await ctx.route('http://sl.test/**',r=>{const n=new URL(r.request().url()).pathname.slice(1);let f=R+(n==='p.html'?'so-luyen-toeic.html':n);if(!fs.existsSync(f))return r.fulfill({status:404,body:''});let bd=fs.readFileSync(f);if(n==='p.html')bd=bd.toString().replace('revQBu();(async()=>{const at=S.at;','window.__t={KCK,KCC,KCO,KCR,get LT(){return LT},ltLoad};revQBu();(async()=>{const at=S.at;');r.fulfill({body:bd,contentType:n.endsWith('.json')?'application/json':'text/html; charset=utf-8'})});
+await p.goto('http://sl.test/p.html');await p.waitForTimeout(3000);
+const d=await p.evaluate(async()=>{const t=window.__t;await t.ltLoad();const {KCK,KCC,KCO,KCR}=t,LT=t.LT;return {KCK,KCC,O:KCO.map(o=>({id:o.id,b:o.b.t,t:o.t,r:o.r.map(x=>x[0])})),L:LT.L.filter(l=>KCR[l.id]).map(l=>({id:l.id,n:l.n,o:KCR[l.id].o.id,items:(l.items||[]).map(i=>({s:i.s,o:i.o.map(z=>z[0]),a:i.a}))}))}});
+fs.writeFileSync(process.argv[2],JSON.stringify(d));console.log(d.L.length,d.O.length,d.L.reduce((s,l)=>s+l.items.length,0));await b.close()})();
