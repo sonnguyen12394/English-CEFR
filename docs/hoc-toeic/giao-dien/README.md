@@ -245,3 +245,8 @@ Theo `docs/hoc-toeic/ban-cau/KET-QUA-THU-BOT.md` (bot giải mù + người họ
 - Bẫy giới từ bỏ mọi giới từ có trong công thức khác của chính từ đó. Nút "Tôi chọn cũng đúng" ghi phương án vào `nm.bao`, lần sau không dùng.
 - Câu hỏi ôn có "Chưa biết" để bớt đoán mò. Số liệu xuất thêm: theo_kieu (đúng / gặp theo kiểu, kể cả lý do sai xep:bay / trat_tu), kho_dai, bao_dap_an.
 - Thử Playwright (đặt sẵn mục ở bậc 1, 3, khó dai): 0 lỗi trang, vùng bấm ≥ 44 px; 4 bài thử cũ 0 lỗi. Chụp Chromium 375 px; chưa kiểm trên iPhone.
+
+## Bản 158 (18/12/2026): 🧩 Khung câu
+- Tab mới trong 🧠 Học từ (cạnh ✍️ Cách dùng). Tiêu chí, cấu trúc: `docs/hoc-toeic/khung-cau/TIEU-CHI.md`.
+- Bản đồ gọn 71 chấm (nhãn ngắn kiểu "Xúc / Thọ"), danh sách chi tiết ẩn mặc định; câu mẫu tô màu theo khối, bấm để nhảy tới khối.
+- Luyện bước 2 đặt ngoài #fb (#fb bật tấm phủ che câu hỏi). Chụp Chromium 375 px sáng / tối; chưa kiểm trên iPhone.
