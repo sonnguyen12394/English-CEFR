@@ -230,3 +230,8 @@ Thử Chromium giả lập (bỏ câu sau cancel < 100 ms + kẹt câu đầu): 
 - Từ điển hiện chip "🎯 Đang học · ôn dd/mm" hoặc "✓ Đã nắm" ở từ và luật.
 - Theo dõi 14 ngày theo `TIEU-CHI-NHO-TU-DIEN.md` (K1, K6, K5, K3, B1, B2) + nút "📋 Chép số liệu gửi Claude" (JSON) để Claude tính lại.
 - Thử Playwright 2 ngày giả lập: 0 lỗi trang; vùng bấm ≥ 44 px (sửa nút Dừng 36 → 44). Chụp Chromium 375 px; chưa kiểm trên iPhone.
+
+## Bản 156 (18/12/2026): thanh tiến độ buổi Nắm từ điển
+- Dưới dòng "🎯 HỌC · 9/34": "Hôm nay xong 24% · còn 26 câu" + thanh `.hbar` (có role="progressbar"). Câu sai quay lại cuối hàng nên tổng có thể tăng.
+- Thanh trên cùng (dkBar) vẫn là mục tiêu câu đúng / ngày của cả Sổ luyện, khác nghĩa.
+- Chụp Chromium 375 px, 0 lỗi trang, vùng bấm ≥ 44 px; chưa kiểm trên iPhone.
