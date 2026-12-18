@@ -44,3 +44,10 @@ Mục đích: đánh giá MỌI phương án học từ điển trước khi ch�
 | C4 | Có |
 | C5 | Không: ôn lặp lại chính câu đã sai |
 | C6 | Không |
+
+## Đã làm: chế độ 🎯 Nắm từ điển hôm nay (Sổ luyện bản 155, 18/12/2026)
+Người sáng lập chọn ưu tiên nhớ HẾT từ điển, bỏ thử nghiệm A/B (`THU-NGHIEM-NHO.md` tạm dừng). Ôn bằng câu có sẵn, không soạn câu mới.
+- Đo: K1 (nhớ khi ôn), K6 (đã nắm còn nhớ), K5 (trả lời nhanh), K3 (đủ 4 kiểu), B1 (phút / ngày), B2 (ngày học / 28) tính tự động 14 ngày gần nhất.
+- Cách gửi số liệu: bấm "📋 Chép số liệu gửi Claude", dán vào phiên Claude.
+- Mốc xem lại: sau 14 ngày học. K1 < 85% → giảm từ mới / ngày. B2 < 20 / 28 → giảm nhịp cho bền.
+- C5 (đa dạng ngữ cảnh) vẫn yếu: 4.336 từ chỉ có 1 câu; bù bằng đổi kiểu hỏi.

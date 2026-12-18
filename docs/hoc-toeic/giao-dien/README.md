@@ -221,3 +221,12 @@ Thử Chromium giả lập (bỏ câu sau cancel < 100 ms + kẹt câu đầu): 
 - Huy hiệu: từ 6 lượt hiện "🔎✓6" thay vì 5 dấu ✓.
 - Tỷ lệ lỗi mới chững ở ~1,8–1,9% hai lượt liền: soát máy đã tới đáy; cần người dùng thật.
 - Chụp Chromium 375 px; chưa kiểm trên iPhone.
+
+## Bản 155 (18/12/2026): 🎯 Nắm từ điển hôm nay
+- Mục tiêu (người sáng lập): nhớ hết từ điển từ vựng (5.117 từ) + ngữ pháp (71 luật). Dùng câu ví dụ có sẵn, không soạn câu mới (chấp nhận lặp câu).
+- Nút đầu tiên trong 🧠 Học từ. Mỗi ngày: ôn đến hạn trước (từ + luật trộn), rồi từ mới (mặc định 25 / ngày, đổi 10 / 15 / 25 / 40) và 1 luật mới mỗi 2 ngày (đổi 1–3 ngày). Từ mới chỉ thêm khi đến hạn ≤ 120.
+- Từ mới: hỏi nghĩa trước. Đúng ngay = đi tắt (ôn sau 14 ngày). Sai / chưa biết = xem thẻ từ + câu điền, rồi hỏi lại không có thẻ.
+- Lịch ôn: +1, +7, +14, +30, +60, +120, +240 ngày. Đã nắm = đúng 4 lần ôn liền. Sai = về đầu lịch. Mỗi lần ôn đổi kiểu hỏi (nghĩa / từ / nghe / câu / họ từ); luật đổi câu khác mỗi lần.
+- Từ điển hiện chip "🎯 Đang học · ôn dd/mm" hoặc "✓ Đã nắm" ở từ và luật.
+- Theo dõi 14 ngày theo `TIEU-CHI-NHO-TU-DIEN.md` (K1, K6, K5, K3, B1, B2) + nút "📋 Chép số liệu gửi Claude" (JSON) để Claude tính lại.
+- Thử Playwright 2 ngày giả lập: 0 lỗi trang; vùng bấm ≥ 44 px (sửa nút Dừng 36 → 44). Chụp Chromium 375 px; chưa kiểm trên iPhone.
