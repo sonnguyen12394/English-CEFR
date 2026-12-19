@@ -113,3 +113,86 @@ Mã trong [ ] là luật đã có trong Sổ luyện. ✚ = chưa có luật và
 67. Chọn từ theo nghĩa cả câu [ch:J]
 68. Từ nhiều nghĩa (Part 7) [ch:NN]
 69. Part 6: thì và từ nối theo cả đoạn [n7:p6]
+
+## 8 tầng (người sáng lập 19/12/2026: tầng 1 chỉ S + V; bài đánh số lại theo tầng)
+✚ = chưa có luật, phải soạn mới.
+
+```
+Tầng 1 · Chủ ngữ + động từ (S + V) (Trước A1)
+  1. Đại từ chủ ngữ: I, you, he, she…
+  2. S + V: She works.
+  3. Hiện tại đơn: he works (thêm -s)
+Tầng 2 · Cụm danh từ, be, tân ngữ (Trước A1 – A1)
+  4. Câu với be: She is a manager. She is busy. ✚
+  5. Số ít, số nhiều: a desk, two desks
+  6. a / an / the
+  7. this / that / these / those ✚
+  8. Câu mệnh lệnh: Sit down. ✚
+  9. S + V + tân ngữ; me, him, them
+  10. Sở hữu: my, your, 's
+Tầng 3 · Câu hỏi, tính từ, giới từ, can (A1)
+  11. Phủ định, câu hỏi: don't / doesn't, Do you…? ✚
+  12. Câu hỏi what / where / when / who / how ✚
+  13. There is / There are ✚
+  14. Tính từ: trước danh từ, sau be
+  15. Giới từ in / on / at; sau giới từ là danh từ
+  16. can + V gốc
+  17. Hiện tại tiếp diễn: is working
+Tầng 4 · Quá khứ, tương lai, trạng từ, so sánh (A2)
+  18. Quá khứ đơn
+  19. will, be going to
+  20. Trạng từ -ly sau động từ
+  21. Trạng từ trước tính từ: very, extremely
+  22. So sánh hơn, nhất
+  23. So sánh bằng: as … as
+Tầng 5 · Lượng từ, to V / V-ing, nối câu (A2)
+  24. Đếm được / không đếm được; much, many
+  25. each, every, all, both; most of, none of
+  26. should, must, have to + V gốc
+  27. Động từ + to V
+  28. Động từ + V-ing
+  29. and, but, so, because
+  30. when, before, after, until
+  31. mine, herself
+  32. Từ cùng họ: người hay việc (employee / employment)
+Tầng 6 · Hoàn thành, bị động, who / which, nối nâng cao (B1)
+  33. Hiện tại hoàn thành
+  34. Quá khứ tiếp diễn ✚
+  35. V gốc, V3 hay V-ing sau trợ động từ
+  36. Tính từ -ed / -ing
+  37. Bị động thì đơn
+  38. Câu điều kiện loại 1–2
+  39. who / which / that
+  40. whose + danh từ
+  41. although, despite, however
+  42. unless, so that, in order to
+  43. where, as
+  44. both … and, either … or
+  45. Từ đi kèm giới từ: responsible for
+  46. Cụm cố định: take part in
+Tầng 7 · Rút gọn, thì nâng cao, cấu trúc B2 (B2)
+  47. Quá khứ hoàn thành
+  48. Bị động nâng cao: has been sent, is expected to
+  49. Điều kiện loại 3, wish ✚
+  50. so / such … that, too … to
+  51. Càng … càng
+  52. Giới từ + which / whom, whoever
+  53. Rút gọn mệnh đề quan hệ
+  54. Rút gọn mệnh đề trạng ngữ
+  55. other / another / the others
+  56. Sai khiến: have / get / make / let
+  57. Thì nâng cao: will have done
+  58. Hòa hợp chủ ngữ và động từ
+  59. Trạng từ dễ nhầm: hard / hardly
+  60. Danh từ ghép, tính từ ghép
+  61. Giới từ, liên từ hay trạng từ nối
+Tầng 8 · Đảo ngữ, giả định, nghĩa cả đoạn (C1)
+  62. Mệnh đề danh từ: what / whether / that
+  63. Giả định: recommend that + V gốc
+  64. Điều kiện đảo: Should you…
+  65. Đảo ngữ: Never have we…
+  66. Câu chẻ: It is … that ✚
+  67. Chọn từ theo nghĩa cả câu
+  68. Từ nhiều nghĩa (Part 7)
+  69. Part 6: thì và từ nối theo cả đoạn
+```
