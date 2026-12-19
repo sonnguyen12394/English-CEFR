@@ -290,3 +290,18 @@ Thêm 2 ô ngoài 9 vị trí: ⓪ Cả câu (câu hỏi Wh-, there is, đảo n
 - 10.1 Chọn từ theo nghĩa cả câu (tầng 8)
 - 10.2 Từ nhiều nghĩa (Part 7) (tầng 8)
 - 10.3 Part 6: thì và từ nối theo cả đoạn (tầng 8)
+
+## Từ vựng chia theo bài (19/12/2026, máy xếp `tu-theo-bai.py`, chưa soát)
+Mỗi từ trong từ điển (5.117) vào đúng 1 bài:
+1. **Cấp của từ → tầng.**
+   - A1 → tầng 1–3; A2 → 4–5; B1 → 6; B2 → 7; C1–C2 → 8.
+   - Từ ghi cấp "TOEIC" thì xét theo dải tần suất.
+2. **Từ đúng mẫu bài (994 từ):** cách dùng khớp ngữ pháp của bài thì vào thẳng bài đó.
+   - Động từ + to V → 8.3. Động từ + V-ing → 8.4. So sánh → 3.2.
+   - Giới từ → 8.2. Tính từ -ed / -ing → 3.4. Giới từ đi kèm → 8.5. Cụm cố định → 8.6.
+3. **Từ nền (4.123 từ):** chia đều cho các bài trong tầng, ưu tiên bài có cùng loại từ.
+   - Mỗi bài nhận tối đa số từ của tầng chia cho số bài trong tầng.
+   - Từ hay gặp vào trước.
+
+Kết quả lưu `tu-bai.json` (không commit, vì chứa từ điển). Bài ít nhất 14 từ, nhiều nhất 304 từ (8.5 giới từ đi kèm).
+Biết còn lỗi: nhãn "so sánh" lấy từ địa chỉ từ, nên kéo cả always, usual, perhaps vào bài so sánh (do mẫu "than usual", "than ever").
