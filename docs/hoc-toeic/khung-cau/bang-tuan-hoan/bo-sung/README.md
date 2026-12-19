@@ -29,3 +29,20 @@ Từ nền Pre-A1 cũng thiếu 438 / 445 từ.
 | BS8 | Từ của bài đúng ô bài dạy | script | ≥ 95% | Có (hiện 55%, CHƯA ĐẠT: cần chia lại) |
 
 Ý kiến của Claude; chưa người thật kiểm. Câu ví dụ của một số danh từ dùng nghĩa động từ (show, approach, rose = quá khứ rise): lỗi dữ liệu từ điển gốc, chưa sửa.
+
+## Lượt 2 (19/12/2026): từ nền đủ trường như từ điển gốc
+So 660 từ nền với từ điển gốc: thiếu phiên âm Mỹ, họ từ, cách dùng (mẫu + câu + bẫy), câu điền, mức. Đã bổ sung:
+- Máy: câu điền (`cloze` của app), mức b theo cấp.
+- `soan-theo-khuon` ×4 theo `LOI-GIAO-NB.md`: phiên âm Mỹ, họ từ, 1–2 mẫu dùng, bẫy.
+- Soát `soat-lai` 104 mục: lỗi nặng 2,5% (ĐẠT); phiên âm Mỹ 0 lỗi. Hai kiểu lỗi lặp lại sửa hàng loạt:
+  - mẫu lệch câu: máy dò 101 mục → Sonnet sửa 56 (phiên chính đọc 15, đạt);
+  - bẫy bịa: `soat-lai` đọc hết 309 bẫy "không nói…" → xoá 48 (15,5%), sửa 37.
+- Lọc máy 41 họ từ cùng loại / sai loại. 20 từ chức năng thêm phiên âm.
+
+| Mã | Tiêu chí | Ngưỡng | Kết quả |
+|---|---|---|---|
+| BS9 | Từ nền có đủ us, ht, m, bẫy, cz, b | 100% | 660 / 660 |
+| BS10 | Lỗi nặng mẫu ngẫu nhiên | ≤ 10% | 2,5% |
+| BS11 | Mẫu có cụm xuất hiện trong câu (máy dò) | 0 mục lệch thật | đã sửa 56 / 101 (45 là mẫu cấu trúc, đúng) |
+
+Bài học cho lời giao sau: thêm luật "bẫy chỉ ghi lỗi người Việt thật sự mắc; không có thì []" và "câu phải chứa cụm của mẫu" (Sonnet tự bịa bẫy ~15%).
