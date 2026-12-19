@@ -34,3 +34,82 @@ Nguồn:
 | 11 | Bị động, so sánh, đảo ngữ | So sánh A2 · bị động B1 · đảo ngữ C1 | **So sánh quá muộn:** đáng ra sau tính từ / trạng từ |
 | 12 | Nâng cao | C1 | Ổn |
 | — | Câu hỏi, phủ định (do / does / not), there is / are, mệnh lệnh | Trước A1–A1 | **Thiếu hẳn.** Part 5 ít hỏi, nhưng Part 2–3 (Nghe) toàn câu hỏi |
+
+## Danh sách bài theo thứ tự (69 bài, phủ đủ 71 luật)
+Mã trong [ ] là luật đã có trong Sổ luyện. ✚ = chưa có luật và câu thử, phải soạn mới.
+
+### Trước A1 (0 → ~120)
+1. Câu với be: She is a manager. She is busy. ✚
+2. Đại từ chủ ngữ: I, you, he, she, it, we, they [dl:cn]
+3. Số ít, số nhiều: a desk, two desks [nh:so]
+4. a / an / the [g:mao]
+5. this / that / these / those ✚
+6. Câu mệnh lệnh: Sit down. Please call me. ✚
+7. S + V: She works. [g:thi]
+### A1 (~120 → ~225)
+8. Hiện tại đơn: he works (thêm -s) [dt:hd]
+9. Phủ định, câu hỏi: don't / doesn't, Do you…? ✚
+10. Câu hỏi Wh-: what, where, when, who, how ✚
+11. S + V + tân ngữ; me, him, them [g:tn, dl:tn]
+12. Sở hữu: my, your, 's [dl:ss]
+13. There is / There are ✚
+14. Tính từ: trước danh từ, sau be [g:truocN, g:sauBe]
+15. Giới từ in / on / at; sau giới từ là danh từ [g:gioi]
+16. can + V gốc [g:modal]
+17. Hiện tại tiếp diễn: is working [dt:td]
+### A2 (~225 → ~550)
+18. Quá khứ đơn: worked, went [dt:qd]
+19. Tương lai: will, be going to [dt:tl]
+20. Trạng từ -ly sau động từ: works carefully [g:sauV]
+21. Trạng từ trước tính từ / V3: very, extremely [g:truocA]
+22. So sánh hơn, nhất [ct:shon, ct:snhat]
+23. So sánh bằng: as … as [ct:sbang]
+24. Đếm được / không đếm được; much, many, a [dl:lk, dl:ln, dl:l1]
+25. each, every, all, both; most of, none of [g:chu, dl:lo]
+26. should, must, have to + V gốc [dt:goc]
+27. Động từ + to V: want / plan to [dt:to]
+28. Động từ + V-ing: enjoy / avoid [dt:ing]
+29. and, but, so, because [cn:them, cn:vi, cn:kq]
+30. when, before, after, until [cn:tg]
+31. mine, herself [dl:ds, dl:pt]
+32. Từ cùng họ: người hay việc (employee / employment) [nh:nguoi]
+### B1 (~550 → ~785)
+33. Hiện tại hoàn thành: has worked, since / for [dt:htht]
+34. Quá khứ tiếp diễn: was working when… ✚
+35. V gốc, V3 hay V-ing sau trợ động từ [nh:vdang]
+36. Tính từ -ed / -ing [nh:edng]
+37. Bị động thì đơn: is made, was sent [dt:bd]
+38. Câu điều kiện loại 1–2 [dt:dk]
+39. who / which / that [dl:qn, dl:qv]
+40. whose + danh từ [dl:qs]
+41. although, despite, however [cn:doi]
+42. unless, so that, in order to [cn:dk, cn:md]
+43. where, as (nơi chốn, cách thức) [cn:vt]
+44. both … and, either … or, not only … but also [ct:cap]
+45. Từ đi kèm giới từ: responsible for [ch:F]
+46. Cụm cố định: take part in [ch:E]
+### B2 (~785 → ~945)
+47. Quá khứ hoàn thành [dt:hth]
+48. Bị động nâng cao: has been sent, is expected to [n7:bdn]
+49. Điều kiện loại 3, wish ✚
+50. so / such … that, too … to [ct:sothat]
+51. Càng … càng [ct:kep]
+52. Giới từ + which / whom, whoever [n7:qh]
+53. Rút gọn mệnh đề quan hệ: the report sent… [n7:rgq]
+54. Rút gọn mệnh đề trạng ngữ: After finishing… [n7:rgt]
+55. other / another / the others [n7:oth]
+56. Sai khiến: have / get / make / let [n7:sk]
+57. Thì nâng cao: will have done [n7:thn]
+58. Hòa hợp chủ ngữ và động từ [n7:hh]
+59. Trạng từ dễ nhầm: hard / hardly [n7:tr]
+60. Danh từ ghép, tính từ ghép [n7:ng]
+61. Giới từ, liên từ hay trạng từ nối [n7:gl]
+### C1 (~945 → 990)
+62. Mệnh đề danh từ: what / whether / that [n7:dn]
+63. Giả định: recommend that + V gốc [n7:gd]
+64. Điều kiện đảo: Should you… [ct:dk]
+65. Đảo ngữ: Never have we… [ct:dao]
+66. Câu chẻ: It is … that ✚
+67. Chọn từ theo nghĩa cả câu [ch:J]
+68. Từ nhiều nghĩa (Part 7) [ch:NN]
+69. Part 6: thì và từ nối theo cả đoạn [n7:p6]
