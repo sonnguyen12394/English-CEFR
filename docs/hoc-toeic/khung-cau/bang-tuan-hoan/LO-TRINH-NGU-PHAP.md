@@ -291,17 +291,41 @@ Thêm 2 ô ngoài 9 vị trí: ⓪ Cả câu (câu hỏi Wh-, there is, đảo n
 - 10.2 Từ nhiều nghĩa (Part 7) (tầng 8)
 - 10.3 Part 6: thì và từ nối theo cả đoạn (tầng 8)
 
-## Từ vựng chia theo bài (19/12/2026, máy xếp `tu-theo-bai.py`, chưa soát)
-Mỗi từ trong từ điển (5.117) vào đúng 1 bài:
-1. **Cấp của từ → tầng.**
-   - A1 → tầng 1–3; A2 → 4–5; B1 → 6; B2 → 7; C1–C2 → 8.
-   - Từ ghi cấp "TOEIC" thì xét theo dải tần suất.
-2. **Từ đúng mẫu bài (994 từ):** cách dùng khớp ngữ pháp của bài thì vào thẳng bài đó.
-   - Động từ + to V → 8.3. Động từ + V-ing → 8.4. So sánh → 3.2.
-   - Giới từ → 8.2. Tính từ -ed / -ing → 3.4. Giới từ đi kèm → 8.5. Cụm cố định → 8.6.
-3. **Từ nền (4.123 từ):** chia đều cho các bài trong tầng, ưu tiên bài có cùng loại từ.
-   - Mỗi bài nhận tối đa số từ của tầng chia cho số bài trong tầng.
-   - Từ hay gặp vào trước.
+## Từ vựng chia theo bài: cách xoắn ốc (19/12/2026, `tu-theo-bai-v4.py`)
+Bản cũ (`tu-theo-bai.py`) xếp từ theo cấp từ → tầng. Đo lại: chỉ 55% từ đúng loại từ của bài. Lý do: 2.659 từ B2–C1 phải dồn vào tầng 7–8, mà tầng này toàn bài cấu trúc cả câu.
 
-Kết quả lưu `tu-bai.json` (không commit, vì chứa từ điển). Bài ít nhất 14 từ, nhiều nhất 304 từ (8.5 giới từ đi kèm).
-Biết còn lỗi: nhãn "so sánh" lấy từ địa chỉ từ, nên kéo cả always, usual, perhaps vào bài so sánh (do mẫu "than usual", "than ever").
+**Cách mới: bài quyết định LOẠI từ, cấp từ quyết định GÓI.**
+- Mỗi bài có 5 gói: 1 = Pre-A1–A1 · 2 = A2 · 3 = B1 · 4 = B2 · 5 = C1+.
+- Lần 1 học gói hợp trình độ. Các lần sau quay lại bài, mở gói cao hơn (xoắn ốc).
+- Từ đúng mẫu bài (dấu *) vào thẳng bài đó:
+  - số đếm → 5; số thứ tự → 6;
+  - danh từ chỉ có số nhiều (jeans, goods) → 5;
+  - câu hỏi how… → 12;
+  - động từ bất quy tắc gói 1–2 → 18, gói 3+ → 35; hiện thêm ở bài 33 để ôn V3;
+  - động từ chỉ trạng thái → 17;
+  - tính từ thêm -er được → 22 (bỏ màu, -able / -al / -ary / -ic);
+  - danh từ không đếm được → 24 (tối đa 40 từ / gói), cấm vào bài 6;
+  - động từ + to V → 27 (bỏ to V chỉ mục đích);
+  - cách dùng CHÍNH là "(be) từ + giới từ" → 45 (tối đa 40 từ / gói);
+  - danh từ ghép → 60; cụm giới từ → 46; đại từ → 31;
+  - cụm động từ dùng ra lệnh được (log in, make sure) → 8; câu đáp xã giao (thank you, see you) → 1;
+  - tính từ ghép (well-known, award-winning) → 60.
+- Từ còn lại vào bài có ô trùng loại từ, chia đều. Bài dạy mẫu chỉ nhận từ đúng mẫu.
+- Hư từ (136 từ, `bo-sung/chuc.tsv`) hiện riêng ở đầu bài của nó.
+- Bỏ 21 cách viết Anh-Anh khi đã có bản Anh-Mỹ (colour, centre…), vì TOEIC dùng Anh-Mỹ.
+
+**Kết quả:** 5.726 từ, 100% đúng loại từ của bài hoặc đúng mẫu. 49 bài có từ: ít nhất 5 (bài 12), trung vị 147, nhiều nhất 200 (bài 24).
+- Bài không thêm từ mới (dạy cấu trúc cả câu hoặc chỉ dùng hư từ): 13, 15, 29, 30, 38, 41–44, 49, 52–54, 61, 64–69.
+- Kết quả lưu `tu-bai4.json` (không commit, vì chứa từ điển).
+
+**Soát (thợ Opus `soat-lai`, ngưỡng ≤ 10% từ không hợp mỗi bài):**
+| Lượt | Bài soát | Đạt | Bài trượt |
+|---|---|---|---|
+| 1 | 12 | 7 | 6 (17%), 15 (19%), 22 (20%), 27 (14%), 45 (38%) |
+| 2 | 12 | 8 | 5 (12%), 8 (43%), 18 (25%), 45 (12,5%) |
+| 3 | 8 | 7 | 8 (23%: câu đáp xã giao, động từ không ra lệnh được) |
+| 4 | bài 8 | tự soát | đã chuyển 15 từ bị báo: câu đáp xã giao → bài 1, tính từ ghép → 60, would like → 16, be called → 37 |
+
+**Còn biết:**
+- Từ không rõ cấp (không có trong Oxford / CEFR-J) xếp gói theo dải tần suất TOEIC, nên vài từ dễ (donut, mango) nằm gói 4–5.
+- Bài 31 gần như không có đại từ phản thân: các từ này là hư từ, hiện ở phần hư từ của bài.

@@ -26,7 +26,7 @@ Từ nền Pre-A1 cũng thiếu 438 / 445 từ.
 | BS5 | Lỗi nặng nhãn đếm được | soat-lai ≥ 10% | ≤ 10% | Có (≤ 3,3%) |
 | BS6 | Lỗi nặng so sánh tính từ | đọc N + -er | ≤ 5% | Có (~2%) |
 | BS7 | Từ nền Pre-A1 có trong thẻ | đếm | ≥ 95% | Có (đạt) |
-| BS8 | Từ của bài đúng ô bài dạy | script | ≥ 95% | Có (hiện 55%, CHƯA ĐẠT: cần chia lại) |
+| BS8 | Từ của bài đúng ô bài dạy | script | ≥ 95% | Có (19/12/2026: 100%, chia xoắn ốc `tu-theo-bai-v4.py`, xem LO-TRINH-NGU-PHAP.md) |
 
 Ý kiến của Claude; chưa người thật kiểm. Câu ví dụ của một số danh từ dùng nghĩa động từ (show, approach, rose = quá khứ rise): lỗi dữ liệu từ điển gốc, chưa sửa.
 
