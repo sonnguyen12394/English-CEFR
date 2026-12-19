@@ -196,3 +196,97 @@ Tầng 8 · Đảo ngữ, giả định, nghĩa cả đoạn (C1)
   68. Từ nhiều nghĩa (Part 7)
   69. Part 6: thì và từ nối theo cả đoạn
 ```
+
+## Mã bài theo ô (người sáng lập 19/12/2026): bài 6.3 = bậc 3 của ô ⑥
+Thêm 2 ô ngoài 9 vị trí: ⓪ Cả câu (câu hỏi Wh-, there is, đảo ngữ, câu chẻ) và ⑩ Cả đoạn (nghĩa cả câu, Part 6–7). Bài chạm 2 ô (so sánh, điều kiện, bị động) xếp vào ô chính.
+
+### ⓪ Cả câu
+- 0.1 Câu hỏi what / where / when / who / how ✚ (tầng 3)
+- 0.2 There is / There are ✚ (tầng 3)
+- 0.3 Điều kiện đảo: Should you… (tầng 8)
+- 0.4 Đảo ngữ: Never have we… (tầng 8)
+- 0.5 Câu chẻ: It is … that ✚ (tầng 8)
+
+### ① Nối
+- 1.1 and, but, so, because (tầng 5)
+- 1.2 when, before, after, until (tầng 5)
+- 1.3 Câu điều kiện loại 1–2 (tầng 6)
+- 1.4 although, despite, however (tầng 6)
+- 1.5 unless, so that, in order to (tầng 6)
+- 1.6 where, as (tầng 6)
+- 1.7 both … and, either … or (tầng 6)
+- 1.8 Điều kiện loại 3, wish ✚ (tầng 7)
+- 1.9 Rút gọn mệnh đề trạng ngữ (tầng 7)
+- 1.10 Giới từ, liên từ hay trạng từ nối (tầng 7)
+
+### ② Mở đầu cụm
+- 2.1 a / an / the (tầng 2)
+- 2.2 this / that / these / those ✚ (tầng 2)
+- 2.3 Sở hữu: my, your, 's (tầng 2)
+- 2.4 Đếm được / không đếm được; much, many (tầng 5)
+- 2.5 each, every, all, both; most of, none of (tầng 5)
+- 2.6 other / another / the others (tầng 7)
+
+### ③ Tính từ
+- 3.1 Tính từ: trước danh từ, sau be (tầng 3)
+- 3.2 So sánh hơn, nhất (tầng 4)
+- 3.3 So sánh bằng: as … as (tầng 4)
+- 3.4 Tính từ -ed / -ing (tầng 6)
+- 3.5 so / such … that, too … to (tầng 7)
+- 3.6 Càng … càng (tầng 7)
+
+### ④ Danh từ
+- 4.1 Đại từ chủ ngữ: I, you, he, she… (tầng 1)
+- 4.2 Số ít, số nhiều: a desk, two desks (tầng 2)
+- 4.3 mine, herself (tầng 5)
+- 4.4 Từ cùng họ: người hay việc (employee / employment) (tầng 5)
+- 4.5 Danh từ ghép, tính từ ghép (tầng 7)
+- 4.6 Mệnh đề danh từ: what / whether / that (tầng 8)
+
+### ⑤ Sau danh từ
+- 5.1 who / which / that (tầng 6)
+- 5.2 whose + danh từ (tầng 6)
+- 5.3 Giới từ + which / whom, whoever (tầng 7)
+- 5.4 Rút gọn mệnh đề quan hệ (tầng 7)
+
+### ⑥ Thì
+- 6.1 Hiện tại đơn: he works (thêm -s) (tầng 1)
+- 6.2 Phủ định, câu hỏi: don't / doesn't, Do you…? ✚ (tầng 3)
+- 6.3 can + V gốc (tầng 3)
+- 6.4 Hiện tại tiếp diễn: is working (tầng 3)
+- 6.5 Quá khứ đơn (tầng 4)
+- 6.6 will, be going to (tầng 4)
+- 6.7 should, must, have to + V gốc (tầng 5)
+- 6.8 Hiện tại hoàn thành (tầng 6)
+- 6.9 Quá khứ tiếp diễn ✚ (tầng 6)
+- 6.10 V gốc, V3 hay V-ing sau trợ động từ (tầng 6)
+- 6.11 Bị động thì đơn (tầng 6)
+- 6.12 Quá khứ hoàn thành (tầng 7)
+- 6.13 Bị động nâng cao: has been sent, is expected to (tầng 7)
+- 6.14 Thì nâng cao: will have done (tầng 7)
+- 6.15 Giả định: recommend that + V gốc (tầng 8)
+
+### ⑦ Động từ
+- 7.1 S + V: She works. (tầng 1)
+- 7.2 Câu với be: She is a manager. She is busy. ✚ (tầng 2)
+- 7.3 Câu mệnh lệnh: Sit down. ✚ (tầng 2)
+- 7.4 Hòa hợp chủ ngữ và động từ (tầng 7)
+
+### ⑧ Sau động từ
+- 8.1 S + V + tân ngữ; me, him, them (tầng 2)
+- 8.2 Giới từ in / on / at; sau giới từ là danh từ (tầng 3)
+- 8.3 Động từ + to V (tầng 5)
+- 8.4 Động từ + V-ing (tầng 5)
+- 8.5 Từ đi kèm giới từ: responsible for (tầng 6)
+- 8.6 Cụm cố định: take part in (tầng 6)
+- 8.7 Sai khiến: have / get / make / let (tầng 7)
+
+### ⑨ Trạng từ
+- 9.1 Trạng từ -ly sau động từ (tầng 4)
+- 9.2 Trạng từ trước tính từ: very, extremely (tầng 4)
+- 9.3 Trạng từ dễ nhầm: hard / hardly (tầng 7)
+
+### ⑩ Cả đoạn
+- 10.1 Chọn từ theo nghĩa cả câu (tầng 8)
+- 10.2 Từ nhiều nghĩa (Part 7) (tầng 8)
+- 10.3 Part 6: thì và từ nối theo cả đoạn (tầng 8)
