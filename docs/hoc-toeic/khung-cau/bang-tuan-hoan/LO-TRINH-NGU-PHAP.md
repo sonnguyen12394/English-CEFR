@@ -365,3 +365,13 @@ Bảng ô đổi từ 3 cột sang danh sách dọc, mỗi ô một hàng. Bên 
   - thực từ · học gói: ③ ④ ⑦ ⑨
   - mẫu: ⑤ ⑧
   - Hư từ / thực từ không đứng liền nhau trong câu, nên ghi ở từng hàng, không vẽ ngoặc bên phải.
+
+## Toàn cảnh một hình (20/12/2026)
+Khung câu có thêm chế độ "Toàn cảnh": cả 69 bài trên một hình, kiểu bảng nêu. Ảnh: `toan-canh.png`.
+- **Hàng** = 11 ô theo thứ tự trong câu, có ngoặc CÂU / CHỦ NGỮ / VỊ NGỮ / TRÊN CÂU.
+- **Vòng** = bài, ghi mã bài (6.3 = bậc 3 của ô ⑥).
+- **Màu nền** = tầng: một dải màu từ nhạt (tầng 1) đến đậm (tầng 8). Dùng một dải liền nhau vì tầng có thứ tự.
+- Số dưới vòng = số từ của bài. Viền đậm = bài thuộc tầng đang học.
+- Đầu mỗi hàng ghi cách học (hư từ / thực từ / mẫu), số bài và số từ của ô.
+- Chạm một vòng thì hiện tên bài và nút "Mở bài này". Nút "Phóng to" cho bảng rộng 1000 px, vuốt ngang để xem.
+- Nhìn hình thấy ngay: ô ⑥ Thì dài nhất (15 bài). Tầng 1–2 chỉ chạm ④ ⑥ ⑦ và ②. Ô ① Nối và ⑩ Cả đoạn không có từ mới (học bằng hư từ và đọc đoạn).
