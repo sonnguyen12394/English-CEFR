@@ -375,3 +375,14 @@ Khung câu có thêm chế độ "Toàn cảnh": cả 69 bài trên một hình,
 - Đầu mỗi hàng ghi cách học (hư từ / thực từ / mẫu), số bài và số từ của ô.
 - Chạm một vòng thì hiện tên bài và nút "Mở bài này". Nút "Phóng to" cho bảng rộng 1000 px, vuốt ngang để xem.
 - Nhìn hình thấy ngay: ô ⑥ Thì dài nhất (15 bài). Tầng 1–2 chỉ chạm ④ ⑥ ⑦ và ②. Ô ① Nối và ⑩ Cả đoạn không có từ mới (học bằng hư từ và đọc đoạn).
+
+## Sách 9 trang (20/12/2026)
+Chế độ "Toàn cảnh" đổi thành "📖 Sách": mỗi lần lật trang, bảng sâu thêm 1 tầng.
+- **Trang 1–8 = tầng 1–8.** Mỗi trang có:
+  - câu xương sống của tầng, kèm câu tầng trước (mờ);
+  - sơ đồ toàn cảnh: bài đã mở tô màu, bài mới của trang có viền đậm, bài trang sau là vòng nét đứt;
+  - ô chưa có bài nào mở thì mờ;
+  - danh sách "Trang này thêm N bài" (nút ≥ 44 px, chạm là mở bài).
+- **Trang 9** = toàn cảnh đủ 69 bài.
+- Lật trang bằng nút ‹ Trước / Sau › hoặc vuốt ngang. Có hiệu ứng lật (xoay quanh gáy sách), tắt khi máy bật "giảm chuyển động". Sách mở ở tầng đang học.
+- Số bài mở dần theo trang: 3 → 10 → 17 → 23 → 32 → 46 → 61 → 69.
