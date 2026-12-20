@@ -329,3 +329,28 @@ Bản cũ (`tu-theo-bai.py`) xếp từ theo cấp từ → tầng. Đo lại: c
 **Còn biết:**
 - Từ không rõ cấp (không có trong Oxford / CEFR-J) xếp gói theo dải tần suất TOEIC, nên vài từ dễ (donut, mango) nằm gói 4–5.
 - Bài 31 gần như không có đại từ phản thân: các từ này là hư từ, hiện ở phần hư từ của bài.
+
+## Câu xương sống và bảng thu gọn (20/12/2026)
+Mục đích: bảng "nhìn là hiểu" và có một điểm neo cố định, như bảng nêu. Đây là ý kiến của Claude, dựa trên lý thuyết tải nhận thức (Sweller) và Colourful Semantics. Chưa đo trên người học.
+- **Thu gọn:** mặc định chỉ hiện các ô đã mở đến tầng đang xem (tầng 1: ④ Danh từ, ⑥ Thì, ⑦ Động từ). Nút "＋ Xem đủ 11 ô" mở cả bảng.
+- **Câu xương sống:** một câu lớn dần qua 8 tầng. Mỗi tầng chỉ thêm phần mới, hiện kèm câu của tầng trước (mờ) để thấy chỗ thêm.
+
+| Tầng | Câu | Thêm gì |
+|---|---|---|
+| 1 | She works. | S + V |
+| 2 | The manager sends the report. | the, tân ngữ |
+| 3 | The new manager can send the report to the team. | tính từ, can, giới từ |
+| 4 | The new manager will send the report to the team soon. | will, trạng từ |
+| 5 | Because the deadline was close, the new manager decided to send each report to the team early. | because, to V, each |
+| 6 | Because the deadline is close, the new manager who was hired last week has already sent each report to the team. | who…, has + V3 |
+| 7 | Because the deadline was close, the new manager hired last week had already sent each report to the team before noon. | rút gọn (who was hired → hired), had + V3 |
+| 8 | Only because the deadline was close had the new manager hired last week already sent each report to the team before noon. | đảo ngữ Only … |
+
+Soát: thợ Opus `soat-lai` (medium) báo 2 lỗi nặng và 3 lỗi nhẹ. Đã sửa hết. Các lỗi đáng nhớ: tầng 7 phải là rút gọn của đúng mệnh đề ở tầng 6; tầng 8 phải giữ đủ các phần cũ.
+
+**Tiêu chí đo (cần người thật, chưa đo được):**
+| Mã | Tiêu chí | Cách đo | Ngưỡng |
+|---|---|---|---|
+| XS1 | Mở bảng, nói được câu tầng 1 và câu tầng đang học | Tự thử, bấm giờ | ≤ 10 giây |
+| XS2 | Người mới, không ai giải thích, chỉ đúng ô của 5 từ cho sẵn | Nhờ 1–2 người thử | ≥ 4/5 |
+| XS3 | Không dư chiều ngang, nút ≥ 44 px (Chromium 375) | Script `shot-xs.cjs` | Đạt (20/12/2026) |
