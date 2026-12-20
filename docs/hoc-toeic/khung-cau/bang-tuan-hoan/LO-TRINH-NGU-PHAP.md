@@ -354,3 +354,14 @@ Soát: thợ Opus `soat-lai` (medium) báo 2 lỗi nặng và 3 lỗi nhẹ. Đ�
 | XS1 | Mở bảng, nói được câu tầng 1 và câu tầng đang học | Tự thử, bấm giờ | ≤ 10 giây |
 | XS2 | Người mới, không ai giải thích, chỉ đúng ô của 5 từ cho sẵn | Nhờ 1–2 người thử | ≥ 4/5 |
 | XS3 | Không dư chiều ngang, nút ≥ 44 px (Chromium 375) | Script `shot-xs.cjs` | Đạt (20/12/2026) |
+
+## Ngoặc chú thích kiểu bảng nêu (20/12/2026)
+Bảng ô đổi từ 3 cột sang danh sách dọc, mỗi ô một hàng. Bên trái có ngoặc lồng nhau, số trong ngoặc là số bài, giống "TÂM HIỆP THẾ (81)" trên bảng nêu.
+- CÂU (61) ⊃ ① Nối + CHỦ NGỮ (22: ② ③ ④ ⑤) + VỊ NGỮ (29: ⑥ ⑦ ⑧ ⑨).
+- TRÊN CÂU (8): ⓪ Cả câu, ⑩ Cả đoạn.
+- Ngoặc có ô đang học thì đậm màu, còn lại nhạt. Khi bảng thu gọn theo tầng, ngoặc co theo các ô đang hiện.
+- Mỗi hàng có nhãn cách học:
+  - hư từ · học thuộc: ① ② ⑥
+  - thực từ · học gói: ③ ④ ⑦ ⑨
+  - mẫu: ⑤ ⑧
+  - Hư từ / thực từ không đứng liền nhau trong câu, nên ghi ở từng hàng, không vẽ ngoặc bên phải.
