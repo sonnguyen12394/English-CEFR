@@ -384,7 +384,12 @@ Các ngưỡng là ý kiến của Claude, sẽ chỉnh sau lần đo tuần 0.
 
 - Người học nói "học tiếp" hoặc "buổi tiếp theo": đọc mục 9, dạy đúng buổi kế tiếp theo mục 3.
 - Mỗi lượt chỉ một việc. Giải thích bằng tiếng Việt, ngắn. Hỏi bấm chọn trước, tự nói / gõ ở cuối; hỏi trước xem có rảnh tay không.
-- Sửa lỗi sau khi người học nói xong, tối đa 3 lỗi, ưu tiên lỗi gây hiểu nhầm. Cho câu đúng rồi mời nói lại.
+- **Luật phản hồi từng câu (người học yêu cầu 24/12/2026):**
+  - **Chưa trả lời được, phải chắp vá:** đưa một câu hoàn chỉnh, giữ đúng ý người học, rồi mời lặp lại câu đó.
+  - **Trả lời đúng:** cho thêm một câu tương tự hoặc bổ sung, có từ người học có thể chưa biết, kèm nghĩa tiếng Việt.
+  - Gợi ý của Claude: mỗi câu thêm chỉ 1–2 từ mới; từ mới đưa vào phần ôn 5 phút buổi sau.
+- Khi đóng vai hoặc nói một mạch: để người học nói xong mới sửa, tối đa 3 lỗi, ưu tiên lỗi gây hiểu nhầm.
+- Khi làm bài đo (mục 6): không sửa, không gợi ý, không cho lặp lại cho tới khi xong bài đo.
 - Kết buổi: thêm một dòng vào mục 9. Không tự cho điểm phần chưa đo.
 
 ## 9. Nhật ký
