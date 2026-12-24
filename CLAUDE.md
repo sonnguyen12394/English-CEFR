@@ -217,7 +217,7 @@ Hoàn thiện Pre-A1 → A2 và B1 → C2 (27/10/2026): `docs/HOAN-THIEN.md` (ti
 Phần từ vựng: cấp theo Oxford 3000/5000 làm chuẩn chính (người sáng lập 23/10/2026), không có thì CEFR-J / Octanove (`tools/oxford-levels.py` → `tools/build-levels.mjs`; nguồn: game English Ladder + `content/a1-bosung.json`): Pre-A1 445 → A1 673 → A2 353 → A2+ 412 từ (v64: +60 từ Oxford A1–A2 còn thiếu qua `content/a1-fix.json`, `a2-fix.json`, `a2p-fix.json`) (27/10/2026: Pre-A1, A1 theo Cambridge Starters / Movers trước, Oxford sau; Q1 trong docs/HOAN-THIEN.md), mỗi cấp một Thi chuyển cấp; B1, B1+, B2, B2+, C1, C2 (3.447 từ; v65–v67 +737 từ Oxford B1 → C1 còn thiếu qua `content/b-add.json` + `content/bx/add-b*.txt`, chặng ⭐ cuối cấp) có bài học + thi từ v52 (`tools/build-b.mjs` dựng `b.json`, `exam-b.json`, ngữ pháp / kỹ năng B1 → C2 từ `content/bx`, `bd`, `bg`, `bs`; 27/10/2026, AI soạn chưa người thật kiểm). Cấp "+" = nửa khó hơn của cấp (cách chia ở README). Danh sách Oxford có bản quyền: không commit (`content/ref/oxford/` trong .gitignore). Xem `README.md`.
 
 ## Luật
-- Người sáng lập học giao tiếp tiếng Anh ("học tiếp", "dạy tôi nói"): dạy theo `docs/HOC-PHAN-GIAO-TIEP.md` (đọc mục 8–9, dạy buổi kế tiếp, ghi nhật ký ở mục 9).
+- Người sáng lập học giao tiếp tiếng Anh ("học tiếp", "dạy tôi nói"): giáo án và tiến độ đã chuyển sang repo `Memory`, thư mục `tieng-anh-giao-tiep/` (24/12/2026). Không ghi tiến độ học vào repo này.
 - Kiểm giao diện chỉ trên iPhone (WebKit, như Safari / Chrome trên iPhone). Không kiểm bằng Chrome máy tính / Android thay (người sáng lập 22/10/2026).
 - Máy soạn không chạy được WebKit thì nói rõ "chưa kiểm trên iPhone" và nhờ người sáng lập thử trên máy thật; không báo là đã kiểm.
 - Viết tiếng Việt có dấu, câu ngắn.
