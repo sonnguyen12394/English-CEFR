@@ -1,6 +1,6 @@
 # Học phần: Giao tiếp tiếng Anh hằng ngày (12 tuần)
 
-Soạn 24/12/2026. Người dạy: Claude. Giáo trình: 80 bài 💬 Giao tiếp trong app (trang 📖 Học thuộc), cộng luyện nói với Claude.
+Soạn 24/12/2026, sửa lần 1 sau khi tự soi: cụm lấy từ bài lõi, thêm nghe, phát âm, người thật từ tuần 3. Người dạy: Claude. Giáo trình: 80 bài 💬 Giao tiếp trong app (trang 📖 Học thuộc), cộng luyện nói với Claude.
 Nội dung do Claude soạn, chưa giáo viên kiểm.
 
 ## 1. Đề cương
@@ -11,7 +11,7 @@ Nội dung do Claude soạn, chưa giáo viên kiểm.
 | Đích | Trò chuyện 5 phút về chuyện hằng ngày với một người chưa quen, tự gỡ được khi bí |
 | Thời lượng | 12 tuần × 6 buổi × 30 phút = 36 giờ (giả định 30 phút / ngày) |
 | Kiến thức | 30 bài lõi, 60 cụm nói, 10 kỹ thuật giữ chuyện |
-| Cần có | Điện thoại có app, chỗ nói to được, từ tuần 6 có một người thật để nói chuyện |
+| Cần có | Điện thoại có app, chỗ nói to được, từ tuần 3 có một người thật (bạn bè, thầy cô, câu lạc bộ, gia sư) để nói chuyện |
 
 **Không hứa quá:** 36 giờ không đủ lên một cấp CEFR. Từ A2 lên B1 cần thêm khoảng 170–200 giờ (mốc giờ học Cambridge, đang dùng trong app). Học phần này nhắm một việc hẹp: hết bí câu ở các chủ đề quen.
 
@@ -24,21 +24,27 @@ Nội dung do Claude soạn, chưa giáo viên kiểm.
 | Ôn giãn cách ngày | Đầu mỗi buổi, buổi 6 | Tổng hợp 48 thí nghiệm: ôn giãn cách nhớ lâu hơn học dồn ([Kim & Webb 2022](https://eld.bl.uk/catalog/100152978253_0x000001)) |
 | Học cả cụm, không học từ lẻ | 6 cụm mỗi tuần | Ý kiến của Claude, chọn vì bạn hay bí câu |
 
+Hai nghiên cứu trên Claude mới đọc qua tóm tắt, chưa đọc toàn văn.
+
 Bản 4/3/2 phút được rút thành **90 / 60 / 45 giây** cho vừa trình độ. Mức rút này là ý kiến của Claude.
 
 ## 3. Khung một tuần
 
 | Buổi | Việc (30 phút) | Trả lời bằng |
 |---|---|---|
-| 1 | Ôn 5' → bài lõi 1 trong app 15' → 3 cụm đầu, mỗi cụm tự đặt 1 câu về mình 10' | Bấm + nói to |
-| 2 | Ôn 5' → bài lõi 2 trong app 15' → 3 cụm sau, tự đặt câu 10' | Bấm + nói to |
-| 3 | Ôn 5' → bài lõi 3 trong app 15' → kỹ thuật giữ chuyện của tuần 10' | Bấm |
+| 1 | Ôn 5' → nghe kín 5' → bài lõi 1 trong app 12' → 3 cụm đầu, mỗi cụm tự đặt 1 câu về mình 8' | Bấm + nói to |
+| 2 | Ôn 5' → nghe kín 5' → bài lõi 2 trong app 12' → 3 cụm sau, tự đặt câu 8' | Bấm + nói to |
+| 3 | Ôn 5' → nghe kín 5' → bài lõi 3 trong app 12' → kỹ thuật giữ chuyện của tuần 8' | Bấm |
 | 4 | **Nói 3 lượt** một câu hỏi của tuần: 90 → 60 → 45 giây, sửa lỗi, nói lại | Nói / đọc chính tả |
-| 5 | **Đóng vai với Claude** 10 lượt, sửa tối đa 3 lỗi, làm lại đoạn yếu | Nói / gõ |
+| 5 | **Đóng vai với Claude** 10 lượt, sửa tối đa 3 lỗi, làm lại đoạn yếu. **Tuần 3, 6, 8, 10, 12:** nói 5 phút với người thật trước, rồi kể lại cho Claude | Nói / gõ |
 | 6 | Ôn cụm của tuần này, tuần trước và 3 tuần trước → bài kiểm tuần | Nói / gõ |
 | 7 | Nghỉ | |
 
-**Bận:** chỉ làm buổi 1, 4, 5. Không bỏ buổi 4 và 5, vì đó là lúc bạn thật sự nói.
+**Nghe kín 5 phút:** úp màn hình, nghe bài lõi sắp học 2 lần, nói ý chính bằng tiếng Việt. Sau đó mở chữ, nhại theo 3 câu khó nhất.
+
+**Phát âm:** Claude chỉ đọc chữ, không nghe được giọng. Cách tự kiểm: bật đọc chính tả tiếng Anh, đọc 5 cụm; máy chép sai từ nào thì nghe lại và nhại từ đó. Máy chép đúng chưa chắc là phát âm chuẩn, nên vẫn cần người nghe.
+
+**Bận:** chỉ làm buổi 1, 4, 5, không học bù phần bỏ. Không bỏ buổi 4 và 5, vì đó là lúc bạn thật sự nói.
 
 **Trong app:** 🎯 Luyện đề → TOEIC → 📖 Học thuộc → 💬 Giao tiếp → chủ đề. Mỗi bài: nghe → nói đè theo → ⚡ Đua giờ. Không cần thuộc 100%.
 
@@ -48,7 +54,7 @@ Bản 4/3/2 phút được rút thành **90 / 60 / 45 giây** cho vừa trình �
 
 | Tuần | Chủ đề | Kỹ thuật giữ chuyện |
 |---|---|---|
-| 0 | Đo mức xuất phát (15 phút) | |
+| 0 | Đo mức xuất phát (25 phút) | |
 | 1 | Mở lời và giữ câu chuyện | Đáp → Thêm → Hỏi lại |
 | 2 | Nói về mình, công việc, gia đình | Quên từ thì tả: It's a kind of… / You use it to… |
 | 3 | Sở thích và cuối tuần | Thêm lý do: because… / That's why… |
@@ -64,6 +70,8 @@ Bản 4/3/2 phút được rút thành **90 / 60 / 45 giây** cho vừa trình �
 
 ## 5. Chi tiết từng tuần
 
+Cụm không dấu lấy nguyên từ bài lõi trong tuần. Cụm có ★ là cụm cứu nguy, Claude thêm vào.
+
 ### Tuần 1. Mở lời và giữ câu chuyện
 
 **Cuối tuần bạn có thể:** làm quen một người và hỏi đáp qua lại 1 phút, không để câu trả lời cụt.
@@ -76,12 +84,12 @@ Bản 4/3/2 phút được rút thành **90 / 60 / 45 giây** cho vừa trình �
 
 | Cụm | Nghĩa |
 |---|---|
-| How about you? | Còn bạn thì sao? |
 | Nice to meet you. I'm… | Rất vui được gặp bạn. Mình là… |
-| Where are you from? | Bạn quê ở đâu? |
-| I'm originally from… | Quê gốc mình ở… |
-| Let me think… | Để mình nghĩ chút… |
-| Sorry, could you say that again? | Xin lỗi, bạn nói lại được không? |
+| I grew up in… | Mình lớn lên ở… |
+| What do you like doing in your free time? | Lúc rảnh bạn thích làm gì? |
+| Same here. | Mình cũng vậy. |
+| ★ How about you? | Còn bạn thì sao? |
+| ★ Let me think… | Để mình nghĩ chút… |
 
 **Câu hỏi để nói (buổi 4, 5):**
 
@@ -101,12 +109,12 @@ Bản 4/3/2 phút được rút thành **90 / 60 / 45 giây** cho vừa trình �
 
 | Cụm | Nghĩa |
 |---|---|
-| I work as a… | Mình làm nghề… |
-| I'm in charge of… | Mình phụ trách… |
-| There are four of us. | Nhà mình có bốn người. |
-| I get along well with… | Mình hợp với… |
-| It's a kind of… | Nó là một loại… |
-| How do you say… in English? | … tiếng Anh nói thế nào? |
+| What do you do for a living? | Bạn làm nghề gì? |
+| Do you get along with…? | Bạn có hợp với… không? |
+| I take after my… | Mình giống… (người trong nhà) |
+| Most of the time, but… | Phần lớn là vậy, nhưng… |
+| ★ It's a kind of… | Nó là một loại… |
+| ★ How do you say… in English? | … tiếng Anh nói thế nào? |
 
 **Câu hỏi để nói (buổi 4, 5):**
 
@@ -127,11 +135,11 @@ Bản 4/3/2 phút được rút thành **90 / 60 / 45 giây** cho vừa trình �
 | Cụm | Nghĩa |
 |---|---|
 | I'm really into… | Mình rất mê… |
-| I'm not a big fan of… | Mình không thích… lắm. |
-| In my free time, I usually… | Lúc rảnh mình thường… |
-| It helps me relax. | Nó giúp mình thư giãn. |
-| What kind of… do you like? | Bạn thích loại… nào? |
-| Same here! | Mình cũng vậy! |
+| I'm a huge fan of… | Mình cực hâm mộ… |
+| I'm thinking of taking up… | Mình đang tính bắt đầu chơi / tập… |
+| Are they any good? | Họ (chúng) có hay không? |
+| What are you up to this weekend? | Cuối tuần này bạn làm gì? |
+| ★ That's why I like it. | Vì vậy mình thích nó. |
 
 **Câu hỏi để nói (buổi 4, 5):**
 
@@ -152,11 +160,11 @@ Bản 4/3/2 phút được rút thành **90 / 60 / 45 giây** cho vừa trình �
 | Cụm | Nghĩa |
 |---|---|
 | Are you free this Saturday? | Thứ Bảy này bạn rảnh không? |
-| Do you want to come along? | Bạn đi cùng không? |
-| Sounds good! | Nghe hay đấy! |
-| I'd love to, but… | Mình thích lắm, nhưng… |
-| Maybe another time? | Để lần khác nhé? |
-| What time works for you? | Mấy giờ thì tiện cho bạn? |
+| Wanna come along? | Đi cùng không? (thân mật) |
+| Sounds good. | Nghe hay đấy. |
+| Count me in! | Cho mình tham gia với! |
+| Sorry, come again? | Xin lỗi, bạn nói lại đi? (thân mật) |
+| ★ I'd love to, but… | Mình thích lắm, nhưng… |
 
 **Câu hỏi để nói (buổi 4, 5):**
 
@@ -176,12 +184,12 @@ Bản 4/3/2 phút được rút thành **90 / 60 / 45 giây** cho vừa trình �
 
 | Cụm | Nghĩa |
 |---|---|
-| It's so hot today, isn't it? | Hôm nay nóng quá nhỉ? |
-| How's it going? | Dạo này sao rồi? |
-| Not bad. Pretty busy. | Cũng ổn. Khá bận. |
-| Could you do me a favor? | Bạn giúp mình một việc được không? |
+| Nice weather today, isn't it? | Hôm nay trời đẹp nhỉ? |
+| That's really kind of you. | Bạn tốt quá. |
+| If you need anything, just… | Cần gì thì cứ… |
 | Do you mind if I…? | Mình… có phiền bạn không? |
-| Anyway, I should get going. | Thôi, mình phải đi đây. |
+| Well, I'd better get going. | Thôi, mình phải đi đây. |
+| ★ Could you do me a favor? | Bạn giúp mình một việc được không? |
 
 **Câu hỏi để nói (buổi 4, 5):**
 
@@ -208,12 +216,12 @@ Bản 4/3/2 phút được rút thành **90 / 60 / 45 giây** cho vừa trình �
 
 | Cụm | Nghĩa |
 |---|---|
-| You won't believe what happened. | Bạn không tin nổi chuyện gì xảy ra đâu. |
-| So, last weekend, I… | Chuyện là cuối tuần rồi, mình… |
-| At first,… but then… | Lúc đầu… nhưng rồi… |
-| All of a sudden,… | Tự nhiên… |
-| In the end,… | Cuối cùng thì… |
-| It was so funny / scary. | Buồn cười / sợ lắm. |
+| Let me tell you about… | Để mình kể bạn nghe về… |
+| You'll never believe… | Bạn không tin nổi đâu,… |
+| Guess what happened… | Đoán xem chuyện gì đã xảy ra… |
+| It was the best… ever. | Đó là… tuyệt nhất từ trước tới giờ. |
+| ★ At first,… but then… | Lúc đầu… nhưng rồi… |
+| ★ In the end,… | Cuối cùng thì… |
 
 **Câu hỏi để nói (buổi 4, 5):**
 
@@ -225,7 +233,7 @@ Bản 4/3/2 phút được rút thành **90 / 60 / 45 giây** cho vừa trình �
 
 **Cuối tuần bạn có thể:** nghe người khác kể, phản ứng đúng lúc và hỏi được 3 câu nối tiếp.
 
-**Bài lõi:** 1042 Chuyện vẫy nhầm người lạ · 1043 Một ngày thứ Bảy xui xẻo · 1046 Mười câu hỏi – đáp khi kể chuyện (2)
+**Bài lõi:** 1042 Chuyện vẫy nhầm người lạ · 1044 Chuyện phiếm về một người bạn · 1046 Mười câu hỏi – đáp khi kể chuyện (2)
 
 **Kỹ thuật:** Phản ứng + hỏi thêm một câu nối tiếp
 
@@ -233,12 +241,12 @@ Bản 4/3/2 phút được rút thành **90 / 60 / 45 giây** cho vừa trình �
 
 | Cụm | Nghĩa |
 |---|---|
-| No way! | Không thể nào! |
-| Really? What happened next? | Thật á? Rồi sao nữa? |
+| Go on, I'm all ears. | Kể tiếp đi, mình đang nghe đây. |
 | What did you do? | Rồi bạn làm gì? |
-| That sounds awful. | Nghe tệ thật. |
-| That reminds me of… | Chuyện đó làm mình nhớ tới… |
-| So you mean…? | Ý bạn là…? |
+| Poor you! | Tội bạn quá! |
+| I know, right? | Đúng vậy ha! |
+| Are you serious? | Thật á? |
+| ★ So you mean…? | Ý bạn là…? |
 
 **Câu hỏi để nói (buổi 4, 5):**
 
@@ -258,12 +266,12 @@ Bản 4/3/2 phút được rút thành **90 / 60 / 45 giây** cho vừa trình �
 
 | Cụm | Nghĩa |
 |---|---|
-| I'm so happy for you! | Mừng cho bạn quá! |
-| I'm sorry to hear that. | Nghe vậy mình buồn quá. |
+| You totally deserve it. | Bạn hoàn toàn xứng đáng. |
+| I'm really proud of you. | Mình rất tự hào về bạn. |
+| I'm so sorry to hear that. | Nghe vậy mình buồn quá. |
 | That must be hard. | Chắc khó khăn lắm. |
-| I know how you feel. | Mình hiểu cảm giác của bạn. |
-| Don't be so hard on yourself. | Đừng khắt khe với mình quá. |
-| I'm here if you need to talk. | Cần nói chuyện thì có mình đây. |
+| What's wrong? You seem a bit… | Sao vậy? Trông bạn hơi… |
+| Do you want to talk about it? | Bạn có muốn kể ra không? |
 
 **Câu hỏi để nói (buổi 4, 5):**
 
@@ -275,7 +283,7 @@ Bản 4/3/2 phút được rút thành **90 / 60 / 45 giây** cho vừa trình �
 
 **Cuối tuần bạn có thể:** nêu ý kiến có lý do và ví dụ, không đồng ý mà vẫn thân thiện.
 
-**Bài lõi:** 1034 Không đồng ý một cách lịch sự · 1036 Mười câu nói về cảm xúc (bộ 2) · 1038 Vlog: điện thoại trên bàn ăn tối
+**Bài lõi:** 1034 Không đồng ý một cách lịch sự · 1040 Nhận xét thật lòng mà không làm bạn buồn · 1038 Vlog: điện thoại trên bàn ăn tối
 
 **Kỹ thuật:** Ý kiến → Lý do → Ví dụ → Hỏi lại
 
@@ -283,12 +291,12 @@ Bản 4/3/2 phút được rút thành **90 / 60 / 45 giây** cho vừa trình �
 
 | Cụm | Nghĩa |
 |---|---|
-| If you ask me,… | Theo mình thì… |
-| The main reason is… | Lý do chính là… |
-| For example,… | Ví dụ… |
+| I'm not so sure. | Mình không chắc lắm. |
 | I see your point, but… | Mình hiểu ý bạn, nhưng… |
-| I'm not so sure about that. | Mình không chắc về điều đó. |
-| It depends. | Còn tùy. |
+| Fair enough. | Cũng có lý. |
+| To be honest,… | Nói thật thì… |
+| What do you think? | Bạn nghĩ sao? |
+| ★ The main reason is… | Lý do chính là… |
 
 **Câu hỏi để nói (buổi 4, 5):**
 
@@ -308,12 +316,12 @@ Bản 4/3/2 phút được rút thành **90 / 60 / 45 giây** cho vừa trình �
 
 | Cụm | Nghĩa |
 |---|---|
-| I'm planning to… | Mình đang định… |
-| I'm thinking about… | Mình đang tính chuyện… |
-| I haven't decided yet. | Mình chưa quyết định. |
-| I'm looking forward to… | Mình đang mong tới… |
-| Hopefully,… | Hy vọng là… |
-| I've always wanted to… | Mình luôn muốn… |
+| I'm thinking of… | Mình đang tính… |
+| I'd like to, if I can… | Mình muốn lắm, nếu mình có thể… |
+| Not yet. I'm still… | Chưa. Mình vẫn đang… |
+| Maybe someday, but… | Có thể một ngày nào đó, nhưng… |
+| If I work hard, I might… | Nếu cố gắng, có thể mình sẽ… |
+| ★ I'm looking forward to… | Mình đang mong tới… |
 
 **Câu hỏi để nói (buổi 4, 5):**
 
@@ -330,24 +338,30 @@ Bản 4/3/2 phút được rút thành **90 / 60 / 45 giây** cho vừa trình �
 
 50 bài còn lại của app là phần đọc thêm. Nên ưu tiên chủ đề 🚨 Tình huống khẩn (1071–1080) nếu bạn sắp đi nước ngoài.
 
-## 6. Bài đo (tuần 0, 6, 12)
+## 6. Bài đo (tuần 0, 6, 12), khoảng 25 phút, chia 2 lượt được
 
 Làm không chuẩn bị, không tra cứu, không nhìn cụm. Mỗi lần đo dùng câu hỏi mới cùng dạng, do Claude đưa lúc đo.
 
 1. **Hỏi đáp:** 6 câu hỏi hằng ngày. Đáp ngay, mỗi câu tối đa 20 giây.
 2. **Nói một mạch:** 1 chủ đề quen, 60 giây.
 3. **Gỡ bí:** tả 3 đồ vật mà không nói tên.
+4. **Đóng vai với Claude:** 10 lượt, khoảng 5 phút. Đếm số lượt đáp được bằng tiếng Anh, đúng ý.
+5. **Nghe:** nghe 2 lần, không nhìn chữ, rồi trả lời 3 câu hỏi của Claude. Bài để dành: tuần 0 dùng 1022, tuần 6 dùng 1052, tuần 12 dùng 1062. Không học trước ba bài này.
+6. **Đọc cho máy chép:** 5 câu Claude đưa, đếm số câu máy chép đúng hết.
 
 Bật đọc chính tả của điện thoại rồi gửi nguyên văn cho Claude, không sửa. Giữ bản ghi âm để so sau này. Máy có thể chép sót chữ, nên lần nào cũng dùng cùng một điện thoại.
 
 | Mã | Loại | Tiêu chí | Cách đo | Đạt ở tuần 6 | Đạt ở tuần 12 | Bắt buộc? |
 |---|---|---|---|---|---|---|
-| K1 | Kết quả | Trò chuyện với người thật | Số phút nói mà không chuyển sang tiếng Việt | 3 phút | 5 phút | Có |
+| K1 | Kết quả | Trò chuyện với người thật | Số phút nói mà không chuyển sang tiếng Việt (tuần 0 chưa đo; lần đầu ở tuần 3) | 3 phút | 5 phút | Có |
+| K0 | Kết quả | Đóng vai với Claude | Số lượt đáp được, trên 10 (dễ hơn nói với người, không thay K1) | 7 | 9 | Không |
 | K2 | Kết quả | Nói một mạch | Số từ trong 60 giây | Hơn tuần 0 ≥ 20% | Hơn tuần 0 ≥ 40% | Có |
 | K3 | Kết quả | Đáp đủ ý | Số câu có Đáp + Thêm, trên 6 | 4 | 5 | Có |
 | K4 | Kết quả | Gỡ bí | Số đồ vật tả mà người nghe đoán ra, trên 3 | 2 | 3 | Không |
+| N1 | Kết quả | Nghe hiểu | Số câu đúng, trên 3 | 2 | 3 | Không |
+| P1 | Kết quả | Máy chép được lời | Số câu máy chép đúng, trên 5 | 3 | 4 | Không |
 | S1 | Dấu hiệu sớm | Nhớ cụm | Đúng trong 6 cụm ở bài kiểm tuần | ≥ 5 | ≥ 5 | Không |
-| Q1 | Quá trình | Đều đặn | Số buổi mỗi tuần | ≥ 4 | ≥ 4 | Có |
+| Q1 | Quá trình | Đều đặn | Số buổi mỗi tuần | ≥ 3 | ≥ 3 | Có |
 | C1 | Chi phí | Thời gian | Phút mỗi tuần | ≤ 180 | ≤ 180 | Không |
 | A1 | Chống ảo | Người ngoài chấm | Người nghe cho điểm dễ hiểu 1–5 | ≥ 3 | ≥ 4 | Có |
 
@@ -355,10 +369,11 @@ Các ngưỡng là ý kiến của Claude, sẽ chỉnh sau lần đo tuần 0.
 
 ## 7. Luật quyết định
 
-- Đo tuần 0 cho thấy bạn nói được quá 3 phút trôi chảy: bỏ tuần 1–3, vào thẳng tuần 4.
+- Đo tuần 0 có K0 ≥ 9/10 và K3 ≥ 5/6: bỏ tuần 1–3, vào thẳng tuần 4.
 - Đo tuần 0 mà không đáp được quá 2/6 câu: kéo tuần 1–3 thành 6 tuần.
-- Hai tuần liền dưới 4 buổi: giảm còn 15 phút / buổi, không cố giữ 30 phút.
+- Hai tuần liền dưới 3 buổi: giảm còn 15 phút / buổi, không cố giữ 30 phút.
 - Hai tuần liền kiểm tuần dưới 5/6: dừng bài mới 1 tuần để ôn.
+- Tới tuần 3 chưa tìm được người thật: ưu tiên tìm người trước khi sang tuần 4.
 - Tuần 6 mà K2 và K3 đều chưa đạt: đổi cách học, tăng buổi đóng vai lên 3 buổi / tuần, bớt bài trong app.
 
 **Dễ thất bại nhất ở đâu:** học thuộc bài mà không tự nói câu của mình; chỉ nói với máy, không gặp người thật; và chuyển sang làm thêm tính năng cho app thay vì học.
@@ -372,15 +387,15 @@ Các ngưỡng là ý kiến của Claude, sẽ chỉnh sau lần đo tuần 0.
 
 ## 9. Nhật ký
 
-**Buổi kế tiếp:** đo mức xuất phát (tuần 0).
+**Buổi kế tiếp:** đo mức xuất phát (tuần 0), bắt đầu từ phần 1 (hỏi đáp).
 
 | Ngày | Tuần · buổi | Đã làm | Kiểm tuần | Lỗi cần ôn |
 |---|---|---|---|---|
 
 **Kết quả đo**
 
-| Lần đo | Ngày | K1 | K2 | K3 | K4 | A1 | Ghi chú |
-|---|---|---|---|---|---|---|---|
-| Tuần 0 | chưa đo | | | | | | |
-| Tuần 6 | | | | | | | |
-| Tuần 12 | | | | | | | |
+| Lần đo | Ngày | K0 | K1 | K2 | K3 | K4 | N1 | P1 | A1 | Ghi chú |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Tuần 0 | đang đo | | không đo | | | | | | không đo | |
+| Tuần 6 | | | | | | | | | | |
+| Tuần 12 | | | | | | | | | | |
