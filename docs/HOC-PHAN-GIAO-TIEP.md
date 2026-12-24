@@ -22,9 +22,12 @@ Nội dung do Claude soạn, chưa giáo viên kiểm.
 | Nói lại cùng một chuyện, mỗi lần ngắn hơn | Buổi 4 | Kiểu 4/3/2 giúp nói trôi hơn rõ rệt, nhưng tự nó không làm nói đúng hơn ([Tran & Saito 2021](https://discovery.ucl.ac.uk/10156231/1/OASIS_Summary_Tran_and_Saito_2021.pdf)) |
 | Nói xong mới sửa lỗi | Buổi 4, 5 | Cùng nghiên cứu: thêm sửa lỗi sau khi nói thì độ đúng cũng tăng |
 | Ôn giãn cách ngày | Đầu mỗi buổi, buổi 6 | Tổng hợp 48 thí nghiệm: ôn giãn cách nhớ lâu hơn học dồn ([Kim & Webb 2022](https://eld.bl.uk/catalog/100152978253_0x000001)) |
+| Cân bằng 4 phần: nghe hiểu, nói ý mình, học cụm / ngữ pháp, luyện trôi chảy | Khung tuần | Nguyên tắc Four Strands của Nation: mỗi phần khoảng 25% ([giới thiệu](https://sinosplice.com/life/archives/2019/06/12/the-four-strands-of-a-balanced-language-course)). Ở đây khoảng 14 · 22 · 39 · 25%, do Claude ước |
 | Học cả cụm, không học từ lẻ | 6 cụm mỗi tuần | Ý kiến của Claude, chọn vì bạn hay bí câu |
 
-Hai nghiên cứu trên Claude mới đọc qua tóm tắt, chưa đọc toàn văn.
+Các nguồn trong bảng Claude mới đọc qua tóm tắt, chưa đọc toàn văn.
+
+**So với chuẩn (24/12/2026):** đích nằm giữa A2+ (mở, giữ, kết thúc chuyện đơn giản) và B1 (vào chuyện quen mà không cần chuẩn bị), theo [CEFR, phụ lục 1](https://www.slo.nl/publish/pages/18763/bijlage_1_companion_volume.pdf). Bài đo dựa theo 4 mặt của [Cambridge B1 Speaking](https://www.cambridgeenglish.org/Images/563276-b1-preliminary-assessing-speaking.pdf): ngữ pháp và từ vựng (G1), nói mạch lạc (K2, K3), phát âm (P1, A1), tương tác (K0, I1). Mua bán, hỏi đường, đi lại chưa có, để học phần sau.
 
 Bản 4/3/2 phút được rút thành **90 / 60 / 45 giây** cho vừa trình độ. Mức rút này là ý kiến của Claude.
 
@@ -34,13 +37,17 @@ Bản 4/3/2 phút được rút thành **90 / 60 / 45 giây** cho vừa trình �
 |---|---|---|
 | 1 | Ôn 5' → nghe kín 5' → bài lõi 1 trong app 12' → 3 cụm đầu, mỗi cụm tự đặt 1 câu về mình 8' | Bấm + nói to |
 | 2 | Ôn 5' → nghe kín 5' → bài lõi 2 trong app 12' → 3 cụm sau, tự đặt câu 8' | Bấm + nói to |
-| 3 | Ôn 5' → nghe kín 5' → bài lõi 3 trong app 12' → kỹ thuật giữ chuyện của tuần 8' | Bấm |
+| 3 | Ôn 5' → **nghe hiểu** bài lõi 3 15' → **hỏi đáp tự do** với Claude, dùng kỹ thuật giữ chuyện của tuần 10' | Bấm + nói |
 | 4 | **Nói 3 lượt** một câu hỏi của tuần: 90 → 60 → 45 giây, sửa lỗi, nói lại | Nói / đọc chính tả |
 | 5 | **Đóng vai với Claude** 10 lượt, sửa tối đa 3 lỗi, làm lại đoạn yếu. **Tuần 3, 6, 8, 10, 12:** nói 5 phút với người thật trước, kể lại cho Claude, rồi đóng vai chỉ 5 lượt | Nói / gõ |
-| 6 | Ôn cụm của tuần này, tuần trước và 3 tuần trước → bài kiểm tuần | Nói / gõ |
+| 6 | Ôn cụm của tuần này, tuần trước và 3 tuần trước, rồi bài kiểm tuần 15' → **nói lại chuyện cũ** 15' | Nói / gõ |
 | 7 | Nghỉ | |
 
 **Nghe kín 5 phút:** úp màn hình, nghe bài lõi sắp học 2 lần, nói ý chính bằng tiếng Việt. Sau đó mở chữ, nhại theo 3 câu khó nhất.
+
+**Nghe hiểu 15 phút (buổi 3):** không học thuộc bài này. Nghe 2 lần không nhìn chữ → trả lời 3 câu hỏi của Claude → nghe lần 3 có chữ, xem mình nghe sót chỗ nào.
+
+**Nói lại chuyện cũ 15 phút (buổi 6):** chọn 2 câu hỏi đã nói ở các tuần trước (tuần 1 thì lấy câu của buổi 4). Mỗi câu nói 2 lượt, 60 rồi 45 giây, không học từ mới, chỉ nói cho trôi.
 
 **Phát âm:** Claude chỉ đọc chữ, không nghe được giọng. Cách tự kiểm: bật đọc chính tả tiếng Anh, đọc 5 cụm; máy chép sai từ nào thì nghe lại và nhại từ đó. Máy chép đúng chưa chắc là phát âm chuẩn, nên vẫn cần người nghe.
 
@@ -107,7 +114,7 @@ Cụm không dấu lấy nguyên từ bài lõi trong tuần. Cụm có ★ là 
 
 **Kỹ thuật:** Quên từ thì tả: It's a kind of… / You use it to…
 
-**Ngữ pháp vừa đủ:** Hiện tại đơn và hiện tại tiếp diễn
+**Ngữ pháp vừa đủ:** Hiện tại đơn, chú ý đuôi -s với he / she (she works, he doesn't work); hiện tại tiếp diễn
 
 | Cụm | Nghĩa |
 |---|---|
@@ -132,7 +139,7 @@ Cụm không dấu lấy nguyên từ bài lõi trong tuần. Cụm có ★ là 
 
 **Kỹ thuật:** Thêm lý do: because… / That's why…
 
-**Ngữ pháp vừa đủ:** like / enjoy + V-ing; trạng từ tần suất
+**Ngữ pháp vừa đủ:** like / enjoy + V-ing; quá khứ đơn, 10 động từ hay dùng (was, went, had, did, saw, got, ate, met, worked, stayed)
 
 | Cụm | Nghĩa |
 |---|---|
@@ -148,6 +155,7 @@ Cụm không dấu lấy nguyên từ bài lõi trong tuần. Cụm có ★ là 
 - What do you do on weekends?
 - What are you into these days?
 - What kind of music or movies do you like, and why?
+- What's your favorite food, and how do you make it?
 
 ### Tuần 4. Rủ rê, hẹn gặp, từ chối khéo
 
@@ -198,6 +206,7 @@ Cụm không dấu lấy nguyên từ bài lõi trong tuần. Cụm có ★ là 
 - Start a chat with me in an elevator.
 - Ask your neighbor for a small favor.
 - How's your week going?
+- You look tired today. How are you feeling?
 
 ### Tuần 6. Ôn và đo giữa kỳ
 
@@ -214,7 +223,7 @@ Cụm không dấu lấy nguyên từ bài lõi trong tuần. Cụm có ★ là 
 
 **Kỹ thuật:** Khung chuyện: Lúc nào, ở đâu → Chuyện gì → Kết thúc → Cảm thấy sao
 
-**Ngữ pháp vừa đủ:** Quá khứ đơn (went, saw, got…)
+**Ngữ pháp vừa đủ:** Quá khứ đơn, luyện sâu (đã học ở tuần 3): kể liền 5 câu không trượt về hiện tại; didn't + động từ gốc
 
 | Cụm | Nghĩa |
 |---|---|
@@ -230,6 +239,7 @@ Cụm không dấu lấy nguyên từ bài lõi trong tuần. Cụm có ★ là 
 - Tell me about your last trip.
 - Tell me something funny that happened to you.
 - What did you do last weekend?
+- Tell me about the best meal you've ever had.
 
 ### Tuần 8. Nghe chuyện và phản ứng
 
@@ -280,6 +290,7 @@ Cụm không dấu lấy nguyên từ bài lõi trong tuần. Cụm có ★ là 
 - I failed my driving test. (hãy an ủi)
 - I just got engaged! (hãy chia vui)
 - What makes you stressed? What do you do about it?
+- I have a bad cold. (hãy hỏi thăm và khuyên)
 
 ### Tuần 10. Nêu ý kiến và không đồng ý lịch sự
 
@@ -305,6 +316,7 @@ Cụm không dấu lấy nguyên từ bài lõi trong tuần. Cụm có ★ là 
 - Is it better to live in a big city or a small town?
 - Should people use phones at dinner?
 - Do you prefer working alone or with others?
+- Is it better to cook at home or eat out?
 
 ### Tuần 11. Kế hoạch và ước mơ
 
@@ -359,6 +371,8 @@ Bật đọc chính tả của điện thoại rồi gửi nguyên văn cho Clau
 | K0 | Kết quả | Đóng vai với Claude | Số lượt đáp được, trên 10 (dễ hơn nói với người, không thay K1) | 7 | 9 | Không |
 | K2 | Kết quả | Nói một mạch | Số từ trong 60 giây, trung bình 2 chủ đề | Hơn tuần 0 ≥ 20% | Hơn tuần 0 ≥ 40% | Có |
 | K3 | Kết quả | Đáp đủ ý | Số câu có Đáp + Thêm, trên 6 | 4 | 5 | Có |
+| G1 | Kết quả | Nói đúng | Số câu không sai ngữ pháp, trong 10 câu đầu của phần 1 và 2 | 5 | 7 | Không |
+| I1 | Kết quả | Tự hỏi lại | Số lần tự hỏi lại người kia, trong 10 lượt đóng vai | 2 | 3 | Không |
 | K4 | Kết quả | Gỡ bí | Số đồ vật tả mà người nghe đoán ra, trên 3 | 2 | 3 | Không |
 | N1 | Kết quả | Nghe hiểu | Số câu đúng, trên 3 | 2 | 3 | Không |
 | P1 | Kết quả | Máy chép được lời | Số câu máy chép đúng, trên 5 | 3 | 4 | Không |
@@ -376,6 +390,7 @@ Các ngưỡng là ý kiến của Claude, sẽ chỉnh sau lần đo tuần 0.
 - Hai tuần liền dưới 3 buổi: giảm còn 15 phút / buổi, không cố giữ 30 phút.
 - Hai tuần liền không qua bài kiểm tuần (dưới 5/6, tuần bận dưới 3/3): dừng bài mới 1 tuần để ôn.
 - Tới tuần 3 chưa tìm được người thật: ưu tiên tìm người trước khi sang tuần 4.
+- Tuần 6 mà G1 không hơn tuần 0: 5 phút ôn đầu buổi chuyển sang luyện đúng một lỗi hay gặp nhất.
 - Tuần 6 mà K2 và K3 đều chưa đạt: đổi cách học, tăng buổi đóng vai lên 3 buổi / tuần, bớt bài trong app.
 
 **Dễ thất bại nhất ở đâu:** học thuộc bài mà không tự nói câu của mình; chỉ nói với máy, không gặp người thật; và chuyển sang làm thêm tính năng cho app thay vì học.
@@ -394,16 +409,16 @@ Các ngưỡng là ý kiến của Claude, sẽ chỉnh sau lần đo tuần 0.
 
 ## 9. Nhật ký
 
-**Buổi kế tiếp:** đo mức xuất phát (tuần 0), bắt đầu từ phần 1 (hỏi đáp).
+**Buổi kế tiếp:** luyện hỏi đáp về công việc, rồi đo mức xuất phát (tuần 0) bằng câu hỏi mới.
 
 | Ngày | Tuần · buổi | Đã làm | Kiểm tuần | Lỗi cần ôn |
 |---|---|---|---|---|
 
 **Kết quả đo**
 
-| Lần đo | Ngày | K0 | K1 | K2 | K3 | K4 | N1 | P1 | A1 | Ghi chú |
-|---|---|---|---|---|---|---|---|---|---|---|
-| Tuần 0 | đang đo | | không đo | | | | | | không đo | |
-| Tuần 3 | | không đo | | không đo | không đo | không đo | không đo | không đo | | chỉ đo khi nói với người thật |
-| Tuần 6 | | | | | | | | | | |
-| Tuần 12 | | | | | | | | | | |
+| Lần đo | Ngày | K0 | K1 | K2 | K3 | G1 | I1 | K4 | N1 | P1 | A1 | Ghi chú |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Tuần 0 | chưa đo | | không đo | | | | | | | | không đo | 6 câu hỏi đáp ngày 24/12 đã luyện, lúc đo dùng câu mới |
+| Tuần 3 | | không đo | | không đo | không đo | không đo | không đo | không đo | không đo | không đo | | chỉ đo khi nói với người thật |
+| Tuần 6 | | | | | | | | | | | | |
+| Tuần 12 | | | | | | | | | | | | |
