@@ -405,14 +405,46 @@ Các ngưỡng là ý kiến của Claude, sẽ chỉnh sau lần đo tuần 0.
   - Gợi ý của Claude: mỗi câu thêm chỉ 1–2 từ mới; từ mới đưa vào phần ôn 5 phút buổi sau.
 - Khi đóng vai hoặc nói một mạch: để người học nói xong mới sửa, tối đa 3 lỗi, ưu tiên lỗi gây hiểu nhầm.
 - Khi làm bài đo (mục 6): không sửa, không gợi ý, không cho lặp lại cho tới khi xong bài đo.
-- Kết buổi: thêm một dòng vào mục 9. Không tự cho điểm phần chưa đo.
+- **Lưu ngay, không chờ nén (người học yêu cầu 24/12/2026):** hết mỗi buổi, kể cả buổi nói qua giọng, ghi vào mục 9: một dòng nhật ký, sổ lỗi, sổ từ, câu đang dở. Khi ngữ cảnh bị nén thì chi tiết từng câu sẽ mất.
+- Repo này công khai: mục 9 chỉ ghi lỗi, từ và câu ví dụ chung, không ghi chuyện riêng của người học (việc làm, gia đình, sức khoẻ, tín ngưỡng).
+- Không tự cho điểm phần chưa đo.
 
 ## 9. Nhật ký
 
-**Buổi kế tiếp:** luyện hỏi đáp về công việc, rồi đo mức xuất phát (tuần 0) bằng câu hỏi mới.
+**Buổi kế tiếp:** ôn 5 phút (đuôi -s, quá khứ, 5 từ ở sổ từ) → câu đang dở "What do you want to do in the future?" → đo mức xuất phát (tuần 0) bằng câu hỏi mới.
 
 | Ngày | Tuần · buổi | Đã làm | Kiểm tuần | Lỗi cần ôn |
 |---|---|---|---|---|
+| 24/12/2026 | Luyện tự do, trước tuần 1 | Hỏi đáp qua giọng, 3 lượt: thói quen, cuối tuần, công việc, gia đình, ăn uống; thử đọc cho máy chép | chưa kiểm | L1, L2, L3, P1 |
+
+**Sổ lỗi** (ghi từ bản máy chép lời, có thể nghe nhầm; ôn từ trên xuống, nói đúng ngay lần đầu ở 3 buổi khác ngày thì gạch)
+
+| Mã | Lỗi | Hay nói | Câu đúng để luyện | Tình trạng 24/12 |
+|---|---|---|---|---|
+| L1 | Thiếu -s với he / she / it | it make me…, my father work | It makes me tired. · She works every day. | Lặp lại nhiều nhất, lúc có lúc không |
+| L2 | Chuyện đã qua mà dùng hiện tại | I go home at 10, I buy, I want | I went home at 10. · I bought it last year. · I wanted to try. | Được nhắc thì sửa đúng |
+| L3 | Thừa / thiếu a, the, to | went to home, go to the bed, bowl soup | I went home and went to bed. · We had a picnic. · a warm bowl of soup | Hay quên |
+| L4 | Động từ sau động từ | I prefer eat out, part is take | I prefer to eat out. · The hardest part is waiting. | Nói lại được |
+| L5 | because và so chung một câu | Because…, so… | I was tired, so I slept early. | Mới gặp |
+| L6 | Giới từ | in the morning Saturday, in dinner, in the shore | on Saturday morning · for dinner · on the shore | Nói lại được |
+| L7 | Việc từ trước tới nay | I work here for 2 years | I've worked here for two years. | Đúng sau vài lần |
+| L8 | all day / all the time | all days, on the time | I work all day. · He talks all the time. | Mới gặp |
+| L9 | So sánh | more money from other jobs | more money than before | "than" đã đúng |
+
+**Phát âm cần thử lại**
+
+| Mã | Từ | Máy nghe ra | Mẹo |
+|---|---|---|---|
+| P1 | grab | wrap (nhiều lần, chưa được) | Bật âm g như "go" rồi nối r |
+| P2 | old | own (chưa được) | Lưỡi chạm răng trên ở âm l, kết bằng d |
+| P3 | third | first (chưa thử lại) | Đầu lưỡi giữa hai răng, thổi nhẹ |
+| P4 | back | park (sau đó đúng) | âm b, a mở to, kết k ngắn |
+| P5 | I've worked | I work (sau đó đúng) | răng trên chạm môi dưới cho v, kết t ngắn |
+
+**Sổ từ** (đưa vào phần ôn 5 phút)
+
+- **Chưa chắc, ôn trước:** rarely = hiếm khi (đã lẫn với really) · cozy = ấm áp dễ chịu · digest = tiêu hoá · quality time = thời gian ý nghĩa bên nhau (không thêm s) · grab = mua vội
+- **Đã nói được trong câu, kiểm lại:** a day off = ngày nghỉ · on my way = trên đường đi · flexible = linh hoạt · earn = kiếm (tiền) · random = ngẫu nhiên · sea breeze = gió biển · sunset = hoàng hôn · shore = bờ biển · eat out = ăn ngoài · exhausted = kiệt sức · not anymore = không còn nữa · be my own boss = tự làm chủ · local = ở địa phương
 
 **Kết quả đo**
 
