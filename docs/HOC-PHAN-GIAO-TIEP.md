@@ -36,7 +36,7 @@ Bản 4/3/2 phút được rút thành **90 / 60 / 45 giây** cho vừa trình �
 | 2 | Ôn 5' → nghe kín 5' → bài lõi 2 trong app 12' → 3 cụm sau, tự đặt câu 8' | Bấm + nói to |
 | 3 | Ôn 5' → nghe kín 5' → bài lõi 3 trong app 12' → kỹ thuật giữ chuyện của tuần 8' | Bấm |
 | 4 | **Nói 3 lượt** một câu hỏi của tuần: 90 → 60 → 45 giây, sửa lỗi, nói lại | Nói / đọc chính tả |
-| 5 | **Đóng vai với Claude** 10 lượt, sửa tối đa 3 lỗi, làm lại đoạn yếu. **Tuần 3, 6, 8, 10, 12:** nói 5 phút với người thật trước, rồi kể lại cho Claude | Nói / gõ |
+| 5 | **Đóng vai với Claude** 10 lượt, sửa tối đa 3 lỗi, làm lại đoạn yếu. **Tuần 3, 6, 8, 10, 12:** nói 5 phút với người thật trước, kể lại cho Claude, rồi đóng vai chỉ 5 lượt | Nói / gõ |
 | 6 | Ôn cụm của tuần này, tuần trước và 3 tuần trước → bài kiểm tuần | Nói / gõ |
 | 7 | Nghỉ | |
 
@@ -44,7 +44,9 @@ Bản 4/3/2 phút được rút thành **90 / 60 / 45 giây** cho vừa trình �
 
 **Phát âm:** Claude chỉ đọc chữ, không nghe được giọng. Cách tự kiểm: bật đọc chính tả tiếng Anh, đọc 5 cụm; máy chép sai từ nào thì nghe lại và nhại từ đó. Máy chép đúng chưa chắc là phát âm chuẩn, nên vẫn cần người nghe.
 
-**Bận:** chỉ làm buổi 1, 4, 5, không học bù phần bỏ. Không bỏ buổi 4 và 5, vì đó là lúc bạn thật sự nói.
+**Ôn 5 phút:** Claude hỏi 5 cụm, nghĩa tiếng Việt → nói tiếng Anh. Chọn theo thứ tự: cụm từng sai (xem cột "Lỗi cần ôn" ở mục 9), rồi cụm lâu chưa gặp nhất. Tuần 1 buổi 1 chưa có gì để ôn thì dành 5 phút cho nghe kín.
+
+**Bận:** chỉ làm buổi 1, 4, 5. Tuần đó chỉ học 3 cụm đầu, kiểm 3 cụm này trong 3 phút cuối buổi 5, qua khi đúng cả 3. Ba cụm còn lại đưa vào phần ôn của tuần sau, không học bù bài lõi. Không bỏ buổi 4 và 5, vì đó là lúc bạn thật sự nói.
 
 **Trong app:** 🎯 Luyện đề → TOEIC → 📖 Học thuộc → 💬 Giao tiếp → chủ đề. Mỗi bài: nghe → nói đè theo → ⚡ Đua giờ. Không cần thuộc 100%.
 
@@ -343,10 +345,10 @@ Cụm không dấu lấy nguyên từ bài lõi trong tuần. Cụm có ★ là 
 Làm không chuẩn bị, không tra cứu, không nhìn cụm. Mỗi lần đo dùng câu hỏi mới cùng dạng, do Claude đưa lúc đo.
 
 1. **Hỏi đáp:** 6 câu hỏi hằng ngày. Đáp ngay, mỗi câu tối đa 20 giây.
-2. **Nói một mạch:** 1 chủ đề quen, 60 giây.
+2. **Nói một mạch:** 2 chủ đề quen, mỗi chủ đề 60 giây, lấy trung bình.
 3. **Gỡ bí:** tả 3 đồ vật mà không nói tên.
 4. **Đóng vai với Claude:** 10 lượt, khoảng 5 phút. Đếm số lượt đáp được bằng tiếng Anh, đúng ý.
-5. **Nghe:** nghe 2 lần, không nhìn chữ, rồi trả lời 3 câu hỏi của Claude. Bài để dành: tuần 0 dùng 1022, tuần 6 dùng 1052, tuần 12 dùng 1062. Không học trước ba bài này.
+5. **Nghe:** nghe 2 lần, không nhìn chữ, rồi trả lời 3 câu hỏi của Claude. Bài để dành: tuần 0 dùng 1022, tuần 6 dùng 1052, tuần 12 dùng 1062. Không học trước ba bài này. App đọc bằng giọng máy nên điểm này chỉ tham khảo; nghe người thật xem ở K1, A1.
 6. **Đọc cho máy chép:** 5 câu Claude đưa, đếm số câu máy chép đúng hết.
 
 Bật đọc chính tả của điện thoại rồi gửi nguyên văn cho Claude, không sửa. Giữ bản ghi âm để so sau này. Máy có thể chép sót chữ, nên lần nào cũng dùng cùng một điện thoại.
@@ -355,12 +357,12 @@ Bật đọc chính tả của điện thoại rồi gửi nguyên văn cho Clau
 |---|---|---|---|---|---|---|
 | K1 | Kết quả | Trò chuyện với người thật | Số phút nói mà không chuyển sang tiếng Việt (tuần 0 chưa đo; lần đầu ở tuần 3) | 3 phút | 5 phút | Có |
 | K0 | Kết quả | Đóng vai với Claude | Số lượt đáp được, trên 10 (dễ hơn nói với người, không thay K1) | 7 | 9 | Không |
-| K2 | Kết quả | Nói một mạch | Số từ trong 60 giây | Hơn tuần 0 ≥ 20% | Hơn tuần 0 ≥ 40% | Có |
+| K2 | Kết quả | Nói một mạch | Số từ trong 60 giây, trung bình 2 chủ đề | Hơn tuần 0 ≥ 20% | Hơn tuần 0 ≥ 40% | Có |
 | K3 | Kết quả | Đáp đủ ý | Số câu có Đáp + Thêm, trên 6 | 4 | 5 | Có |
 | K4 | Kết quả | Gỡ bí | Số đồ vật tả mà người nghe đoán ra, trên 3 | 2 | 3 | Không |
 | N1 | Kết quả | Nghe hiểu | Số câu đúng, trên 3 | 2 | 3 | Không |
 | P1 | Kết quả | Máy chép được lời | Số câu máy chép đúng, trên 5 | 3 | 4 | Không |
-| S1 | Dấu hiệu sớm | Nhớ cụm | Đúng trong 6 cụm ở bài kiểm tuần | ≥ 5 | ≥ 5 | Không |
+| S1 | Dấu hiệu sớm | Nhớ cụm | Đúng trong 6 cụm ở bài kiểm tuần (tuần bận: 3 cụm) | ≥ 5 (bận: 3) | ≥ 5 (bận: 3) | Không |
 | Q1 | Quá trình | Đều đặn | Số buổi mỗi tuần | ≥ 3 | ≥ 3 | Có |
 | C1 | Chi phí | Thời gian | Phút mỗi tuần | ≤ 180 | ≤ 180 | Không |
 | A1 | Chống ảo | Người ngoài chấm | Người nghe cho điểm dễ hiểu 1–5 | ≥ 3 | ≥ 4 | Có |
@@ -369,10 +371,10 @@ Các ngưỡng là ý kiến của Claude, sẽ chỉnh sau lần đo tuần 0.
 
 ## 7. Luật quyết định
 
-- Đo tuần 0 có K0 ≥ 9/10 và K3 ≥ 5/6: bỏ tuần 1–3, vào thẳng tuần 4.
+- Đo tuần 0 có K0 ≥ 9/10 và K3 ≥ 5/6: bỏ tuần 1–3, vào thẳng tuần 4; kiểm nhanh 18 cụm tuần 1–3, cụm nào sai thì đưa vào phần ôn.
 - Đo tuần 0 mà không đáp được quá 2/6 câu: kéo tuần 1–3 thành 6 tuần.
 - Hai tuần liền dưới 3 buổi: giảm còn 15 phút / buổi, không cố giữ 30 phút.
-- Hai tuần liền kiểm tuần dưới 5/6: dừng bài mới 1 tuần để ôn.
+- Hai tuần liền không qua bài kiểm tuần (dưới 5/6, tuần bận dưới 3/3): dừng bài mới 1 tuần để ôn.
 - Tới tuần 3 chưa tìm được người thật: ưu tiên tìm người trước khi sang tuần 4.
 - Tuần 6 mà K2 và K3 đều chưa đạt: đổi cách học, tăng buổi đóng vai lên 3 buổi / tuần, bớt bài trong app.
 
@@ -397,5 +399,6 @@ Các ngưỡng là ý kiến của Claude, sẽ chỉnh sau lần đo tuần 0.
 | Lần đo | Ngày | K0 | K1 | K2 | K3 | K4 | N1 | P1 | A1 | Ghi chú |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Tuần 0 | đang đo | | không đo | | | | | | không đo | |
+| Tuần 3 | | không đo | | không đo | không đo | không đo | không đo | không đo | | chỉ đo khi nói với người thật |
 | Tuần 6 | | | | | | | | | | |
 | Tuần 12 | | | | | | | | | | |
